@@ -156,3 +156,14 @@ select {
   .tabs a { padding-inline: 6px; }
   .words { gap: 5px; }
 }
+
+.header-controls { display: flex; align-items: center; gap: .75rem; }
+.language { width: auto; font-size: .875rem; padding-block: .42rem; }
+@media (max-width: 580px) {
+  .masthead-inner { flex-wrap: wrap; padding-block: .65rem; }
+  .header-controls { justify-content: space-between; gap: .45rem; }
+  .tabs a { padding-inline: .5rem; }
+}
+@media (max-width: 380px) {
+  .header-controls { flex-basis: 100%; }
+}

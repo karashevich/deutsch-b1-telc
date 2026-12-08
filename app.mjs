@@ -1,22 +1,56 @@
 import { STORAGE_KEY, emptyProgress, assignWord, recordAttempt, recordReview } from './progress.mjs';
 
+import { message, supportedLanguage } from './i18n.mjs';
+
 const app = document.querySelector('#app');
-const note = document.querySelector('#storage-note');
+const languagePicker = document.querySelector('#language');
+let storageAvailable = true;
 let progress = emptyProgress();
 try {
   const saved = JSON.parse(localStorage.getItem(STORAGE_KEY));
   if (saved?.exercises && saved?.mistakes) progress = saved;
 } catch {
-  note.textContent = 'Хранилище браузера недоступно';
+  storageAvailable = false;
 }
 
 function save() {
   try {
     localStorage.setItem(STORAGE_KEY, JSON.stringify(progress));
   } catch {
-    note.textContent = 'Прогресс доступен до закрытия страницы';
+    storageAvailable = false;
+    localizePage();
   }
 }
+
+let language = supportedLanguage(progress.language) ? progress.language : 'ru';
+let refresh = () => {};
+const t = (key, values) => message(language, key, values);
+
+// Storage keys still use the original exam numbers so existing attempts remain valid.
+const gapNumber = (number) => number - 30;
+
+function localizePage() {
+  document.documentElement.lang = language;
+  languagePicker.value = language;
+  languagePicker.setAttribute('aria-label', t('language'));
+  document.querySelector('.brand').setAttribute('aria-label', t('brand'));
+  document.querySelector('#brand-caption').textContent = t('prep');
+  document.querySelector('.tabs').setAttribute('aria-label', t('nav'));
+  document.querySelector('#practice-label').textContent = t('practice');
+  document.querySelector('#review-label').textContent = t('review');
+  document.querySelector('#storage-note').textContent = t(storageAvailable ? 'saved' : 'unsaved');
+  const status = app.querySelector('[data-status]');
+  if (status) status.textContent = t(status.dataset.status);
+}
+
+languagePicker.addEventListener('change', () => {
+  language = languagePicker.value;
+  progress.language = language;
+  save();
+  localizePage();
+  refresh();
+});
+localizePage();
 
 const escape = (value) => String(value).replace(/[&<>"']/g, (character) => ({
   '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;',
@@ -28,7 +62,8 @@ try {
   if (!response.ok) throw new Error('Exercises unavailable');
   ({ exercises } = await response.json());
 } catch {
-  app.innerHTML = '<p class="load-error" role="alert">Задания не загрузились. Откройте тренажёр через локальный сервер или обновите страницу.</p>';
+  app.innerHTML = '<p class="load-error" role="alert" data-status="loadError"></p>';
+  localizePage();
 }
 
 if (exercises) start();
@@ -79,19 +114,19 @@ function start() {
       <section class="intro">
         <div>
           <p class="eyebrow">Sprachbausteine · Teil 2</p>
-          <h1>Слова на своём месте</h1>
-          <p class="intro-copy">Заполни 10 пропусков в письме. Из 15 слов пять останутся лишними.</p>
+          <h1>${t('title')}</h1>
+          <p class="intro-copy">${t('intro')}</p>
         </div>
         <div class="progress-box">
-          <div><span>Пройдено вариантов</span><strong>${finished} <span>/ ${exercises.length}</span></strong></div>
-          <progress aria-label="Пройдено вариантов" value="${finished}" max="${exercises.length}"></progress>
+          <div><span>${t('completed')}</span><strong>${finished} <span>/ ${exercises.length}</span></strong></div>
+          <progress aria-label="${t('completed')}" value="${finished}" max="${exercises.length}"></progress>
         </div>
       </section>
 
       <div class="workspace">
-        <section class="sheet" aria-label="Письмо с пропусками">
+        <section class="sheet" aria-label="${t('letter')}">
           <div class="sheet-header">
-            <label for="exercise">Вариант ${position + 1} из ${exercises.length}</label>
+            <label for="exercise">${t('exercise', { number: position + 1, total: exercises.length })}</label>
             <select id="exercise">${choices}</select>
           </div>
           <aside class="notice"><span>Anzeige</span><p lang="de">${escape(current.prompt)}</p></aside>
@@ -101,37 +136,38 @@ function start() {
             const valid = word === gap.answer.toLowerCase();
             const sentenceForm = (value) => gap.answer[0] === gap.answer[0].toUpperCase()
               ? value[0].toUpperCase() + value.slice(1) : value;
-            const label = checked ? `${number}, ${valid ? 'верно' : 'ошибка'}, ${gap.answer}` :
-              `Пропуск ${number}${word ? `, ${word}` : ''}`;
+            const visibleNumber = gapNumber(number);
+            const label = checked ? `${visibleNumber}, ${t(valid ? 'right' : 'wrong')}, ${gap.answer}` :
+              `${t('gap', { number: visibleNumber })}${word ? `, ${word}` : ''}`;
             return `<button class="gap ${selected === number ? 'active' : ''} ${checked ? (valid ? 'correct' : 'incorrect') : ''}"
               data-gap="${number}" aria-label="${escape(label)}" ${checked ? 'disabled' : `aria-pressed="${selected === number}"`}>
-              <span>${number}</span>${checked ? escape(gap.answer) : word ? escape(sentenceForm(word)) : ''}
+              <span>${visibleNumber}</span>${checked ? escape(gap.answer) : word ? escape(sentenceForm(word)) : ''}
             </button>`;
           })}</div>
         </section>
 
-        <section class="bank" aria-label="${checked ? 'Результаты' : 'Банк слов'}">
-          ${checked ? `<div class="bank-heading"><h2>Результат</h2><strong>${attempt.result} / 10</strong></div>
-            <p>${attempt.result === 10 ? 'Все слова на своих местах.' : 'Ошибки добавлены в повторение. Ниже — разбор каждого ответа.'}</p>
+        <section class="bank" aria-label="${t(checked ? 'results' : 'wordBank')}">
+          ${checked ? `<div class="bank-heading"><h2>${t('result')}</h2><strong>${attempt.result} / 10</strong></div>
+            <p>${t(attempt.result === 10 ? 'perfect' : 'added')}</p>
             <div class="actions">
-              ${position < exercises.length - 1 ? `<button class="primary" data-next>Следующий вариант</button>` : ''}
-              <button class="secondary" data-retry>Решить ещё раз</button>
-              ${pending().length ? '<a class="text-link" href="#review">Повторить ошибки</a>' : ''}
+              ${position < exercises.length - 1 ? `<button class="primary" data-next>${t('next')}</button>` : ''}
+              <button class="secondary" data-retry>${t('retry')}</button>
+              ${pending().length ? `<a class="text-link" href="#review">${t('reviewErrors')}</a>` : ''}
             </div>` :
-          `<div class="bank-heading"><h2>Банк слов</h2><span>${complete} из 10</span></div>
-           <p>${selected === null ? 'Нажми на пропуск, чтобы выбрать слово.' : `Выбери слово для пропуска ${selected}. Использованное слово можно переставить.`}</p>
+          `<div class="bank-heading"><h2>${t('wordBank')}</h2><span>${t('filled', { number: complete })}</span></div>
+           <p>${selected === null ? t('pickGap') : t('pickWord', { number: gapNumber(selected) })}</p>
            <div class="words" lang="de">${current.wordBank.map((word) => {
             const used = Object.values(answers).includes(word);
             return `<button data-word="${escape(word)}" ${selected === null ? 'disabled' : ''} class="word ${used ? 'used' : ''}">${escape(word)}</button>`;
            }).join('')}</div>
            <div class="actions">
-             <button class="primary" data-check ${complete !== 10 ? 'disabled' : ''}>Проверить</button>
-             ${selected !== null && answers[selected] ? '<button class="secondary" data-clear>Очистить пропуск</button>' : ''}
-             ${selected !== null ? '<button class="secondary mobile-dismiss" data-dismiss>Свернуть банк слов</button>' : ''}
+             <button class="primary" data-check ${complete !== 10 ? 'disabled' : ''}>${t('check')}</button>
+             ${selected !== null && answers[selected] ? `<button class="secondary" data-clear>${t('clear')}</button>` : ''}
+             ${selected !== null ? `<button class="secondary mobile-dismiss" data-dismiss>${t('collapse')}</button>` : ''}
            </div>`}
         </section>
       </div>
-      ${checked ? `<section class="explanations" aria-labelledby="results-title"><h2 id="results-title" tabindex="-1">Разбор ответов</h2>
+      ${checked ? `<section class="explanations" aria-labelledby="results-title"><h2 id="results-title" tabindex="-1">${t('explanations')}</h2>
         ${current.gaps.map((gap) => explanation(gap, answers[gap.number])).join('')}</section>` : ''}`;
   }
 
@@ -140,41 +176,41 @@ function start() {
     if (!reviewKey) {
       const mistakes = validMistakes();
       return `<section class="intro"><div>
-        <p class="eyebrow">Sprachbausteine · Teil 2</p><h1>Повторение ошибок</h1>
-        <p class="intro-copy">Вставь нужное слово ещё раз, опираясь на исходное письмо.</p>
-        </div><div class="progress-box"><div><span>К повторению</span><strong>${pending().length}</strong></div></div></section>
+        <p class="eyebrow">Sprachbausteine · Teil 2</p><h1>${t('reviewTitle')}</h1>
+        <p class="intro-copy">${t('reviewIntro')}</p>
+        </div><div class="progress-box"><div><span>${t('pending')}</span><strong>${pending().length}</strong></div></div></section>
         <section class="review-list">${mistakes.length === 0 ?
-          '<div class="sheet empty"><h2>Здесь появятся ошибки</h2><p>Проверь первый вариант, чтобы собрать слова для повторения.</p><a class="primary" href="#practice">К тренировке</a></div>' :
-          pending().length ? '<button class="primary" data-start-review>Начать повторение</button>' :
-            '<p class="all-done" role="status">Все ошибки повторены.</p>'}
+          `<div class="sheet empty"><h2>${t('emptyTitle')}</h2><p>${t('emptyIntro')}</p><a class="primary" href="#practice">${t('toPractice')}</a></div>` :
+          pending().length ? `<button class="primary" data-start-review>${t('startReview')}</button>` :
+            `<p class="all-done" role="status">${t('allReviewed')}</p>`}
         ${mistakes.map(([key, mistake]) => `<div class="review-row"><div>
           <strong lang="de">${escape(byId.get(mistake.exerciseId).title)}</strong>
-          <span>Пропуск ${mistake.number} · выбранное слово <b lang="de">${escape(mistake.wrongWord)}</b> · ошибок: ${mistake.count}</span>
-        </div>${mistake.pending ? `<button class="secondary" data-review="${escape(key)}">Повторить</button>` :
-          '<span class="resolved">Повторено</span>'}</div>`).join('')}</section>`;
+          <span>${t('gap', { number: gapNumber(mistake.number) })} · ${t('previousWord')} <b lang="de">${escape(mistake.wrongWord)}</b> · ${t('errors')}: ${mistake.count}</span>
+        </div>${mistake.pending ? `<button class="secondary" data-review="${escape(key)}">${t('reviewOne')}</button>` :
+          `<span class="resolved">${t('reviewed')}</span>`}</div>`).join('')}</section>`;
     }
 
     const mistake = progress.mistakes[reviewKey];
     const exercise = byId.get(mistake.exerciseId);
     const gap = exercise.gaps.find(({ number }) => number === mistake.number);
     return `<section class="intro"><div>
-      <p class="eyebrow">Повторение · пропуск ${gap.number}</p><h1 lang="de">${escape(exercise.title)}</h1>
-      </div><button class="secondary" data-review-list>К списку ошибок</button></section>
+      <p class="eyebrow">${t('reviewGap', { number: gapNumber(gap.number) })}</p><h1 lang="de">${escape(exercise.title)}</h1>
+      </div><button class="secondary" data-review-list>${t('backToReview')}</button></section>
       <div class="workspace">
         <section class="sheet review-sheet">
           <aside class="notice"><span>Anzeige</span><p lang="de">${escape(exercise.prompt)}</p></aside>
           <div class="letter" lang="de">${paragraphs(exercise.text, (number) => {
             const item = exercise.gaps.find((g) => g.number === number);
             if (number !== gap.number) return escape(item.answer);
-            return `<mark class="gap active">${reviewResult ? escape(gap.answer) : `${number} · …`}</mark>`;
+            return `<mark class="gap active">${reviewResult ? escape(gap.answer) : `${gapNumber(number)} · …`}</mark>`;
           })}</div>
         </section>
         <section class="bank">
-          <h2>${reviewResult ? (reviewResult.correct ? 'Верно' : 'Пока не получилось') : 'Какое слово подходит?'}</h2>
+          <h2>${t(reviewResult ? (reviewResult.correct ? 'right' : 'tryAgain') : 'reviewQuestion')}</h2>
           ${reviewResult ? `${explanation(gap, reviewResult.chosen)}
               <div class="actions">${pending().some(([key]) => key !== reviewKey) ?
-                '<button class="primary" data-next-review>Следующая ошибка</button>' : ''}
-                <button class="secondary" data-review-list>К списку ошибок</button></div>` :
+                `<button class="primary" data-next-review>${t('nextError')}</button>` : ''}
+                <button class="secondary" data-review-list>${t('backToReview')}</button></div>` :
             `<div class="words review-words" lang="de">${exercise.wordBank
               .filter((word) => !exercise.gaps.some((other) => other !== gap && other.answer.toLowerCase() === word))
               .map((word) => `<button class="word" data-review-word="${escape(word)}">${escape(word)}</button>`).join('')}</div>`}
@@ -268,6 +304,7 @@ function start() {
     reviewResult = null;
     render();
   });
+  refresh = render;
   render();
 }
 
@@ -280,8 +317,8 @@ function paragraphs(text, gapMarkup) {
 function explanation(gap, chosen) {
   const correct = gap.answer.toLowerCase() === chosen;
   return `<article class="explanation ${correct ? '' : 'needs-review'}">
-    <div><span class="answer-index">${gap.number}</span><strong lang="de">${escape(gap.answer)}</strong>
-      ${correct ? '<span class="resolved">Верно</span>' : `<span class="chosen">Твой ответ: <b lang="de">${escape(chosen)}</b></span>`}</div>
-    <p>${escape(gap.explanationRu)}</p>
+    <div><span class="answer-index">${gapNumber(gap.number)}</span><strong lang="de">${escape(gap.answer)}</strong>
+      ${correct ? `<span class="resolved">${t('right')}</span>` : `<span class="chosen">${t('chosen')}: <b lang="de">${escape(chosen)}</b></span>`}</div>
+    <p>${escape(language === 'ru' ? gap.explanationRu : gap.translations[language])}</p>
   </article>`;
 }
