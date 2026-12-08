@@ -13,16 +13,23 @@
     <div class="shell masthead-inner">
       <a class="brand" href="#practice" aria-label="Deutsch B1, тренировка">
         <span class="brand-mark" aria-hidden="true">B1</span>
-        <span><strong>Deutsch B1</strong><small>Подготовка к telc</small></span>
+        <span><strong>Deutsch B1</strong><small id="brand-caption">Подготовка к telc</small></span>
       </a>
+      <div class="header-controls">
       <nav class="tabs" aria-label="Разделы тренажёра">
-        <a href="#practice" id="practice-link">Тренировка</a>
-        <a href="#review" id="review-link">Повторение <span id="review-count" class="count">0</span></a>
+        <a href="#practice" id="practice-link"><span id="practice-label">Тренировка</span></a>
+        <a href="#review" id="review-link"><span id="review-label">Повторение</span> <span id="review-count" class="count">0</span></a>
       </nav>
+      <select id="language" class="language" aria-label="Язык">
+        <option value="ru" lang="ru">Русский</option>
+        <option value="de" lang="de">Deutsch</option>
+        <option value="en" lang="en">English</option>
+      </select>
+      </div>
     </div>
   </header>
   <main class="shell" id="app">
-    <p role="status">Загружаем задания…</p>
+    <p role="status" data-status="loading">Загружаем задания…</p>
   </main>
   <footer class="shell footer"><span>Deutsch B1 · Sprachbausteine</span><span id="storage-note">Прогресс сохраняется в этом браузере</span></footer>
   <noscript><p class="shell">Включите JavaScript, чтобы пользоваться тренажёром.</p></noscript>

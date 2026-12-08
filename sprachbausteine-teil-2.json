@@ -2,7 +2,7 @@
   "level": "B1",
   "section": "Sprachbausteine",
   "part": 2,
-  "instructions": "Lesen Sie den Text und ergänzen Sie die Lücken 31–40. Wählen Sie aus den 15 Wörtern. Jedes Wort darf nur einmal verwendet werden. Fünf Wörter bleiben übrig.",
+  "instructions": "Lesen Sie den Text und ergänzen Sie die Lücken 1–10. Wählen Sie aus den 15 Wörtern. Jedes Wort darf nur einmal verwendet werden. Fünf Wörter bleiben übrig.",
   "exercises": [
     {
       "id": "teil-2-01",
@@ -30,52 +30,92 @@
         {
           "number": 31,
           "answer": "für",
-          "explanationRu": "В выражении «sich für etwas interessieren» после für нужен Akkusativ."
+          "explanationRu": "В выражении «sich für etwas interessieren» после für нужен Akkusativ.",
+          "translations": {
+            "de": "Bei „sich für etwas interessieren“ steht nach für der Akkusativ.",
+            "en": "The expression “sich für etwas interessieren” takes für and the accusative."
+          }
         },
         {
           "number": 32,
           "answer": "dafür",
-          "explanationRu": "Наречие dafür заменяет «für den Kurs» при «sich für einen Kurs anmelden»."
+          "explanationRu": "Наречие dafür заменяет «für den Kurs» при «sich für einen Kurs anmelden».",
+          "translations": {
+            "de": "Dafür ersetzt „für den Kurs“ in „sich für einen Kurs anmelden“.",
+            "en": "Dafür refers back to the course in “sich für einen Kurs anmelden”."
+          }
         },
         {
           "number": 33,
           "answer": "dass",
-          "explanationRu": "Союз dass вводит содержание прочитанного. Глагол «stattfindet» стоит в конце придаточного."
+          "explanationRu": "Союз dass вводит содержание прочитанного. Глагол «stattfindet» стоит в конце придаточного.",
+          "translations": {
+            "de": "Dass leitet einen Nebensatz ein, der den Inhalt des Gelesenen wiedergibt. Das Verb steht am Ende.",
+            "en": "Dass introduces what the writer read. The verb goes at the end of the clause."
+          }
         },
         {
           "number": 34,
           "answer": "Da",
-          "explanationRu": "Здесь da вводит причину, по которой автору нужно уточнить время начала. После придаточного сразу стоит «müsste»."
+          "explanationRu": "Здесь da вводит причину, по которой автору нужно уточнить время начала. После придаточного сразу стоит «müsste».",
+          "translations": {
+            "de": "Da nennt den Grund, warum die Verfasserin nach der Anfangszeit fragt.",
+            "en": "Da gives the reason the writer needs to know the starting time."
+          }
         },
         {
           "number": 35,
           "answer": "wann",
-          "explanationRu": "Wann вводит косвенный вопрос о времени, на что указывает «um wie viel Uhr genau»."
+          "explanationRu": "Wann вводит косвенный вопрос о времени, на что указывает «um wie viel Uhr genau».",
+          "translations": {
+            "de": "Wann leitet die indirekte Frage nach der Anfangszeit ein.",
+            "en": "Wann introduces the indirect question about the starting time."
+          }
         },
         {
           "number": 36,
           "answer": "Außerdem",
-          "explanationRu": "Außerdem добавляет новый вопрос о книге. Глагол «wüsste» стоит сразу после наречия."
+          "explanationRu": "Außerdem добавляет новый вопрос о книге. Глагол «wüsste» стоит сразу после наречия.",
+          "translations": {
+            "de": "Außerdem ergänzt eine weitere Frage, diesmal zum Kursbuch.",
+            "en": "Außerdem adds a separate question about the coursebook."
+          }
         },
         {
           "number": 37,
           "answer": "wie",
-          "explanationRu": "«Wie viel» спрашивает о цене."
+          "explanationRu": "«Wie viel» спрашивает о цене.",
+          "translations": {
+            "de": "Mit „wie viel“ fragt man nach dem Preis.",
+            "en": "Wie viel asks for the price."
+          }
         },
         {
           "number": 38,
           "answer": "gemacht",
-          "explanationRu": "«Einen Test machen» образует Perfekt с haben и причастием gemacht."
+          "explanationRu": "«Einen Test machen» образует Perfekt с haben и причастием gemacht.",
+          "translations": {
+            "de": "Das Perfekt von „einen Test machen“ lautet „hat einen Test gemacht“.",
+            "en": "“Einen Test machen” uses haben + gemacht in the perfect tense."
+          }
         },
         {
           "number": 39,
           "answer": "damit",
-          "explanationRu": "Союз damit выражает цель просьбы: успеть записаться."
+          "explanationRu": "Союз damit выражает цель просьбы: успеть записаться.",
+          "translations": {
+            "de": "Damit nennt den Zweck der Bitte: Die Verfasserin möchte sich rechtzeitig anmelden.",
+            "en": "Damit explains the purpose of replying soon: giving the writer time to register."
+          }
         },
         {
           "number": 40,
           "answer": "im",
-          "explanationRu": "«Vielen Dank im Voraus» — устойчивая формула благодарности заранее."
+          "explanationRu": "«Vielen Dank im Voraus» — устойчивая формула благодарности заранее.",
+          "translations": {
+            "de": "„Vielen Dank im Voraus“ ist eine feste Wendung, wenn man sich vorab bedankt.",
+            "en": "“Vielen Dank im Voraus” means “thank you in advance”."
+          }
         }
       ]
     },
@@ -105,52 +145,92 @@
         {
           "number": 31,
           "answer": "zu",
-          "explanationRu": "«Fragen zu etwas» означает «вопросы о чём-либо». Zu требует Dativ, здесь «zu dem Fahrrad»."
+          "explanationRu": "«Fragen zu etwas» означает «вопросы о чём-либо». Zu требует Dativ, здесь «zu dem Fahrrad».",
+          "translations": {
+            "de": "„Fragen zu etwas“ benennt das Thema. Die Präposition zu verlangt den Dativ.",
+            "en": "“Fragen zu etwas” means questions about something. Zu takes the dative."
+          }
         },
         {
           "number": 32,
           "answer": "wenn",
-          "explanationRu": "Wenn вводит условие покупки: велосипед ещё продаётся."
+          "explanationRu": "Wenn вводит условие покупки: велосипед ещё продаётся.",
+          "translations": {
+            "de": "Wenn leitet die Bedingung ein, dass das Fahrrad noch zu haben ist.",
+            "en": "Wenn introduces the condition that the bicycle is still available."
+          }
         },
         {
           "number": 33,
           "answer": "Deshalb",
-          "explanationRu": "Deshalb обозначает следствие: из-за поломки нужен другой велосипед."
+          "explanationRu": "Deshalb обозначает следствие: из-за поломки нужен другой велосипед.",
+          "translations": {
+            "de": "Deshalb verbindet den Defekt des alten Rades mit der Suche nach einem anderen.",
+            "en": "Deshalb gives the consequence of the old bicycle breaking down."
+          }
         },
         {
           "number": 34,
           "answer": "ob",
-          "explanationRu": "«Ob die Bremsen …» — косвенный вопрос, на который можно ответить ja или nein."
+          "explanationRu": "«Ob die Bremsen …» — косвенный вопрос, на который можно ответить ja или nein.",
+          "translations": {
+            "de": "Ob leitet eine indirekte Ja-Nein-Frage über die Bremsen ein.",
+            "en": "Ob introduces a yes-or-no question about the brakes."
+          }
         },
         {
           "number": 35,
           "answer": "wie",
-          "explanationRu": "«Wie alt» спрашивает о возрасте."
+          "explanationRu": "«Wie alt» спрашивает о возрасте.",
+          "translations": {
+            "de": "Mit „wie alt“ fragt man nach dem Alter des Fahrrads.",
+            "en": "Wie alt asks about the age of the bicycle."
+          }
         },
         {
           "number": 36,
           "answer": "am",
-          "explanationRu": "Перед днём недели употребляется am: «am Samstag»."
+          "explanationRu": "Перед днём недели употребляется am: «am Samstag».",
+          "translations": {
+            "de": "Bei Wochentagen verwendet man am, zum Beispiel „am Samstag“.",
+            "en": "Use am with days of the week, as in “am Samstag”."
+          }
         },
         {
           "number": 37,
           "answer": "machen",
-          "explanationRu": "Устойчивое сочетание «eine Probefahrt machen». После zu здесь нужен инфинитив."
+          "explanationRu": "Устойчивое сочетание «eine Probefahrt machen». После zu здесь нужен инфинитив.",
+          "translations": {
+            "de": "„Eine Probefahrt machen“ ist eine feste Verbindung.",
+            "en": "“Eine Probefahrt machen” means to take a test ride."
+          }
         },
         {
           "number": 38,
           "answer": "mitnehmen",
-          "explanationRu": "Mitnehmen означает «забрать с собой». После würde нужен инфинитив."
+          "explanationRu": "Mitnehmen означает «забрать с собой». После würde нужен инфинитив.",
+          "translations": {
+            "de": "Mitnehmen bedeutet hier, das gekaufte Rad gleich mitzunehmen. Nach würde steht der Infinitiv.",
+            "en": "Mitnehmen means to take something with you. The infinitive follows würde."
+          }
         },
         {
           "number": 39,
           "answer": "Bescheid",
-          "explanationRu": "«Jemandem Bescheid geben» означает «сообщить кому-либо»."
+          "explanationRu": "«Jemandem Bescheid geben» означает «сообщить кому-либо».",
+          "translations": {
+            "de": "„Jemandem Bescheid geben“ bedeutet, jemanden zu informieren.",
+            "en": "“Jemandem Bescheid geben” means to let someone know."
+          }
         },
         {
           "number": 40,
           "answer": "über",
-          "explanationRu": "«Sich über eine schnelle Antwort freuen» — вежливая формула, которая показывает, что автор будет рад быстрому ответу."
+          "explanationRu": "«Sich über eine schnelle Antwort freuen» — вежливая формула, которая показывает, что автор будет рад быстрому ответу.",
+          "translations": {
+            "de": "Mit „sich über eine schnelle Antwort freuen“ bittet der Verfasser höflich um eine baldige Nachricht.",
+            "en": "“Sich über eine schnelle Antwort freuen” politely says a quick reply would be appreciated."
+          }
         }
       ]
     },
@@ -180,52 +260,92 @@
         {
           "number": 31,
           "answer": "buchen",
-          "explanationRu": "«Eine Ferienwohnung buchen» означает «забронировать жильё». После würden нужен инфинитив."
+          "explanationRu": "«Eine Ferienwohnung buchen» означает «забронировать жильё». После würden нужен инфинитив.",
+          "translations": {
+            "de": "„Eine Ferienwohnung buchen“ bedeutet, sie für einen bestimmten Zeitraum zu reservieren.",
+            "en": "“Eine Ferienwohnung buchen” means to book a holiday apartment."
+          }
         },
         {
           "number": 32,
           "answer": "bis",
-          "explanationRu": "«Vom 3. bis zum 10.» обозначает начало и конец периода."
+          "explanationRu": "«Vom 3. bis zum 10.» обозначает начало и конец периода.",
+          "translations": {
+            "de": "„Vom 3. bis zum 10.“ gibt Anfang und Ende des Aufenthalts an.",
+            "en": "“Vom 3. bis zum 10.” gives the start and end of the stay."
+          }
         },
         {
           "number": 33,
           "answer": "ob",
-          "explanationRu": "Ob вводит косвенный вопрос «свободна ли квартира?»."
+          "explanationRu": "Ob вводит косвенный вопрос «свободна ли квартира?».",
+          "translations": {
+            "de": "Ob leitet die indirekte Ja-Nein-Frage ein, ob die Wohnung frei ist.",
+            "en": "Ob introduces a yes-or-no question about availability."
+          }
         },
         {
           "number": 34,
           "answer": "mitbringen",
-          "explanationRu": "Mitbringen означает «привезти с собой». После würden нужен инфинитив."
+          "explanationRu": "Mitbringen означает «привезти с собой». После würden нужен инфинитив.",
+          "translations": {
+            "de": "Mitbringen bedeutet hier, den Hund auf die Reise mitzunehmen.",
+            "en": "Mitbringen means to bring someone or something along."
+          }
         },
         {
           "number": 35,
           "answer": "dass",
-          "explanationRu": "Союз dass передаёт содержание объявления. Глагол «sind» стоит в конце придаточного."
+          "explanationRu": "Союз dass передаёт содержание объявления. Глагол «sind» стоит в конце придаточного.",
+          "translations": {
+            "de": "Dass leitet den Inhalt der Anzeige ein. Das Verb sind steht am Ende des Nebensatzes.",
+            "en": "Dass introduces what the listing says about pets."
+          }
         },
         {
           "number": 36,
           "answer": "wenn",
-          "explanationRu": "Wenn вводит условие, при котором может взиматься доплата."
+          "explanationRu": "Wenn вводит условие, при котором может взиматься доплата.",
+          "translations": {
+            "de": "Wenn nennt die mögliche Bedingung für einen Aufpreis.",
+            "en": "Wenn states the condition for a possible extra charge."
+          }
         },
         {
           "number": 37,
           "answer": "für",
-          "explanationRu": "«Für die Endreinigung bezahlen» — платить за финальную уборку. Für требует Akkusativ."
+          "explanationRu": "«Für die Endreinigung bezahlen» — платить за финальную уборку. Für требует Akkusativ.",
+          "translations": {
+            "de": "Für nennt den Zweck der Zahlung, hier die Endreinigung.",
+            "en": "Für introduces what the payment covers, here the final cleaning."
+          }
         },
         {
           "number": 38,
           "answer": "außerdem",
-          "explanationRu": "Außerdem добавляет ещё одну потребность к вопросу об уборке."
+          "explanationRu": "Außerdem добавляет ещё одну потребность к вопросу об уборке.",
+          "translations": {
+            "de": "Außerdem fügt einen weiteren Bedarf hinzu, hier Bettwäsche.",
+            "en": "Außerdem adds another requirement, here bed linen."
+          }
         },
         {
           "number": 39,
           "answer": "dankbar",
-          "explanationRu": "«Jemandem für etwas dankbar sein» — быть благодарным кому-либо за что-либо."
+          "explanationRu": "«Jemandem für etwas dankbar sein» — быть благодарным кому-либо за что-либо.",
+          "translations": {
+            "de": "„Jemandem für etwas dankbar sein“ verbindet die Person im Dativ mit dem Grund nach für.",
+            "en": "“Jemandem für etwas dankbar sein” means to be grateful to someone for something."
+          }
         },
         {
           "number": 40,
           "answer": "Voraus",
-          "explanationRu": "В формуле «im Voraus» существительное Voraus пишется с прописной буквы."
+          "explanationRu": "В формуле «im Voraus» существительное Voraus пишется с прописной буквы.",
+          "translations": {
+            "de": "In der festen Wendung „im Voraus“ wird Voraus großgeschrieben.",
+            "en": "“Im Voraus” means “in advance”. Voraus is capitalised in this expression."
+          }
         }
       ]
     },
@@ -255,52 +375,92 @@
         {
           "number": 31,
           "answer": "beim",
-          "explanationRu": "Beim — сокращение «bei dem». «Beim Sommerfest helfen» означает «помогать на празднике»."
+          "explanationRu": "Beim — сокращение «bei dem». «Beim Sommerfest helfen» означает «помогать на празднике».",
+          "translations": {
+            "de": "Beim ist die Kurzform von bei dem und bezeichnet hier das Fest, bei dem die Verfasserin hilft.",
+            "en": "Beim is short for bei dem. It introduces the event the writer wants to help with."
+          }
         },
         {
           "number": 32,
           "answer": "aber",
-          "explanationRu": "Aber связывает два главных предложения и противопоставляет занятое утро свободному времени после обеда."
+          "explanationRu": "Aber связывает два главных предложения и противопоставляет занятое утро свободному времени после обеда.",
+          "translations": {
+            "de": "Aber stellt die Arbeit am Morgen der freien Zeit ab 14 Uhr gegenüber.",
+            "en": "Aber contrasts working in the morning with being free after 2 p.m."
+          }
         },
         {
           "number": 33,
           "answer": "gearbeitet",
-          "explanationRu": "В Perfekt «arbeiten» употребляется с haben и Partizip II «gearbeitet»."
+          "explanationRu": "В Perfekt «arbeiten» употребляется с haben и Partizip II «gearbeitet».",
+          "translations": {
+            "de": "Das Perfekt von arbeiten lautet „hat gearbeitet“.",
+            "en": "The perfect of arbeiten is “hat gearbeitet”."
+          }
         },
         {
           "number": 34,
           "answer": "Deshalb",
-          "explanationRu": "Deshalb связывает опыт работы в кафе с готовностью разливать напитки."
+          "explanationRu": "Deshalb связывает опыт работы в кафе с готовностью разливать напитки.",
+          "translations": {
+            "de": "Deshalb verbindet die Erfahrung im Café mit dem Ausschenken von Getränken.",
+            "en": "Deshalb links the café experience to serving drinks at the event."
+          }
         },
         {
           "number": 35,
           "answer": "an",
-          "explanationRu": "Вопрос «an wen?» соответствует конструкции «sich an jemanden wenden» — обращаться к кому-либо."
+          "explanationRu": "Вопрос «an wen?» соответствует конструкции «sich an jemanden wenden» — обращаться к кому-либо.",
+          "translations": {
+            "de": "„Sich an jemanden wenden“ bedeutet, eine Person zu kontaktieren. Mit „an wen“ fragt man nach dieser Person.",
+            "en": "“Sich an jemanden wenden” means to contact someone. An wen asks who that should be."
+          }
         },
         {
           "number": 36,
           "answer": "ebenfalls",
-          "explanationRu": "Ebenfalls значит «тоже» и показывает, что сестра также хочет помочь."
+          "explanationRu": "Ebenfalls значит «тоже» и показывает, что сестра также хочет помочь.",
+          "translations": {
+            "de": "Ebenfalls bedeutet, dass auch die Schwester mithelfen möchte.",
+            "en": "Ebenfalls means the writer’s sister would like to help too."
+          }
         },
         {
           "number": 37,
           "answer": "nach",
-          "explanationRu": "«Nach 16 Uhr» означает «после 16 часов»."
+          "explanationRu": "«Nach 16 Uhr» означает «после 16 часов».",
+          "translations": {
+            "de": "Nach 16 Uhr bedeutet später als 16 Uhr.",
+            "en": "Nach 16 Uhr means after 4 p.m."
+          }
         },
         {
           "number": 38,
           "answer": "damit",
-          "explanationRu": "Damit вводит цель просьбы: прийти вовремя."
+          "explanationRu": "Damit вводит цель просьбы: прийти вовремя.",
+          "translations": {
+            "de": "Damit leitet den Zweck der Bitte ein: pünktlich am richtigen Stand zu sein.",
+            "en": "Damit describes the purpose of sending the schedule: getting to the right stand on time."
+          }
         },
         {
           "number": 39,
           "answer": "welche",
-          "explanationRu": "«Welche Kleidung» спрашивает, какую именно одежду нужно надеть."
+          "explanationRu": "«Welche Kleidung» спрашивает, какую именно одежду нужно надеть.",
+          "translations": {
+            "de": "Welche Kleidung fragt danach, was die Helfer anziehen sollen.",
+            "en": "Welche Kleidung asks what clothes the volunteers should wear."
+          }
         },
         {
           "number": 40,
           "answer": "auf",
-          "explanationRu": "«Sich auf etwas freuen» употребляется, когда событие ещё впереди."
+          "explanationRu": "«Sich auf etwas freuen» употребляется, когда событие ещё впереди.",
+          "translations": {
+            "de": "„Sich auf etwas freuen“ bezieht sich hier auf das bevorstehende Fest.",
+            "en": "“Sich auf etwas freuen” expresses looking forward to a future event."
+          }
         }
       ]
     },
@@ -330,52 +490,92 @@
         {
           "number": 31,
           "answer": "weil",
-          "explanationRu": "Weil вводит причину обращения. Глагол «bleibt» стоит в конце придаточного."
+          "explanationRu": "Weil вводит причину обращения. Глагол «bleibt» стоит в конце придаточного.",
+          "translations": {
+            "de": "Weil nennt den Grund der Nachricht. Bleibt steht am Ende des Nebensatzes.",
+            "en": "Weil explains why the writer is getting in touch. Bleibt goes at the end of the clause."
+          }
         },
         {
           "number": 32,
           "answer": "seit",
-          "explanationRu": "Seit указывает на момент в прошлом, с которого проблема продолжается до сих пор."
+          "explanationRu": "Seit указывает на момент в прошлом, с которого проблема продолжается до сих пор.",
+          "translations": {
+            "de": "Seit nennt den vergangenen Zeitpunkt, an dem das Problem begonnen hat. Es besteht weiterhin.",
+            "en": "Seit marks when the problem began and shows that it continues."
+          }
         },
         {
           "number": 33,
           "answer": "obwohl",
-          "explanationRu": "Obwohl вводит уступку: вентиль открыт полностью, а радиатор всё равно остаётся холодным."
+          "explanationRu": "Obwohl вводит уступку: вентиль открыт полностью, а радиатор всё равно остаётся холодным.",
+          "translations": {
+            "de": "Obwohl kennzeichnet den Gegensatz: Das Ventil ist offen, der Heizkörper bleibt aber kalt.",
+            "en": "Obwohl introduces a contrast: the radiator stays cold even though the valve is open."
+          }
         },
         {
           "number": 34,
           "answer": "Grad",
-          "explanationRu": "Температуру в немецком обозначают словом Grad. После числа здесь форма не меняется."
+          "explanationRu": "Температуру в немецком обозначают словом Grad. После числа здесь форма не меняется.",
+          "translations": {
+            "de": "Die Temperatur wird in Grad angegeben. Nach der Zahl bleibt die Form unverändert.",
+            "en": "Temperature is measured in Grad. The form stays the same after a number."
+          }
         },
         {
           "number": 35,
           "answer": "den",
-          "explanationRu": "«Sich etwas ansehen» в этой фразе требует Akkusativ. «Der Heizkörper» превращается в «den Heizkörper»."
+          "explanationRu": "«Sich etwas ansehen» в этой фразе требует Akkusativ. «Der Heizkörper» превращается в «den Heizkörper».",
+          "translations": {
+            "de": "Bei „sich etwas ansehen“ steht das Objekt im Akkusativ. Aus der Heizkörper wird den Heizkörper.",
+            "en": "“Sich etwas ansehen” takes an accusative object. Der Heizkörper becomes den Heizkörper."
+          }
         },
         {
           "number": 36,
           "answer": "zwischen",
-          "explanationRu": "«Zwischen 9 und 12 Uhr» обозначает временной интервал."
+          "explanationRu": "«Zwischen 9 und 12 Uhr» обозначает временной интервал.",
+          "translations": {
+            "de": "Die Verbindung „zwischen … und …“ gibt hier das verfügbare Zeitfenster an.",
+            "en": "“Zwischen 9 und 12 Uhr” gives a time window."
+          }
         },
         {
           "number": 37,
           "answer": "stattdessen",
-          "explanationRu": "Stattdessen предлагает пятницу вместо указанного перед этим времени."
+          "explanationRu": "Stattdessen предлагает пятницу вместо указанного перед этим времени.",
+          "translations": {
+            "de": "Stattdessen bietet den Freitag als Alternative zum ersten Termin an.",
+            "en": "Stattdessen offers Friday as an alternative to the earlier appointment."
+          }
         },
         {
           "number": 38,
           "answer": "wann",
-          "explanationRu": "Wann вводит косвенный вопрос о времени визита."
+          "explanationRu": "Wann вводит косвенный вопрос о времени визита.",
+          "translations": {
+            "de": "Wann leitet die indirekte Frage nach der Uhrzeit oder dem Termin ein.",
+            "en": "Wann asks indirectly when someone will come."
+          }
         },
         {
           "number": 39,
           "answer": "in",
-          "explanationRu": "«In der Signatur» обозначает место, где указаны данные. Поэтому используется Dativ."
+          "explanationRu": "«In der Signatur» обозначает место, где указаны данные. Поэтому используется Dativ.",
+          "translations": {
+            "de": "In der Signatur bezeichnet einen Ort und steht deshalb im Dativ.",
+            "en": "Im or in + dative tells you where the number is written, here in the signature."
+          }
         },
         {
           "number": 40,
           "answer": "für",
-          "explanationRu": "«Danke für etwas» — благодарность за что-либо. Für требует Akkusativ."
+          "explanationRu": "«Danke für etwas» — благодарность за что-либо. Für требует Akkusativ.",
+          "translations": {
+            "de": "„Danke für Ihre Hilfe“ verwendet für mit dem Akkusativ.",
+            "en": "“Danke für Ihre Hilfe” thanks the reader for their help. Für takes the accusative."
+          }
         }
       ]
     },
@@ -405,52 +605,92 @@
         {
           "number": 31,
           "answer": "an",
-          "explanationRu": "«An einem Kurs teilnehmen» — участвовать в занятии. An в этой конструкции требует Dativ."
+          "explanationRu": "«An einem Kurs teilnehmen» — участвовать в занятии. An в этой конструкции требует Dativ.",
+          "translations": {
+            "de": "„An einem Kurs teilnehmen“ steht mit an und dem Dativ.",
+            "en": "“An einem Kurs teilnehmen” means to take part in a course. An takes the dative here."
+          }
         },
         {
           "number": 32,
           "answer": "über",
-          "explanationRu": "«Mehr über etwas lernen» означает «узнать больше о чём-либо»."
+          "explanationRu": "«Mehr über etwas lernen» означает «узнать больше о чём-либо».",
+          "translations": {
+            "de": "Über bezeichnet das Thema, über das die Teilnehmerinnen mehr lernen wollen.",
+            "en": "“Mehr über etwas lernen” means to learn more about something."
+          }
         },
         {
           "number": 33,
           "answer": "Deshalb",
-          "explanationRu": "Deshalb выражает следствие: из-за непереносимости нужно уточнить ингредиенты."
+          "explanationRu": "Deshalb выражает следствие: из-за непереносимости нужно уточнить ингредиенты.",
+          "translations": {
+            "de": "Deshalb verbindet die Nussallergie mit der Frage nach den Zutaten.",
+            "en": "Deshalb links the nut allergy to the question about ingredients."
+          }
         },
         {
           "number": 34,
           "answer": "welche",
-          "explanationRu": "«Welche Zutaten» спрашивает, какие именно ингредиенты входят в меню."
+          "explanationRu": "«Welche Zutaten» спрашивает, какие именно ингредиенты входят в меню.",
+          "translations": {
+            "de": "Welche Zutaten fragt nach den konkreten Bestandteilen des Menüs.",
+            "en": "Welche Zutaten asks which ingredients are used."
+          }
         },
         {
           "number": 35,
           "answer": "für",
-          "explanationRu": "Für указывает, кому предназначена альтернатива. Здесь «für Personen»."
+          "explanationRu": "Für указывает, кому предназначена альтернатива. Здесь «für Personen».",
+          "translations": {
+            "de": "Für nennt die Personen, für die die Alternative gedacht ist, und verlangt den Akkusativ.",
+            "en": "Für introduces the people the alternative is intended for."
+          }
         },
         {
           "number": 36,
           "answer": "mitbringen",
-          "explanationRu": "Mitbringen — приносить с собой. При модальном глаголе sollen инфинитив стоит в конце."
+          "explanationRu": "Mitbringen — приносить с собой. При модальном глаголе sollen инфинитив стоит в конце.",
+          "translations": {
+            "de": "Mitbringen steht als Infinitiv beim Modalverb sollen.",
+            "en": "Mitbringen means to bring along. The infinitive follows sollen."
+          }
         },
         {
           "number": 37,
           "answer": "bereits",
-          "explanationRu": "Bereits означает «уже»: контейнер покупать не нужно."
+          "explanationRu": "Bereits означает «уже»: контейнер покупать не нужно.",
+          "translations": {
+            "de": "Bereits bedeutet schon. Eine Dose ist vorhanden.",
+            "en": "Bereits means already. They already have a container."
+          }
         },
         {
           "number": 38,
           "answer": "zum",
-          "explanationRu": "Zum — сокращение «zu dem». «Bis zum Familienzentrum» указывает конечный пункт поездки."
+          "explanationRu": "Zum — сокращение «zu dem». «Bis zum Familienzentrum» указывает конечный пункт поездки.",
+          "translations": {
+            "de": "Zum ist die Kurzform von zu dem. „Bis zum Familienzentrum“ nennt das Ziel.",
+            "en": "Zum is short for zu dem. It marks the destination after bis."
+          }
         },
         {
           "number": 39,
           "answer": "damit",
-          "explanationRu": "Damit вводит цель: получить информацию и успеть спланировать поездку."
+          "explanationRu": "Damit вводит цель: получить информацию и успеть спланировать поездку.",
+          "translations": {
+            "de": "Damit gibt den Zweck einer frühen Antwort an: die Fahrt planen zu können.",
+            "en": "Damit explains the purpose of an early reply: allowing the writers to plan their journey."
+          }
         },
         {
           "number": 40,
           "answer": "Ihre",
-          "explanationRu": "В формальном письме «Ihre Rückmeldung» — «ваш ответ». Притяжательное местоимение пишется с прописной."
+          "explanationRu": "В формальном письме «Ihre Rückmeldung» — «ваш ответ». Притяжательное местоимение пишется с прописной.",
+          "translations": {
+            "de": "Ihre ist das Possessivwort der höflichen Anrede und wird großgeschrieben.",
+            "en": "Ihre is the capitalised formal possessive, here in “Ihre Rückmeldung”."
+          }
         }
       ]
     },
@@ -480,52 +720,92 @@
         {
           "number": 31,
           "answer": "für",
-          "explanationRu": "«Einen Termin für eine Inspektion vereinbaren» — записаться на осмотр. Für обозначает назначение визита."
+          "explanationRu": "«Einen Termin für eine Inspektion vereinbaren» — записаться на осмотр. Für обозначает назначение визита.",
+          "translations": {
+            "de": "Für bezeichnet den Anlass des Termins, hier die Inspektion.",
+            "en": "Für tells you what the appointment is for, here an inspection."
+          }
         },
         {
           "number": 32,
           "answer": "benutzen",
-          "explanationRu": "Конструкция «lässt sich … benutzen» означает «можно пользоваться». Benutzen здесь стоит в инфинитиве без zu."
+          "explanationRu": "Конструкция «lässt sich … benutzen» означает «можно пользоваться». Benutzen здесь стоит в инфинитиве без zu.",
+          "translations": {
+            "de": "Die Konstruktion „lässt sich … benutzen“ drückt eine Möglichkeit aus. Der Infinitiv steht ohne zu.",
+            "en": "“Lässt sich … benutzen” means “can be used”. The infinitive has no zu."
+          }
         },
         {
           "number": 33,
           "answer": "Deshalb",
-          "explanationRu": "Deshalb показывает следствие: из-за проблемы с тормозом осмотр нужен в ближайшее время."
+          "explanationRu": "Deshalb показывает следствие: из-за проблемы с тормозом осмотр нужен в ближайшее время.",
+          "translations": {
+            "de": "Deshalb verbindet das Problem mit der Bremse mit dem Wunsch nach einem schnellen Termin.",
+            "en": "Deshalb links the brake problem to the wish for an early appointment."
+          }
         },
         {
           "number": 34,
           "answer": "ob",
-          "explanationRu": "После «sagen» союз ob вводит косвенный вопрос о наличии свободного времени."
+          "explanationRu": "После «sagen» союз ob вводит косвенный вопрос о наличии свободного времени.",
+          "translations": {
+            "de": "Ob leitet die indirekte Ja-Nein-Frage nach einem freien Termin ein.",
+            "en": "Ob introduces a yes-or-no question about Thursday’s availability."
+          }
         },
         {
           "number": 35,
           "answer": "darauf",
-          "explanationRu": "«Auf etwas angewiesen sein» — зависеть от чего-либо. Darauf заменяет «auf das Rad»."
+          "explanationRu": "«Auf etwas angewiesen sein» — зависеть от чего-либо. Darauf заменяет «auf das Rad».",
+          "translations": {
+            "de": "Darauf ersetzt „auf das Rad“ in „auf etwas angewiesen sein“.",
+            "en": "Darauf stands for auf das Rad in “auf etwas angewiesen sein”."
+          }
         },
         {
           "number": 36,
           "answer": "auf",
-          "explanationRu": "«Auf etwas warten» — ждать чего-либо. После auf в этой конструкции нужен Akkusativ."
+          "explanationRu": "«Auf etwas warten» — ждать чего-либо. После auf в этой конструкции нужен Akkusativ.",
+          "translations": {
+            "de": "„Auf etwas warten“ verlangt in dieser Verbindung den Akkusativ.",
+            "en": "“Auf etwas warten” means to wait for something. Auf takes the accusative here."
+          }
         },
         {
           "number": 37,
           "answer": "bevor",
-          "explanationRu": "Bevor указывает последовательность: сначала позвонить, потом менять детали."
+          "explanationRu": "Bevor указывает последовательность: сначала позвонить, потом менять детали.",
+          "translations": {
+            "de": "Bevor gibt die Reihenfolge an: erst anrufen, dann die Teile einbauen.",
+            "en": "Bevor means the workshop should call before installing the parts."
+          }
         },
         {
           "number": 38,
           "answer": "welche",
-          "explanationRu": "«Welche Arbeiten» означает «какие работы» и вводит косвенный вопрос."
+          "explanationRu": "«Welche Arbeiten» означает «какие работы» и вводит косвенный вопрос.",
+          "translations": {
+            "de": "Welche Arbeiten fragt danach, welche Reparaturen durchgeführt werden sollen.",
+            "en": "Welche Arbeiten asks which repairs the workshop should do."
+          }
         },
         {
           "number": 39,
           "answer": "nach",
-          "explanationRu": "«Erst nach 17 Uhr» означает «только после 17 часов»."
+          "explanationRu": "«Erst nach 17 Uhr» означает «только после 17 часов».",
+          "translations": {
+            "de": "Erst nach 17 Uhr bedeutet, dass der Verfasser das Rad nicht früher abholen kann.",
+            "en": "Erst nach 17 Uhr means only after 5 p.m."
+          }
         },
         {
           "number": 40,
           "answer": "mit",
-          "explanationRu": "«Jemandem etwas mitteilen» — сообщить. В вежливой просьбе отделяемая приставка mit стоит в конце."
+          "explanationRu": "«Jemandem etwas mitteilen» — сообщить. В вежливой просьбе отделяемая приставка mit стоит в конце.",
+          "translations": {
+            "de": "In „Teilen Sie mir … mit“ steht die trennbare Vorsilbe mit am Ende.",
+            "en": "In “Teilen Sie mir … mit”, the separable prefix mit goes at the end."
+          }
         }
       ]
     },
@@ -555,52 +835,92 @@
         {
           "number": 31,
           "answer": "zu",
-          "explanationRu": "«Sich zu einem Kurs anmelden» — записаться на курс. После zu нужен Dativ: «zu Ihrem Kurs»."
+          "explanationRu": "«Sich zu einem Kurs anmelden» — записаться на курс. После zu нужен Dativ: «zu Ihrem Kurs».",
+          "translations": {
+            "de": "„Sich zu einem Kurs anmelden“ verwendet zu mit dem Dativ.",
+            "en": "“Zu einem Kurs anmelden” means to register for a course. Zu takes the dative."
+          }
         },
         {
           "number": 32,
           "answer": "gelernt",
-          "explanationRu": "В Perfekt «lernen» употребляется с haben и причастием gelernt."
+          "explanationRu": "В Perfekt «lernen» употребляется с haben и причастием gelernt.",
+          "translations": {
+            "de": "Das Perfekt von lernen lautet „hat gelernt“.",
+            "en": "The perfect of lernen is “hat gelernt”."
+          }
         },
         {
           "number": 33,
           "answer": "dass",
-          "explanationRu": "Dass вводит содержание объявления. «Beginnt» стоит в конце придаточного."
+          "explanationRu": "Dass вводит содержание объявления. «Beginnt» стоит в конце придаточного.",
+          "translations": {
+            "de": "Dass gibt den Inhalt der Anzeige wieder. Beginnt steht am Ende des Nebensatzes.",
+            "en": "Dass introduces what the ad says about when the course starts."
+          }
         },
         {
           "number": 34,
           "answer": "frei",
-          "explanationRu": "«Ein Platz ist frei» означает, что место ещё доступно. После sein прилагательное без окончания."
+          "explanationRu": "«Ein Platz ist frei» означает, что место ещё доступно. После sein прилагательное без окончания.",
+          "translations": {
+            "de": "„Ein Platz ist frei“ bedeutet, dass es noch einen verfügbaren Platz gibt.",
+            "en": "“Ein Platz ist frei” means a place is available."
+          }
         },
         {
           "number": 35,
           "answer": "bis",
-          "explanationRu": "«Bis 18 Uhr» указывает конечное время работы."
+          "explanationRu": "«Bis 18 Uhr» указывает конечное время работы.",
+          "translations": {
+            "de": "Bis 18 Uhr gibt das Ende der Arbeitszeit an.",
+            "en": "Bis 18 Uhr gives the time the writer finishes work."
+          }
         },
         {
           "number": 36,
           "answer": "wenn",
-          "explanationRu": "Wenn вводит условие: что произойдёт, если автобус опоздает."
+          "explanationRu": "Wenn вводит условие: что произойдёт, если автобус опоздает.",
+          "translations": {
+            "de": "Wenn leitet die Bedingung ein, dass der Bus zu spät kommt.",
+            "en": "Wenn introduces the possibility that the bus is late."
+          }
         },
         {
           "number": 37,
           "answer": "kommen",
-          "explanationRu": "После модального глагола darf инфинитив kommen ставится в конец."
+          "explanationRu": "После модального глагола darf инфинитив kommen ставится в конец.",
+          "translations": {
+            "de": "Beim Modalverb darf steht kommen als Infinitiv am Ende.",
+            "en": "The main verb kommen is an infinitive after darf."
+          }
         },
         {
           "number": 38,
           "answer": "außerdem",
-          "explanationRu": "Außerdem добавляет новый вопрос о необходимом снаряжении."
+          "explanationRu": "Außerdem добавляет новый вопрос о необходимом снаряжении.",
+          "translations": {
+            "de": "Außerdem fügt eine neue Frage zur Schwimmbrille hinzu.",
+            "en": "Außerdem adds a new question about swimming goggles."
+          }
         },
         {
           "number": 39,
           "answer": "über",
-          "explanationRu": "«Etwas über …» означает «что-то о …». Здесь речь об информации об оплате входа."
+          "explanationRu": "«Etwas über …» означает «что-то о …». Здесь речь об информации об оплате входа.",
+          "translations": {
+            "de": "Über nennt hier das Thema der Information, nämlich den Eintritt.",
+            "en": "“Etwas über …” means something about a topic, here admission."
+          }
         },
         {
           "number": 40,
           "answer": "Voraus",
-          "explanationRu": "«Vielen Dank im Voraus» — устойчивая формула благодарности заранее."
+          "explanationRu": "«Vielen Dank im Voraus» — устойчивая формула благодарности заранее.",
+          "translations": {
+            "de": "„Vielen Dank im Voraus“ ist eine feste Wendung für einen vorweggenommenen Dank.",
+            "en": "“Vielen Dank im Voraus” is a standard way to thank someone in advance."
+          }
         }
       ]
     },
@@ -630,52 +950,92 @@
         {
           "number": 31,
           "answer": "mit",
-          "explanationRu": "«Mit einer Gruppe» описывает, с кем автор собирается в музей. Mit требует Dativ."
+          "explanationRu": "«Mit einer Gruppe» описывает, с кем автор собирается в музей. Mit требует Dativ.",
+          "translations": {
+            "de": "Mit gibt an, mit wem der Verfasser teilnehmen möchte. Die Präposition verlangt den Dativ.",
+            "en": "Mit tells you who the writer is visiting with and takes the dative."
+          }
         },
         {
           "number": 32,
           "answer": "ob",
-          "explanationRu": "Ob вводит косвенный вопрос о наличии мест."
+          "explanationRu": "Ob вводит косвенный вопрос о наличии мест.",
+          "translations": {
+            "de": "Ob leitet die indirekte Ja-Nein-Frage nach freien Plätzen ein.",
+            "en": "Ob introduces a yes-or-no question about whether enough places are available."
+          }
         },
         {
           "number": 33,
           "answer": "wie",
-          "explanationRu": "«Wie lange» — вопрос о продолжительности."
+          "explanationRu": "«Wie lange» — вопрос о продолжительности.",
+          "translations": {
+            "de": "Wie lange fragt nach der Dauer der Führung.",
+            "en": "Wie lange asks how long the tour lasts."
+          }
         },
         {
           "number": 34,
           "answer": "Da",
-          "explanationRu": "Da вводит причину вопроса о доступности — один участник пользуется ходунками."
+          "explanationRu": "Da вводит причину вопроса о доступности — один участник пользуется ходунками.",
+          "translations": {
+            "de": "Da nennt den Grund, warum ein stufenloser Eingang wichtig ist.",
+            "en": "Da explains why a step-free entrance matters."
+          }
         },
         {
           "number": 35,
           "answer": "zwischen",
-          "explanationRu": "«Zwischen den Etagen» указывает, какие этажи соединяет лифт."
+          "explanationRu": "«Zwischen den Etagen» указывает, какие этажи соединяет лифт.",
+          "translations": {
+            "de": "Zwischen benennt die beiden Stockwerke, die der Aufzug verbindet.",
+            "en": "Zwischen identifies the two floors connected by the lift."
+          }
         },
         {
           "number": 36,
           "answer": "Außerdem",
-          "explanationRu": "Außerdem добавляет вопрос о скидке к предыдущему вопросу о доступности."
+          "explanationRu": "Außerdem добавляет вопрос о скидке к предыдущему вопросу о доступности.",
+          "translations": {
+            "de": "Außerdem ergänzt eine Frage zum Gruppenrabatt.",
+            "en": "Außerdem adds the question about a group discount."
+          }
         },
         {
           "number": 37,
           "answer": "bezahlen",
-          "explanationRu": "«Karten bezahlen» — оплатить билеты. После muss нужен инфинитив."
+          "explanationRu": "«Karten bezahlen» — оплатить билеты. После muss нужен инфинитив.",
+          "translations": {
+            "de": "Bezahlen steht nach muss als Infinitiv. „Karten bezahlen“ heißt, das Geld für die Tickets zu geben.",
+            "en": "“Karten bezahlen” means to pay for tickets. Bezahlen is an infinitive after muss."
+          }
         },
         {
           "number": 38,
           "answer": "damit",
-          "explanationRu": "Союз damit вводит цель: сообщить участникам, когда встречаться."
+          "explanationRu": "Союз damit вводит цель: сообщить участникам, когда встречаться.",
+          "translations": {
+            "de": "Damit nennt den Zweck der Information: allen die Treffzeit mitteilen zu können.",
+            "en": "Damit states the purpose: letting the group know the meeting time."
+          }
         },
         {
           "number": 39,
           "answer": "sobald",
-          "explanationRu": "Sobald означает «как только» и указывает, когда нужно ответить."
+          "explanationRu": "Sobald означает «как только» и указывает, когда нужно ответить.",
+          "translations": {
+            "de": "Sobald bedeutet, dass die Antwort direkt nach der Entscheidung kommen soll.",
+            "en": "Sobald means as soon as the organiser knows whether the tour is going ahead."
+          }
         },
         {
           "number": 40,
           "answer": "für",
-          "explanationRu": "«Vielen Dank für Ihre Hilfe» — благодарность за помощь. Für требует Akkusativ."
+          "explanationRu": "«Vielen Dank für Ihre Hilfe» — благодарность за помощь. Für требует Akkusativ.",
+          "translations": {
+            "de": "In „Vielen Dank für Ihre Hilfe“ verlangt für den Akkusativ.",
+            "en": "“Vielen Dank für Ihre Hilfe” uses für with the accusative."
+          }
         }
       ]
     },
@@ -705,52 +1065,92 @@
         {
           "number": 31,
           "answer": "an",
-          "explanationRu": "«Interesse an etwas haben» требует an с Dativ: «an Ihrem Regal»."
+          "explanationRu": "«Interesse an etwas haben» требует an с Dativ: «an Ihrem Regal».",
+          "translations": {
+            "de": "„Interesse an etwas haben“ verlangt an mit dem Dativ.",
+            "en": "“Interesse an etwas haben” takes an and the dative."
+          }
         },
         {
           "number": 32,
           "answer": "abholen",
-          "explanationRu": "Abholen означает «забрать». После könnte нужен инфинитив."
+          "explanationRu": "Abholen означает «забрать». После könnte нужен инфинитив.",
+          "translations": {
+            "de": "Abholen bedeutet hier, das Regal bei seinem Besitzer mitzunehmen. Nach könnte steht der Infinitiv.",
+            "en": "Abholen means to pick something up. The infinitive follows könnte."
+          }
         },
         {
           "number": 33,
           "answer": "dass",
-          "explanationRu": "Dass вводит содержание объявления. В придаточном «gibt» стоит в конце."
+          "explanationRu": "Dass вводит содержание объявления. В придаточном «gibt» стоит в конце.",
+          "translations": {
+            "de": "Dass gibt wieder, was in der Anzeige über den Aufzug steht.",
+            "en": "Dass introduces the information from the ad that there is no lift."
+          }
         },
         {
           "number": 34,
           "answer": "Deshalb",
-          "explanationRu": "Deshalb передаёт следствие: без лифта важно узнать, можно ли разобрать шкаф."
+          "explanationRu": "Deshalb передаёт следствие: без лифта важно узнать, можно ли разобрать шкаф.",
+          "translations": {
+            "de": "Deshalb erklärt, warum das Regal zerlegbar sein sollte: Es gibt keinen Aufzug.",
+            "en": "Deshalb links the lack of a lift to the question about taking the shelf apart."
+          }
         },
         {
           "number": 35,
           "answer": "gern",
-          "explanationRu": "Gern показывает готовность автора взять инструмент с собой."
+          "explanationRu": "Gern показывает готовность автора взять инструмент с собой.",
+          "translations": {
+            "de": "Gern drückt die Bereitschaft aus, das Werkzeug mitzubringen.",
+            "en": "Gern expresses willingness to bring the tools."
+          }
         },
         {
           "number": 36,
           "answer": "beim",
-          "explanationRu": "«Beim Tragen helfen» — помогать нести. Beim сокращает «bei dem»."
+          "explanationRu": "«Beim Tragen helfen» — помогать нести. Beim сокращает «bei dem».",
+          "translations": {
+            "de": "Beim ist die Kurzform von bei dem. „Beim Tragen helfen“ bedeutet, beim Transport zu helfen.",
+            "en": "Beim is short for bei dem. “Beim Tragen helfen” means to help with carrying."
+          }
         },
         {
           "number": 37,
           "answer": "gegen",
-          "explanationRu": "«Gegen zehn Uhr» означает «около десяти часов»."
+          "explanationRu": "«Gegen zehn Uhr» означает «около десяти часов».",
+          "translations": {
+            "de": "Gegen zehn Uhr bedeutet ungefähr um zehn Uhr.",
+            "en": "Gegen zehn Uhr means around ten o’clock."
+          }
         },
         {
           "number": 38,
           "answer": "wo",
-          "explanationRu": "Wo вводит косвенный вопрос о месте парковки."
+          "explanationRu": "Wo вводит косвенный вопрос о месте парковки.",
+          "translations": {
+            "de": "Wo leitet die indirekte Frage nach dem Parkplatz ein.",
+            "en": "Wo introduces the indirect question about where to park."
+          }
         },
         {
           "number": 39,
           "answer": "damit",
-          "explanationRu": "Damit выражает цель просьбы: найти нужный вход."
+          "explanationRu": "Damit выражает цель просьбы: найти нужный вход.",
+          "translations": {
+            "de": "Damit erklärt, wozu der Verfasser die Adresse braucht: um den Eingang zu finden.",
+            "en": "Damit gives the reason for asking for the address: finding the right entrance."
+          }
         },
         {
           "number": 40,
           "answer": "stattdessen",
-          "explanationRu": "Stattdessen предлагает воскресенье вместо субботы."
+          "explanationRu": "Stattdessen предлагает воскресенье вместо субботы.",
+          "translations": {
+            "de": "Stattdessen nennt den Sonntag als Ersatz für den Samstag.",
+            "en": "Stattdessen offers Sunday as an alternative."
+          }
         }
       ]
     },
@@ -780,52 +1180,92 @@
         {
           "number": 31,
           "answer": "zugestellt",
-          "explanationRu": "«Wurde … zugestellt» — Präteritum Passiv. После wurde нужно причастие Partizip II."
+          "explanationRu": "«Wurde … zugestellt» — Präteritum Passiv. После wurde нужно причастие Partizip II.",
+          "translations": {
+            "de": "„Wurde zugestellt“ ist das Präteritum Passiv von zustellen.",
+            "en": "“Wurde zugestellt” is the past passive form of zustellen, meaning “was delivered”."
+          }
         },
         {
           "number": 32,
           "answer": "aber",
-          "explanationRu": "Aber подчёркивает неожиданное противопоставление: автор был дома, звонка не было."
+          "explanationRu": "Aber подчёркивает неожиданное противопоставление: автор был дома, звонка не было.",
+          "translations": {
+            "de": "Aber drückt den Gegensatz aus: Die Verfasserin war zu Hause, trotzdem hat niemand geklingelt.",
+            "en": "Aber contrasts being at home with nobody ringing the bell."
+          }
         },
         {
           "number": 33,
           "answer": "bei",
-          "explanationRu": "«Bei den Nachbarn nachfragen» указывает, к кому обратились с вопросом. Bei требует Dativ."
+          "explanationRu": "«Bei den Nachbarn nachfragen» указывает, к кому обратились с вопросом. Bei требует Dativ.",
+          "translations": {
+            "de": "Bei bezeichnet die Personen, die gefragt wurden, und verlangt den Dativ.",
+            "en": "Bei identifies whom the writer asked, here the neighbours. It takes the dative."
+          }
         },
         {
           "number": 34,
           "answer": "wo",
-          "explanationRu": "Wo вводит косвенный вопрос о месте, где оставили посылку."
+          "explanationRu": "Wo вводит косвенный вопрос о месте, где оставили посылку.",
+          "translations": {
+            "de": "Wo leitet die Frage nach dem Ablageort des Pakets ein.",
+            "en": "Wo asks where the package was left."
+          }
         },
         {
           "number": 35,
           "answer": "im",
-          "explanationRu": "Im — сокращение «in dem». Здесь данные находятся в поле формы, поэтому нужен Dativ."
+          "explanationRu": "Im — сокращение «in dem». Здесь данные находятся в поле формы, поэтому нужен Dativ.",
+          "translations": {
+            "de": "Im steht für in dem und bezeichnet hier das Feld in der Kontaktmaske.",
+            "en": "Im is short for in dem. The number is in the field above."
+          }
         },
         {
           "number": 36,
           "answer": "damit",
-          "explanationRu": "Damit вводит цель: узнать место доставки по фотографии."
+          "explanationRu": "Damit вводит цель: узнать место доставки по фотографии.",
+          "translations": {
+            "de": "Damit erklärt den Zweck des Fotos: Die Verfasserin möchte den Ablageort erkennen.",
+            "en": "Damit describes why the writer asks for a photo: to recognise the location."
+          }
         },
         {
           "number": 37,
           "answer": "bis",
-          "explanationRu": "«Bis Freitag» обозначает крайний срок, к которому нужна вещь."
+          "explanationRu": "«Bis Freitag» обозначает крайний срок, к которому нужна вещь.",
+          "translations": {
+            "de": "Bis Freitag gibt den spätesten Zeitpunkt an, zu dem das Geschenk gebraucht wird.",
+            "en": "Bis Freitag gives the deadline."
+          }
         },
         {
           "number": 38,
           "answer": "Deshalb",
-          "explanationRu": "Deshalb объясняет срочность просьбы: подарок нужен к пятнице."
+          "explanationRu": "Deshalb объясняет срочность просьбы: подарок нужен к пятнице.",
+          "translations": {
+            "de": "Deshalb verbindet den Termin am Freitag mit der Bitte um eine schnelle Antwort.",
+            "en": "Deshalb links Friday’s deadline to the request for a quick reply."
+          }
         },
         {
           "number": 39,
           "answer": "wie",
-          "explanationRu": "Wie вводит вопрос о порядке действий: каким образом подать претензию."
+          "explanationRu": "Wie вводит вопрос о порядке действий: каким образом подать претензию.",
+          "translations": {
+            "de": "Wie fragt nach dem Verfahren, mit dem man eine Reklamation einreicht.",
+            "en": "Wie asks how to file a complaint."
+          }
         },
         {
           "number": 40,
           "answer": "für",
-          "explanationRu": "«Vielen Dank für Ihre Unterstützung» — благодарность за поддержку."
+          "explanationRu": "«Vielen Dank für Ihre Unterstützung» — благодарность за поддержку.",
+          "translations": {
+            "de": "„Vielen Dank für Ihre Unterstützung“ verwendet für mit dem Akkusativ.",
+            "en": "“Danke für Ihre Unterstützung” thanks someone for their support."
+          }
         }
       ]
     },
@@ -855,52 +1295,92 @@
         {
           "number": 31,
           "answer": "bei",
-          "explanationRu": "«Bei einer Chorprobe mitsingen» — петь на репетиции. Bei требует Dativ."
+          "explanationRu": "«Bei einer Chorprobe mitsingen» — петь на репетиции. Bei требует Dativ.",
+          "translations": {
+            "de": "Bei nennt hier die Gelegenheit, bei der der Verfasser mitsingen möchte. Die Präposition verlangt den Dativ.",
+            "en": "Bei introduces the event the writer would like to sing at. It takes the dative."
+          }
         },
         {
           "number": 32,
           "answer": "gesungen",
-          "explanationRu": "В Perfekt «singen» образуется с haben и Partizip II «gesungen»."
+          "explanationRu": "В Perfekt «singen» образуется с haben и Partizip II «gesungen».",
+          "translations": {
+            "de": "Das Perfekt von singen lautet „hat gesungen“.",
+            "en": "The perfect of singen is “hat gesungen”."
+          }
         },
         {
           "number": 33,
           "answer": "Obwohl",
-          "explanationRu": "Obwohl вводит уступку: даже без опыта автора привлекает участие в хоре."
+          "explanationRu": "Obwohl вводит уступку: даже без опыта автора привлекает участие в хоре.",
+          "translations": {
+            "de": "Obwohl leitet den Gegensatz ein: Der Verfasser möchte trotz fehlender Chorerfahrung mitmachen.",
+            "en": "Obwohl contrasts having no choir experience with wanting to try."
+          }
         },
         {
           "number": 34,
           "answer": "ob",
-          "explanationRu": "Ob вводит косвенный вопрос, можно ли прийти без записи."
+          "explanationRu": "Ob вводит косвенный вопрос, можно ли прийти без записи.",
+          "translations": {
+            "de": "Ob fragt indirekt, ob man ohne Anmeldung kommen kann.",
+            "en": "Ob asks whether the writer can turn up without signing up."
+          }
         },
         {
           "number": 35,
           "answer": "trotzdem",
-          "explanationRu": "Trotzdem значит «тем не менее». Хотя читать ноты необязательно, автор спрашивает, нужна ли какая-либо подготовка."
+          "explanationRu": "Trotzdem значит «тем не менее». Хотя читать ноты необязательно, автор спрашивает, нужна ли какая-либо подготовка.",
+          "translations": {
+            "de": "Trotzdem bezieht sich auf mögliche Vorbereitung, obwohl das Notenlesen nicht vorausgesetzt wird.",
+            "en": "Trotzdem asks about preparation despite there being no requirement to read music."
+          }
         },
         {
           "number": 36,
           "answer": "also",
-          "explanationRu": "Also обозначает вывод: работы до 17 часов достаточно, чтобы успеть на репетицию к 18."
+          "explanationRu": "Also обозначает вывод: работы до 17 часов достаточно, чтобы успеть на репетицию к 18.",
+          "translations": {
+            "de": "Also markiert die Schlussfolgerung, dass genug Zeit für den Weg bleibt.",
+            "en": "Also marks the conclusion that finishing work at five should leave enough time."
+          }
         },
         {
           "number": 37,
           "answer": "in",
-          "explanationRu": "«In welchem Raum» спрашивает о месте. In при обозначении места требует Dativ."
+          "explanationRu": "«In welchem Raum» спрашивает о месте. In при обозначении места требует Dativ.",
+          "translations": {
+            "de": "„In welchem Raum“ fragt nach einem Ort. In steht hier mit dem Dativ.",
+            "en": "“In welchem Raum” asks in which room the rehearsal takes place. The location takes the dative."
+          }
         },
         {
           "number": 38,
           "answer": "auf",
-          "explanationRu": "«Sich auf etwas freuen» используется для события, которое ещё впереди."
+          "explanationRu": "«Sich auf etwas freuen» используется для события, которое ещё впереди.",
+          "translations": {
+            "de": "„Sich auf etwas freuen“ passt hier, weil das Treffen noch bevorsteht.",
+            "en": "“Sich auf etwas freuen” expresses looking forward to the first meeting."
+          }
         },
         {
           "number": 39,
           "answer": "für",
-          "explanationRu": "«Danke für etwas» — благодарить за что-либо."
+          "explanationRu": "«Danke für etwas» — благодарить за что-либо.",
+          "translations": {
+            "de": "Für nennt den Gegenstand des Danks, hier die Antwort.",
+            "en": "Für introduces what the writer is thanking the recipient for."
+          }
         },
         {
           "number": 40,
           "answer": "mitbringen",
-          "explanationRu": "При модальном глаголе soll нужен инфинитив mitbringen — принести с собой."
+          "explanationRu": "При модальном глаголе soll нужен инфинитив mitbringen — принести с собой.",
+          "translations": {
+            "de": "Mitbringen steht nach soll als Infinitiv am Ende.",
+            "en": "Mitbringen means to bring along. The infinitive follows soll."
+          }
         }
       ]
     },
@@ -930,52 +1410,92 @@
         {
           "number": 31,
           "answer": "nach",
-          "explanationRu": "При направлении в город без артикля используют nach: «nach Leipzig»."
+          "explanationRu": "При направлении в город без артикля используют nach: «nach Leipzig».",
+          "translations": {
+            "de": "Bei der Richtung zu einer Stadt ohne Artikel verwendet man nach.",
+            "en": "Nach expresses movement to a city without an article."
+          }
         },
         {
           "number": 32,
           "answer": "weil",
-          "explanationRu": "Weil вводит причину интереса к жилью. «Liegt» стоит в конце придаточного."
+          "explanationRu": "Weil вводит причину интереса к жилью. «Liegt» стоит в конце придаточного.",
+          "translations": {
+            "de": "Weil erklärt, warum die Anzeige der Verfasserin gefallen hat.",
+            "en": "Weil gives the reason the ad appealed to the writer."
+          }
         },
         {
           "number": 33,
           "answer": "bei",
-          "explanationRu": "«Bei meiner Tante wohnen» — жить у тёти. После bei нужен Dativ."
+          "explanationRu": "«Bei meiner Tante wohnen» — жить у тёти. После bei нужен Dativ.",
+          "translations": {
+            "de": "„Bei meiner Tante wohnen“ gibt an, bei wem die Verfasserin untergebracht ist. Bei verlangt den Dativ.",
+            "en": "“Bei meiner Tante wohnen” means to live at my aunt’s place. Bei takes the dative."
+          }
         },
         {
           "number": 34,
           "answer": "für",
-          "explanationRu": "«Groß genug für …» указывает, что должно помещаться в комнате. Für требует Akkusativ."
+          "explanationRu": "«Groß genug für …» указывает, что должно помещаться в комнате. Für требует Akkusativ.",
+          "translations": {
+            "de": "„Groß genug für …“ gibt an, was in das Zimmer passen soll.",
+            "en": "“Groß genug für …” indicates what needs to fit in the room."
+          }
         },
         {
           "number": 35,
           "answer": "auf",
-          "explanationRu": "«Auf etwas angewiesen sein» — зависеть от чего-либо. Здесь auf требует Akkusativ."
+          "explanationRu": "«Auf etwas angewiesen sein» — зависеть от чего-либо. Здесь auf требует Akkusativ.",
+          "translations": {
+            "de": "„Auf etwas angewiesen sein“ steht hier mit dem Akkusativ.",
+            "en": "“Auf etwas angewiesen sein” means to depend on something. Auf takes the accusative here."
+          }
         },
         {
           "number": 36,
           "answer": "ob",
-          "explanationRu": "Ob вводит косвенный вопрос о наличии домашнего интернета."
+          "explanationRu": "Ob вводит косвенный вопрос о наличии домашнего интернета.",
+          "translations": {
+            "de": "Ob leitet die indirekte Ja-Nein-Frage nach schnellem WLAN ein.",
+            "en": "Ob asks whether there is fast Wi-Fi."
+          }
         },
         {
           "number": 37,
           "answer": "dass",
-          "explanationRu": "Dass передаёт содержание объявления о стоимости аренды."
+          "explanationRu": "Dass передаёт содержание объявления о стоимости аренды.",
+          "translations": {
+            "de": "Dass gibt die Aussage der Anzeige zu den Nebenkosten wieder.",
+            "en": "Dass introduces what the ad says about utilities."
+          }
         },
         {
           "number": 38,
           "answer": "trotzdem",
-          "explanationRu": "Trotzdem вводит уточнение вопреки общему условию: включены коммунальные платежи, но с электричеством может быть иначе."
+          "explanationRu": "Trotzdem вводит уточнение вопреки общему условию: включены коммунальные платежи, но с электричеством может быть иначе.",
+          "translations": {
+            "de": "Trotzdem fragt nach einer möglichen Ausnahme von den enthaltenen Nebenkosten.",
+            "en": "Trotzdem asks about a possible exception despite utilities being included."
+          }
         },
         {
           "number": 39,
           "answer": "außerdem",
-          "explanationRu": "Außerdem добавляет новый вопрос о соседях."
+          "explanationRu": "Außerdem добавляет новый вопрос о соседях.",
+          "translations": {
+            "de": "Außerdem fügt eine weitere Frage hinzu, diesmal zu den Mitbewohnern.",
+            "en": "Außerdem adds the question about flatmates."
+          }
         },
         {
           "number": 40,
           "answer": "über",
-          "explanationRu": "«Sich über eine Rückmeldung freuen» — вежливая формула просьбы ответить."
+          "explanationRu": "«Sich über eine Rückmeldung freuen» — вежливая формула просьбы ответить.",
+          "translations": {
+            "de": "„Sich über eine Rückmeldung freuen“ ist eine höfliche Bitte um eine Antwort.",
+            "en": "“Sich über eine Rückmeldung freuen” is a polite way to welcome a reply."
+          }
         }
       ]
     },
@@ -1005,52 +1525,92 @@
         {
           "number": 31,
           "answer": "für",
-          "explanationRu": "«Jemanden für einen Kurs anmelden» — записать кого-либо на курс. После für следует Akkusativ."
+          "explanationRu": "«Jemanden für einen Kurs anmelden» — записать кого-либо на курс. После für следует Akkusativ.",
+          "translations": {
+            "de": "„Jemanden für einen Kurs anmelden“ verwendet für mit dem Akkusativ.",
+            "en": "Für introduces the course the writer wants to sign their mother up for."
+          }
         },
         {
           "number": 32,
           "answer": "mit",
-          "explanationRu": "«Mit einem Computer arbeiten» — работать с компьютером. Mit требует Dativ."
+          "explanationRu": "«Mit einem Computer arbeiten» — работать с компьютером. Mit требует Dativ.",
+          "translations": {
+            "de": "„Mit einem Computer arbeiten“ verwendet mit und den Dativ.",
+            "en": "“Mit einem Computer arbeiten” uses mit and the dative."
+          }
         },
         {
           "number": 33,
           "answer": "dass",
-          "explanationRu": "«Davon ausgehen, dass …» — предполагать, что выполняется условие из придаточного."
+          "explanationRu": "«Davon ausgehen, dass …» — предполагать, что выполняется условие из придаточного.",
+          "translations": {
+            "de": "Auf „davon ausgehen“ folgt ein dass-Satz, der die Annahme nennt.",
+            "en": "“Davon ausgehen, dass …” introduces an assumption."
+          }
         },
         {
           "number": 34,
           "answer": "einrichten",
-          "explanationRu": "«Eine E-Mail-Adresse einrichten» — создать почтовый адрес. После muss ставится инфинитив."
+          "explanationRu": "«Eine E-Mail-Adresse einrichten» — создать почтовый адрес. После muss ставится инфинитив.",
+          "translations": {
+            "de": "„Eine E-Mail-Adresse einrichten“ bedeutet, eine Adresse anzulegen. Nach muss steht der Infinitiv.",
+            "en": "“Eine E-Mail-Adresse einrichten” means to set up an email address."
+          }
         },
         {
           "number": 35,
           "answer": "auf",
-          "explanationRu": "«Auf dem Bildschirm» — на экране. Относительное местоимение dem относится к «der Bildschirm» и стоит в Dativ."
+          "explanationRu": "«Auf dem Bildschirm» — на экране. Относительное местоимение dem относится к «der Bildschirm» и стоит в Dativ.",
+          "translations": {
+            "de": "Auf dem Bildschirm bezeichnet den Ort. Dem ist das Relativpronomen im Dativ und bezieht sich auf Bildschirm.",
+            "en": "“Auf dem Bildschirm” means on the screen. Dem refers back to Bildschirm."
+          }
         },
         {
           "number": 36,
           "answer": "ändern",
-          "explanationRu": "«Die Schriftgröße ändern» — изменить размер шрифта. После kann нужен инфинитив."
+          "explanationRu": "«Die Schriftgröße ändern» — изменить размер шрифта. После kann нужен инфинитив.",
+          "translations": {
+            "de": "„Die Schriftgröße ändern“ bedeutet, die Schrift größer oder kleiner zu machen.",
+            "en": "“Die Schriftgröße ändern” means to change the font size."
+          }
         },
         {
           "number": 37,
           "answer": "über",
-          "explanationRu": "«Etwas über …» обозначает тему информации, здесь — тему учебных материалов."
+          "explanationRu": "«Etwas über …» обозначает тему информации, здесь — тему учебных материалов.",
+          "translations": {
+            "de": "Über benennt hier das Thema, zu dem Informationen fehlen: die Kursunterlagen.",
+            "en": "Über introduces the topic missing from the ad, here course materials."
+          }
         },
         {
           "number": 38,
           "answer": "nach",
-          "explanationRu": "«Nach dem Kurs» указывает на время после занятия. Nach требует Dativ."
+          "explanationRu": "«Nach dem Kurs» указывает на время после занятия. Nach требует Dativ.",
+          "translations": {
+            "de": "Nach bezeichnet die Zeit im Anschluss an den Kurs und verlangt den Dativ.",
+            "en": "Nach marks the time after the course and takes the dative."
+          }
         },
         {
           "number": 39,
           "answer": "falls",
-          "explanationRu": "Falls означает «если» и вводит условие — наличие места."
+          "explanationRu": "Falls означает «если» и вводит условие — наличие места.",
+          "translations": {
+            "de": "Falls leitet die Bedingung ein, dass noch ein Platz frei ist.",
+            "en": "Falls introduces the condition that a place is still available."
+          }
         },
         {
           "number": 40,
           "answer": "wann",
-          "explanationRu": "Wann вводит вопрос о времени начала первого занятия."
+          "explanationRu": "Wann вводит вопрос о времени начала первого занятия.",
+          "translations": {
+            "de": "Wann leitet die indirekte Frage nach dem Beginn des Kurses ein.",
+            "en": "Wann introduces an indirect question about the starting time."
+          }
         }
       ]
     },
@@ -1080,52 +1640,92 @@
         {
           "number": 31,
           "answer": "ab",
-          "explanationRu": "«Ab Februar» — начиная с февраля. Ab обозначает начало периода."
+          "explanationRu": "«Ab Februar» — начиная с февраля. Ab обозначает начало периода.",
+          "translations": {
+            "de": "Ab Februar bezeichnet den Beginn des Zeitraums.",
+            "en": "Ab Februar means starting in February."
+          }
         },
         {
           "number": 32,
           "answer": "um",
-          "explanationRu": "«Sich um jemanden kümmern» — заботиться о ком-либо. Um требует Akkusativ."
+          "explanationRu": "«Sich um jemanden kümmern» — заботиться о ком-либо. Um требует Akkusativ.",
+          "translations": {
+            "de": "„Sich um jemanden kümmern“ bedeutet, jemanden zu betreuen. Um verlangt den Akkusativ.",
+            "en": "“Sich um jemanden kümmern” means to look after someone and takes the accusative."
+          }
         },
         {
           "number": 33,
           "answer": "zu",
-          "explanationRu": "«Fragen zu etwas» — вопросы о чём-либо. Zu требует Dativ: «zu Ihrem Angebot»."
+          "explanationRu": "«Fragen zu etwas» — вопросы о чём-либо. Zu требует Dativ: «zu Ihrem Angebot».",
+          "translations": {
+            "de": "„Fragen zu etwas“ bezeichnet das Thema der Fragen. Nach zu steht der Dativ.",
+            "en": "“Fragen zu etwas” means questions about something. Zu takes the dative."
+          }
         },
         {
           "number": 34,
           "answer": "mit",
-          "explanationRu": "«Sich mit jemandem vertragen» — ладить с кем-либо. После mit нужен Dativ."
+          "explanationRu": "«Sich mit jemandem vertragen» — ладить с кем-либо. После mit нужен Dativ.",
+          "translations": {
+            "de": "„Sich mit jemandem vertragen“ bedeutet, gut miteinander auszukommen. Mit verlangt den Dativ.",
+            "en": "“Sich mit jemandem vertragen” means to get along with someone."
+          }
         },
         {
           "number": 35,
           "answer": "allerdings",
-          "explanationRu": "Allerdings вводит оговорку к предыдущей положительной характеристике: у пса есть особая потребность."
+          "explanationRu": "Allerdings вводит оговорку к предыдущей положительной характеристике: у пса есть особая потребность.",
+          "translations": {
+            "de": "Allerdings macht eine Einschränkung: Bruno braucht spezielles Futter.",
+            "en": "Allerdings qualifies the previous sentence by introducing a special requirement."
+          }
         },
         {
           "number": 36,
           "answer": "mitgeben",
-          "explanationRu": "Mitgeben — дать с собой. После darf нужен инфинитив."
+          "explanationRu": "Mitgeben — дать с собой. После darf нужен инфинитив.",
+          "translations": {
+            "de": "Mitgeben bedeutet, jemandem etwas für unterwegs oder für einen Aufenthalt zu geben.",
+            "en": "Mitgeben means to send something along with someone."
+          }
         },
         {
           "number": 37,
           "answer": "wie",
-          "explanationRu": "«Wie viel» спрашивает о стоимости."
+          "explanationRu": "«Wie viel» спрашивает о стоимости.",
+          "translations": {
+            "de": "Mit „wie viel“ fragt der Verfasser nach dem Preis für einen Tag.",
+            "en": "Wie viel asks for the price of one day of care."
+          }
         },
         {
           "number": 38,
           "answer": "dass",
-          "explanationRu": "Dass вводит содержание объявления. «Ist» стоит в конце придаточного."
+          "explanationRu": "Dass вводит содержание объявления. «Ist» стоит в конце придаточного.",
+          "translations": {
+            "de": "Dass gibt die Information aus der Anzeige zum Kennenlerntermin wieder.",
+            "en": "Dass introduces what the ad says about the introductory visit."
+          }
         },
         {
           "number": 39,
           "answer": "am",
-          "explanationRu": "«Am Mittwoch» — в среду. Для дней недели используют am."
+          "explanationRu": "«Am Mittwoch» — в среду. Для дней недели используют am.",
+          "translations": {
+            "de": "Am steht mit dem Wochentag, hier „am Mittwoch“.",
+            "en": "Use am with days of the week, as in “am Mittwoch”."
+          }
         },
         {
           "number": 40,
           "answer": "damit",
-          "explanationRu": "Damit выражает цель просьбы: успеть записать время встречи в календарь."
+          "explanationRu": "Damit выражает цель просьбы: успеть записать время встречи в календарь.",
+          "translations": {
+            "de": "Damit nennt den Zweck der schnellen Antwort: den Termin eintragen zu können.",
+            "en": "Damit gives the purpose of a quick reply: letting the writer put the appointment in their calendar."
+          }
         }
       ]
     },
@@ -1155,52 +1755,92 @@
         {
           "number": 31,
           "answer": "dafür",
-          "explanationRu": "Dafür заменяет «für das Filmprojekt» и говорит, для чего нужна камера."
+          "explanationRu": "Dafür заменяет «für das Filmprojekt» и говорит, для чего нужна камера.",
+          "translations": {
+            "de": "Dafür bedeutet hier „für das Filmprojekt“ und nennt den Zweck der Kamera.",
+            "en": "Dafür refers to the film project, the reason the writer needs a camera."
+          }
         },
         {
           "number": 32,
           "answer": "dass",
-          "explanationRu": "Dass вводит содержание прочитанного. В придаточном «kann» находится в конце."
+          "explanationRu": "Dass вводит содержание прочитанного. В придаточном «kann» находится в конце.",
+          "translations": {
+            "de": "Dass leitet den Inhalt des Gelesenen ein. Kann steht am Ende.",
+            "en": "Dass introduces what the writer read on the website."
+          }
         },
         {
           "number": 33,
           "answer": "schon",
-          "explanationRu": "Schon подчёркивает более раннее время: забрать камеру заранее, уже в пятницу утром."
+          "explanationRu": "Schon подчёркивает более раннее время: забрать камеру заранее, уже в пятницу утром.",
+          "translations": {
+            "de": "Schon betont, dass der Verfasser die Kamera bereits am Freitagvormittag abholen möchte.",
+            "en": "Schon highlights an early pickup, already on Friday morning."
+          }
         },
         {
           "number": 34,
           "answer": "mit",
-          "explanationRu": "«Erfahrung mit einem Gerät haben» — иметь опыт работы с устройством. Mit требует Dativ."
+          "explanationRu": "«Erfahrung mit einem Gerät haben» — иметь опыт работы с устройством. Mit требует Dativ.",
+          "translations": {
+            "de": "„Erfahrung mit einem Gerät haben“ steht mit dem Dativ nach mit.",
+            "en": "“Erfahrung mit Geräten haben” means to have experience with devices. Mit takes the dative."
+          }
         },
         {
           "number": 35,
           "answer": "wie",
-          "explanationRu": "Wie вводит вопрос о способе: как запустить запись."
+          "explanationRu": "Wie вводит вопрос о способе: как запустить запись.",
+          "translations": {
+            "de": "Wie leitet die Frage nach dem Starten einer Aufnahme ein.",
+            "en": "Wie asks how to start a recording."
+          }
         },
         {
           "number": 36,
           "answer": "dabei",
-          "explanationRu": "«Eine Speicherkarte ist dabei» означает, что карта входит в комплект."
+          "explanationRu": "«Eine Speicherkarte ist dabei» означает, что карта входит в комплект.",
+          "translations": {
+            "de": "Dabei bedeutet, dass die Speicherkarte zur Kameraausstattung gehört.",
+            "en": "Dabei means a memory card is included."
+          }
         },
         {
           "number": 37,
           "answer": "Deshalb",
-          "explanationRu": "Deshalb показывает следствие закрытия в воскресенье: вернуть камеру получится лишь позже."
+          "explanationRu": "Deshalb показывает следствие закрытия в воскресенье: вернуть камеру получится лишь позже.",
+          "translations": {
+            "de": "Deshalb verbindet die Schließung am Sonntag mit dem späteren Rückgabetermin.",
+            "en": "Deshalb links Sunday’s closure to being unable to return the camera before Tuesday."
+          }
         },
         {
           "number": 38,
           "answer": "erstattet",
-          "explanationRu": "«Wird … erstattet» — Präsens Passiv, нужен Partizip II. Erstatten означает «возмещать, возвращать»."
+          "explanationRu": "«Wird … erstattet» — Präsens Passiv, нужен Partizip II. Erstatten означает «возмещать, возвращать».",
+          "translations": {
+            "de": "„Wird … erstattet“ ist das Präsens Passiv von erstatten.",
+            "en": "“Wird … erstattet” is the present passive of erstatten, meaning “is refunded”."
+          }
         },
         {
           "number": 39,
           "answer": "in",
-          "explanationRu": "«In bar» — устойчивое выражение «наличными»."
+          "explanationRu": "«In bar» — устойчивое выражение «наличными».",
+          "translations": {
+            "de": "„In bar“ ist eine feste Wendung für das Bezahlen mit Bargeld.",
+            "en": "“In bar” means in cash."
+          }
         },
         {
           "number": 40,
           "answer": "für",
-          "explanationRu": "«Danke für etwas» — благодарность за что-либо."
+          "explanationRu": "«Danke für etwas» — благодарность за что-либо.",
+          "translations": {
+            "de": "Für nennt hier den Grund des Danks: die Auskunft.",
+            "en": "Für introduces what the writer is thanking the recipient for."
+          }
         }
       ]
     },
@@ -1230,52 +1870,92 @@
         {
           "number": 31,
           "answer": "verkaufen",
-          "explanationRu": "«Kindersachen verkaufen» — продать детские вещи. После würde стоит инфинитив."
+          "explanationRu": "«Kindersachen verkaufen» — продать детские вещи. После würde стоит инфинитив.",
+          "translations": {
+            "de": "Nach würde steht verkaufen im Infinitiv.",
+            "en": "Verkaufen means to sell. The infinitive follows würde."
+          }
         },
         {
           "number": 32,
           "answer": "für",
-          "explanationRu": "Für указывает, кому нужен стенд. После него Akkusativ: «für meine Tochter und mich»."
+          "explanationRu": "Für указывает, кому нужен стенд. После него Akkusativ: «für meine Tochter und mich».",
+          "translations": {
+            "de": "Für sagt, für wen der Stand gedacht ist, und verlangt den Akkusativ.",
+            "en": "Für shows who the stall is for and takes the accusative."
+          }
         },
         {
           "number": 33,
           "answer": "vor",
-          "explanationRu": "«Vor Ort» — устойчивое выражение «на месте»."
+          "explanationRu": "«Vor Ort» — устойчивое выражение «на месте».",
+          "translations": {
+            "de": "„Vor Ort“ ist die feste Wendung für „direkt am betreffenden Ort“.",
+            "en": "“Vor Ort” is a fixed expression meaning on site."
+          }
         },
         {
           "number": 34,
           "answer": "wo",
-          "explanationRu": "Wo вводит косвенный вопрос о месте разгрузки."
+          "explanationRu": "Wo вводит косвенный вопрос о месте разгрузки.",
+          "translations": {
+            "de": "Wo fragt danach, an welcher Stelle die Kisten ausgeladen werden dürfen.",
+            "en": "Wo asks where they can unload their boxes."
+          }
         },
         {
           "number": 35,
           "answer": "gegen",
-          "explanationRu": "«Gegen 8 Uhr» — примерно в восемь."
+          "explanationRu": "«Gegen 8 Uhr» — примерно в восемь.",
+          "translations": {
+            "de": "Gegen 8 Uhr bedeutet ungefähr um acht Uhr.",
+            "en": "Gegen 8 Uhr means around eight o’clock."
+          }
         },
         {
           "number": 36,
           "answer": "dass",
-          "explanationRu": "Dass вводит содержание объявления о цене места."
+          "explanationRu": "Dass вводит содержание объявления о цене места.",
+          "translations": {
+            "de": "Dass gibt die Information aus der Anzeige über die Standgebühr wieder.",
+            "en": "Dass introduces what the ad says about the price."
+          }
         },
         {
           "number": 37,
           "answer": "überweisen",
-          "explanationRu": "«Eine Gebühr überweisen» — перевести плату на банковский счёт. После müssen нужен инфинитив."
+          "explanationRu": "«Eine Gebühr überweisen» — перевести плату на банковский счёт. После müssen нужен инфинитив.",
+          "translations": {
+            "de": "„Eine Gebühr überweisen“ bedeutet, sie per Banküberweisung zu bezahlen.",
+            "en": "“Eine Gebühr überweisen” means to pay a fee by bank transfer."
+          }
         },
         {
           "number": 38,
           "answer": "wenn",
-          "explanationRu": "Wenn вводит условие: будет ли мероприятие, если пойдёт дождь."
+          "explanationRu": "Wenn вводит условие: будет ли мероприятие, если пойдёт дождь.",
+          "translations": {
+            "de": "Wenn leitet die mögliche Bedingung ein, dass es regnet.",
+            "en": "Wenn introduces the scenario that it rains."
+          }
         },
         {
           "number": 39,
           "answer": "sobald",
-          "explanationRu": "Sobald означает «как только» и указывает момент получения подтверждения."
+          "explanationRu": "Sobald означает «как только» и указывает момент получения подтверждения.",
+          "translations": {
+            "de": "Sobald nennt den Zeitpunkt für die Bestätigung: direkt nach der Reservierung.",
+            "en": "Sobald means as soon as the stall is reserved."
+          }
         },
         {
           "number": 40,
           "answer": "im",
-          "explanationRu": "«Vielen Dank im Voraus» — благодарность заранее."
+          "explanationRu": "«Vielen Dank im Voraus» — благодарность заранее.",
+          "translations": {
+            "de": "„Im Voraus“ bedeutet „vorab“.",
+            "en": "“Vielen Dank im Voraus” means “thank you in advance”."
+          }
         }
       ]
     },
@@ -1305,52 +1985,92 @@
         {
           "number": 31,
           "answer": "an",
-          "explanationRu": "«An einer Theaterwoche teilnehmen» — участвовать в театральной неделе. После an в этой конструкции нужен Dativ."
+          "explanationRu": "«An einer Theaterwoche teilnehmen» — участвовать в театральной неделе. После an в этой конструкции нужен Dativ.",
+          "translations": {
+            "de": "„An einer Theaterwoche teilnehmen“ steht mit an und dem Dativ.",
+            "en": "“An einer Theaterwoche teilnehmen” takes an and the dative."
+          }
         },
         {
           "number": 32,
           "answer": "gestanden",
-          "explanationRu": "«Auf einer Bühne stehen» в Perfekt образуется здесь с haben и причастием gestanden."
+          "explanationRu": "«Auf einer Bühne stehen» в Perfekt образуется здесь с haben и причастием gestanden.",
+          "translations": {
+            "de": "Das Perfekt von „auf einer Bühne stehen“ lautet hier „hat … gestanden“.",
+            "en": "“Auf einer Bühne stehen” becomes “hat … gestanden” in the perfect tense here."
+          }
         },
         {
           "number": 33,
           "answer": "ob",
-          "explanationRu": "Ob вводит вопрос «подходит ли программа начинающим?»."
+          "explanationRu": "Ob вводит вопрос «подходит ли программа начинающим?».",
+          "translations": {
+            "de": "Ob leitet die indirekte Ja-Nein-Frage nach der Eignung für Anfänger ein.",
+            "en": "Ob asks whether the programme is also suitable for beginners."
+          }
         },
         {
           "number": 34,
           "answer": "Deshalb",
-          "explanationRu": "Deshalb показывает следствие: из-за раннего начала работы автору нужно узнать о более раннем приёме детей."
+          "explanationRu": "Deshalb показывает следствие: из-за раннего начала работы автору нужно узнать о более раннем приёме детей.",
+          "translations": {
+            "de": "Deshalb verbindet die frühe Arbeitszeit mit der Frage nach einer früheren Betreuung.",
+            "en": "Deshalb explains why the writer asks about dropping off their child earlier."
+          }
         },
         {
           "number": 35,
           "answer": "möglich",
-          "explanationRu": "«Wäre das möglich?» — вежливый вопрос о возможности. После wäre у прилагательного нет окончания."
+          "explanationRu": "«Wäre das möglich?» — вежливый вопрос о возможности. После wäre у прилагательного нет окончания.",
+          "translations": {
+            "de": "„Wäre das möglich?“ ist eine höfliche Frage. Möglich erhält hier keine Endung.",
+            "en": "“Wäre das möglich?” is a polite way to ask whether something is possible."
+          }
         },
         {
           "number": 36,
           "answer": "was",
-          "explanationRu": "Was вводит косвенный вопрос о том, что ребёнку нужно принести."
+          "explanationRu": "Was вводит косвенный вопрос о том, что ребёнку нужно принести.",
+          "translations": {
+            "de": "Was fragt nach den Dingen, die das Kind selbst mitbringen muss.",
+            "en": "Was asks what the child should bring for lunch."
+          }
         },
         {
           "number": 37,
           "answer": "zuschauen",
-          "explanationRu": "Zuschauen значит «смотреть как зритель». После würde нужен инфинитив."
+          "explanationRu": "Zuschauen значит «смотреть как зритель». После würde нужен инфинитив.",
+          "translations": {
+            "de": "Zuschauen bedeutet, als Zuschauerin bei der Aufführung dabei zu sein.",
+            "en": "Zuschauen means to watch as a spectator."
+          }
         },
         {
           "number": 38,
           "answer": "damit",
-          "explanationRu": "Damit вводит цель сообщения: успеть освободить время."
+          "explanationRu": "Damit вводит цель сообщения: успеть освободить время.",
+          "translations": {
+            "de": "Damit nennt den Zweck der Mitteilung: Die Eltern können sich freinehmen.",
+            "en": "Damit gives the purpose of sharing the time: letting the family take time off."
+          }
         },
         {
           "number": 39,
           "answer": "für",
-          "explanationRu": "«Ein Rabatt für Geschwister» обозначает, кому дают скидку. Für требует Akkusativ."
+          "explanationRu": "«Ein Rabatt für Geschwister» обозначает, кому дают скидку. Für требует Akkusativ.",
+          "translations": {
+            "de": "Für bezeichnet die Gruppe, die den Rabatt bekommen kann, hier Geschwister.",
+            "en": "Für identifies who the discount is for, here siblings."
+          }
         },
         {
           "number": 40,
           "answer": "im",
-          "explanationRu": "«Im Voraus» — устойчивое выражение «заранее»."
+          "explanationRu": "«Im Voraus» — устойчивое выражение «заранее».",
+          "translations": {
+            "de": "„Im Voraus“ ist eine feste Wendung und bedeutet „vorab“.",
+            "en": "“Im Voraus” means “in advance”."
+          }
         }
       ]
     },
@@ -1380,52 +2100,92 @@
         {
           "number": 31,
           "answer": "für",
-          "explanationRu": "«Sich für etwas interessieren» требует für с Akkusativ."
+          "explanationRu": "«Sich für etwas interessieren» требует für с Akkusativ.",
+          "translations": {
+            "de": "„Sich für etwas interessieren“ verlangt für mit dem Akkusativ.",
+            "en": "“sich für etwas interessieren” takes für and the accusative."
+          }
         },
         {
           "number": 32,
           "answer": "wie",
-          "explanationRu": "Wie вводит вопрос о способе: как выращивать овощи."
+          "explanationRu": "Wie вводит вопрос о способе: как выращивать овощи.",
+          "translations": {
+            "de": "Wie leitet eine Frage nach der Art und Weise ein, hier zum Gemüseanbau.",
+            "en": "Wie asks how to grow vegetables."
+          }
         },
         {
           "number": 33,
           "answer": "auf",
-          "explanationRu": "«Auf dem Balkon» — место, где растут травы. Для места после auf здесь нужен Dativ."
+          "explanationRu": "«Auf dem Balkon» — место, где растут травы. Для места после auf здесь нужен Dativ.",
+          "translations": {
+            "de": "Auf dem Balkon bezeichnet den Ort. Deshalb steht dem im Dativ.",
+            "en": "Auf takes the dative here because the balcony is the location."
+          }
         },
         {
           "number": 34,
           "answer": "ob",
-          "explanationRu": "Ob вводит косвенный вопрос «можно ли прийти позже?»."
+          "explanationRu": "Ob вводит косвенный вопрос «можно ли прийти позже?».",
+          "translations": {
+            "de": "Ob leitet die indirekte Ja-Nein-Frage ein, ob die Verfasserin später kommen darf.",
+            "en": "Ob asks whether arriving a little later is possible."
+          }
         },
         {
           "number": 35,
           "answer": "mitbringen",
-          "explanationRu": "«Handschuhe mitbringen» — принести перчатки с собой. После muss нужен инфинитив."
+          "explanationRu": "«Handschuhe mitbringen» — принести перчатки с собой. После muss нужен инфинитив.",
+          "translations": {
+            "de": "Mitbringen bedeutet, die Handschuhe dabeizuhaben. Nach muss steht es im Infinitiv.",
+            "en": "Mitbringen means to bring something along, here gloves."
+          }
         },
         {
           "number": 36,
           "answer": "dass",
-          "explanationRu": "Dass передаёт содержание объявления: садовый инвентарь предоставляется."
+          "explanationRu": "Dass передаёт содержание объявления: садовый инвентарь предоставляется.",
+          "translations": {
+            "de": "Dass gibt den Inhalt der Anzeige zum gemeinsamen Werkzeug wieder.",
+            "en": "Dass introduces what the ad says about shared tools."
+          }
         },
         {
           "number": 37,
           "answer": "außerdem",
-          "explanationRu": "Außerdem добавляет новый вопрос о взносе к предыдущему вопросу об инвентаре."
+          "explanationRu": "Außerdem добавляет новый вопрос о взносе к предыдущему вопросу об инвентаре.",
+          "translations": {
+            "de": "Außerdem ergänzt die Frage nach dem jährlichen Beitrag.",
+            "en": "Außerdem adds a question about an annual fee."
+          }
         },
         {
           "number": 38,
           "answer": "wo",
-          "explanationRu": "Wo вводит косвенный вопрос о том, где находится вход."
+          "explanationRu": "Wo вводит косвенный вопрос о том, где находится вход.",
+          "translations": {
+            "de": "Wo fragt danach, an welchem Ort der Eingang liegt.",
+            "en": "Wo asks where the entrance is."
+          }
         },
         {
           "number": 39,
           "answer": "finden",
-          "explanationRu": "«Den richtigen Weg finden» — найти дорогу. После «helfen, … zu» нужен инфинитив."
+          "explanationRu": "«Den richtigen Weg finden» — найти дорогу. После «helfen, … zu» нужен инфинитив.",
+          "translations": {
+            "de": "Nach „helfen, … zu“ steht finden im Infinitiv.",
+            "en": "After “helfen, … zu”, use the infinitive finden."
+          }
         },
         {
           "number": 40,
           "answer": "vorab",
-          "explanationRu": "Vorab значит «заранее». Здесь автор благодарит за помощь до получения ответа."
+          "explanationRu": "Vorab значит «заранее». Здесь автор благодарит за помощь до получения ответа.",
+          "translations": {
+            "de": "Vorab bedeutet „im Voraus“: Die Verfasserin bedankt sich bereits vor der Antwort.",
+            "en": "Vorab means in advance. The writer thanks the recipient before getting an answer."
+          }
         }
       ]
     },
@@ -1455,52 +2215,92 @@
         {
           "number": 31,
           "answer": "bei",
-          "explanationRu": "«Bei Ihnen bestellen» означает «заказывать у вас». Bei требует Dativ."
+          "explanationRu": "«Bei Ihnen bestellen» означает «заказывать у вас». Bei требует Dativ.",
+          "translations": {
+            "de": "„Bei Ihnen bestellen“ verwendet bei mit dem Dativ.",
+            "en": "“Bei Ihnen bestellen” means to order from you. Bei takes the dative."
+          }
         },
         {
           "number": 32,
           "answer": "aber",
-          "explanationRu": "Aber соединяет два главных предложения и вводит проблему, возникшую при доставке."
+          "explanationRu": "Aber соединяет два главных предложения и вводит проблему, возникшую при доставке.",
+          "translations": {
+            "de": "Aber stellt der Ankunft der Lampe ein Problem bei der Lieferung gegenüber.",
+            "en": "Aber links the delivery to an unexpected problem with the lamp."
+          }
         },
         {
           "number": 33,
           "answer": "sehen",
-          "explanationRu": "«Nichts zu sehen» значит «ничего не было видно». После zu нужен инфинитив."
+          "explanationRu": "«Nichts zu sehen» значит «ничего не было видно». После zu нужен инфинитив.",
+          "translations": {
+            "de": "„Nichts zu sehen“ bedeutet, dass nichts sichtbar war. Nach zu steht der Infinitiv.",
+            "en": "“Nichts zu sehen” means nothing was visible."
+          }
         },
         {
           "number": 34,
           "answer": "als",
-          "explanationRu": "Als вводит придаточное о конкретном однократном событии в прошлом."
+          "explanationRu": "Als вводит придаточное о конкретном однократном событии в прошлом.",
+          "translations": {
+            "de": "Als leitet hier ein einmaliges Ereignis in der Vergangenheit ein.",
+            "en": "Als introduces a single event in the past, here unpacking the lamp."
+          }
         },
         {
           "number": 35,
           "answer": "im",
-          "explanationRu": "«Im Anhang» значит «в приложении к письму». Im = in dem."
+          "explanationRu": "«Im Anhang» значит «в приложении к письму». Im = in dem.",
+          "translations": {
+            "de": "„Im Anhang“ bedeutet „in der Anlage zur Nachricht“. Im ist die Kurzform von in dem.",
+            "en": "Im Anhang means in the attachment. Im is short for in dem."
+          }
         },
         {
           "number": 36,
           "answer": "ob",
-          "explanationRu": "Ob вводит косвенный вопрос, нужно ли возвращать повреждённую лампу."
+          "explanationRu": "Ob вводит косвенный вопрос, нужно ли возвращать повреждённую лампу.",
+          "translations": {
+            "de": "Ob leitet die indirekte Ja-Nein-Frage zur Rücksendung ein.",
+            "en": "Ob asks whether the writer needs to send the lamp back."
+          }
         },
         {
           "number": 37,
           "answer": "für",
-          "explanationRu": "«Ein Etikett für die Rücksendung» — этикетка для возврата. Für требует Akkusativ."
+          "explanationRu": "«Ein Etikett für die Rücksendung» — этикетка для возврата. Für требует Akkusativ.",
+          "translations": {
+            "de": "Für nennt den Zweck des Etiketts, hier die Rücksendung.",
+            "en": "Für explains what the label is for, here the return shipment."
+          }
         },
         {
           "number": 38,
           "answer": "Deshalb",
-          "explanationRu": "Deshalb указывает, почему срочно нужен новый экземпляр."
+          "explanationRu": "Deshalb указывает, почему срочно нужен новый экземпляр.",
+          "translations": {
+            "de": "Deshalb verbindet den Bedarf am Wochenende mit der Bitte um Ersatz.",
+            "en": "Deshalb links the weekend deadline to the request for a replacement."
+          }
         },
         {
           "number": 39,
           "answer": "stattdessen",
-          "explanationRu": "Stattdessen предлагает вернуть деньги вместо отправки новой лампы."
+          "explanationRu": "Stattdessen предлагает вернуть деньги вместо отправки новой лампы.",
+          "translations": {
+            "de": "Stattdessen bietet die Erstattung des Kaufpreises als Alternative zur Ersatzlieferung an.",
+            "en": "Stattdessen offers a refund in place of a new lamp."
+          }
         },
         {
           "number": 40,
           "answer": "damit",
-          "explanationRu": "Damit выражает цель просьбы: успеть при необходимости купить другую лампу."
+          "explanationRu": "Damit выражает цель просьбы: успеть при необходимости купить другую лампу.",
+          "translations": {
+            "de": "Damit erklärt, warum eine Antwort bis Donnerstag wichtig ist.",
+            "en": "Damit explains why the writer asks for an answer by Thursday."
+          }
         }
       ]
     },
@@ -1530,52 +2330,92 @@
         {
           "number": 31,
           "answer": "funktioniert",
-          "explanationRu": "«Die Maschine funktioniert nicht» — кофемашина не работает. В относительном придаточном глагол стоит в конце."
+          "explanationRu": "«Die Maschine funktioniert nicht» — кофемашина не работает. В относительном придаточном глагол стоит в конце.",
+          "translations": {
+            "de": "Funktioniert ist das Verb im Relativsatz über die Kaffeemaschine und steht am Ende.",
+            "en": "“Die Maschine funktioniert nicht” means the machine is not working. The verb goes to the end of the relative clause."
+          }
         },
         {
           "number": 32,
           "answer": "von",
-          "explanationRu": "«Jemandem von etwas erzählen» — рассказать кому-либо о чём-либо. Von требует Dativ."
+          "explanationRu": "«Jemandem von etwas erzählen» — рассказать кому-либо о чём-либо. Von требует Dativ.",
+          "translations": {
+            "de": "„Jemandem von etwas erzählen“ verwendet von mit dem Dativ.",
+            "en": "“Jemandem von etwas erzählen” means to tell someone about something. Von takes the dative."
+          }
         },
         {
           "number": 33,
           "answer": "vorbeikommen",
-          "explanationRu": "Vorbeikommen значит «зайти». В вопросе с kann инфинитив стоит в конце."
+          "explanationRu": "Vorbeikommen значит «зайти». В вопросе с kann инфинитив стоит в конце.",
+          "translations": {
+            "de": "Vorbeikommen bedeutet, das Café zu besuchen. Es steht nach kann im Infinitiv.",
+            "en": "Vorbeikommen means to drop by. It is an infinitive after kann."
+          }
         },
         {
           "number": 34,
           "answer": "woran",
-          "explanationRu": "«Woran es liegt» спрашивает о причине неисправности. Woran заменяет «an welcher Ursache» по смыслу."
+          "explanationRu": "«Woran es liegt» спрашивает о причине неисправности. Woran заменяет «an welcher Ursache» по смыслу.",
+          "translations": {
+            "de": "Mit „woran es liegt“ fragt der Verfasser nach der Ursache des Defekts.",
+            "en": "“Woran es liegt” asks what is causing the problem."
+          }
         },
         {
           "number": 35,
           "answer": "mitbringen",
-          "explanationRu": "Mitbringen — принести с собой. После soll нужен инфинитив."
+          "explanationRu": "Mitbringen — принести с собой. После soll нужен инфинитив.",
+          "translations": {
+            "de": "Mitbringen ist nach soll ein Infinitiv und bedeutet hier, die Ersatzteile selbst dabeizuhaben.",
+            "en": "Mitbringen means to bring something along, here spare parts."
+          }
         },
         {
           "number": 36,
           "answer": "nach",
-          "explanationRu": "«Erst nach der Untersuchung» — только после осмотра. Nach требует Dativ."
+          "explanationRu": "«Erst nach der Untersuchung» — только после осмотра. Nach требует Dativ.",
+          "translations": {
+            "de": "„Erst nach der Untersuchung“ gibt an, wann der Verfasser das Ersatzteil frühestens kaufen möchte.",
+            "en": "“Erst nach der Untersuchung” means only after the inspection."
+          }
         },
         {
           "number": 37,
           "answer": "ob",
-          "explanationRu": "Ob вводит косвенный вопрос «нужна ли предварительная запись?»."
+          "explanationRu": "Ob вводит косвенный вопрос «нужна ли предварительная запись?».",
+          "translations": {
+            "de": "Ob leitet die indirekte Ja-Nein-Frage nach der Anmeldung ein.",
+            "en": "Ob asks whether advance registration is necessary."
+          }
         },
         {
           "number": 38,
           "answer": "mit",
-          "explanationRu": "«Mit dem Bus» указывает средство передвижения. Mit требует Dativ."
+          "explanationRu": "«Mit dem Bus» указывает средство передвижения. Mit требует Dativ.",
+          "translations": {
+            "de": "„Mit dem Bus“ gibt das Verkehrsmittel an. Mit verlangt den Dativ.",
+            "en": "“Mit dem Bus” describes how the writer will travel. Mit takes the dative."
+          }
         },
         {
           "number": 39,
           "answer": "welcher",
-          "explanationRu": "«Welcher Eingang» — какой вход. В «welcher Eingang geöffnet ist» вход является подлежащим, поэтому Nominativ."
+          "explanationRu": "«Welcher Eingang» — какой вход. В «welcher Eingang geöffnet ist» вход является подлежащим, поэтому Nominativ.",
+          "translations": {
+            "de": "Welcher Eingang ist das Subjekt des Nebensatzes und steht deshalb im Nominativ.",
+            "en": "Welcher Eingang is the subject of the clause and therefore nominative."
+          }
         },
         {
           "number": 40,
           "answer": "für",
-          "explanationRu": "«Vielen Dank für Ihre Hilfe» — благодарность за помощь. Für требует Akkusativ."
+          "explanationRu": "«Vielen Dank für Ihre Hilfe» — благодарность за помощь. Für требует Akkusativ.",
+          "translations": {
+            "de": "„Vielen Dank für Ihre Hilfe“ verwendet für mit dem Akkusativ.",
+            "en": "“Vielen Dank für Ihre Hilfe” thanks the recipient for their help."
+          }
         }
       ]
     },
@@ -1605,52 +2445,92 @@
         {
           "number": 31,
           "answer": "abgeben",
-          "explanationRu": "Abgeben означает «отдать в пункт приёма». После möchte нужен инфинитив."
+          "explanationRu": "Abgeben означает «отдать в пункт приёма». После möchte нужен инфинитив.",
+          "translations": {
+            "de": "Abgeben bedeutet, die Sachen zum Tauschschrank zu bringen. Nach möchte steht der Infinitiv.",
+            "en": "Abgeben means to drop something off. The infinitive follows möchte."
+          }
         },
         {
           "number": 32,
           "answer": "mit",
-          "explanationRu": "«Kisten mit Tellern und Tassen» описывает содержимое коробок. Mit требует Dativ."
+          "explanationRu": "«Kisten mit Tellern und Tassen» описывает содержимое коробок. Mit требует Dativ.",
+          "translations": {
+            "de": "Mit beschreibt den Inhalt der Kisten und verlangt den Dativ.",
+            "en": "“Kisten mit Tellern und Tassen” describes what is inside the boxes."
+          }
         },
         {
           "number": 33,
           "answer": "dass",
-          "explanationRu": "Dass вводит содержание прочитанного. Глагол «bringen darf» стоит в конце."
+          "explanationRu": "Dass вводит содержание прочитанного. Глагол «bringen darf» стоит в конце.",
+          "translations": {
+            "de": "Dass gibt wieder, was die Verfasserin über die Abgabe von Geschirr gelesen hat.",
+            "en": "Dass introduces what the writer read about donating crockery."
+          }
         },
         {
           "number": 34,
           "answer": "bei",
-          "explanationRu": "«Bei den Gläsern nicht sicher sein» означает «сомневаться насчёт бокалов». Bei требует Dativ."
+          "explanationRu": "«Bei den Gläsern nicht sicher sein» означает «сомневаться насчёт бокалов». Bei требует Dativ.",
+          "translations": {
+            "de": "„Bei den Gläsern unsicher sein“ bedeutet, sich nicht sicher zu sein, was mit den Gläsern passieren soll.",
+            "en": "“Sich bei etwas unsicher sein” means to be unsure about something."
+          }
         },
         {
           "number": 35,
           "answer": "Deshalb",
-          "explanationRu": "Deshalb объясняет решение оставить повреждённый предмет дома."
+          "explanationRu": "Deshalb объясняет решение оставить повреждённый предмет дома.",
+          "translations": {
+            "de": "Deshalb verbindet den Sprung im Glas mit der Entscheidung, es zu Hause zu lassen.",
+            "en": "Deshalb gives the chipped glass as the reason for leaving it at home."
+          }
         },
         {
           "number": 36,
           "answer": "wo",
-          "explanationRu": "Wo вводит косвенный вопрос о месте, куда можно сдать чайник."
+          "explanationRu": "Wo вводит косвенный вопрос о месте, куда можно сдать чайник.",
+          "translations": {
+            "de": "Wo fragt danach, an welcher Stelle der Wasserkocher abgegeben werden kann.",
+            "en": "Wo asks where the kettle can be dropped off instead."
+          }
         },
         {
           "number": 37,
           "answer": "gern",
-          "explanationRu": "Gern показывает готовность автора отвезти вещи именно в этот день."
+          "explanationRu": "Gern показывает готовность автора отвезти вещи именно в этот день.",
+          "translations": {
+            "de": "Gern drückt die Bereitschaft aus, die Sachen am Mittwoch hinzubringen.",
+            "en": "Gern expresses the writer’s willingness to bring the items on Wednesday."
+          }
         },
         {
           "number": 38,
           "answer": "bis",
-          "explanationRu": "«Bis Freitag» обозначает крайний срок хранения дома."
+          "explanationRu": "«Bis Freitag» обозначает крайний срок хранения дома.",
+          "translations": {
+            "de": "Bis Freitag nennt den spätesten Zeitpunkt, bis zu dem die Sachen noch zu Hause bleiben können.",
+            "en": "Bis Freitag gives the latest date the writer can keep the boxes."
+          }
         },
         {
           "number": 39,
           "answer": "ob",
-          "explanationRu": "Ob вводит косвенный вопрос о наличии свободного места в шкафу."
+          "explanationRu": "Ob вводит косвенный вопрос о наличии свободного места в шкафу.",
+          "translations": {
+            "de": "Ob leitet die indirekte Ja-Nein-Frage nach freiem Platz ein.",
+            "en": "Ob asks whether there is still space in the cupboard."
+          }
         },
         {
           "number": 40,
           "answer": "für",
-          "explanationRu": "«Danke für Ihre Hilfe» — благодарность за помощь. Für требует Akkusativ."
+          "explanationRu": "«Danke für Ihre Hilfe» — благодарность за помощь. Für требует Akkusativ.",
+          "translations": {
+            "de": "Für nennt den Grund des Danks und verlangt den Akkusativ.",
+            "en": "Für introduces what the writer is thanking the recipient for."
+          }
         }
       ]
     },
@@ -1680,52 +2560,92 @@
         {
           "number": 31,
           "answer": "bei",
-          "explanationRu": "«Bei einer Radtour mitfahren» означает «присоединиться к велопоездке». Bei требует Dativ."
+          "explanationRu": "«Bei einer Radtour mitfahren» означает «присоединиться к велопоездке». Bei требует Dativ.",
+          "translations": {
+            "de": "„Bei einer Radtour mitfahren“ bedeutet, an der Tour teilzunehmen. Bei verlangt den Dativ.",
+            "en": "“Bei einer Radtour mitfahren” means to join a bike ride. Bei takes the dative."
+          }
         },
         {
           "number": 32,
           "answer": "allerdings",
-          "explanationRu": "Allerdings вводит оговорку: регулярные поездки на работу ещё не означают опыт длительных маршрутов."
+          "explanationRu": "Allerdings вводит оговорку: регулярные поездки на работу ещё не означают опыт длительных маршрутов.",
+          "translations": {
+            "de": "Allerdings macht eine Einschränkung: Der Verfasser fährt regelmäßig Rad, kennt aber keine so lange Tour.",
+            "en": "Allerdings qualifies the previous statement: commuting by bike is different from a long tour."
+          }
         },
         {
           "number": 33,
           "answer": "wie",
-          "explanationRu": "«Wie schnell» спрашивает о темпе группы."
+          "explanationRu": "«Wie schnell» спрашивает о темпе группы.",
+          "translations": {
+            "de": "Wie schnell fragt nach dem Tempo der Gruppe.",
+            "en": "Wie schnell asks how fast the group rides."
+          }
         },
         {
           "number": 34,
           "answer": "darauf",
-          "explanationRu": "Darauf заменяет «auf dieses Tempo» в выражении «sich auf etwas vorbereiten»."
+          "explanationRu": "Darauf заменяет «auf dieses Tempo» в выражении «sich auf etwas vorbereiten».",
+          "translations": {
+            "de": "Darauf ersetzt „auf dieses Tempo“ in „sich auf etwas vorbereiten“.",
+            "en": "Darauf stands for auf dieses Tempo in “sich auf etwas vorbereiten”."
+          }
         },
         {
           "number": 35,
           "answer": "für",
-          "explanationRu": "«Für den Sonntag» обозначает день, на который нужно взять велосипед. Für требует Akkusativ."
+          "explanationRu": "«Für den Sonntag» обозначает день, на который нужно взять велосипед. Für требует Akkusativ.",
+          "translations": {
+            "de": "Für den Sonntag nennt den Tag, an dem das ausgeliehene Fahrrad gebraucht wird.",
+            "en": "Für den Sonntag indicates the day the writer needs the bike."
+          }
         },
         {
           "number": 36,
           "answer": "wann",
-          "explanationRu": "Wann вводит косвенный вопрос о времени выдачи велосипеда."
+          "explanationRu": "Wann вводит косвенный вопрос о времени выдачи велосипеда.",
+          "translations": {
+            "de": "Wann fragt indirekt nach dem Abholzeitpunkt.",
+            "en": "Wann asks what time the writer can pick up the bike."
+          }
         },
         {
           "number": 37,
           "answer": "mit",
-          "explanationRu": "«Mit dem Zug» указывает средство передвижения. Mit требует Dativ."
+          "explanationRu": "«Mit dem Zug» указывает средство передвижения. Mit требует Dativ.",
+          "translations": {
+            "de": "„Mit dem Zug“ bezeichnet das Verkehrsmittel. Mit verlangt den Dativ.",
+            "en": "“Mit dem Zug” describes how the writer will travel. Mit takes the dative."
+          }
         },
         {
           "number": 38,
           "answer": "wenn",
-          "explanationRu": "Wenn вводит условие — возможный дождь."
+          "explanationRu": "Wenn вводит условие — возможный дождь.",
+          "translations": {
+            "de": "Wenn leitet die mögliche Bedingung ein, dass es regnet.",
+            "en": "Wenn introduces the possibility of rain."
+          }
         },
         {
           "number": 39,
           "answer": "rechtzeitig",
-          "explanationRu": "Rechtzeitig значит «своевременно», чтобы осталось достаточно времени на дорогу."
+          "explanationRu": "Rechtzeitig значит «своевременно», чтобы осталось достаточно времени на дорогу.",
+          "translations": {
+            "de": "Rechtzeitig bedeutet früh genug, um die Anfahrt anpassen zu können.",
+            "en": "Rechtzeitig means early enough to allow for a possible change of meeting point."
+          }
         },
         {
           "number": 40,
           "answer": "auf",
-          "explanationRu": "«Sich auf die Tour freuen» означает радоваться предстоящей поездке."
+          "explanationRu": "«Sich auf die Tour freuen» означает радоваться предстоящей поездке.",
+          "translations": {
+            "de": "„Sich auf die Tour freuen“ bezieht sich auf die Tour, die noch bevorsteht.",
+            "en": "“Sich auf die Tour freuen” expresses looking forward to the ride."
+          }
         }
       ]
     },
@@ -1755,52 +2675,92 @@
         {
           "number": 31,
           "answer": "für",
-          "explanationRu": "«Sich für einen Workshop anmelden» — записаться на семинар. Für требует Akkusativ."
+          "explanationRu": "«Sich für einen Workshop anmelden» — записаться на семинар. Für требует Akkusativ.",
+          "translations": {
+            "de": "„Sich für einen Workshop anmelden“ verwendet für mit dem Akkusativ.",
+            "en": "“sich für einen Workshop anmelden” means to register for a workshop."
+          }
         },
         {
           "number": 32,
           "answer": "verbessern",
-          "explanationRu": "«Einen Lebenslauf verbessern» — улучшить резюме. После möchte нужен инфинитив."
+          "explanationRu": "«Einen Lebenslauf verbessern» — улучшить резюме. После möchte нужен инфинитив.",
+          "translations": {
+            "de": "Verbessern steht nach möchte im Infinitiv und bedeutet, den Lebenslauf besser zu machen.",
+            "en": "“Einen Lebenslauf verbessern” means to improve a CV."
+          }
         },
         {
           "number": 33,
           "answer": "zufrieden",
-          "explanationRu": "«Mit etwas zufrieden sein» — быть довольным чем-либо."
+          "explanationRu": "«Mit etwas zufrieden sein» — быть довольным чем-либо.",
+          "translations": {
+            "de": "„Mit etwas zufrieden sein“ bedeutet, etwas gut oder ausreichend zu finden.",
+            "en": "“Mit etwas zufrieden sein” means to be happy with something."
+          }
         },
         {
           "number": 34,
           "answer": "dass",
-          "explanationRu": "Dass вводит придаточное, которое передаёт содержание объявления."
+          "explanationRu": "Dass вводит придаточное, которое передаёт содержание объявления.",
+          "translations": {
+            "de": "Dass leitet die Voraussetzung aus der Anzeige ein.",
+            "en": "Dass introduces the requirement stated in the ad."
+          }
         },
         {
           "number": 35,
           "answer": "abgelaufen",
-          "explanationRu": "«Der Ausweis ist abgelaufen» означает, что срок действия читательского билета истёк."
+          "explanationRu": "«Der Ausweis ist abgelaufen» означает, что срок действия читательского билета истёк.",
+          "translations": {
+            "de": "„Der Ausweis ist abgelaufen“ bedeutet, dass er nicht mehr gültig ist.",
+            "en": "“Der Ausweis ist abgelaufen” means the library card has expired."
+          }
         },
         {
           "number": 36,
           "answer": "dem",
-          "explanationRu": "«Vor dem Workshop» здесь относится ко времени. При таком значении vor требует Dativ, а Workshop мужского рода."
+          "explanationRu": "«Vor dem Workshop» здесь относится ко времени. При таком значении vor требует Dativ, а Workshop мужского рода.",
+          "translations": {
+            "de": "„Vor dem Workshop“ ist eine Zeitangabe. Vor verlangt hier den Dativ.",
+            "en": "“Vor dem Workshop” expresses time. Vor takes the dative in this use."
+          }
         },
         {
           "number": 37,
           "answer": "ob",
-          "explanationRu": "Ob вводит косвенный вопрос «дадут ли отдельный отзыв каждому участнику?»."
+          "explanationRu": "Ob вводит косвенный вопрос «дадут ли отдельный отзыв каждому участнику?».",
+          "translations": {
+            "de": "Ob leitet die indirekte Ja-Nein-Frage nach persönlichem Feedback ein.",
+            "en": "Ob asks whether each person gets individual feedback."
+          }
         },
         {
           "number": 38,
           "answer": "mit",
-          "explanationRu": "«Etwas mitbringen» — принести с собой. В вопросе «Bringt man … mit?» приставка стоит в конце."
+          "explanationRu": "«Etwas mitbringen» — принести с собой. В вопросе «Bringt man … mit?» приставка стоит в конце.",
+          "translations": {
+            "de": "Im Fragesatz „Bringt man … mit?“ steht die trennbare Vorsilbe mit am Ende.",
+            "en": "The separable prefix mit goes at the end in “Bringt man … mit?”."
+          }
         },
         {
           "number": 39,
           "answer": "damit",
-          "explanationRu": "Damit выражает цель: успеть распечатать документ при необходимости."
+          "explanationRu": "Damit выражает цель: успеть распечатать документ при необходимости.",
+          "translations": {
+            "de": "Damit gibt den Zweck der baldigen Antwort an: genug Zeit zum Ausdrucken zu haben.",
+            "en": "Damit describes the purpose of replying soon: allowing time to print the document."
+          }
         },
         {
           "number": 40,
           "answer": "im",
-          "explanationRu": "«Vielen Dank im Voraus» — благодарность заранее."
+          "explanationRu": "«Vielen Dank im Voraus» — благодарность заранее.",
+          "translations": {
+            "de": "„Vielen Dank im Voraus“ ist eine feste Wendung, um sich vorab zu bedanken.",
+            "en": "“Vielen Dank im Voraus” means “thank you in advance”."
+          }
         }
       ]
     },
@@ -1830,52 +2790,92 @@
         {
           "number": 31,
           "answer": "erscheinen",
-          "explanationRu": "«Zu einem Termin erscheinen» означает «явиться на встречу». После sollte нужен инфинитив."
+          "explanationRu": "«Zu einem Termin erscheinen» означает «явиться на встречу». После sollte нужен инфинитив.",
+          "translations": {
+            "de": "„Zu einem Termin erscheinen“ bedeutet, zum vereinbarten Zeitpunkt zu kommen. Nach sollte steht der Infinitiv.",
+            "en": "“Zu einem Termin erscheinen” means to show up for an appointment. The infinitive follows sollte."
+          }
         },
         {
           "number": 32,
           "answer": "um",
-          "explanationRu": "«Sich um jemanden kümmern» — заботиться о ком-либо. Um требует Akkusativ."
+          "explanationRu": "«Sich um jemanden kümmern» — заботиться о ком-либо. Um требует Akkusativ.",
+          "translations": {
+            "de": "„Sich um jemanden kümmern“ steht nach um mit dem Akkusativ.",
+            "en": "“Sich um jemanden kümmern” means to look after someone. Um takes the accusative."
+          }
         },
         {
           "number": 33,
           "answer": "schicken",
-          "explanationRu": "«Jemanden in den Unterricht schicken» — отправить кого-либо на занятия. После «gebeten, … zu» нужен инфинитив."
+          "explanationRu": "«Jemanden in den Unterricht schicken» — отправить кого-либо на занятия. После «gebeten, … zu» нужен инфинитив.",
+          "translations": {
+            "de": "Nach „jemanden bitten, … zu“ verwendet man hier den Infinitiv schicken.",
+            "en": "After “jemanden bitten, … zu”, use the infinitive schicken."
+          }
         },
         {
           "number": 34,
           "answer": "am",
-          "explanationRu": "«Am Nachmittag» — во второй половине дня. Am сокращает «an dem»."
+          "explanationRu": "«Am Nachmittag» — во второй половине дня. Am сокращает «an dem».",
+          "translations": {
+            "de": "„Am Nachmittag“ ist eine feste Zeitangabe. Am steht für an dem.",
+            "en": "Am Nachmittag means in the afternoon. Am is short for an dem."
+          }
         },
         {
           "number": 35,
           "answer": "Falls",
-          "explanationRu": "Falls означает «в случае если» и вводит условие, при котором понадобится другой день."
+          "explanationRu": "Falls означает «в случае если» и вводит условие, при котором понадобится другой день.",
+          "translations": {
+            "de": "Falls nennt die Bedingung, unter der ein Termin am Donnerstag nötig wäre.",
+            "en": "Falls introduces the condition that no Tuesday appointments are left."
+          }
         },
         {
           "number": 36,
           "answer": "Bescheid",
-          "explanationRu": "«Jemandem Bescheid geben» — сообщить кому-либо. Bescheid — существительное, поэтому пишется с прописной."
+          "explanationRu": "«Jemandem Bescheid geben» — сообщить кому-либо. Bescheid — существительное, поэтому пишется с прописной.",
+          "translations": {
+            "de": "„Jemandem Bescheid geben“ bedeutet, jemanden zu informieren. Bescheid ist ein Nomen.",
+            "en": "“Jemandem Bescheid geben” means to let someone know. The noun Bescheid is capitalised."
+          }
         },
         {
           "number": 37,
           "answer": "mitbringen",
-          "explanationRu": "Mitbringen значит «принести с собой». После muss нужен инфинитив."
+          "explanationRu": "Mitbringen значит «принести с собой». После muss нужен инфинитив.",
+          "translations": {
+            "de": "Mitbringen bedeutet hier, den Ausweis dabeizuhaben. Nach muss steht der Infinitiv.",
+            "en": "Mitbringen means to bring something along, here an ID."
+          }
         },
         {
           "number": 38,
           "answer": "dass",
-          "explanationRu": "Dass передаёт содержание предыдущего сообщения. Глагол «unterschreiben» стоит в конце придаточного."
+          "explanationRu": "Dass передаёт содержание предыдущего сообщения. Глагол «unterschreiben» стоит в конце придаточного.",
+          "translations": {
+            "de": "Dass leitet den Inhalt der früheren Nachricht ein.",
+            "en": "Dass introduces what was said in the previous message."
+          }
         },
         {
           "number": 39,
           "answer": "handelt",
-          "explanationRu": "«Es handelt sich um …» означает «речь идёт о …». В этой конструкции глагол handeln стоит на втором месте."
+          "explanationRu": "«Es handelt sich um …» означает «речь идёт о …». В этой конструкции глагол handeln стоит на втором месте.",
+          "translations": {
+            "de": "„Es handelt sich um …“ nennt das Thema, hier Wohnung Nummer 7. Handelt ist das finite Verb.",
+            "en": "“Es handelt sich um …” means “it concerns …”. Handelt is the finite verb."
+          }
         },
         {
           "number": 40,
           "answer": "für",
-          "explanationRu": "«Vielen Dank für Ihr Verständnis» — благодарность за понимание. Für требует Akkusativ."
+          "explanationRu": "«Vielen Dank für Ihr Verständnis» — благодарность за понимание. Für требует Akkusativ.",
+          "translations": {
+            "de": "„Vielen Dank für Ihr Verständnis“ verwendet für mit dem Akkusativ.",
+            "en": "“Vielen Dank für Ihr Verständnis” thanks the recipient for their understanding."
+          }
         }
       ]
     }
