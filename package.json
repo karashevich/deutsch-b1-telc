@@ -1,0 +1,10 @@
+{
+  "name": "telc-b1-sprachbausteine",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "python3 -m http.server 4173 --bind 127.0.0.1",
+    "build": "node build.mjs",
+    "check": "node --check app.mjs && node --check progress.mjs"
+  }
+}

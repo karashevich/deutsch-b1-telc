@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Практика Sprachbausteine Teil 2 для telc Deutsch B1 с разбором и повторением ошибок.">
+  <meta name="theme-color" content="#f6f5f0">
+  <title>Sprachbausteine · Deutsch B1</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <header class="masthead">
+    <div class="shell masthead-inner">
+      <a class="brand" href="#practice" aria-label="Deutsch B1, тренировка">
+        <span class="brand-mark" aria-hidden="true">B1</span>
+        <span><strong>Deutsch B1</strong><small>Подготовка к telc</small></span>
+      </a>
+      <nav class="tabs" aria-label="Разделы тренажёра">
+        <a href="#practice" id="practice-link">Тренировка</a>
+        <a href="#review" id="review-link">Повторение <span id="review-count" class="count">0</span></a>
+      </nav>
+    </div>
+  </header>
+  <main class="shell" id="app">
+    <p role="status">Загружаем задания…</p>
+  </main>
+  <footer class="shell footer"><span>Deutsch B1 · Sprachbausteine</span><span id="storage-note">Прогресс сохраняется в этом браузере</span></footer>
+  <noscript><p class="shell">Включите JavaScript, чтобы пользоваться тренажёром.</p></noscript>
+  <script type="module" src="./app.mjs"></script>
+</body>
+</html>
