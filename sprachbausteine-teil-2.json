@@ -1,0 +1,1883 @@
+{
+  "level": "B1",
+  "section": "Sprachbausteine",
+  "part": 2,
+  "instructions": "Lesen Sie den Text und ergänzen Sie die Lücken 31–40. Wählen Sie aus den 15 Wörtern. Jedes Wort darf nur einmal verwendet werden. Fünf Wörter bleiben übrig.",
+  "exercises": [
+    {
+      "id": "teil-2-01",
+      "title": "Deutschkurs am Abend",
+      "prompt": "Die Volkshochschule bietet ab Februar einen B1-Abendkurs an. Unterricht ist dienstags und donnerstags. Die Anmeldung ist bis zum 18. Januar möglich.",
+      "text": "Sehr geehrte Damen und Herren,\n\nich interessiere mich [[31]] Ihren B1-Abendkurs und würde mich gern [[32]] anmelden. Auf Ihrer Webseite habe ich gelesen, [[33]] der Unterricht zweimal pro Woche stattfindet. [[34]] ich dienstags bis 18 Uhr arbeite, müsste ich wissen, [[35]] der Unterricht beginnt, also um wie viel Uhr genau.\n\n[[36]] wüsste ich gern, ob ich das Kursbuch selbst kaufen muss. Können Sie mir sagen, [[37]] viel der gesamte Kurs kostet? Ich habe bereits einen Einstufungstest [[38]]. Im Anhang finden Sie das Ergebnis. Bitte antworten Sie mir möglichst bald, [[39]] ich mich rechtzeitig anmelden kann.\n\nVielen Dank [[40]] Voraus.\n\nMit freundlichen Grüßen\nNina Weber",
+      "wordBank": [
+        "trotzdem",
+        "obwohl",
+        "für",
+        "davon",
+        "wie",
+        "außerdem",
+        "da",
+        "damit",
+        "gemacht",
+        "seit",
+        "wann",
+        "dafür",
+        "gegen",
+        "im",
+        "dass"
+      ],
+      "gaps": [
+        {
+          "number": 31,
+          "answer": "für",
+          "explanationRu": "В выражении «sich für etwas interessieren» после für нужен Akkusativ."
+        },
+        {
+          "number": 32,
+          "answer": "dafür",
+          "explanationRu": "Наречие dafür заменяет «für den Kurs» при «sich für einen Kurs anmelden»."
+        },
+        {
+          "number": 33,
+          "answer": "dass",
+          "explanationRu": "Союз dass вводит содержание прочитанного. Глагол «stattfindet» стоит в конце придаточного."
+        },
+        {
+          "number": 34,
+          "answer": "Da",
+          "explanationRu": "Здесь da вводит причину, по которой автору нужно уточнить время начала. После придаточного сразу стоит «müsste»."
+        },
+        {
+          "number": 35,
+          "answer": "wann",
+          "explanationRu": "Wann вводит косвенный вопрос о времени, на что указывает «um wie viel Uhr genau»."
+        },
+        {
+          "number": 36,
+          "answer": "Außerdem",
+          "explanationRu": "Außerdem добавляет новый вопрос о книге. Глагол «wüsste» стоит сразу после наречия."
+        },
+        {
+          "number": 37,
+          "answer": "wie",
+          "explanationRu": "«Wie viel» спрашивает о цене."
+        },
+        {
+          "number": 38,
+          "answer": "gemacht",
+          "explanationRu": "«Einen Test machen» образует Perfekt с haben и причастием gemacht."
+        },
+        {
+          "number": 39,
+          "answer": "damit",
+          "explanationRu": "Союз damit выражает цель просьбы: успеть записаться."
+        },
+        {
+          "number": 40,
+          "answer": "im",
+          "explanationRu": "«Vielen Dank im Voraus» — устойчивая формула благодарности заранее."
+        }
+      ]
+    },
+    {
+      "id": "teil-2-02",
+      "title": "Ein gebrauchtes Fahrrad",
+      "prompt": "Verkaufe ein Trekkingrad mit Licht und Gepäckträger für 180 Euro. Besichtigung am Wochenende in Potsdam möglich.",
+      "text": "Guten Tag Herr Neumann,\n\nich habe Ihre Anzeige gelesen und hätte ein paar Fragen [[31]] dem Fahrrad. Ich würde es gern kaufen, [[32]] es noch zu haben ist. Mein altes Rad ist kaputt. [[33]] suche ich ein zuverlässiges Rad für den Arbeitsweg.\n\nKönnten Sie mir sagen, [[34]] die Bremsen vor Kurzem überprüft wurden? Mich interessiert auch, [[35]] alt das Rad ist. Ich könnte [[36]] Samstagvormittag gegen elf bei Ihnen sein. Wäre es möglich, vor Ort eine kurze Probefahrt zu [[37]]? Wenn der Rahmen passt, würde ich das Rad gleich [[38]].\n\nBitte geben Sie mir kurz [[39]], wann ich vorbeikommen kann. Ich freue mich [[40]] eine schnelle Antwort.\n\nFreundliche Grüße\nJonas Klein",
+      "wordBank": [
+        "über",
+        "ob",
+        "machen",
+        "damit",
+        "nach",
+        "mitnehmen",
+        "bescheid",
+        "wie",
+        "deshalb",
+        "am",
+        "davon",
+        "wenn",
+        "zu",
+        "dort",
+        "während"
+      ],
+      "gaps": [
+        {
+          "number": 31,
+          "answer": "zu",
+          "explanationRu": "«Fragen zu etwas» означает «вопросы о чём-либо». Zu требует Dativ, здесь «zu dem Fahrrad»."
+        },
+        {
+          "number": 32,
+          "answer": "wenn",
+          "explanationRu": "Wenn вводит условие покупки: велосипед ещё продаётся."
+        },
+        {
+          "number": 33,
+          "answer": "Deshalb",
+          "explanationRu": "Deshalb обозначает следствие: из-за поломки нужен другой велосипед."
+        },
+        {
+          "number": 34,
+          "answer": "ob",
+          "explanationRu": "«Ob die Bremsen …» — косвенный вопрос, на который можно ответить ja или nein."
+        },
+        {
+          "number": 35,
+          "answer": "wie",
+          "explanationRu": "«Wie alt» спрашивает о возрасте."
+        },
+        {
+          "number": 36,
+          "answer": "am",
+          "explanationRu": "Перед днём недели употребляется am: «am Samstag»."
+        },
+        {
+          "number": 37,
+          "answer": "machen",
+          "explanationRu": "Устойчивое сочетание «eine Probefahrt machen». После zu здесь нужен инфинитив."
+        },
+        {
+          "number": 38,
+          "answer": "mitnehmen",
+          "explanationRu": "Mitnehmen означает «забрать с собой». После würde нужен инфинитив."
+        },
+        {
+          "number": 39,
+          "answer": "Bescheid",
+          "explanationRu": "«Jemandem Bescheid geben» означает «сообщить кому-либо»."
+        },
+        {
+          "number": 40,
+          "answer": "über",
+          "explanationRu": "«Sich über eine schnelle Antwort freuen» — вежливая формула, которая показывает, что автор будет рад быстрому ответу."
+        }
+      ]
+    },
+    {
+      "id": "teil-2-03",
+      "title": "Eine Ferienwohnung am See",
+      "prompt": "Ferienwohnung für vier Personen, 300 Meter vom See entfernt. Endreinigung und Bettwäsche können hinzugebucht werden. Haustiere nach Absprache.",
+      "text": "Sehr geehrte Frau Seidel,\n\nwir planen einen Urlaub am See und würden Ihre Ferienwohnung gern [[31]]. Wir möchten vom 3. [[32]] zum 10. August bleiben und reisen mit zwei Kindern an. Könnten Sie mir bitte mitteilen, [[33]] die Wohnung in dieser Woche frei ist?\n\nWir würden gern unseren Hund [[34]]. In Ihrer Anzeige steht, [[35]] Haustiere nach Absprache erlaubt sind. Kostet es extra, [[36]] wir mit Hund anreisen? Teilen Sie uns bitte auch mit, wie viel wir [[37]] die Endreinigung bezahlen müssen. Wir brauchen [[38]] Bettwäsche für vier Personen.\n\nWir wären Ihnen [[39]] für ein Angebot mit dem Gesamtpreis. Vielen Dank im [[40]].\n\nMit freundlichen Grüßen\nKatja Lorenz",
+      "wordBank": [
+        "obwohl",
+        "darauf",
+        "für",
+        "über",
+        "wann",
+        "buchen",
+        "dass",
+        "bis",
+        "außerdem",
+        "sondern",
+        "wenn",
+        "ob",
+        "dankbar",
+        "voraus",
+        "mitbringen"
+      ],
+      "gaps": [
+        {
+          "number": 31,
+          "answer": "buchen",
+          "explanationRu": "«Eine Ferienwohnung buchen» означает «забронировать жильё». После würden нужен инфинитив."
+        },
+        {
+          "number": 32,
+          "answer": "bis",
+          "explanationRu": "«Vom 3. bis zum 10.» обозначает начало и конец периода."
+        },
+        {
+          "number": 33,
+          "answer": "ob",
+          "explanationRu": "Ob вводит косвенный вопрос «свободна ли квартира?»."
+        },
+        {
+          "number": 34,
+          "answer": "mitbringen",
+          "explanationRu": "Mitbringen означает «привезти с собой». После würden нужен инфинитив."
+        },
+        {
+          "number": 35,
+          "answer": "dass",
+          "explanationRu": "Союз dass передаёт содержание объявления. Глагол «sind» стоит в конце придаточного."
+        },
+        {
+          "number": 36,
+          "answer": "wenn",
+          "explanationRu": "Wenn вводит условие, при котором может взиматься доплата."
+        },
+        {
+          "number": 37,
+          "answer": "für",
+          "explanationRu": "«Für die Endreinigung bezahlen» — платить за финальную уборку. Für требует Akkusativ."
+        },
+        {
+          "number": 38,
+          "answer": "außerdem",
+          "explanationRu": "Außerdem добавляет ещё одну потребность к вопросу об уборке."
+        },
+        {
+          "number": 39,
+          "answer": "dankbar",
+          "explanationRu": "«Jemandem für etwas dankbar sein» — быть благодарным кому-либо за что-либо."
+        },
+        {
+          "number": 40,
+          "answer": "Voraus",
+          "explanationRu": "В формуле «im Voraus» существительное Voraus пишется с прописной буквы."
+        }
+      ]
+    },
+    {
+      "id": "teil-2-04",
+      "title": "Freiwillige für das Sommerfest",
+      "prompt": "Das Nachbarschaftshaus sucht Helferinnen und Helfer für das Sommerfest am 20. Juni. Am Nachmittag werden am Getränkestand noch zwei Personen gebraucht.",
+      "text": "Hallo Frau Yilmaz,\n\nich würde gern [[31]] Sommerfest helfen. Morgens muss ich arbeiten, [[32]] ab 14 Uhr habe ich Zeit. Ich habe früher in einem Café [[33]]. [[34]] kann ich gut am Stand Getränke ausschenken.\n\nWie lange dauert der Einsatz, und [[35]] wen soll ich mich am Festtag wenden? Meine Schwester würde [[36]] gern helfen. Falls Sie noch jemanden brauchen, frage ich sie. Sie kann allerdings erst [[37]] 16 Uhr kommen.\n\nBitte schicken Sie mir den Plan, [[38]] ich pünktlich am richtigen Stand bin. Können Sie mir auch sagen, [[39]] Kleidung wir tragen sollen? Ich freue mich [[40]] das Fest.\n\nViele Grüße\nMira Hansen",
+      "wordBank": [
+        "auf",
+        "ob",
+        "ebenfalls",
+        "welche",
+        "sondern",
+        "wegen",
+        "beim",
+        "dafür",
+        "gearbeitet",
+        "damit",
+        "nach",
+        "obwohl",
+        "aber",
+        "an",
+        "deshalb"
+      ],
+      "gaps": [
+        {
+          "number": 31,
+          "answer": "beim",
+          "explanationRu": "Beim — сокращение «bei dem». «Beim Sommerfest helfen» означает «помогать на празднике»."
+        },
+        {
+          "number": 32,
+          "answer": "aber",
+          "explanationRu": "Aber связывает два главных предложения и противопоставляет занятое утро свободному времени после обеда."
+        },
+        {
+          "number": 33,
+          "answer": "gearbeitet",
+          "explanationRu": "В Perfekt «arbeiten» употребляется с haben и Partizip II «gearbeitet»."
+        },
+        {
+          "number": 34,
+          "answer": "Deshalb",
+          "explanationRu": "Deshalb связывает опыт работы в кафе с готовностью разливать напитки."
+        },
+        {
+          "number": 35,
+          "answer": "an",
+          "explanationRu": "Вопрос «an wen?» соответствует конструкции «sich an jemanden wenden» — обращаться к кому-либо."
+        },
+        {
+          "number": 36,
+          "answer": "ebenfalls",
+          "explanationRu": "Ebenfalls значит «тоже» и показывает, что сестра также хочет помочь."
+        },
+        {
+          "number": 37,
+          "answer": "nach",
+          "explanationRu": "«Nach 16 Uhr» означает «после 16 часов»."
+        },
+        {
+          "number": 38,
+          "answer": "damit",
+          "explanationRu": "Damit вводит цель просьбы: прийти вовремя."
+        },
+        {
+          "number": 39,
+          "answer": "welche",
+          "explanationRu": "«Welche Kleidung» спрашивает, какую именно одежду нужно надеть."
+        },
+        {
+          "number": 40,
+          "answer": "auf",
+          "explanationRu": "«Sich auf etwas freuen» употребляется, когда событие ещё впереди."
+        }
+      ]
+    },
+    {
+      "id": "teil-2-05",
+      "title": "Ein Problem mit der Heizung",
+      "prompt": "Hausverwaltung: Bitte melden Sie technische Störungen per E-Mail. Geben Sie die Wohnungsnummer an und nennen Sie einen Termin, an dem Sie zu Hause sind.",
+      "text": "Sehr geehrte Damen und Herren,\n\nich schreibe Ihnen, [[31]] der Heizkörper im Schlafzimmer kalt bleibt. Das Problem besteht [[32]] Montag. Er wird auch nach einer Stunde nicht warm, [[33]] das Ventil ganz offen ist. Die anderen Heizkörper funktionieren. Inzwischen sind es im Schlafzimmer nur noch 15 [[34]].\n\nBitte schicken Sie jemanden vorbei, der sich [[35]] Heizkörper ansieht. Morgen bin ich [[36]] 9 und 12 Uhr zu Hause. Am Freitag könnte ich [[37]] nach 15 Uhr einen Termin wahrnehmen. Teilen Sie mir bitte mit, [[38]] jemand vorbeikommt.\n\nMeine Wohnungsnummer lautet 12. Falls Sie mich telefonisch erreichen möchten, finden Sie meine Nummer [[39]] der Signatur. Danke [[40]] Ihre Hilfe.\n\nMit freundlichen Grüßen\nPavel Sommer",
+      "wordBank": [
+        "obwohl",
+        "grad",
+        "davon",
+        "sowohl",
+        "bei",
+        "seit",
+        "stattdessen",
+        "wann",
+        "weil",
+        "in",
+        "gegen",
+        "zwischen",
+        "darum",
+        "den",
+        "für"
+      ],
+      "gaps": [
+        {
+          "number": 31,
+          "answer": "weil",
+          "explanationRu": "Weil вводит причину обращения. Глагол «bleibt» стоит в конце придаточного."
+        },
+        {
+          "number": 32,
+          "answer": "seit",
+          "explanationRu": "Seit указывает на момент в прошлом, с которого проблема продолжается до сих пор."
+        },
+        {
+          "number": 33,
+          "answer": "obwohl",
+          "explanationRu": "Obwohl вводит уступку: вентиль открыт полностью, а радиатор всё равно остаётся холодным."
+        },
+        {
+          "number": 34,
+          "answer": "Grad",
+          "explanationRu": "Температуру в немецком обозначают словом Grad. После числа здесь форма не меняется."
+        },
+        {
+          "number": 35,
+          "answer": "den",
+          "explanationRu": "«Sich etwas ansehen» в этой фразе требует Akkusativ. «Der Heizkörper» превращается в «den Heizkörper»."
+        },
+        {
+          "number": 36,
+          "answer": "zwischen",
+          "explanationRu": "«Zwischen 9 und 12 Uhr» обозначает временной интервал."
+        },
+        {
+          "number": 37,
+          "answer": "stattdessen",
+          "explanationRu": "Stattdessen предлагает пятницу вместо указанного перед этим времени."
+        },
+        {
+          "number": 38,
+          "answer": "wann",
+          "explanationRu": "Wann вводит косвенный вопрос о времени визита."
+        },
+        {
+          "number": 39,
+          "answer": "in",
+          "explanationRu": "«In der Signatur» обозначает место, где указаны данные. Поэтому используется Dativ."
+        },
+        {
+          "number": 40,
+          "answer": "für",
+          "explanationRu": "«Danke für etwas» — благодарность за что-либо. Für требует Akkusativ."
+        }
+      ]
+    },
+    {
+      "id": "teil-2-06",
+      "title": "Kochkurs am Samstag",
+      "prompt": "Das Familienzentrum bietet einen vegetarischen Kochkurs an. Lebensmittel sind im Preis enthalten. Bitte bringen Sie eine Schürze und eine Dose für Reste mit.",
+      "text": "Guten Tag,\n\nmeine Freundin und ich würden gern [[31]] Ihrem Kochkurs teilnehmen. Wir kochen beide gern, möchten aber mehr [[32]] vegetarische Gerichte lernen. Meine Freundin verträgt keine Nüsse. [[33]] möchte ich vor der Anmeldung nach den Zutaten fragen.\n\nKönnten Sie mir sagen, [[34]] Zutaten für das geplante Menü verwendet werden? Gibt es eventuell eine Alternative [[35]] Personen mit einer Nussallergie? In der Anzeige steht, dass wir Schürzen [[36]] sollen. Eine Dose haben wir [[37]]. Mit dem Bus brauchen wir ungefähr 40 Minuten bis [[38]] Familienzentrum.\n\nBitte geben Sie uns frühzeitig Bescheid, [[39]] wir die Fahrt planen können. Ich freue mich auf [[40]] Rückmeldung.\n\nMit freundlichen Grüßen\nLena Fuchs",
+      "wordBank": [
+        "bereits",
+        "damit",
+        "zuletzt",
+        "seit",
+        "welche",
+        "ob",
+        "mitbringen",
+        "deshalb",
+        "davon",
+        "an",
+        "für",
+        "zum",
+        "über",
+        "ihre",
+        "sondern"
+      ],
+      "gaps": [
+        {
+          "number": 31,
+          "answer": "an",
+          "explanationRu": "«An einem Kurs teilnehmen» — участвовать в занятии. An в этой конструкции требует Dativ."
+        },
+        {
+          "number": 32,
+          "answer": "über",
+          "explanationRu": "«Mehr über etwas lernen» означает «узнать больше о чём-либо»."
+        },
+        {
+          "number": 33,
+          "answer": "Deshalb",
+          "explanationRu": "Deshalb выражает следствие: из-за непереносимости нужно уточнить ингредиенты."
+        },
+        {
+          "number": 34,
+          "answer": "welche",
+          "explanationRu": "«Welche Zutaten» спрашивает, какие именно ингредиенты входят в меню."
+        },
+        {
+          "number": 35,
+          "answer": "für",
+          "explanationRu": "Für указывает, кому предназначена альтернатива. Здесь «für Personen»."
+        },
+        {
+          "number": 36,
+          "answer": "mitbringen",
+          "explanationRu": "Mitbringen — приносить с собой. При модальном глаголе sollen инфинитив стоит в конце."
+        },
+        {
+          "number": 37,
+          "answer": "bereits",
+          "explanationRu": "Bereits означает «уже»: контейнер покупать не нужно."
+        },
+        {
+          "number": 38,
+          "answer": "zum",
+          "explanationRu": "Zum — сокращение «zu dem». «Bis zum Familienzentrum» указывает конечный пункт поездки."
+        },
+        {
+          "number": 39,
+          "answer": "damit",
+          "explanationRu": "Damit вводит цель: получить информацию и успеть спланировать поездку."
+        },
+        {
+          "number": 40,
+          "answer": "Ihre",
+          "explanationRu": "В формальном письме «Ihre Rückmeldung» — «ваш ответ». Притяжательное местоимение пишется с прописной."
+        }
+      ]
+    },
+    {
+      "id": "teil-2-07",
+      "title": "Ein Termin in der Werkstatt",
+      "prompt": "Die Fahrradwerkstatt Radpunkt nimmt Reparaturen nach Termin an. Eine kleine Inspektion kostet 45 Euro. Ersatzteile werden extra berechnet.",
+      "text": "Guten Tag,\n\nich möchte einen Termin [[31]] eine Inspektion vereinbaren. Seit einigen Tagen lässt sich die vordere Bremse nur schwer [[32]]. [[33]] würde ich das Rad gern noch diese Woche zu Ihnen bringen. Könnten Sie mir sagen, [[34]] am Donnerstag ein Termin frei ist?\n\nIch fahre jeden Morgen mit dem Rad zur Arbeit und bin [[35]] angewiesen. Wie lange muss ich ungefähr [[36]] die Reparatur warten? Falls neue Teile nötig sind, rufen Sie mich bitte an, [[37]] Sie diese einbauen. Dann kann ich entscheiden, [[38]] Arbeiten Sie machen sollen.\n\nFreitags kann ich das Rad erst [[39]] 17 Uhr abholen. Bitte teilen Sie mir auch Ihre aktuellen Öffnungszeiten [[40]].\n\nFreundliche Grüße\nEmil Graf",
+      "wordBank": [
+        "ob",
+        "während",
+        "vor",
+        "welche",
+        "seit",
+        "darauf",
+        "dessen",
+        "mit",
+        "nach",
+        "benutzen",
+        "für",
+        "darüber",
+        "bevor",
+        "deshalb",
+        "auf"
+      ],
+      "gaps": [
+        {
+          "number": 31,
+          "answer": "für",
+          "explanationRu": "«Einen Termin für eine Inspektion vereinbaren» — записаться на осмотр. Für обозначает назначение визита."
+        },
+        {
+          "number": 32,
+          "answer": "benutzen",
+          "explanationRu": "Конструкция «lässt sich … benutzen» означает «можно пользоваться». Benutzen здесь стоит в инфинитиве без zu."
+        },
+        {
+          "number": 33,
+          "answer": "Deshalb",
+          "explanationRu": "Deshalb показывает следствие: из-за проблемы с тормозом осмотр нужен в ближайшее время."
+        },
+        {
+          "number": 34,
+          "answer": "ob",
+          "explanationRu": "После «sagen» союз ob вводит косвенный вопрос о наличии свободного времени."
+        },
+        {
+          "number": 35,
+          "answer": "darauf",
+          "explanationRu": "«Auf etwas angewiesen sein» — зависеть от чего-либо. Darauf заменяет «auf das Rad»."
+        },
+        {
+          "number": 36,
+          "answer": "auf",
+          "explanationRu": "«Auf etwas warten» — ждать чего-либо. После auf в этой конструкции нужен Akkusativ."
+        },
+        {
+          "number": 37,
+          "answer": "bevor",
+          "explanationRu": "Bevor указывает последовательность: сначала позвонить, потом менять детали."
+        },
+        {
+          "number": 38,
+          "answer": "welche",
+          "explanationRu": "«Welche Arbeiten» означает «какие работы» и вводит косвенный вопрос."
+        },
+        {
+          "number": 39,
+          "answer": "nach",
+          "explanationRu": "«Erst nach 17 Uhr» означает «только после 17 часов»."
+        },
+        {
+          "number": 40,
+          "answer": "mit",
+          "explanationRu": "«Jemandem etwas mitteilen» — сообщить. В вежливой просьбе отделяемая приставка mit стоит в конце."
+        }
+      ]
+    },
+    {
+      "id": "teil-2-08",
+      "title": "Schwimmen lernen",
+      "prompt": "Das Hallenbad bietet einen Schwimmkurs für Erwachsene an. Der Kurs hat acht Termine und findet freitags um 19 Uhr statt. Der Eintritt ist im Kurspreis enthalten.",
+      "text": "Sehr geehrte Damen und Herren,\n\nich möchte mich [[31]] Ihrem Schwimmkurs anmelden. Als Kind habe ich nie richtig schwimmen [[32]] und möchte das jetzt nachholen. In der Anzeige steht, [[33]] der Kurs im März beginnt. Ist noch ein Platz [[34]]?\n\nIch arbeite freitags [[35]] 18 Uhr und schaffe es normalerweise rechtzeitig zum Schwimmbad. Was passiert jedoch, [[36]] mein Bus Verspätung hat? Darf ich in diesem Fall etwas später [[37]]? Ich würde [[38]] gern wissen, ob ich eine Schwimmbrille brauche. In Ihrer Anzeige steht nur etwas [[39]] den Eintritt.\n\nVielen Dank im [[40]].\n\nMit freundlichen Grüßen\nNora Peters",
+      "wordBank": [
+        "während",
+        "voraus",
+        "außerdem",
+        "damit",
+        "davon",
+        "bis",
+        "über",
+        "gegen",
+        "gelernt",
+        "zu",
+        "dessen",
+        "dass",
+        "kommen",
+        "wenn",
+        "frei"
+      ],
+      "gaps": [
+        {
+          "number": 31,
+          "answer": "zu",
+          "explanationRu": "«Sich zu einem Kurs anmelden» — записаться на курс. После zu нужен Dativ: «zu Ihrem Kurs»."
+        },
+        {
+          "number": 32,
+          "answer": "gelernt",
+          "explanationRu": "В Perfekt «lernen» употребляется с haben и причастием gelernt."
+        },
+        {
+          "number": 33,
+          "answer": "dass",
+          "explanationRu": "Dass вводит содержание объявления. «Beginnt» стоит в конце придаточного."
+        },
+        {
+          "number": 34,
+          "answer": "frei",
+          "explanationRu": "«Ein Platz ist frei» означает, что место ещё доступно. После sein прилагательное без окончания."
+        },
+        {
+          "number": 35,
+          "answer": "bis",
+          "explanationRu": "«Bis 18 Uhr» указывает конечное время работы."
+        },
+        {
+          "number": 36,
+          "answer": "wenn",
+          "explanationRu": "Wenn вводит условие: что произойдёт, если автобус опоздает."
+        },
+        {
+          "number": 37,
+          "answer": "kommen",
+          "explanationRu": "После модального глагола darf инфинитив kommen ставится в конец."
+        },
+        {
+          "number": 38,
+          "answer": "außerdem",
+          "explanationRu": "Außerdem добавляет новый вопрос о необходимом снаряжении."
+        },
+        {
+          "number": 39,
+          "answer": "über",
+          "explanationRu": "«Etwas über …» означает «что-то о …». Здесь речь об информации об оплате входа."
+        },
+        {
+          "number": 40,
+          "answer": "Voraus",
+          "explanationRu": "«Vielen Dank im Voraus» — устойчивая формула благодарности заранее."
+        }
+      ]
+    },
+    {
+      "id": "teil-2-09",
+      "title": "Ausflug ins Museum",
+      "prompt": "Das Stadtmuseum bietet jeden Sonntag eine Führung zur Stadtgeschichte an. Gruppen ab sechs Personen melden sich bitte vorher an.",
+      "text": "Guten Tag,\n\nwir möchten [[31]] einer Gruppe von acht Personen an Ihrer Führung teilnehmen. Könnten Sie uns sagen, [[32]] am kommenden Sonntag noch genug Plätze frei sind? Zwei Personen sprechen erst seit Kurzem Deutsch. Wir würden gern wissen, [[33]] lange die Führung dauert und ob man bei Bedarf Fragen stellen kann.\n\n[[34]] ein Teilnehmer einen Rollator benutzt, ist ein Eingang ohne Stufen wichtig. Gibt es einen Aufzug [[35]] den beiden Etagen? [[36]] würde ich gern wissen, ob es einen Gruppenrabatt gibt. Muss ich die Karten vorab [[37]], oder geht das an der Kasse?\n\nIch brauche die Information bis Mittwoch, [[38]] ich allen rechtzeitig sagen kann, wann wir uns treffen. Bitte geben Sie mir Bescheid, [[39]] Sie wissen, ob die Führung stattfindet. Vielen Dank [[40]] Ihre Hilfe.\n\nViele Grüße\nRoman Becker",
+      "wordBank": [
+        "trotz",
+        "bald",
+        "ob",
+        "sobald",
+        "bezahlen",
+        "da",
+        "während",
+        "daran",
+        "mit",
+        "dafür",
+        "wie",
+        "zwischen",
+        "außerdem",
+        "für",
+        "damit"
+      ],
+      "gaps": [
+        {
+          "number": 31,
+          "answer": "mit",
+          "explanationRu": "«Mit einer Gruppe» описывает, с кем автор собирается в музей. Mit требует Dativ."
+        },
+        {
+          "number": 32,
+          "answer": "ob",
+          "explanationRu": "Ob вводит косвенный вопрос о наличии мест."
+        },
+        {
+          "number": 33,
+          "answer": "wie",
+          "explanationRu": "«Wie lange» — вопрос о продолжительности."
+        },
+        {
+          "number": 34,
+          "answer": "Da",
+          "explanationRu": "Da вводит причину вопроса о доступности — один участник пользуется ходунками."
+        },
+        {
+          "number": 35,
+          "answer": "zwischen",
+          "explanationRu": "«Zwischen den Etagen» указывает, какие этажи соединяет лифт."
+        },
+        {
+          "number": 36,
+          "answer": "Außerdem",
+          "explanationRu": "Außerdem добавляет вопрос о скидке к предыдущему вопросу о доступности."
+        },
+        {
+          "number": 37,
+          "answer": "bezahlen",
+          "explanationRu": "«Karten bezahlen» — оплатить билеты. После muss нужен инфинитив."
+        },
+        {
+          "number": 38,
+          "answer": "damit",
+          "explanationRu": "Союз damit вводит цель: сообщить участникам, когда встречаться."
+        },
+        {
+          "number": 39,
+          "answer": "sobald",
+          "explanationRu": "Sobald означает «как только» и указывает, когда нужно ответить."
+        },
+        {
+          "number": 40,
+          "answer": "für",
+          "explanationRu": "«Vielen Dank für Ihre Hilfe» — благодарность за помощь. Für требует Akkusativ."
+        }
+      ]
+    },
+    {
+      "id": "teil-2-10",
+      "title": "Ein Regal abholen",
+      "prompt": "Zu verschenken: weißes Bücherregal, 180 cm hoch und 80 cm breit. Abholung bis Sonntag. Das Regal steht im dritten Stock, es gibt keinen Aufzug.",
+      "text": "Hallo Herr Koch,\n\nich habe Interesse [[31]] Ihrem Bücherregal. Ich könnte es am Samstagvormittag [[32]], falls es noch da ist. In der Anzeige steht, [[33]] es keinen Aufzug gibt. [[34]] möchte ich fragen, ob man das Regal auseinanderbauen kann.\n\nIch habe Werkzeug und bringe es [[35]] mit. Mein Bruder hilft mir [[36]] Tragen, er hat aber nur bis zwölf Uhr Zeit. Wäre es möglich, [[37]] zehn Uhr bei Ihnen zu sein? Ich müsste noch wissen, [[38]] ich den Wagen am besten abstellen kann.\n\nBitte schicken Sie mir Ihre Adresse, [[39]] wir den richtigen Eingang finden. Wenn Samstag nicht passt, könnten wir [[40]] am Sonntag kommen.\n\nViele Grüße\nSven Berger",
+      "wordBank": [
+        "gern",
+        "beim",
+        "gegenüber",
+        "abholen",
+        "dass",
+        "damit",
+        "wofür",
+        "obwohl",
+        "deshalb",
+        "seit",
+        "wegen",
+        "wo",
+        "gegen",
+        "an",
+        "stattdessen"
+      ],
+      "gaps": [
+        {
+          "number": 31,
+          "answer": "an",
+          "explanationRu": "«Interesse an etwas haben» требует an с Dativ: «an Ihrem Regal»."
+        },
+        {
+          "number": 32,
+          "answer": "abholen",
+          "explanationRu": "Abholen означает «забрать». После könnte нужен инфинитив."
+        },
+        {
+          "number": 33,
+          "answer": "dass",
+          "explanationRu": "Dass вводит содержание объявления. В придаточном «gibt» стоит в конце."
+        },
+        {
+          "number": 34,
+          "answer": "Deshalb",
+          "explanationRu": "Deshalb передаёт следствие: без лифта важно узнать, можно ли разобрать шкаф."
+        },
+        {
+          "number": 35,
+          "answer": "gern",
+          "explanationRu": "Gern показывает готовность автора взять инструмент с собой."
+        },
+        {
+          "number": 36,
+          "answer": "beim",
+          "explanationRu": "«Beim Tragen helfen» — помогать нести. Beim сокращает «bei dem»."
+        },
+        {
+          "number": 37,
+          "answer": "gegen",
+          "explanationRu": "«Gegen zehn Uhr» означает «около десяти часов»."
+        },
+        {
+          "number": 38,
+          "answer": "wo",
+          "explanationRu": "Wo вводит косвенный вопрос о месте парковки."
+        },
+        {
+          "number": 39,
+          "answer": "damit",
+          "explanationRu": "Damit выражает цель просьбы: найти нужный вход."
+        },
+        {
+          "number": 40,
+          "answer": "stattdessen",
+          "explanationRu": "Stattdessen предлагает воскресенье вместо субботы."
+        }
+      ]
+    },
+    {
+      "id": "teil-2-11",
+      "title": "Ein Paket fehlt",
+      "prompt": "Der Zustelldienst Nordpaket nimmt Nachfragen per Kontaktformular an. Bitte geben Sie die Sendungsnummer an und beschreiben Sie das Problem.",
+      "text": "Sehr geehrte Damen und Herren,\n\nlaut Sendungsverfolgung wurde mein Paket gestern [[31]]. Ich war zu Hause, [[32]] niemand hat geklingelt. Im Briefkasten war auch keine Nachricht. Ich habe bereits [[33]] den Nachbarn nachgefragt, doch dort ist das Paket ebenfalls nicht.\n\nKönnen Sie bitte prüfen, [[34]] das Paket abgegeben wurde? Die Sendungsnummer steht [[35]] Feld oben. Falls der Fahrer ein Foto gemacht hat, schicken Sie es mir bitte, [[36]] ich die Stelle erkennen kann. Das Paket enthält ein Geschenk, das ich [[37]] Freitag brauche.\n\n[[38]] wäre ich Ihnen für eine schnelle Rückmeldung dankbar. Falls das Paket nicht mehr zu finden ist, sagen Sie mir bitte, [[39]] ich eine Reklamation einreichen kann. Vielen Dank [[40]] Ihre Unterstützung.\n\nMit freundlichen Grüßen\nElif Bauer",
+      "wordBank": [
+        "dagegen",
+        "damit",
+        "zugestellt",
+        "aber",
+        "für",
+        "im",
+        "bis",
+        "bei",
+        "wo",
+        "sondern",
+        "seitdem",
+        "während",
+        "wie",
+        "wofür",
+        "deshalb"
+      ],
+      "gaps": [
+        {
+          "number": 31,
+          "answer": "zugestellt",
+          "explanationRu": "«Wurde … zugestellt» — Präteritum Passiv. После wurde нужно причастие Partizip II."
+        },
+        {
+          "number": 32,
+          "answer": "aber",
+          "explanationRu": "Aber подчёркивает неожиданное противопоставление: автор был дома, звонка не было."
+        },
+        {
+          "number": 33,
+          "answer": "bei",
+          "explanationRu": "«Bei den Nachbarn nachfragen» указывает, к кому обратились с вопросом. Bei требует Dativ."
+        },
+        {
+          "number": 34,
+          "answer": "wo",
+          "explanationRu": "Wo вводит косвенный вопрос о месте, где оставили посылку."
+        },
+        {
+          "number": 35,
+          "answer": "im",
+          "explanationRu": "Im — сокращение «in dem». Здесь данные находятся в поле формы, поэтому нужен Dativ."
+        },
+        {
+          "number": 36,
+          "answer": "damit",
+          "explanationRu": "Damit вводит цель: узнать место доставки по фотографии."
+        },
+        {
+          "number": 37,
+          "answer": "bis",
+          "explanationRu": "«Bis Freitag» обозначает крайний срок, к которому нужна вещь."
+        },
+        {
+          "number": 38,
+          "answer": "Deshalb",
+          "explanationRu": "Deshalb объясняет срочность просьбы: подарок нужен к пятнице."
+        },
+        {
+          "number": 39,
+          "answer": "wie",
+          "explanationRu": "Wie вводит вопрос о порядке действий: каким образом подать претензию."
+        },
+        {
+          "number": 40,
+          "answer": "für",
+          "explanationRu": "«Vielen Dank für Ihre Unterstützung» — благодарность за поддержку."
+        }
+      ]
+    },
+    {
+      "id": "teil-2-12",
+      "title": "Musikschule sucht neue Stimmen",
+      "prompt": "Der Chor der Musikschule probt mittwochs von 18 bis 20 Uhr. Ein Besuch zur Probe ist kostenlos. Notenlesen ist am Anfang nicht nötig.",
+      "text": "Guten Tag Frau König,\n\nich habe Ihre Anzeige gelesen und würde gern [[31]] einer Chorprobe mitsingen. Bisher habe ich nur allein zu Hause [[32]]. [[33]] ich noch nie in einem Chor war, würde ich es gern ausprobieren.\n\nKönnten Sie mir sagen, [[34]] ich einfach vorbeikommen darf? Laut Anzeige muss man anfangs keine Noten lesen können. Muss ich mich [[35]] auf die erste Probe vorbereiten? Am kommenden Mittwoch arbeite ich bis 17 Uhr. Ich sollte es [[36]] pünktlich schaffen.\n\nBitte teilen Sie mir mit, [[37]] welchem Raum die Probe stattfindet. Ich freue mich [[38]] das erste Treffen. Vielen Dank [[39]] Ihre Antwort und melden Sie sich bitte, falls ich Noten [[40]] soll.\n\nFreundliche Grüße\nDavid Brandt",
+      "wordBank": [
+        "seit",
+        "gesungen",
+        "wodurch",
+        "mitbringen",
+        "ob",
+        "trotz",
+        "bei",
+        "in",
+        "obwohl",
+        "also",
+        "sobald",
+        "für",
+        "dazu",
+        "trotzdem",
+        "auf"
+      ],
+      "gaps": [
+        {
+          "number": 31,
+          "answer": "bei",
+          "explanationRu": "«Bei einer Chorprobe mitsingen» — петь на репетиции. Bei требует Dativ."
+        },
+        {
+          "number": 32,
+          "answer": "gesungen",
+          "explanationRu": "В Perfekt «singen» образуется с haben и Partizip II «gesungen»."
+        },
+        {
+          "number": 33,
+          "answer": "Obwohl",
+          "explanationRu": "Obwohl вводит уступку: даже без опыта автора привлекает участие в хоре."
+        },
+        {
+          "number": 34,
+          "answer": "ob",
+          "explanationRu": "Ob вводит косвенный вопрос, можно ли прийти без записи."
+        },
+        {
+          "number": 35,
+          "answer": "trotzdem",
+          "explanationRu": "Trotzdem значит «тем не менее». Хотя читать ноты необязательно, автор спрашивает, нужна ли какая-либо подготовка."
+        },
+        {
+          "number": 36,
+          "answer": "also",
+          "explanationRu": "Also обозначает вывод: работы до 17 часов достаточно, чтобы успеть на репетицию к 18."
+        },
+        {
+          "number": 37,
+          "answer": "in",
+          "explanationRu": "«In welchem Raum» спрашивает о месте. In при обозначении места требует Dativ."
+        },
+        {
+          "number": 38,
+          "answer": "auf",
+          "explanationRu": "«Sich auf etwas freuen» используется для события, которое ещё впереди."
+        },
+        {
+          "number": 39,
+          "answer": "für",
+          "explanationRu": "«Danke für etwas» — благодарить за что-либо."
+        },
+        {
+          "number": 40,
+          "answer": "mitbringen",
+          "explanationRu": "При модальном глаголе soll нужен инфинитив mitbringen — принести с собой."
+        }
+      ]
+    },
+    {
+      "id": "teil-2-13",
+      "title": "Ein Zimmer in einer WG",
+      "prompt": "In einer Dreier-WG wird ab Mai ein möbliertes Zimmer frei. Die Miete beträgt 430 Euro inklusive Nebenkosten. Besichtigungen am Mittwoch und Freitag.",
+      "text": "Hallo Lea,\n\nich ziehe im Mai [[31]] Leipzig und suche ein Zimmer. Deine Anzeige hat mir gefallen, [[32]] die Wohnung nah an meinem Ausbildungsbetrieb liegt. Ich wohne zurzeit [[33]] meiner Tante und könnte am Freitag zur Besichtigung kommen.\n\nIst das Zimmer groß genug [[34]] einen zusätzlichen Schreibtisch? Ich arbeite manchmal von zu Hause und bin [[35]] eine stabile Internetverbindung angewiesen. Könntest du mir schreiben, [[36]] es schnelles WLAN gibt?\n\nIn der Anzeige steht, [[37]] die Nebenkosten schon in der Miete enthalten sind. Muss ich Strom [[38]] getrennt bezahlen? Ich hätte [[39]] noch eine Frage zu den anderen Mitbewohnern: Sind sie berufstätig oder studieren sie?\n\nIch freue mich [[40]] eine kurze Rückmeldung.\n\nViele Grüße\nMaksim Wolf",
+      "wordBank": [
+        "trotzdem",
+        "außerdem",
+        "nach",
+        "voraus",
+        "weil",
+        "dass",
+        "ob",
+        "über",
+        "damit",
+        "für",
+        "bei",
+        "dessen",
+        "bis",
+        "obwohl",
+        "auf"
+      ],
+      "gaps": [
+        {
+          "number": 31,
+          "answer": "nach",
+          "explanationRu": "При направлении в город без артикля используют nach: «nach Leipzig»."
+        },
+        {
+          "number": 32,
+          "answer": "weil",
+          "explanationRu": "Weil вводит причину интереса к жилью. «Liegt» стоит в конце придаточного."
+        },
+        {
+          "number": 33,
+          "answer": "bei",
+          "explanationRu": "«Bei meiner Tante wohnen» — жить у тёти. После bei нужен Dativ."
+        },
+        {
+          "number": 34,
+          "answer": "für",
+          "explanationRu": "«Groß genug für …» указывает, что должно помещаться в комнате. Für требует Akkusativ."
+        },
+        {
+          "number": 35,
+          "answer": "auf",
+          "explanationRu": "«Auf etwas angewiesen sein» — зависеть от чего-либо. Здесь auf требует Akkusativ."
+        },
+        {
+          "number": 36,
+          "answer": "ob",
+          "explanationRu": "Ob вводит косвенный вопрос о наличии домашнего интернета."
+        },
+        {
+          "number": 37,
+          "answer": "dass",
+          "explanationRu": "Dass передаёт содержание объявления о стоимости аренды."
+        },
+        {
+          "number": 38,
+          "answer": "trotzdem",
+          "explanationRu": "Trotzdem вводит уточнение вопреки общему условию: включены коммунальные платежи, но с электричеством может быть иначе."
+        },
+        {
+          "number": 39,
+          "answer": "außerdem",
+          "explanationRu": "Außerdem добавляет новый вопрос о соседях."
+        },
+        {
+          "number": 40,
+          "answer": "über",
+          "explanationRu": "«Sich über eine Rückmeldung freuen» — вежливая формула просьбы ответить."
+        }
+      ]
+    },
+    {
+      "id": "teil-2-14",
+      "title": "Computerkurs für Einsteiger",
+      "prompt": "In der Stadtbibliothek findet ein Kurs zu E-Mail und Internet statt. Computer sind vorhanden. Eine Anmeldung ist erforderlich.",
+      "text": "Sehr geehrte Damen und Herren,\n\nich möchte meine Mutter [[31]] den Computerkurs anmelden. Sie hat noch nie [[32]] einem Computer gearbeitet. Ich gehe davon aus, [[33]] der Kurs für Anfänger geeignet ist. Muss sie vor dem ersten Termin eine E-Mail-Adresse [[34]]?\n\nMeine Mutter braucht eine Brille zum Lesen. Sie würde gern an einem Bildschirm sitzen, [[35]] dem die Schrift gut zu erkennen ist. Kann man die Schriftgröße dort [[36]]? In der Anzeige steht nichts [[37]] Kursunterlagen. Haben Sie ein Blatt mit den wichtigsten Schritten, das man [[38]] dem Kurs zu Hause benutzen kann?\n\nSie würde gern am Montag beginnen, [[39]] noch ein Platz frei ist. Teilen Sie mir bitte mit, [[40]] der erste Termin beginnt.\n\nMit freundlichen Grüßen\nSabine Roth",
+      "wordBank": [
+        "nach",
+        "über",
+        "während",
+        "darüber",
+        "für",
+        "ändern",
+        "dass",
+        "wegen",
+        "auf",
+        "einrichten",
+        "falls",
+        "statt",
+        "daraus",
+        "wann",
+        "mit"
+      ],
+      "gaps": [
+        {
+          "number": 31,
+          "answer": "für",
+          "explanationRu": "«Jemanden für einen Kurs anmelden» — записать кого-либо на курс. После für следует Akkusativ."
+        },
+        {
+          "number": 32,
+          "answer": "mit",
+          "explanationRu": "«Mit einem Computer arbeiten» — работать с компьютером. Mit требует Dativ."
+        },
+        {
+          "number": 33,
+          "answer": "dass",
+          "explanationRu": "«Davon ausgehen, dass …» — предполагать, что выполняется условие из придаточного."
+        },
+        {
+          "number": 34,
+          "answer": "einrichten",
+          "explanationRu": "«Eine E-Mail-Adresse einrichten» — создать почтовый адрес. После muss ставится инфинитив."
+        },
+        {
+          "number": 35,
+          "answer": "auf",
+          "explanationRu": "«Auf dem Bildschirm» — на экране. Относительное местоимение dem относится к «der Bildschirm» и стоит в Dativ."
+        },
+        {
+          "number": 36,
+          "answer": "ändern",
+          "explanationRu": "«Die Schriftgröße ändern» — изменить размер шрифта. После kann нужен инфинитив."
+        },
+        {
+          "number": 37,
+          "answer": "über",
+          "explanationRu": "«Etwas über …» обозначает тему информации, здесь — тему учебных материалов."
+        },
+        {
+          "number": 38,
+          "answer": "nach",
+          "explanationRu": "«Nach dem Kurs» указывает на время после занятия. Nach требует Dativ."
+        },
+        {
+          "number": 39,
+          "answer": "falls",
+          "explanationRu": "Falls означает «если» и вводит условие — наличие места."
+        },
+        {
+          "number": 40,
+          "answer": "wann",
+          "explanationRu": "Wann вводит вопрос о времени начала первого занятия."
+        }
+      ]
+    },
+    {
+      "id": "teil-2-15",
+      "title": "Ein Hund in der Betreuung",
+      "prompt": "Die Hundetagesstätte Waldpfote betreut Hunde montags bis freitags. Ein Kennenlerntermin ist Pflicht. Bitte bringen Sie den Impfpass mit.",
+      "text": "Guten Tag,\n\nich suche [[31]] Februar eine Betreuung für meinen Hund Bruno. Ich arbeite dann an zwei Tagen pro Woche länger und kann mich an diesen Tagen nicht selbst [[32]] ihn kümmern. Deshalb hätte ich ein paar Fragen [[33]] Ihrem Angebot.\n\nBruno ist sechs Jahre alt und verträgt sich gut [[34]] anderen Hunden. Er braucht [[35]] spezielles Futter. Darf ich ihm sein eigenes Essen [[36]]? Ich würde gern erfahren, [[37]] viel ein Betreuungstag kostet.\n\nIn der Anzeige steht, [[38]] ein Kennenlerntermin nötig ist. Wir könnten nächste Woche [[39]] Mittwoch vorbeikommen. Welche Uhrzeit passt Ihnen? Bitte antworten Sie bald, [[40]] ich mir den Termin eintragen kann.\n\nFreundliche Grüße\nIrina Frank",
+      "wordBank": [
+        "allerdings",
+        "gegen",
+        "wie",
+        "damit",
+        "um",
+        "mitgeben",
+        "dass",
+        "ob",
+        "dort",
+        "zu",
+        "nämlich",
+        "vorher",
+        "am",
+        "ab",
+        "mit"
+      ],
+      "gaps": [
+        {
+          "number": 31,
+          "answer": "ab",
+          "explanationRu": "«Ab Februar» — начиная с февраля. Ab обозначает начало периода."
+        },
+        {
+          "number": 32,
+          "answer": "um",
+          "explanationRu": "«Sich um jemanden kümmern» — заботиться о ком-либо. Um требует Akkusativ."
+        },
+        {
+          "number": 33,
+          "answer": "zu",
+          "explanationRu": "«Fragen zu etwas» — вопросы о чём-либо. Zu требует Dativ: «zu Ihrem Angebot»."
+        },
+        {
+          "number": 34,
+          "answer": "mit",
+          "explanationRu": "«Sich mit jemandem vertragen» — ладить с кем-либо. После mit нужен Dativ."
+        },
+        {
+          "number": 35,
+          "answer": "allerdings",
+          "explanationRu": "Allerdings вводит оговорку к предыдущей положительной характеристике: у пса есть особая потребность."
+        },
+        {
+          "number": 36,
+          "answer": "mitgeben",
+          "explanationRu": "Mitgeben — дать с собой. После darf нужен инфинитив."
+        },
+        {
+          "number": 37,
+          "answer": "wie",
+          "explanationRu": "«Wie viel» спрашивает о стоимости."
+        },
+        {
+          "number": 38,
+          "answer": "dass",
+          "explanationRu": "Dass вводит содержание объявления. «Ist» стоит в конце придаточного."
+        },
+        {
+          "number": 39,
+          "answer": "am",
+          "explanationRu": "«Am Mittwoch» — в среду. Для дней недели используют am."
+        },
+        {
+          "number": 40,
+          "answer": "damit",
+          "explanationRu": "Damit выражает цель просьбы: успеть записать время встречи в календарь."
+        }
+      ]
+    },
+    {
+      "id": "teil-2-16",
+      "title": "Eine Kamera ausleihen",
+      "prompt": "Der Medienraum verleiht Kameras für private Projekte. Ausleihe gegen Ausweis und 50 Euro Kaution. Öffnungszeiten: Dienstag bis Samstag.",
+      "text": "Sehr geehrte Damen und Herren,\n\nich möchte am Wochenende einen kurzen Film drehen und brauche [[31]] eine Kamera. Auf Ihrer Webseite habe ich gelesen, [[32]] man bei Ihnen Kameras ausleihen kann. Ist es möglich, ein Gerät [[33]] am Freitagvormittag abzuholen?\n\nIch habe wenig Erfahrung [[34]] solchen Geräten. Könnten Sie mir kurz zeigen, [[35]] man eine Aufnahme startet? Mich interessiert auch, ob eine Speicherkarte [[36]] ist. Falls nicht, bringe ich eine eigene mit.\n\nSonntags haben Sie geschlossen. [[37]] könnte ich die Kamera frühestens am Dienstag zurückbringen. Wird die Kaution bei der Rückgabe sofort [[38]]? Bitte sagen Sie mir auch, ob ich die Kaution [[39]] bar bezahlen muss. Vielen Dank [[40]] Ihre Auskunft.\n\nMit freundlichen Grüßen\nMarc Urban",
+      "wordBank": [
+        "jedoch",
+        "in",
+        "davon",
+        "dass",
+        "schon",
+        "wodurch",
+        "für",
+        "dafür",
+        "wenn",
+        "mit",
+        "deshalb",
+        "wie",
+        "seit",
+        "erstattet",
+        "dabei"
+      ],
+      "gaps": [
+        {
+          "number": 31,
+          "answer": "dafür",
+          "explanationRu": "Dafür заменяет «für das Filmprojekt» и говорит, для чего нужна камера."
+        },
+        {
+          "number": 32,
+          "answer": "dass",
+          "explanationRu": "Dass вводит содержание прочитанного. В придаточном «kann» находится в конце."
+        },
+        {
+          "number": 33,
+          "answer": "schon",
+          "explanationRu": "Schon подчёркивает более раннее время: забрать камеру заранее, уже в пятницу утром."
+        },
+        {
+          "number": 34,
+          "answer": "mit",
+          "explanationRu": "«Erfahrung mit einem Gerät haben» — иметь опыт работы с устройством. Mit требует Dativ."
+        },
+        {
+          "number": 35,
+          "answer": "wie",
+          "explanationRu": "Wie вводит вопрос о способе: как запустить запись."
+        },
+        {
+          "number": 36,
+          "answer": "dabei",
+          "explanationRu": "«Eine Speicherkarte ist dabei» означает, что карта входит в комплект."
+        },
+        {
+          "number": 37,
+          "answer": "Deshalb",
+          "explanationRu": "Deshalb показывает следствие закрытия в воскресенье: вернуть камеру получится лишь позже."
+        },
+        {
+          "number": 38,
+          "answer": "erstattet",
+          "explanationRu": "«Wird … erstattet» — Präsens Passiv, нужен Partizip II. Erstatten означает «возмещать, возвращать»."
+        },
+        {
+          "number": 39,
+          "answer": "in",
+          "explanationRu": "«In bar» — устойчивое выражение «наличными»."
+        },
+        {
+          "number": 40,
+          "answer": "für",
+          "explanationRu": "«Danke für etwas» — благодарность за что-либо."
+        }
+      ]
+    },
+    {
+      "id": "teil-2-17",
+      "title": "Ein Stand auf dem Flohmarkt",
+      "prompt": "Der Schulflohmarkt findet am 4. Juli statt. Standplätze kosten 10 Euro. Aufbau ab 8 Uhr. Der Erlös aus den Standgebühren kommt der Schulbibliothek zugute.",
+      "text": "Guten Tag,\n\nich würde gern einige alte Kindersachen auf Ihrem Flohmarkt [[31]]. Gibt es noch einen Standplatz [[32]] meine Tochter und mich? Wir haben keinen eigenen Tisch. Kann man einen Tisch [[33]] Ort leihen?\n\nDa wir mit dem Auto kommen, wäre es hilfreich zu wissen, [[34]] wir unsere Kisten ausladen dürfen. Falls wir direkt an die Schule fahren können, würden wir [[35]] 8 Uhr ankommen. In der Anzeige steht, [[36]] ein Stand 10 Euro kostet. Müssen wir die Gebühr vorab [[37]], oder können wir am Eingang bar bezahlen?\n\nFindet der Flohmarkt auch statt, [[38]] es regnet? Bitte schicken Sie mir eine Bestätigung, [[39]] der Platz fest für uns reserviert ist. Vielen Dank [[40]] Voraus.\n\nViele Grüße\nSofia Schneider",
+      "wordBank": [
+        "dabei",
+        "wenn",
+        "daher",
+        "wo",
+        "für",
+        "gegenüber",
+        "verkaufen",
+        "im",
+        "vor",
+        "während",
+        "dass",
+        "gegen",
+        "dessen",
+        "überweisen",
+        "sobald"
+      ],
+      "gaps": [
+        {
+          "number": 31,
+          "answer": "verkaufen",
+          "explanationRu": "«Kindersachen verkaufen» — продать детские вещи. После würde стоит инфинитив."
+        },
+        {
+          "number": 32,
+          "answer": "für",
+          "explanationRu": "Für указывает, кому нужен стенд. После него Akkusativ: «für meine Tochter und mich»."
+        },
+        {
+          "number": 33,
+          "answer": "vor",
+          "explanationRu": "«Vor Ort» — устойчивое выражение «на месте»."
+        },
+        {
+          "number": 34,
+          "answer": "wo",
+          "explanationRu": "Wo вводит косвенный вопрос о месте разгрузки."
+        },
+        {
+          "number": 35,
+          "answer": "gegen",
+          "explanationRu": "«Gegen 8 Uhr» — примерно в восемь."
+        },
+        {
+          "number": 36,
+          "answer": "dass",
+          "explanationRu": "Dass вводит содержание объявления о цене места."
+        },
+        {
+          "number": 37,
+          "answer": "überweisen",
+          "explanationRu": "«Eine Gebühr überweisen» — перевести плату на банковский счёт. После müssen нужен инфинитив."
+        },
+        {
+          "number": 38,
+          "answer": "wenn",
+          "explanationRu": "Wenn вводит условие: будет ли мероприятие, если пойдёт дождь."
+        },
+        {
+          "number": 39,
+          "answer": "sobald",
+          "explanationRu": "Sobald означает «как только» и указывает момент получения подтверждения."
+        },
+        {
+          "number": 40,
+          "answer": "im",
+          "explanationRu": "«Vielen Dank im Voraus» — благодарность заранее."
+        }
+      ]
+    },
+    {
+      "id": "teil-2-18",
+      "title": "Ein Platz im Ferienprogramm",
+      "prompt": "Das Jugendzentrum bietet in den Herbstferien eine Theaterwoche für Kinder von 9 bis 12 Jahren an. Die Betreuung dauert täglich von 9 bis 15 Uhr.",
+      "text": "Sehr geehrte Frau Beck,\n\nmeine Tochter würde gern [[31]] Ihrer Theaterwoche teilnehmen. Sie wird im Oktober zehn und spielt gern Theater, hat aber noch nie auf einer Bühne [[32]]. Können Sie mir sagen, [[33]] das Programm auch für Anfänger geeignet ist?\n\nDie Betreuung beginnt laut Anzeige um neun Uhr. Ich muss jedoch schon um acht bei der Arbeit sein. [[34]] würde ich meine Tochter gern eine halbe Stunde früher bringen. Wäre das [[35]]? Außerdem würde ich gern wissen, [[36]] mein Kind für die Mittagspause selbst mitbringen muss.\n\nFalls es am Freitag eine Aufführung gibt, würde ich gern [[37]]. Teilen Sie uns bitte die Uhrzeit mit, [[38]] wir uns freinehmen können. Gibt es einen Rabatt [[39]] Geschwister, falls mein Sohn auch mitmachen möchte? Ich danke Ihnen [[40]] Voraus für Ihre Antwort.\n\nMit freundlichen Grüßen\nAlina Hoffmann",
+      "wordBank": [
+        "an",
+        "davon",
+        "möglich",
+        "zuschauen",
+        "während",
+        "für",
+        "gegen",
+        "seit",
+        "im",
+        "deshalb",
+        "was",
+        "damit",
+        "wofür",
+        "gestanden",
+        "ob"
+      ],
+      "gaps": [
+        {
+          "number": 31,
+          "answer": "an",
+          "explanationRu": "«An einer Theaterwoche teilnehmen» — участвовать в театральной неделе. После an в этой конструкции нужен Dativ."
+        },
+        {
+          "number": 32,
+          "answer": "gestanden",
+          "explanationRu": "«Auf einer Bühne stehen» в Perfekt образуется здесь с haben и причастием gestanden."
+        },
+        {
+          "number": 33,
+          "answer": "ob",
+          "explanationRu": "Ob вводит вопрос «подходит ли программа начинающим?»."
+        },
+        {
+          "number": 34,
+          "answer": "Deshalb",
+          "explanationRu": "Deshalb показывает следствие: из-за раннего начала работы автору нужно узнать о более раннем приёме детей."
+        },
+        {
+          "number": 35,
+          "answer": "möglich",
+          "explanationRu": "«Wäre das möglich?» — вежливый вопрос о возможности. После wäre у прилагательного нет окончания."
+        },
+        {
+          "number": 36,
+          "answer": "was",
+          "explanationRu": "Was вводит косвенный вопрос о том, что ребёнку нужно принести."
+        },
+        {
+          "number": 37,
+          "answer": "zuschauen",
+          "explanationRu": "Zuschauen значит «смотреть как зритель». После würde нужен инфинитив."
+        },
+        {
+          "number": 38,
+          "answer": "damit",
+          "explanationRu": "Damit вводит цель сообщения: успеть освободить время."
+        },
+        {
+          "number": 39,
+          "answer": "für",
+          "explanationRu": "«Ein Rabatt für Geschwister» обозначает, кому дают скидку. Für требует Akkusativ."
+        },
+        {
+          "number": 40,
+          "answer": "im",
+          "explanationRu": "«Im Voraus» — устойчивое выражение «заранее»."
+        }
+      ]
+    },
+    {
+      "id": "teil-2-19",
+      "title": "Besuch im Gemeinschaftsgarten",
+      "prompt": "Der Gemeinschaftsgarten Am Park lädt am Samstag zu einem Einführungstreffen ein. Neue Mitglieder können ein Beet übernehmen und gemeinsames Werkzeug benutzen.",
+      "text": "Hallo zusammen,\n\nich interessiere mich [[31]] ein Beet in Ihrem Gemeinschaftsgarten. Ich habe keinen eigenen Garten und würde gern lernen, [[32]] man Gemüse anbaut. Bisher habe ich nur Kräuter [[33]] dem Balkon gezogen.\n\nAm Samstag bin ich bis zwölf Uhr beim Sprachkurs. Ich möchte gern wissen, [[34]] ich auch etwas später zum Treffen kommen kann. Muss ich Handschuhe selbst [[35]]? In der Anzeige steht, [[36]] es gemeinsames Werkzeug gibt. Ich wüsste [[37]] gern, ob für das Beet ein jährlicher Beitrag fällig ist.\n\nBitte schreiben Sie mir, [[38]] sich der Eingang zum Garten befindet. Auf der Karte finde ich nur den Eingang zum Park. Ein Foto würde mir helfen, den richtigen Weg zu [[39]]. Danke [[40]] für Ihre Hilfe.\n\nViele Grüße\nMehmet Aksoy",
+      "wordBank": [
+        "dadurch",
+        "vorab",
+        "dass",
+        "obwohl",
+        "wo",
+        "mitbringen",
+        "auf",
+        "außerdem",
+        "ob",
+        "davon",
+        "wie",
+        "finden",
+        "bis",
+        "für",
+        "über"
+      ],
+      "gaps": [
+        {
+          "number": 31,
+          "answer": "für",
+          "explanationRu": "«Sich für etwas interessieren» требует für с Akkusativ."
+        },
+        {
+          "number": 32,
+          "answer": "wie",
+          "explanationRu": "Wie вводит вопрос о способе: как выращивать овощи."
+        },
+        {
+          "number": 33,
+          "answer": "auf",
+          "explanationRu": "«Auf dem Balkon» — место, где растут травы. Для места после auf здесь нужен Dativ."
+        },
+        {
+          "number": 34,
+          "answer": "ob",
+          "explanationRu": "Ob вводит косвенный вопрос «можно ли прийти позже?»."
+        },
+        {
+          "number": 35,
+          "answer": "mitbringen",
+          "explanationRu": "«Handschuhe mitbringen» — принести перчатки с собой. После muss нужен инфинитив."
+        },
+        {
+          "number": 36,
+          "answer": "dass",
+          "explanationRu": "Dass передаёт содержание объявления: садовый инвентарь предоставляется."
+        },
+        {
+          "number": 37,
+          "answer": "außerdem",
+          "explanationRu": "Außerdem добавляет новый вопрос о взносе к предыдущему вопросу об инвентаре."
+        },
+        {
+          "number": 38,
+          "answer": "wo",
+          "explanationRu": "Wo вводит косвенный вопрос о том, где находится вход."
+        },
+        {
+          "number": 39,
+          "answer": "finden",
+          "explanationRu": "«Den richtigen Weg finden» — найти дорогу. После «helfen, … zu» нужен инфинитив."
+        },
+        {
+          "number": 40,
+          "answer": "vorab",
+          "explanationRu": "Vorab значит «заранее». Здесь автор благодарит за помощь до получения ответа."
+        }
+      ]
+    },
+    {
+      "id": "teil-2-20",
+      "title": "Ersatz für eine kaputte Lampe",
+      "prompt": "Licht & Raum: Bei beschädigten Lieferungen schicken Sie uns bitte Ihre Bestellnummer und Fotos des Schadens. Der Kundendienst meldet sich innerhalb von zwei Werktagen.",
+      "text": "Sehr geehrte Damen und Herren,\n\nvor einer Woche habe ich [[31]] Ihnen eine Schreibtischlampe bestellt. Sie ist gestern angekommen, [[32]] der Schirm ist an einer Seite gebrochen. Am Karton war von außen nichts zu [[33]]. Ich habe den Schaden erst bemerkt, [[34]] ich die Lampe ausgepackt habe.\n\nDie Fotos schicke ich Ihnen [[35]] Anhang. Bitte teilen Sie mir mit, [[36]] ich die beschädigte Lampe zurückschicken soll. Können Sie mir in diesem Fall ein Etikett [[37]] die Rücksendung schicken?\n\nIch brauche die Lampe am Wochenende zum Arbeiten. [[38]] bitte ich Sie, mir möglichst bald eine neue Lampe zu schicken. Falls das Modell nicht mehr verfügbar ist, können Sie mir [[39]] den Kaufpreis erstatten. Bitte antworten Sie mir bis Donnerstag, [[40]] ich sonst noch eine andere Lampe besorgen kann.\n\nMit freundlichen Grüßen\nLeon Maier",
+      "wordBank": [
+        "damit",
+        "deshalb",
+        "denen",
+        "für",
+        "stattdessen",
+        "als",
+        "bei",
+        "dessen",
+        "ob",
+        "aber",
+        "im",
+        "sehen",
+        "dafür",
+        "während",
+        "voraus"
+      ],
+      "gaps": [
+        {
+          "number": 31,
+          "answer": "bei",
+          "explanationRu": "«Bei Ihnen bestellen» означает «заказывать у вас». Bei требует Dativ."
+        },
+        {
+          "number": 32,
+          "answer": "aber",
+          "explanationRu": "Aber соединяет два главных предложения и вводит проблему, возникшую при доставке."
+        },
+        {
+          "number": 33,
+          "answer": "sehen",
+          "explanationRu": "«Nichts zu sehen» значит «ничего не было видно». После zu нужен инфинитив."
+        },
+        {
+          "number": 34,
+          "answer": "als",
+          "explanationRu": "Als вводит придаточное о конкретном однократном событии в прошлом."
+        },
+        {
+          "number": 35,
+          "answer": "im",
+          "explanationRu": "«Im Anhang» значит «в приложении к письму». Im = in dem."
+        },
+        {
+          "number": 36,
+          "answer": "ob",
+          "explanationRu": "Ob вводит косвенный вопрос, нужно ли возвращать повреждённую лампу."
+        },
+        {
+          "number": 37,
+          "answer": "für",
+          "explanationRu": "«Ein Etikett für die Rücksendung» — этикетка для возврата. Für требует Akkusativ."
+        },
+        {
+          "number": 38,
+          "answer": "Deshalb",
+          "explanationRu": "Deshalb указывает, почему срочно нужен новый экземпляр."
+        },
+        {
+          "number": 39,
+          "answer": "stattdessen",
+          "explanationRu": "Stattdessen предлагает вернуть деньги вместо отправки новой лампы."
+        },
+        {
+          "number": 40,
+          "answer": "damit",
+          "explanationRu": "Damit выражает цель просьбы: успеть при необходимости купить другую лампу."
+        }
+      ]
+    },
+    {
+      "id": "teil-2-21",
+      "title": "Reparieren im Repair-Café",
+      "prompt": "Das Repair-Café hilft bei kleinen Defekten an Haushaltsgeräten und Fahrrädern. Die Teilnahme ist kostenlos. Ersatzteile müssen mitgebracht werden.",
+      "text": "Guten Tag,\n\nich habe eine Kaffeemaschine, die seit gestern nicht mehr [[31]]. Meine Nachbarin hat mir [[32]] Ihrem Repair-Café erzählt. Kann ich mit der Maschine am Samstag [[33]]?\n\nIch weiß nicht, [[34]] es liegt, dass die Maschine kein Wasser mehr zieht. In der Anzeige steht, man soll Ersatzteile selbst [[35]]. Da ich nicht weiß, welches Teil kaputt ist, würde ich es gern erst [[36]] der Untersuchung kaufen. Ist das in Ordnung?\n\nBitte sagen Sie mir, [[37]] ich mich vorher anmelden muss. Ich komme [[38]] dem Bus und bin gegen 14 Uhr in der Nähe. Teilen Sie mir bitte mit, [[39]] Eingang am Samstag geöffnet ist. Vielen Dank [[40]] Ihre Hilfe.\n\nViele Grüße\nMila Schuster",
+      "wordBank": [
+        "nach",
+        "funktioniert",
+        "gegen",
+        "von",
+        "für",
+        "welcher",
+        "statt",
+        "woran",
+        "mit",
+        "mitbringen",
+        "seit",
+        "davon",
+        "dessen",
+        "ob",
+        "vorbeikommen"
+      ],
+      "gaps": [
+        {
+          "number": 31,
+          "answer": "funktioniert",
+          "explanationRu": "«Die Maschine funktioniert nicht» — кофемашина не работает. В относительном придаточном глагол стоит в конце."
+        },
+        {
+          "number": 32,
+          "answer": "von",
+          "explanationRu": "«Jemandem von etwas erzählen» — рассказать кому-либо о чём-либо. Von требует Dativ."
+        },
+        {
+          "number": 33,
+          "answer": "vorbeikommen",
+          "explanationRu": "Vorbeikommen значит «зайти». В вопросе с kann инфинитив стоит в конце."
+        },
+        {
+          "number": 34,
+          "answer": "woran",
+          "explanationRu": "«Woran es liegt» спрашивает о причине неисправности. Woran заменяет «an welcher Ursache» по смыслу."
+        },
+        {
+          "number": 35,
+          "answer": "mitbringen",
+          "explanationRu": "Mitbringen — принести с собой. После soll нужен инфинитив."
+        },
+        {
+          "number": 36,
+          "answer": "nach",
+          "explanationRu": "«Erst nach der Untersuchung» — только после осмотра. Nach требует Dativ."
+        },
+        {
+          "number": 37,
+          "answer": "ob",
+          "explanationRu": "Ob вводит косвенный вопрос «нужна ли предварительная запись?»."
+        },
+        {
+          "number": 38,
+          "answer": "mit",
+          "explanationRu": "«Mit dem Bus» указывает средство передвижения. Mit требует Dativ."
+        },
+        {
+          "number": 39,
+          "answer": "welcher",
+          "explanationRu": "«Welcher Eingang» — какой вход. В «welcher Eingang geöffnet ist» вход является подлежащим, поэтому Nominativ."
+        },
+        {
+          "number": 40,
+          "answer": "für",
+          "explanationRu": "«Vielen Dank für Ihre Hilfe» — благодарность за помощь. Für требует Akkusativ."
+        }
+      ]
+    },
+    {
+      "id": "teil-2-22",
+      "title": "Eine Anzeige für den Tauschschrank",
+      "prompt": "Der Tauschschrank am Marktplatz nimmt saubere, gut erhaltene Haushaltsgegenstände an. Elektrogeräte und Kleidung sind nicht erlaubt.",
+      "text": "Hallo,\n\nich ziehe nächste Woche um und möchte einige Sachen [[31]]. Auf dem Tisch stehen noch zwei Kisten [[32]] Tellern und Tassen. Alles ist sauber und gut erhalten. Ich habe gelesen, [[33]] man Geschirr zu Ihrem Tauschschrank bringen darf.\n\nIch bin mir [[34]] den Gläsern unsicher: Eines hat oben einen Sprung. [[35]] werde ich dieses Glas zu Hause lassen. Es gibt auch noch einen kleinen Wasserkocher. Elektrogeräte sind laut Ihrer Anzeige ausgeschlossen. Wissen Sie, [[36]] ich den Wasserkocher stattdessen abgeben kann?\n\nAm Mittwoch habe ich ein Auto und würde [[37]] alles an diesem Tag hinbringen. Falls der Schrank voll ist, kann ich die Kisten noch [[38]] Freitag aufheben. Bitte geben Sie mir Bescheid, [[39]] im Schrank noch Platz ist. Danke [[40]] Ihre Hilfe.\n\nViele Grüße\nHannah Vogel",
+      "wordBank": [
+        "deshalb",
+        "darauf",
+        "während",
+        "jedoch",
+        "ob",
+        "gern",
+        "wo",
+        "mit",
+        "seit",
+        "bis",
+        "für",
+        "abgeben",
+        "bei",
+        "dass",
+        "wofür"
+      ],
+      "gaps": [
+        {
+          "number": 31,
+          "answer": "abgeben",
+          "explanationRu": "Abgeben означает «отдать в пункт приёма». После möchte нужен инфинитив."
+        },
+        {
+          "number": 32,
+          "answer": "mit",
+          "explanationRu": "«Kisten mit Tellern und Tassen» описывает содержимое коробок. Mit требует Dativ."
+        },
+        {
+          "number": 33,
+          "answer": "dass",
+          "explanationRu": "Dass вводит содержание прочитанного. Глагол «bringen darf» стоит в конце."
+        },
+        {
+          "number": 34,
+          "answer": "bei",
+          "explanationRu": "«Bei den Gläsern nicht sicher sein» означает «сомневаться насчёт бокалов». Bei требует Dativ."
+        },
+        {
+          "number": 35,
+          "answer": "Deshalb",
+          "explanationRu": "Deshalb объясняет решение оставить повреждённый предмет дома."
+        },
+        {
+          "number": 36,
+          "answer": "wo",
+          "explanationRu": "Wo вводит косвенный вопрос о месте, куда можно сдать чайник."
+        },
+        {
+          "number": 37,
+          "answer": "gern",
+          "explanationRu": "Gern показывает готовность автора отвезти вещи именно в этот день."
+        },
+        {
+          "number": 38,
+          "answer": "bis",
+          "explanationRu": "«Bis Freitag» обозначает крайний срок хранения дома."
+        },
+        {
+          "number": 39,
+          "answer": "ob",
+          "explanationRu": "Ob вводит косвенный вопрос о наличии свободного места в шкафу."
+        },
+        {
+          "number": 40,
+          "answer": "für",
+          "explanationRu": "«Danke für Ihre Hilfe» — благодарность за помощь. Für требует Akkusativ."
+        }
+      ]
+    },
+    {
+      "id": "teil-2-23",
+      "title": "Eine Radtour mit dem Verein",
+      "prompt": "Der Sportverein organisiert am Sonntag eine geführte Radtour über 35 Kilometer. Treffpunkt ist um 10 Uhr am Bahnhof. Anmeldung bis Freitag.",
+      "text": "Hallo Herr Krüger,\n\nich würde gern [[31]] Ihrer Radtour mitfahren. Ich fahre oft mit dem Rad zur Arbeit, habe [[32]] noch nie eine Tour über 35 Kilometer gemacht. Können Sie mir sagen, [[33]] schnell die Gruppe ungefähr fährt? Ich würde mich gern [[34]] vorbereiten.\n\nLeider ist mein eigenes Rad gerade in der Werkstatt. Kann ich mir [[35]] den Sonntag ein Rad beim Verein leihen? Falls ja, müsste ich wissen, [[36]] ich es vor der Abfahrt abholen kann.\n\nWir treffen uns laut Anzeige am Bahnhof. Ich komme [[37]] dem Zug und bin um 9.40 Uhr dort. Findet die Tour auch statt, [[38]] es regnet? Bitte informieren Sie mich [[39]], damit ich bei einem anderen Treffpunkt früher losfahren kann. Ich freue mich [[40]] die Tour.\n\nViele Grüße\nNoah Wagner",
+      "wordBank": [
+        "wenn",
+        "sondern",
+        "wann",
+        "ob",
+        "wie",
+        "rechtzeitig",
+        "darauf",
+        "mit",
+        "seit",
+        "auf",
+        "bei",
+        "allerdings",
+        "für",
+        "während",
+        "wofür"
+      ],
+      "gaps": [
+        {
+          "number": 31,
+          "answer": "bei",
+          "explanationRu": "«Bei einer Radtour mitfahren» означает «присоединиться к велопоездке». Bei требует Dativ."
+        },
+        {
+          "number": 32,
+          "answer": "allerdings",
+          "explanationRu": "Allerdings вводит оговорку: регулярные поездки на работу ещё не означают опыт длительных маршрутов."
+        },
+        {
+          "number": 33,
+          "answer": "wie",
+          "explanationRu": "«Wie schnell» спрашивает о темпе группы."
+        },
+        {
+          "number": 34,
+          "answer": "darauf",
+          "explanationRu": "Darauf заменяет «auf dieses Tempo» в выражении «sich auf etwas vorbereiten»."
+        },
+        {
+          "number": 35,
+          "answer": "für",
+          "explanationRu": "«Für den Sonntag» обозначает день, на который нужно взять велосипед. Für требует Akkusativ."
+        },
+        {
+          "number": 36,
+          "answer": "wann",
+          "explanationRu": "Wann вводит косвенный вопрос о времени выдачи велосипеда."
+        },
+        {
+          "number": 37,
+          "answer": "mit",
+          "explanationRu": "«Mit dem Zug» указывает средство передвижения. Mit требует Dativ."
+        },
+        {
+          "number": 38,
+          "answer": "wenn",
+          "explanationRu": "Wenn вводит условие — возможный дождь."
+        },
+        {
+          "number": 39,
+          "answer": "rechtzeitig",
+          "explanationRu": "Rechtzeitig значит «своевременно», чтобы осталось достаточно времени на дорогу."
+        },
+        {
+          "number": 40,
+          "answer": "auf",
+          "explanationRu": "«Sich auf die Tour freuen» означает радоваться предстоящей поездке."
+        }
+      ]
+    },
+    {
+      "id": "teil-2-24",
+      "title": "Ein Kurs in der Stadtbibliothek",
+      "prompt": "Die Stadtbibliothek bietet einen Workshop zum Schreiben von Bewerbungen an. Bringen Sie, wenn möglich, den Entwurf eines Lebenslaufs mit. Für den Kurs ist ein Bibliotheksausweis nötig.",
+      "text": "Sehr geehrte Damen und Herren,\n\nich möchte mich [[31]] Ihren Workshop anmelden. Zurzeit suche ich eine Ausbildungsstelle und möchte meinen Lebenslauf [[32]]. Ich habe bereits einen Entwurf, bin aber mit der Reihenfolge der Angaben nicht [[33]].\n\nIn Ihrer Anzeige steht, [[34]] man einen Bibliotheksausweis braucht. Meiner ist leider [[35]]. Kann ich ihn direkt vor [[36]] Workshop verlängern lassen? Oder sollte ich lieber schon am Vortag vorbeikommen?\n\nIch würde gern wissen, [[37]] alle Teilnehmenden auch eine persönliche Rückmeldung zu ihrem Text bekommen. Bringt man den Entwurf ausgedruckt [[38]], oder genügt eine Datei auf dem Handy? Bitte antworten Sie bald, [[39]] ich den Entwurf bei Bedarf vorher ausdrucken kann. Vielen Dank [[40]] Voraus.\n\nMit freundlichen Grüßen\nSara Winter",
+      "wordBank": [
+        "abgelaufen",
+        "damit",
+        "mit",
+        "verbessern",
+        "für",
+        "obwohl",
+        "dem",
+        "weshalb",
+        "darüber",
+        "seit",
+        "dass",
+        "zufrieden",
+        "im",
+        "ob",
+        "neben"
+      ],
+      "gaps": [
+        {
+          "number": 31,
+          "answer": "für",
+          "explanationRu": "«Sich für einen Workshop anmelden» — записаться на семинар. Für требует Akkusativ."
+        },
+        {
+          "number": 32,
+          "answer": "verbessern",
+          "explanationRu": "«Einen Lebenslauf verbessern» — улучшить резюме. После möchte нужен инфинитив."
+        },
+        {
+          "number": 33,
+          "answer": "zufrieden",
+          "explanationRu": "«Mit etwas zufrieden sein» — быть довольным чем-либо."
+        },
+        {
+          "number": 34,
+          "answer": "dass",
+          "explanationRu": "Dass вводит придаточное, которое передаёт содержание объявления."
+        },
+        {
+          "number": 35,
+          "answer": "abgelaufen",
+          "explanationRu": "«Der Ausweis ist abgelaufen» означает, что срок действия читательского билета истёк."
+        },
+        {
+          "number": 36,
+          "answer": "dem",
+          "explanationRu": "«Vor dem Workshop» здесь относится ко времени. При таком значении vor требует Dativ, а Workshop мужского рода."
+        },
+        {
+          "number": 37,
+          "answer": "ob",
+          "explanationRu": "Ob вводит косвенный вопрос «дадут ли отдельный отзыв каждому участнику?»."
+        },
+        {
+          "number": 38,
+          "answer": "mit",
+          "explanationRu": "«Etwas mitbringen» — принести с собой. В вопросе «Bringt man … mit?» приставка стоит в конце."
+        },
+        {
+          "number": 39,
+          "answer": "damit",
+          "explanationRu": "Damit выражает цель: успеть распечатать документ при необходимости."
+        },
+        {
+          "number": 40,
+          "answer": "im",
+          "explanationRu": "«Vielen Dank im Voraus» — благодарность заранее."
+        }
+      ]
+    },
+    {
+      "id": "teil-2-25",
+      "title": "Ein neuer Termin für die Wohnungsübergabe",
+      "prompt": "Die Hausverwaltung vergibt Termine für Wohnungsübergaben werktags von 8 bis 16 Uhr. Änderungen sind per E-Mail möglich. Bitte nennen Sie Ihre Adresse und die Wohnungsnummer.",
+      "text": "Sehr geehrter Herr Seifert,\n\nam kommenden Dienstag sollte ich um zehn Uhr zur Wohnungsübergabe [[31]]. Leider muss ich mich an diesem Vormittag [[32]] meinen Sohn kümmern. Er ist krank, und die Schule hat mich gebeten, ihn erst nach einem Arztbesuch wieder in den Unterricht zu [[33]].\n\nWäre ein Termin [[34]] Nachmittag möglich? Ich wäre frühestens um 14 Uhr verfügbar. [[35]] am Dienstag nichts mehr frei ist, könnte ich auch am Donnerstag kommen. Bitte geben Sie mir möglichst früh [[36]], damit ich meine Arbeitszeit ändern kann.\n\nMuss ich meinen Ausweis zur Übergabe [[37]]? In Ihrer letzten Nachricht stand nur, [[38]] wir vor Ort ein Protokoll unterschreiben. Die Adresse finden Sie unten. Es [[39]] sich um Wohnung Nummer 7. Vielen Dank [[40]] Ihr Verständnis.\n\nMit freundlichen Grüßen\nMartin Weiß",
+      "wordBank": [
+        "um",
+        "bescheid",
+        "darunter",
+        "daran",
+        "für",
+        "schicken",
+        "handelt",
+        "seit",
+        "statt",
+        "dass",
+        "falls",
+        "am",
+        "erscheinen",
+        "wofür",
+        "mitbringen"
+      ],
+      "gaps": [
+        {
+          "number": 31,
+          "answer": "erscheinen",
+          "explanationRu": "«Zu einem Termin erscheinen» означает «явиться на встречу». После sollte нужен инфинитив."
+        },
+        {
+          "number": 32,
+          "answer": "um",
+          "explanationRu": "«Sich um jemanden kümmern» — заботиться о ком-либо. Um требует Akkusativ."
+        },
+        {
+          "number": 33,
+          "answer": "schicken",
+          "explanationRu": "«Jemanden in den Unterricht schicken» — отправить кого-либо на занятия. После «gebeten, … zu» нужен инфинитив."
+        },
+        {
+          "number": 34,
+          "answer": "am",
+          "explanationRu": "«Am Nachmittag» — во второй половине дня. Am сокращает «an dem»."
+        },
+        {
+          "number": 35,
+          "answer": "Falls",
+          "explanationRu": "Falls означает «в случае если» и вводит условие, при котором понадобится другой день."
+        },
+        {
+          "number": 36,
+          "answer": "Bescheid",
+          "explanationRu": "«Jemandem Bescheid geben» — сообщить кому-либо. Bescheid — существительное, поэтому пишется с прописной."
+        },
+        {
+          "number": 37,
+          "answer": "mitbringen",
+          "explanationRu": "Mitbringen значит «принести с собой». После muss нужен инфинитив."
+        },
+        {
+          "number": 38,
+          "answer": "dass",
+          "explanationRu": "Dass передаёт содержание предыдущего сообщения. Глагол «unterschreiben» стоит в конце придаточного."
+        },
+        {
+          "number": 39,
+          "answer": "handelt",
+          "explanationRu": "«Es handelt sich um …» означает «речь идёт о …». В этой конструкции глагол handeln стоит на втором месте."
+        },
+        {
+          "number": 40,
+          "answer": "für",
+          "explanationRu": "«Vielen Dank für Ihr Verständnis» — благодарность за понимание. Für требует Akkusativ."
+        }
+      ]
+    }
+  ]
+}
