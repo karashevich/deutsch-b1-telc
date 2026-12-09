@@ -1,0 +1,148 @@
+{
+  "defaults": {
+    "situation": "Sie haben eine kurze Stellungnahme zu diesem Thema gelesen. Berichten Sie Ihrem Gegenüber in eigenen Worten davon. Hören Sie sich auch die andere Stellungnahme an. Sprechen Sie anschließend über das Thema, begründen Sie Ihre Meinung und erzählen Sie von eigenen Erfahrungen.",
+    "structure": [
+      "Fassen Sie die Meinung auf Ihrem Blatt und einen Grund dafür in eigenen Worten zusammen.",
+      "Hören Sie Ihrem Gegenüber zu und gehen Sie auf einen Punkt aus dessen Bericht ein.",
+      "Sagen Sie, wie Sie selbst darüber denken, und begründen Sie Ihre Meinung.",
+      "Erzählen Sie ein konkretes Beispiel aus Ihrem Alltag und fragen Sie nach den Erfahrungen Ihres Gegenübers."
+    ],
+    "phrases": [
+      "In meinem Text geht es um …",
+      "Die Person findet … gut, weil …",
+      "Dein Beispiel mit … finde ich interessant. Bei mir ist das anders.",
+      "Ich bin dafür, weil … / Ich sehe das anders, denn …",
+      "Ich habe die Erfahrung gemacht, dass …",
+      "Hast du so etwas schon einmal erlebt?"
+    ]
+  },
+  "exercises": [
+    {
+      "id": "sprechen-diskussion-01",
+      "title": "Zu Hause oder im Büro arbeiten?",
+      "cards": {
+        "A": { "source": "Mira, 31, Buchhalterin", "text": "Ich arbeite gern von zu Hause. Morgens muss ich nicht im Stau stehen und habe vor der Arbeit Zeit für ein Frühstück. Bei schwierigen Aufgaben ist es in meiner Wohnung oft ruhiger als im Büro." },
+        "B": { "source": "Jonas, 28, Kundenberater", "text": "Ich gehe lieber ins Büro. Wenn ich eine Frage habe, kann ich sofort jemanden fragen. Zu Hause mache ich oft zu spät Feierabend, weil der Computer direkt neben dem Sofa steht." }
+      },
+      "dialogue": [
+        { "speaker": "A", "text": "Mira arbeitet lieber zu Hause. Dort kann sie sich besser konzentrieren und spart den Weg zur Arbeit. Was steht in deinem Text?" },
+        { "speaker": "B", "text": "Jonas arbeitet lieber im Büro, weil er dort schnell Hilfe bekommt. Außerdem findet er es leichter, pünktlich Feierabend zu machen." },
+        { "speaker": "A", "text": "Das mit dem Feierabend kenne ich. Letzte Woche habe ich zu Hause bis acht Uhr E-Mails beantwortet. Trotzdem finde ich einen Tag zu Hause praktisch, weil ich eine Stunde Fahrt spare." },
+        { "speaker": "B", "text": "Für einen Tag kann ich mir das auch vorstellen. Im Büro habe ich aber schneller gelernt, wie unsere Programme funktionieren. Wie war das bei dir am Anfang?" },
+        { "speaker": "A", "text": "Bei mir war es ähnlich. Im ersten Monat war ich jeden Tag im Büro. Jetzt kann ich viele Aufgaben allein erledigen." }
+      ]
+    },
+    {
+      "id": "sprechen-diskussion-02",
+      "title": "Mit dem Rad oder mit dem Auto zur Arbeit?",
+      "cards": {
+        "A": { "source": "Paula, 34, Verkäuferin", "text": "Mit dem Rad brauche ich nur zwanzig Minuten bis zum Laden. Ich bewege mich schon auf dem Arbeitsweg und muss keinen Parkplatz suchen. Wenn es regnet, ziehe ich eine Regenjacke an." },
+        "B": { "source": "Emre, 42, Koch", "text": "Ich nehme das Auto, weil ich weit außerhalb der Stadt wohne und manchmal erst um Mitternacht nach Hause fahre. Im Winter fühle ich mich auf den dunklen Straßen im Auto sicherer." }
+      }
+    },
+    {
+      "id": "sprechen-diskussion-03",
+      "title": "Handys in der Schulpause",
+      "cards": {
+        "A": { "source": "Lena, 38, Lehrerin", "text": "In der Pause sollten die Handys in der Tasche bleiben. Seit wir diese Regel an unserer Schule haben, spielen mehr Kinder miteinander auf dem Hof. Für dringende Anrufe gibt es das Sekretariat." },
+        "B": { "source": "Malik, 16, Schüler", "text": "Ich möchte mein Handy in der Pause benutzen dürfen. Meine Eltern schreiben mir oft, wenn sich am Nachmittag etwas ändert. Eine klare Regel gegen laute Videos finde ich sinnvoll." }
+      }
+    },
+    {
+      "id": "sprechen-diskussion-04",
+      "title": "Lebensmittel online bestellen",
+      "cards": {
+        "A": { "source": "Nina, 36, Erzieherin", "text": "Ich bestelle schwere Sachen wie Getränke im Internet. Nach der Arbeit bleibt mir dann mehr Zeit für meine Kinder. Ich kann die Bestellung abends machen und den Liefertermin selbst wählen." },
+        "B": { "source": "David, 47, Mechaniker", "text": "Ich kaufe lieber im Laden. Bei Obst und Gemüse möchte ich sehen, was frisch ist. Außerdem habe ich im Supermarkt schon günstige Angebote entdeckt, die ich bei einer Bestellung vielleicht übersehen hätte." }
+      }
+    },
+    {
+      "id": "sprechen-diskussion-05",
+      "title": "Gebraucht oder neu kaufen?",
+      "cards": {
+        "A": { "source": "Caro, 27, Studentin", "text": "Meinen Schreibtisch habe ich gebraucht gekauft. Er hat viel weniger gekostet als ein neuer und war sofort da. Es gefällt mir, dass Dinge weiter benutzt werden, wenn sie noch gut sind." },
+        "B": { "source": "Daniel, 40, Elektriker", "text": "Bei Geräten wie meiner Waschmaschine kaufe ich lieber neu. Wenn in den ersten Monaten etwas kaputtgeht, kann ich den Händler anrufen. Ein gebrauchtes Gerät kann auf Dauer teurer sein, wenn ich es reparieren lassen muss." }
+      }
+    },
+    {
+      "id": "sprechen-diskussion-06",
+      "title": "Sport im Verein oder allein?",
+      "cards": {
+        "A": { "source": "Selin, 30, Krankenpflegerin", "text": "Im Sportverein verabrede ich mich fest zum Training und bleibe deshalb dabei. Wenn ich eine Übung falsch mache, zeigt mir die Trainerin, wie es geht. Nach dem Training trinken wir manchmal noch etwas zusammen." },
+        "B": { "source": "Nils, 33, Busfahrer", "text": "Ich gehe lieber allein laufen. Meine Schichten wechseln jede Woche, deshalb passt ein fester Termin selten. Wenn es am Morgen regnet, kann ich einfach am Abend laufen." }
+      }
+    },
+    {
+      "id": "sprechen-diskussion-07",
+      "title": "Deutsch online oder im Kursraum lernen?",
+      "cards": {
+        "A": { "source": "Leila, 26, Grafikdesignerin", "text": "Mein Deutschkurs findet online statt. So schaffe ich ihn auch an Tagen, an denen ich lange arbeiten muss. Bei schwierigen Wörtern kann ich mir nach dem Unterricht die Übungen noch einmal anschauen." },
+        "B": { "source": "Luis, 37, Lagerarbeiter", "text": "Ich lerne lieber im Kursraum. Dort spreche ich auch in der Pause Deutsch und kann leichter jemanden um Hilfe bitten. Zu Hause lasse ich mich schnell von Nachrichten auf dem Handy ablenken." }
+      }
+    },
+    {
+      "id": "sprechen-diskussion-08",
+      "title": "Bargeld oder Karte?",
+      "cards": {
+        "A": { "source": "André, 52, Hausmeister", "text": "Für den Alltag nehme ich Bargeld mit. Wenn ich am Montag Geld für die Woche abhebe, sehe ich genau, wie viel noch übrig ist. Das hilft mir besonders bei vielen kleinen Einkäufen." },
+        "B": { "source": "Aylin, 29, Zahnarzthelferin", "text": "Ich bezahle fast immer mit Karte. An der Kasse geht es schnell, und in meiner Bank-App kann ich später nachsehen, wofür ich bezahlt habe. Ich muss auch nicht extra zum Geldautomaten." }
+      }
+    },
+    {
+      "id": "sprechen-diskussion-09",
+      "title": "In der Stadt oder auf dem Land wohnen?",
+      "cards": {
+        "A": { "source": "Alex, 24, Auszubildender", "text": "In der Stadt kann ich mit der Bahn zur Arbeit und abends noch ins Kino fahren. Viele Freunde wohnen in der Nähe. Meine Wohnung ist klein, aber dafür brauche ich kein Auto." },
+        "B": { "source": "Hanna, 45, Floristin", "text": "Ich wohne gern im Dorf. Abends ist es ruhig, und im Sommer können wir im Garten essen. Für manche Einkäufe muss ich fahren, aber für mich ist der Platz zu Hause wichtiger." }
+      }
+    },
+    {
+      "id": "sprechen-diskussion-10",
+      "title": "Feste im Haus feiern",
+      "cards": {
+        "A": { "source": "Eva, 35, Friseurin", "text": "Ich feiere meinen Geburtstag gern zu Hause. Wir können zusammen kochen, und Gäste mit Kindern kommen leichter vorbei. Ich sage den Nachbarn vorher Bescheid und mache die Musik am späten Abend leiser." },
+        "B": { "source": "Rafael, 49, Bäcker", "text": "Für größere Feste miete ich lieber einen Raum. Ich muss um vier Uhr morgens aufstehen und weiß, wie schwer man bei lauter Musik einschläft. In einem gemieteten Raum können Gäste länger bleiben." }
+      }
+    },
+    {
+      "id": "sprechen-diskussion-11",
+      "title": "Im Urlaub erreichbar bleiben?",
+      "cards": {
+        "A": { "source": "Sofia, 32, Projektassistentin", "text": "Ich lasse das Handy im Urlaub meistens im Hotelzimmer. Wenn ich ständig Nachrichten lese, denke ich wieder an die Arbeit. Meiner Familie sage ich vorher, wann sie mich am Abend erreichen kann." },
+        "B": { "source": "Ben, 39, Fotograf", "text": "Mein Handy ist auch im Urlaub dabei. So finde ich den richtigen Bus und kann Fotos an meine Eltern schicken. Arbeitsnachrichten habe ich ausgeschaltet, damit ich meine freie Zeit genießen kann." }
+      }
+    },
+    {
+      "id": "sprechen-diskussion-12",
+      "title": "Ein Haustier in der Mietwohnung",
+      "cards": {
+        "A": { "source": "Maja, 44, Übersetzerin", "text": "Mein Hund gehört zur Familie. Seit ich ihn habe, bin ich häufiger draußen und kenne viele Leute aus der Nachbarschaft. Ich finde, Haustiere sollten möglich sein, wenn man Rücksicht auf andere nimmt." },
+        "B": { "source": "Erik, 41, Pflegefachkraft", "text": "In meinem Haus hört man fast alles durch die Wände. Der Hund nebenan bellt lange, wenn er allein ist. Ich finde es deshalb besser, vor dem Einzug eines Haustiers über Platz und Ruhe zu sprechen." }
+      }
+    },
+    {
+      "id": "sprechen-diskussion-13",
+      "title": "Selbst kochen oder in der Kantine essen?",
+      "cards": {
+        "A": { "source": "Dana, 34, medizinische Fachangestellte", "text": "Ich nehme oft Essen von zu Hause mit. Ich koche abends etwas mehr und weiß dann genau, was in meiner Mahlzeit ist. Außerdem spare ich Geld, wenn ich mehrere Portionen vorbereite." },
+        "B": { "source": "Felix, 22, Medientechniker", "text": "Ich esse gern in der Kantine, weil ich dort Kollegen aus anderen Abteilungen treffe. Jeden Tag gibt es etwas anderes und ich muss abends kein Essen für morgen vorbereiten." }
+      }
+    },
+    {
+      "id": "sprechen-diskussion-14",
+      "title": "Nachrichten lesen oder hören?",
+      "cards": {
+        "A": { "source": "Tessa, 29, Bibliothekarin", "text": "Ich lese Nachrichten lieber. Wenn ich etwas nicht verstehe, kann ich den Absatz noch einmal lesen. Bei langen Artikeln suche ich zuerst die Stellen heraus, die mich interessieren." },
+        "B": { "source": "Yusuf, 36, Paketbote", "text": "Ich höre morgens einen kurzen Nachrichtenpodcast. Das passt gut, während ich frühstücke oder zur Arbeit gehe. Bei manchen Themen hilft mir ein Interview mehr als ein langer Artikel." }
+      }
+    },
+    {
+      "id": "sprechen-diskussion-15",
+      "title": "Sollen Geschäfte sonntags öffnen?",
+      "cards": {
+        "A": { "source": "Klara, 46, Verkäuferin", "text": "Ich finde es gut, dass unser Geschäft sonntags geschlossen ist. Dann hat meine ganze Familie gleichzeitig frei, und wir können zusammen etwas unternehmen. Für den Einkauf reicht mir der Samstag." },
+        "B": { "source": "Marvin, 31, Techniker", "text": "An vielen Samstagen arbeite ich bis spät. Wenn wenigstens einige Läden am Sonntag ein paar Stunden öffnen würden, wäre der Einkauf für mich einfacher. Oft fehlt mir frisches Brot für die neue Woche." }
+      }
+    }
+  ]
+}

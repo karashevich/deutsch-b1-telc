@@ -1,10 +1,10 @@
 {
-  "name": "telc-b1-sprachbausteine",
+  "name": "deutsch-b1-telc",
   "version": "1.0.0",
   "private": true,
   "scripts": {
-    "dev": "python3 -m http.server 4173 --bind 127.0.0.1",
+    "dev": "node --env-file-if-exists=.env server.mjs",
     "build": "node build.mjs",
-    "check": "node --check app.mjs && node --check progress.mjs && node --check i18n.mjs"
+    "check": "node --check app.mjs && node --check progress.mjs && node --check i18n.mjs && node --check exercises.mjs && node --check voice/browser.mjs && node --check voice/server.mjs && node --check http.mjs && node --check server.mjs && node --check build.mjs && node --check site-files.mjs"
   }
 }

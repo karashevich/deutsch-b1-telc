@@ -1,0 +1,1229 @@
+{
+  "exercises": [
+    {
+      "id": "sprechen-01",
+      "title": "Geburtstag im Park",
+      "situation": "Eine Freundin hat Geburtstag. Sie möchten mit einigen Freunden im Park feiern, aber für den Nachmittag ist Regen möglich.",
+      "structure": [
+        "Wählen Sie eine Uhrzeit und einen Treffpunkt im Park.",
+        "Besprechen Sie, was die Gäste zum Essen und Trinken mitbringen können.",
+        "Vereinbaren Sie einen Ort für schlechtes Wetter.",
+        "Entscheiden Sie, wer die Freunde einlädt und sie bei einer Planänderung informiert."
+      ],
+      "phrases": [
+        "Wie wäre es, wenn jeder etwas fürs Buffet mitbringt?",
+        "Falls es regnet, könnten wir bei mir zu Hause feiern."
+      ],
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Wollen wir Lenas Geburtstag am Samstag um drei feiern? Wir könnten uns am Eingang zum Park treffen."
+        },
+        {
+          "speaker": "B",
+          "text": "Um drei passt es mir. Wie wäre es, wenn jeder etwas fürs Buffet mitbringt?"
+        },
+        {
+          "speaker": "A",
+          "text": "Ja, ich bringe einen Nudelsalat mit. Meinst du, dass wir auch einen Kuchen brauchen?"
+        },
+        {
+          "speaker": "B",
+          "text": "Den kann ich backen. Aber im Wetterbericht steht, dass es am Nachmittag regnen soll."
+        },
+        {
+          "speaker": "A",
+          "text": "Falls es regnet, könnten wir bei mir zu Hause feiern. Bis sieben können wir dort bleiben."
+        },
+        {
+          "speaker": "B",
+          "text": "Das klingt gut. Ich schreibe in die Gruppe, was jeder mitbringen kann."
+        },
+        {
+          "speaker": "A",
+          "text": "Prima. Ich sehe am Samstag um zwölf nach dem Wetter und schreibe allen, wo wir uns treffen."
+        },
+        {
+          "speaker": "B",
+          "text": "Abgemacht. Dann bringe ich den Kuchen und die Getränke direkt zum Treffpunkt."
+        }
+      ]
+    },
+    {
+      "id": "sprechen-02",
+      "title": "Einer Freundin beim Umzug helfen",
+      "situation": "Eine Freundin zieht am Samstag um und bittet Sie beide um Hilfe. In ihrer neuen Wohnung gibt es keinen Aufzug.",
+      "structure": [
+        "Klären Sie, wann der Umzug beginnen kann und wie viele Helfer Sie brauchen.",
+        "Besprechen Sie, wie Sie die Möbel und Kartons transportieren.",
+        "Verteilen Sie die Aufgaben beim Tragen und Einladen.",
+        "Vereinbaren Sie, wer den Transporter anfragt und den Treffpunkt an alle schickt."
+      ],
+      "phrases": [
+        "Für die schweren Möbel brauchen wir mindestens zwei weitere Helfer.",
+        "Kannst du den Transporter abholen, während ich beim Einpacken helfe?"
+      ],
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Wann sollen wir am Samstag bei Mia sein? Ich könnte schon um acht anfangen."
+        },
+        {
+          "speaker": "B",
+          "text": "So früh kann ich nicht. Wäre neun Uhr an ihrer alten Wohnung auch in Ordnung?"
+        },
+        {
+          "speaker": "A",
+          "text": "Ja. Für die schweren Möbel brauchen wir mindestens zwei weitere Helfer. In der neuen Wohnung gibt es keinen Aufzug."
+        },
+        {
+          "speaker": "B",
+          "text": "Ich frage Ben und Sara, ob sie beim Tragen helfen können. Wie bringen wir das Sofa hin?"
+        },
+        {
+          "speaker": "A",
+          "text": "Wir könnten einen Transporter mieten. Kannst du den Transporter abholen, während ich beim Einpacken helfe?"
+        },
+        {
+          "speaker": "B",
+          "text": "Klar. Kannst du ihn vorher reservieren? Ich bringe auch eine Sackkarre für die Kartons mit."
+        },
+        {
+          "speaker": "A",
+          "text": "Mache ich. Wenn wir die schweren Möbel zuerst einladen, können Ben und Sara früher gehen."
+        },
+        {
+          "speaker": "B",
+          "text": "Gut, ich schicke allen die Adresse und schreibe dazu, dass wir um neun anfangen."
+        }
+      ]
+    },
+    {
+      "id": "sprechen-03",
+      "title": "Mit dem Deutschkurs in eine andere Stadt fahren",
+      "situation": "Ihr Deutschkurs möchte einen Tagesausflug machen. Einige aus der Gruppe können höchstens 25 Euro ausgeben.",
+      "structure": [
+        "Schlagen Sie ein Reiseziel und einen Ausflugstag vor.",
+        "Vergleichen Sie Bus und Bahn nach Preis und Fahrzeit.",
+        "Wählen Sie eine günstige Aktivität und planen Sie die Rückfahrt.",
+        "Legen Sie fest, wer die Fahrkarten kauft und den Treffpunkt bekannt gibt."
+      ],
+      "phrases": [
+        "Mit dem Gruppenticket wäre die Fahrt für uns alle günstiger.",
+        "Wollen wir nach dem Mittagessen die Altstadt zu Fuß erkunden?"
+      ],
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Wie wäre es mit einem Tagesausflug nach Lübeck am nächsten Samstag? Wir sollten unter 25 Euro pro Person bleiben."
+        },
+        {
+          "speaker": "B",
+          "text": "Der Bus kostet weniger, aber er braucht fast zwei Stunden. Was kostet denn die Bahn?"
+        },
+        {
+          "speaker": "A",
+          "text": "Mit dem Gruppenticket wäre die Fahrt für uns alle günstiger. Hin und zurück wären es ungefähr zwölf Euro pro Person."
+        },
+        {
+          "speaker": "B",
+          "text": "Dann nehmen wir die Bahn und bringen etwas zu essen mit. Was machen wir dort nach der Ankunft?"
+        },
+        {
+          "speaker": "A",
+          "text": "Am Vormittag könnten wir am Wasser spazieren gehen. Wollen wir nach dem Mittagessen die Altstadt zu Fuß erkunden?"
+        },
+        {
+          "speaker": "B",
+          "text": "Gern. Die Rückfahrt um fünf passt mir besser als die um sieben, weil ich abends noch Besuch bekomme."
+        },
+        {
+          "speaker": "A",
+          "text": "Einverstanden. Ich frage heute, wer mitfährt, und kaufe morgen die Gruppentickets."
+        },
+        {
+          "speaker": "B",
+          "text": "Dann schreibe ich in den Kurschat, dass wir uns um halb neun am Bahnhof treffen."
+        }
+      ]
+    },
+    {
+      "id": "sprechen-04",
+      "title": "Ein Abschiedsgeschenk aussuchen",
+      "situation": "Eine Kollegin wechselt die Abteilung. Sie möchten mit Ihrem Team ein gemeinsames Geschenk für sie kaufen.",
+      "structure": [
+        "Sammeln Sie Geschenkideen, die zu den Interessen der Kollegin passen.",
+        "Einigen Sie sich auf einen Betrag pro Person.",
+        "Entscheiden Sie, wer das Geschenk besorgt und wer die Karte vorbereitet.",
+        "Planen Sie, wann und wo Sie das Geschenk überreichen."
+      ],
+      "phrases": [
+        "Da sie gern kocht, wäre ein Kochbuch vielleicht eine gute Wahl.",
+        "Ich sammle das Geld ein, wenn du dich um die Karte kümmerst."
+      ],
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Wir brauchen noch ein Abschiedsgeschenk für Jana. Hättest du eine Idee?"
+        },
+        {
+          "speaker": "B",
+          "text": "Da sie gern kocht, wäre ein Kochbuch vielleicht eine gute Wahl. Wir könnten vorne eine persönliche Nachricht hineinschreiben."
+        },
+        {
+          "speaker": "A",
+          "text": "Das Buch gefällt mir. Wären fünf Euro pro Person für alle in Ordnung?"
+        },
+        {
+          "speaker": "B",
+          "text": "Bei sechs Leuten wären das dreißig Euro. Dafür bekommen wir ein schönes Buch und eine Karte."
+        },
+        {
+          "speaker": "A",
+          "text": "Ich sammle das Geld ein, wenn du dich um die Karte kümmerst. Magst du auch herumfragen, ob alle unterschreiben wollen?"
+        },
+        {
+          "speaker": "B",
+          "text": "Ja, ich nehme die Karte morgen mit ins Büro. Wer besorgt das Buch?"
+        },
+        {
+          "speaker": "A",
+          "text": "Ich komme heute am Buchladen vorbei und kann es gleich kaufen. Wann geben wir es ihr?"
+        },
+        {
+          "speaker": "B",
+          "text": "Am Freitag in der Mittagspause sind alle da. Dann überreichen wir es ihr in der Küche."
+        }
+      ]
+    },
+    {
+      "id": "sprechen-05",
+      "title": "Auf die Katze eines Nachbarn aufpassen",
+      "situation": "Ihr Nachbar fährt eine Woche weg. Er hat Sie beide gebeten, sich in dieser Zeit um seine Katze zu kümmern.",
+      "structure": [
+        "Klären Sie, wann die Katze Futter und frisches Wasser braucht.",
+        "Teilen Sie die Besuche so auf, dass sie zu Ihren Arbeitszeiten passen.",
+        "Besprechen Sie die Schlüsselübergabe und fragen Sie nach dem Futtervorrat.",
+        "Vereinbaren Sie, wie Sie sich informieren und wen Sie bei einem Problem anrufen."
+      ],
+      "phrases": [
+        "Ich kann morgens vorbeigehen, weil ich erst um zehn Uhr arbeite.",
+        "Wenn du am Mittwoch keine Zeit hast, kann ich deinen Besuch übernehmen."
+      ],
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Tom hat mir gesagt, dass die Katze morgens und abends Futter braucht. Wann könntest du vorbeigehen?"
+        },
+        {
+          "speaker": "B",
+          "text": "Ich kann morgens vorbeigehen, weil ich erst um zehn Uhr arbeite. Ich kann auch jeden Morgen das Wasser wechseln."
+        },
+        {
+          "speaker": "A",
+          "text": "Dann gehe ich abends hin. Nur am Mittwoch habe ich einen Termin und schaffe es nicht."
+        },
+        {
+          "speaker": "B",
+          "text": "Wenn du am Mittwoch keine Zeit hast, kann ich deinen Besuch übernehmen. Am Donnerstag bist du abends wieder dran, oder?"
+        },
+        {
+          "speaker": "A",
+          "text": "Ja. Ich hole am Sonntag die Schlüssel und frage Tom, wo das Futter steht."
+        },
+        {
+          "speaker": "B",
+          "text": "Gut. Kannst du ihn auch nach der Nummer seiner Tierarztpraxis fragen?"
+        },
+        {
+          "speaker": "A",
+          "text": "Klar. Nach jedem Besuch schreiben wir uns kurz, damit wir wissen, dass die Katze versorgt ist."
+        },
+        {
+          "speaker": "B",
+          "text": "Abgemacht. Ich gehe jeden Morgen und am Mittwochabend hin. Die anderen Abende übernimmst du."
+        }
+      ]
+    },
+    {
+      "id": "sprechen-06",
+      "title": "Einen Stand auf dem Flohmarkt organisieren",
+      "situation": "Sie haben zu Hause Dinge, die Sie nicht mehr brauchen. Zusammen wollen Sie sie auf einem Flohmarkt verkaufen.",
+      "structure": [
+        "Wählen Sie einen Markt und klären Sie die Standgebühr.",
+        "Entscheiden Sie, welche Sachen mitkommen und welche Preise Sie verlangen.",
+        "Planen Sie den Transport und besprechen Sie, wer Tisch und Wechselgeld mitbringt.",
+        "Teilen Sie die Zeiten am Stand auf und besprechen Sie, was mit den übrigen Sachen passiert."
+      ],
+      "phrases": [
+        "Sollen wir die Kinderbücher einzeln oder als Paket verkaufen?",
+        "Was am Ende übrig bleibt, könnten wir einem Sozialkaufhaus geben."
+      ],
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Ich habe einen Flohmarkt an der Schule gefunden. Der Stand kostet zehn Euro, und wir könnten uns die Gebühr teilen."
+        },
+        {
+          "speaker": "B",
+          "text": "Das passt. Ich bringe Kleidung und ein paar Bücher mit. Sollen wir die Kinderbücher einzeln oder als Paket verkaufen?"
+        },
+        {
+          "speaker": "A",
+          "text": "Einzeln würde ich zwei Euro nehmen. Wer drei kauft, könnte fünf Euro bezahlen."
+        },
+        {
+          "speaker": "B",
+          "text": "Gute Idee. Ich kann einen Klapptisch mitbringen. Hast du genug Kleingeld für die Kasse?"
+        },
+        {
+          "speaker": "A",
+          "text": "Ja, ich bringe Wechselgeld mit. Ich kann von acht bis elf am Stand bleiben."
+        },
+        {
+          "speaker": "B",
+          "text": "Dann übernehme ich bis zum Schluss. Was am Ende übrig bleibt, könnten wir einem Sozialkaufhaus geben."
+        },
+        {
+          "speaker": "A",
+          "text": "Einverstanden. Ich melde den Stand heute an und frage, ab wann wir aufbauen dürfen."
+        },
+        {
+          "speaker": "B",
+          "text": "Gut, dann sehen wir uns am Samstag um halb acht am Schulhof und tragen die Sachen zusammen rein."
+        }
+      ]
+    },
+    {
+      "id": "sprechen-07",
+      "title": "Einen Freund vom Bahnhof abholen",
+      "situation": "Ein Freund kommt zum ersten Mal in Ihre Stadt. Sein Zug kommt an, während eine Person von Ihnen noch arbeitet.",
+      "structure": [
+        "Klären Sie die Ankunftszeit und vereinbaren Sie einen gut erkennbaren Treffpunkt.",
+        "Entscheiden Sie, wer den Freund abholt und wie er zur Unterkunft kommt.",
+        "Besprechen Sie, was Sie bei einer Verspätung tun.",
+        "Planen Sie, wann Sie sich später zu dritt treffen."
+      ],
+      "phrases": [
+        "Könnten wir uns vor dem Haupteingang treffen, damit er uns leichter findet?",
+        "Falls der Zug später ankommt, kann ich ihn nach der Arbeit abholen."
+      ],
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Pauls Zug kommt morgen um 16.20 Uhr an. Ich habe noch bis fünf einen Termin."
+        },
+        {
+          "speaker": "B",
+          "text": "Ich kann ihn abholen. Könnten wir uns vor dem Haupteingang treffen, damit er uns leichter findet?"
+        },
+        {
+          "speaker": "A",
+          "text": "Ja, ich schicke ihm ein Foto vom Eingang. Wie kommt ihr dann zur Unterkunft?"
+        },
+        {
+          "speaker": "B",
+          "text": "Mit dem Bus. Ich nehme ihn mit bis zur Haltestelle vor dem Hotel."
+        },
+        {
+          "speaker": "A",
+          "text": "Falls der Zug später ankommt, kann ich ihn nach der Arbeit abholen. Ich bin vom Büro in zehn Minuten am Bahnhof."
+        },
+        {
+          "speaker": "B",
+          "text": "Gut, dann sehe ich um vier nach, ob er pünktlich ist, und schreibe dir."
+        },
+        {
+          "speaker": "A",
+          "text": "Wollen wir uns danach um halb sieben zu dritt beim Restaurant neben dem Hotel treffen?"
+        },
+        {
+          "speaker": "B",
+          "text": "Passt. Ich schicke Paul gleich den Plan mit dem Treffpunkt am Bahnhof und der Uhrzeit fürs Essen."
+        }
+      ]
+    },
+    {
+      "id": "sprechen-08",
+      "title": "Eine Lerngruppe gründen",
+      "situation": "Zwei Wochen vor der B1-Prüfung möchten Sie mit anderen aus Ihrem Kurs regelmäßig üben.",
+      "structure": [
+        "Klären Sie, welche Prüfungsteile die Gruppe besonders üben möchte.",
+        "Einigen Sie sich auf Termine und einen ruhigen Ort oder ein Online-Treffen.",
+        "Verteilen Sie die Themen und die Vorbereitung der Materialien.",
+        "Legen Sie fest, wer den Plan in die Kursgruppe schickt."
+      ],
+      "phrases": [
+        "Für die mündliche Prüfung könnten wir zu zweit üben und uns danach Rückmeldung geben.",
+        "Wäre dir ein Treffen am Abend lieber, damit auch die Berufstätigen mitmachen können?"
+      ],
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Wir haben noch zwei Wochen bis zur Prüfung. Was sollten wir in der Lerngruppe zuerst üben?"
+        },
+        {
+          "speaker": "B",
+          "text": "Für die mündliche Prüfung könnten wir zu zweit üben und uns danach Rückmeldung geben. Viele finden auch das Schreiben schwierig."
+        },
+        {
+          "speaker": "A",
+          "text": "Dann üben wir am ersten Termin das Sprechen und am zweiten einen Brief. Geht Dienstag um vier?"
+        },
+        {
+          "speaker": "B",
+          "text": "Wäre dir ein Treffen am Abend lieber, damit auch die Berufstätigen mitmachen können? Um sieben könnten wahrscheinlich mehr Leute kommen."
+        },
+        {
+          "speaker": "A",
+          "text": "Stimmt. Dann nehmen wir Dienstag und Donnerstag um sieben. In der Bibliothek gibt es einen Gruppenraum."
+        },
+        {
+          "speaker": "B",
+          "text": "Den reserviere ich. Kannst du für Dienstag zwei Aufgaben zum gemeinsamen Planen mitbringen?"
+        },
+        {
+          "speaker": "A",
+          "text": "Ja, und du könntest für Donnerstag eine Schreibaufgabe aussuchen. Passt das?"
+        },
+        {
+          "speaker": "B",
+          "text": "Gern. Sobald der Raum bestätigt ist, schicke ich die Termine und den Plan in den Kurschat."
+        }
+      ]
+    },
+    {
+      "id": "sprechen-09",
+      "title": "Einen Filmabend mit Kindern planen",
+      "situation": "Sie möchten gemeinsam einen Filmabend für zwei Familien organisieren. Die Kinder sind unterschiedlich alt.",
+      "structure": [
+        "Suchen Sie einen Film aus, der für alle Kinder geeignet ist.",
+        "Klären Sie, bei wem der Abend stattfindet und wann er enden soll.",
+        "Planen Sie Snacks und fragen Sie nach Allergien.",
+        "Vereinbaren Sie, wer den Film besorgt und die Eltern informiert."
+      ],
+      "phrases": [
+        "Bei mir wäre genug Platz, aber wir müssten den Film schon um sechs starten.",
+        "Bevor wir Snacks kaufen, sollten wir die Eltern nach Allergien fragen."
+      ],
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Für den Filmabend würde ich einen Abenteuerfilm nehmen. Was meinst du?"
+        },
+        {
+          "speaker": "B",
+          "text": "Vielleicht lieber einen kurzen Zeichentrickfilm. Die jüngste ist erst fünf und bekommt bei manchen Filmen Angst."
+        },
+        {
+          "speaker": "A",
+          "text": "Du hast recht. Ich suche zwei Filme aus, die auch für kleine Kinder geeignet sind. Wo schauen wir sie?"
+        },
+        {
+          "speaker": "B",
+          "text": "Bei mir wäre genug Platz, aber wir müssten den Film schon um sechs starten. Dann sind alle bis acht wieder zu Hause."
+        },
+        {
+          "speaker": "A",
+          "text": "Das passt. Ich dachte an Popcorn und Apfelsaft. Bevor wir Snacks kaufen, sollten wir die Eltern nach Allergien fragen."
+        },
+        {
+          "speaker": "B",
+          "text": "Gute Idee. Ich frage in der Familiengruppe und schreibe gleich die Uhrzeit und meine Adresse dazu."
+        },
+        {
+          "speaker": "A",
+          "text": "Prima. Ich besorge den Film und kaufe am Freitag ein, wenn wir die Antworten haben."
+        },
+        {
+          "speaker": "B",
+          "text": "Gut, dann schicke ich die Einladung heute raus und bereite am Samstag das Wohnzimmer vor."
+        }
+      ]
+    },
+    {
+      "id": "sprechen-10",
+      "title": "Eine Fahrradtour vorbereiten",
+      "situation": "Sie möchten mit Freunden eine Fahrradtour unternehmen. Eine Person aus der Gruppe fährt selten Fahrrad.",
+      "structure": [
+        "Wählen Sie eine einfache Strecke und sprechen Sie über Länge und Pausen.",
+        "Legen Sie Startzeit und Treffpunkt fest.",
+        "Überlegen Sie, wer eine Luftpumpe und ein Reparaturset mitbringt.",
+        "Vereinbaren Sie, wie Sie die Route abkürzen können, falls jemand müde wird."
+      ],
+      "phrases": [
+        "Ich würde am Fluss entlangfahren, weil es dort kaum Steigungen gibt.",
+        "Wenn die Strecke zu lang wird, können wir ab der nächsten Station den Zug nehmen."
+      ],
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Welche Strecke nehmen wir am Sonntag? Lea ist seit Monaten kaum Fahrrad gefahren."
+        },
+        {
+          "speaker": "B",
+          "text": "Ich würde am Fluss entlangfahren, weil es dort kaum Steigungen gibt. Bis zum See sind es ungefähr zwölf Kilometer."
+        },
+        {
+          "speaker": "A",
+          "text": "Das klingt machbar. An der alten Brücke könnten wir eine Pause machen. Wann wollen wir los?"
+        },
+        {
+          "speaker": "B",
+          "text": "Wie wäre es um zehn am Bahnhof? Dort können auch die anderen mit dem Zug ankommen."
+        },
+        {
+          "speaker": "A",
+          "text": "Passt. Ich bringe eine Luftpumpe mit. Hast du etwas dabei, falls jemand einen platten Reifen hat?"
+        },
+        {
+          "speaker": "B",
+          "text": "Ich nehme mein Reparaturset mit. Wenn die Strecke zu lang wird, können wir ab der nächsten Station den Zug nehmen."
+        },
+        {
+          "speaker": "A",
+          "text": "Gut, ich schaue nach, ob wir die Fahrräder im Zug mitnehmen können."
+        },
+        {
+          "speaker": "B",
+          "text": "Dann schicke ich der Gruppe die Strecke mit der Pause an der Brücke und dem Treffpunkt um zehn."
+        }
+      ]
+    },
+    {
+      "id": "sprechen-11",
+      "title": "Ein Essen für die Kursgruppe kochen",
+      "situation": "Ihre Kursgruppe trifft sich am Wochenende zum gemeinsamen Abendessen. Sie beide kümmern sich um das Hauptgericht.",
+      "structure": [
+        "Fragen Sie nach Allergien und besprechen Sie, wer vegetarisch isst.",
+        "Wählen Sie ein Gericht und planen Sie die Menge für die Gruppe.",
+        "Vereinbaren Sie ein Budget und teilen Sie Einkauf und Kochen auf.",
+        "Klären Sie, wo Sie kochen und wie das Essen zum Treffen kommt."
+      ],
+      "phrases": [
+        "Wir könnten ein Gemüsecurry kochen, damit alle davon essen können.",
+        "Wenn du die Zutaten besorgst, fange ich schon am Nachmittag mit dem Kochen an."
+      ],
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Wir sollen für zwölf Leute kochen. Weißt du schon, ob jemand Allergien hat?"
+        },
+        {
+          "speaker": "B",
+          "text": "Eine Person isst vegetarisch. Wegen Allergien frage ich heute in der Gruppe nach."
+        },
+        {
+          "speaker": "A",
+          "text": "Wir könnten ein Gemüsecurry kochen, damit alle davon essen können. Wir könnten es mild machen und Reis dazu kochen."
+        },
+        {
+          "speaker": "B",
+          "text": "Das passt. Mit dreißig Euro müssten wir auskommen, wenn wir Gemüse der Saison nehmen."
+        },
+        {
+          "speaker": "A",
+          "text": "Einverstanden. Wenn du die Zutaten besorgst, fange ich schon am Nachmittag mit dem Kochen an. Bei mir ist genug Platz für zwei große Töpfe."
+        },
+        {
+          "speaker": "B",
+          "text": "Gut, ich bringe den Einkauf um zwei zu dir. Wie bekommen wir das Essen zum Kursraum?"
+        },
+        {
+          "speaker": "A",
+          "text": "Der Raum ist nur fünf Minuten entfernt. Ich besorge Behälter mit Deckel und trage einen davon."
+        },
+        {
+          "speaker": "B",
+          "text": "Dann hole ich dich um halb sieben ab und wir bringen die beiden Behälter zusammen hin."
+        }
+      ]
+    },
+    {
+      "id": "sprechen-12",
+      "title": "Einen Ausflug wegen Regen ändern",
+      "situation": "Sie haben für Sonntag eine Wanderung geplant. Laut Wetterbericht soll es den ganzen Tag regnen.",
+      "structure": [
+        "Klären Sie, ob der Termin bleiben soll oder ob Sie die Wanderung verschieben möchten.",
+        "Vergleichen Sie zwei Aktivitäten drinnen nach Kosten und Anfahrt.",
+        "Einigen Sie sich auf eine Alternative und vereinbaren Sie einen neuen Treffpunkt.",
+        "Entscheiden Sie, wer die Gruppe informiert und gegebenenfalls Plätze reserviert."
+      ],
+      "phrases": [
+        "Den Sonntag können wir gern lassen, aber bei dem Wetter wäre das Museum besser.",
+        "Soll ich gleich nachfragen, ob für unsere Gruppe noch Plätze frei sind?"
+      ],
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Für Sonntag ist den ganzen Tag Regen angekündigt. Sollen wir die Wanderung auf nächsten Samstag verschieben?"
+        },
+        {
+          "speaker": "B",
+          "text": "Den Sonntag können wir gern lassen, aber bei dem Wetter wäre das Museum besser. Wir könnten auch ins Kino gehen. Was meinst du?"
+        },
+        {
+          "speaker": "A",
+          "text": "Das Kino kostet zwölf Euro. Das Stadtmuseum kostet nur sechs, und wir kommen mit dem Bus hin."
+        },
+        {
+          "speaker": "B",
+          "text": "Dann bin ich fürs Museum. Soll ich gleich nachfragen, ob für unsere Gruppe noch Plätze frei sind?"
+        },
+        {
+          "speaker": "A",
+          "text": "Ja, bitte frag auch, ob für uns alle um elf Uhr genug Platz ist."
+        },
+        {
+          "speaker": "B",
+          "text": "Mache ich. Sollen wir uns um Viertel vor elf vor dem Museum treffen?"
+        },
+        {
+          "speaker": "A",
+          "text": "Das passt. Sobald du eine Antwort hast, schreibe ich der Gruppe, dass die Wanderung ausfällt und wo wir uns treffen."
+        },
+        {
+          "speaker": "B",
+          "text": "Gut, ich rufe dort heute Mittag an und gebe dir gleich Bescheid."
+        }
+      ]
+    },
+    {
+      "id": "sprechen-13",
+      "title": "Einen neuen Kollegen begrüßen",
+      "situation": "Am Montag beginnt ein neuer Kollege in Ihrem Team. Sie sollen seinen ersten Vormittag vorbereiten.",
+      "structure": [
+        "Besprechen Sie, wer den Kollegen am Eingang empfängt und ihm das Büro zeigt.",
+        "Klären Sie, was vor seinem Start am Arbeitsplatz bereitliegen muss.",
+        "Planen Sie, wann der Kollege das Team kennenlernt und Zeit für Fragen hat.",
+        "Teilen Sie die Aufgaben auf und prüfen Sie, ob der Zeitplan zu Ihren Terminen passt."
+      ],
+      "phrases": [
+        "Ich kann ihm um neun das Büro zeigen, bevor meine Besprechung beginnt.",
+        "Wie wäre es, wenn wir ihn beim gemeinsamen Mittagessen dem ganzen Team vorstellen?"
+      ],
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Unser neuer Kollege kommt am Montag. Kannst du ihn am Eingang abholen?"
+        },
+        {
+          "speaker": "B",
+          "text": "Ich kann ihm um neun das Büro zeigen, bevor meine Besprechung beginnt. Holst du bis dahin seinen Ausweis ab?"
+        },
+        {
+          "speaker": "A",
+          "text": "Ja, und ich prüfe vorher, ob sein Computer schon eingerichtet ist. Wann lernt er die anderen kennen?"
+        },
+        {
+          "speaker": "B",
+          "text": "Wie wäre es, wenn wir ihn beim gemeinsamen Mittagessen dem ganzen Team vorstellen? Dann müssen wir keinen extra Termin suchen."
+        },
+        {
+          "speaker": "A",
+          "text": "Gute Idee. Bis dahin kann er erst mal in Ruhe seine E-Mails lesen und sich anmelden."
+        },
+        {
+          "speaker": "B",
+          "text": "Meine Besprechung dauert bis elf. Danach habe ich eine halbe Stunde Zeit für seine Fragen."
+        },
+        {
+          "speaker": "A",
+          "text": "Prima. Ich schreibe dem Team, dass wir um zwölf zusammen in die Kantine gehen."
+        },
+        {
+          "speaker": "B",
+          "text": "Abgemacht. Ich empfange ihn um neun und bin ab elf wieder für ihn da."
+        }
+      ]
+    },
+    {
+      "id": "sprechen-14",
+      "title": "Einen Büchertausch organisieren",
+      "situation": "Im Nachbarschaftszentrum soll es einen Büchertausch geben. Sie beide helfen bei der Vorbereitung.",
+      "structure": [
+        "Wählen Sie einen Termin und klären Sie, wie viele Tische Sie brauchen.",
+        "Legen Sie fest, welche Bücher mitgebracht und wie sie sortiert werden.",
+        "Planen Sie, wie die Nachbarschaft von der Aktion erfährt.",
+        "Verteilen Sie Aufbau und Betreuung und entscheiden Sie, was mit übrigen Büchern passiert."
+      ],
+      "phrases": [
+        "Damit man schneller etwas findet, könnten wir Kinderbücher auf einen eigenen Tisch legen.",
+        "Ich frage in der Stadtbibliothek nach, ob sie die übrigen Bücher gebrauchen kann."
+      ],
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Wann sollen wir den Büchertausch machen? Am Samstag könnten wir ab zwei ins Nachbarschaftszentrum."
+        },
+        {
+          "speaker": "B",
+          "text": "Das passt. Damit man schneller etwas findet, könnten wir Kinderbücher auf einen eigenen Tisch legen. Für die anderen Bücher reicht ein zweiter Tisch."
+        },
+        {
+          "speaker": "A",
+          "text": "Gut. Wollen wir festlegen, dass jede Person höchstens fünf Bücher mitbringt?"
+        },
+        {
+          "speaker": "B",
+          "text": "Ja, und die Bücher sollten sauber und gut erhalten sein. Wie machen wir die Aktion bekannt?"
+        },
+        {
+          "speaker": "A",
+          "text": "Ich hänge am Montag Zettel in den Hauseingängen auf. Kannst du am Samstag mit mir die Tische aufstellen?"
+        },
+        {
+          "speaker": "B",
+          "text": "Gern. Ich frage in der Stadtbibliothek nach, ob sie die übrigen Bücher gebrauchen kann. Dann wissen wir, wohin wir sie am Ende bringen können."
+        },
+        {
+          "speaker": "A",
+          "text": "Prima. Ich bin ab halb zwei da und erkläre den Besuchern, wie der Tausch funktioniert."
+        },
+        {
+          "speaker": "B",
+          "text": "Dann komme ich auch um halb zwei und kümmere mich später um die Bücher, die noch da sind."
+        }
+      ]
+    },
+    {
+      "id": "sprechen-15",
+      "title": "Ein kleines Fußballturnier planen",
+      "situation": "Ihr Sportverein möchte ein Turnier für Freizeitmannschaften veranstalten. Sie übernehmen gemeinsam einen Teil der Organisation.",
+      "structure": [
+        "Wählen Sie einen Termin und einen geeigneten Sportplatz.",
+        "Besprechen Sie, wie sich Mannschaften anmelden und wie lange ein Spiel dauert.",
+        "Klären Sie, wer Pfeifen, Bälle und Getränke besorgt.",
+        "Verteilen Sie die Aufgaben am Turniertag und planen Sie ausreichend Pausen."
+      ],
+      "phrases": [
+        "Wenn jede Mannschaft mindestens dreimal spielen soll, brauchen wir kürzere Spiele.",
+        "Ich kann die Anmeldungen sammeln, wenn du den Spielplan machst."
+      ],
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Der Platz am Vereinsheim wäre am Samstag frei. Wollen wir um zehn anfangen?"
+        },
+        {
+          "speaker": "B",
+          "text": "Zehn Uhr passt. Bisher haben sich sechs Mannschaften gemeldet. Wenn jede Mannschaft mindestens dreimal spielen soll, brauchen wir kürzere Spiele."
+        },
+        {
+          "speaker": "A",
+          "text": "Dann planen wir pro Spiel zweimal zehn Minuten und dazwischen fünf Minuten Pause."
+        },
+        {
+          "speaker": "B",
+          "text": "Gut. Bis Mittwoch sollten sich die Teams per E-Mail anmelden. Wer macht den Spielplan?"
+        },
+        {
+          "speaker": "A",
+          "text": "Ich mache ihn, sobald ich die Namen habe. Kannst du prüfen, ob der Verein genug Bälle und Pfeifen hat?"
+        },
+        {
+          "speaker": "B",
+          "text": "Ich kann die Anmeldungen sammeln, wenn du den Spielplan machst. Nach den Bällen und Pfeifen frage ich heute."
+        },
+        {
+          "speaker": "A",
+          "text": "Danke. Ich besorge Wasser und plane nach der ersten Runde eine längere Pause ein."
+        },
+        {
+          "speaker": "B",
+          "text": "Abgemacht. Ich bestätige den Platz und sage den Mannschaften, dass sie um halb zehn da sein sollen."
+        }
+      ]
+    },
+    {
+      "id": "sprechen-16",
+      "title": "Einer Nachbarin nach der Operation helfen",
+      "situation": "Ihre Nachbarin kommt aus dem Krankenhaus nach Hause und kann in der ersten Woche keine schweren Taschen tragen.",
+      "structure": [
+        "Klären Sie, wobei die Nachbarin im Alltag Hilfe möchte.",
+        "Planen Sie, wann Sie einkaufen und ob Sie ihr weitere Dinge abnehmen können.",
+        "Teilen Sie die Tage entsprechend Ihrer Arbeitszeiten auf.",
+        "Vereinbaren Sie, wie die Nachbarin Sie erreicht, falls sie zusätzlich etwas braucht."
+      ],
+      "phrases": [
+        "Wir könnten sie zuerst fragen, welche Einkäufe sie für die Woche braucht.",
+        "Ich übernehme den Montag und den Donnerstag, wenn dir das passt."
+      ],
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Frau Becker kommt am Montag nach Hause. Wie können wir ihr in der ersten Woche helfen?"
+        },
+        {
+          "speaker": "B",
+          "text": "Wir könnten sie zuerst fragen, welche Einkäufe sie für die Woche braucht. Vielleicht braucht sie auch Hilfe mit dem Müll."
+        },
+        {
+          "speaker": "A",
+          "text": "Stimmt. Am Dienstag und Freitag habe ich frei. Da kann ich je nach Bedarf einkaufen oder den Müll runterbringen."
+        },
+        {
+          "speaker": "B",
+          "text": "Ich übernehme den Montag und den Donnerstag, wenn dir das passt. An den anderen Tagen kann sie uns bei Bedarf anrufen."
+        },
+        {
+          "speaker": "A",
+          "text": "Das passt. Sollen wir ihr unsere Nummern auf einen Zettel schreiben? Sie benutzt ihr Handy nicht so oft."
+        },
+        {
+          "speaker": "B",
+          "text": "Ja, ich bringe ihr den Zettel am Montag vorbei und frage, ob wir etwas aus der Apotheke holen sollen."
+        },
+        {
+          "speaker": "A",
+          "text": "Gut. Schreib mir danach, was du schon besorgt hast, damit wir nichts doppelt kaufen."
+        },
+        {
+          "speaker": "B",
+          "text": "Mache ich. Du gehst am Dienstag und Freitag hin, ich am Montag und Donnerstag."
+        }
+      ]
+    },
+    {
+      "id": "sprechen-17",
+      "title": "Gästen die eigene Stadt zeigen",
+      "situation": "Zwei Freunde sind zum ersten Mal in Ihrer Stadt und haben nur einen Nachmittag Zeit. Einer von ihnen kann nicht lange laufen.",
+      "structure": [
+        "Schlagen Sie zwei gut erreichbare Ziele vor.",
+        "Planen Sie eine kurze Strecke mit öffentlichen Verkehrsmitteln und einer Pause.",
+        "Klären Sie, wann Sie starten und bis wann die Gäste zurück sein müssen.",
+        "Einigen Sie sich auf die Route und entscheiden Sie, wer die Verbindung heraussucht."
+      ],
+      "phrases": [
+        "Wir könnten mit der Straßenbahn bis zum Marktplatz fahren, dann müssen wir weniger laufen.",
+        "Nach dem Rathaus würde ich eine Pause in einem Café einplanen."
+      ],
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Unsere Gäste sind nur von zwei bis sechs da. Das Rathaus und den Stadtpark würde ich ihnen gern zeigen."
+        },
+        {
+          "speaker": "B",
+          "text": "Wir könnten mit der Straßenbahn bis zum Marktplatz fahren, dann müssen wir weniger laufen. Das Rathaus ist gleich neben der Haltestelle."
+        },
+        {
+          "speaker": "A",
+          "text": "Gute Idee. Der Park ist von dort noch zehn Minuten zu Fuß. Ob das für Erik zu weit ist?"
+        },
+        {
+          "speaker": "B",
+          "text": "Nach dem Rathaus würde ich eine Pause in einem Café einplanen. Danach können wir Erik fragen, ob er noch in den Park möchte."
+        },
+        {
+          "speaker": "A",
+          "text": "Einverstanden. Danach können wir je nach Zeit noch kurz in den Park oder direkt zum Bahnhof fahren."
+        },
+        {
+          "speaker": "B",
+          "text": "Wir sollten spätestens um halb sechs am Bahnhof sein. Kannst du die Verbindungen heraussuchen?"
+        },
+        {
+          "speaker": "A",
+          "text": "Ja, ich suche die Straßenbahn ab zwei Uhr und eine Verbindung zurück."
+        },
+        {
+          "speaker": "B",
+          "text": "Prima. Ich schreibe den beiden, dass ich sie um zwei am Bahnhof treffe und wir zuerst zum Rathaus fahren."
+        }
+      ]
+    },
+    {
+      "id": "sprechen-18",
+      "title": "Ein Gemeinschaftsbeet pflegen",
+      "situation": "Vor Ihrem Wohnhaus dürfen Sie ein kleines Beet anlegen. Mehrere Nachbarn möchten mithelfen.",
+      "structure": [
+        "Besprechen Sie, welche Pflanzen in das Beet passen und wer sie mitbringt.",
+        "Planen Sie einen Termin zum Pflanzen und klären Sie, welches Werkzeug fehlt.",
+        "Verteilen Sie das Gießen für die ersten Wochen.",
+        "Entscheiden Sie, wie Sie die Nachbarn um Hilfe bitten, wenn jemand im Urlaub ist."
+      ],
+      "phrases": [
+        "Kräuter wären praktisch, weil alle Nachbarn sie beim Kochen verwenden können.",
+        "Wollen wir einen Gießplan machen, damit das Beet auch im Urlaub versorgt ist?"
+      ],
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Was wollen wir vor dem Haus pflanzen? Das Beet bekommt morgens Sonne."
+        },
+        {
+          "speaker": "B",
+          "text": "Kräuter wären praktisch, weil alle Nachbarn sie beim Kochen verwenden können. Petersilie und Schnittlauch würden dort gut wachsen."
+        },
+        {
+          "speaker": "A",
+          "text": "Dann bringe ich die beiden am Samstag mit. Könntest du eine kleine Schaufel und etwas Erde organisieren?"
+        },
+        {
+          "speaker": "B",
+          "text": "Ja, ich frage bei den Nachbarn nach einer Schaufel. Wollen wir uns um elf am Beet treffen?"
+        },
+        {
+          "speaker": "A",
+          "text": "Das passt. Wollen wir einen Gießplan machen, damit das Beet auch im Urlaub versorgt ist? Im Juli bin ich nämlich zwei Wochen weg."
+        },
+        {
+          "speaker": "B",
+          "text": "Ich gieße in dieser Zeit mittwochs, aber am Wochenende brauche ich Hilfe."
+        },
+        {
+          "speaker": "A",
+          "text": "Ich frage Frau Yilmaz, ob sie samstags übernehmen kann. Den Plan hängen wir im Hausflur auf."
+        },
+        {
+          "speaker": "B",
+          "text": "Gut. Ich schreibe die Tage auf und bringe am Samstag die Erde mit."
+        }
+      ]
+    },
+    {
+      "id": "sprechen-19",
+      "title": "Gemeinsam einen Sprachkurs besuchen",
+      "situation": "Sie möchten nach dem B1-Kurs weiter Deutsch lernen. Ihre Arbeitszeiten sind unterschiedlich und Sie haben ein begrenztes Budget.",
+      "structure": [
+        "Klären Sie Ihre Lernziele, etwa freies Sprechen oder Vorbereitung auf B2.",
+        "Vergleichen Sie Termine, Kosten und Unterrichtsform.",
+        "Wählen Sie einen Kurs oder einen Probetermin, der beiden passt.",
+        "Vereinbaren Sie, wer freie Plätze und die Anmeldefrist erfragt."
+      ],
+      "phrases": [
+        "Ein Abendkurs passt mir besser, weil ich vormittags arbeite.",
+        "Bevor wir uns anmelden, würde ich gern wissen, ob es eine Probestunde gibt."
+      ],
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Wollen wir nach B1 direkt mit B2 anfangen oder erst mal mehr Sprechen üben?"
+        },
+        {
+          "speaker": "B",
+          "text": "Ich würde jetzt vor allem freier sprechen lernen. Ein Abendkurs passt mir besser, weil ich vormittags arbeite."
+        },
+        {
+          "speaker": "A",
+          "text": "Für mich passt ein Abendkurs, aber dienstags arbeite ich bis acht. Hast du einen Kurs am Donnerstag gefunden?"
+        },
+        {
+          "speaker": "B",
+          "text": "Ja, online am Donnerstag für achtzig Euro. Der Kurs vor Ort am Mittwoch kostet hundertzwanzig Euro."
+        },
+        {
+          "speaker": "A",
+          "text": "Online wäre innerhalb unseres Budgets. Bevor wir uns anmelden, würde ich gern wissen, ob es eine Probestunde gibt."
+        },
+        {
+          "speaker": "B",
+          "text": "Ich schreibe der Schule und frage auch, ob noch Plätze frei sind und wann die Anmeldung endet."
+        },
+        {
+          "speaker": "A",
+          "text": "Gut, wenn die Probestunde am Donnerstag ist, können wir beide teilnehmen."
+        },
+        {
+          "speaker": "B",
+          "text": "Abgemacht. Ich leite dir die Antwort weiter, und nach der Probestunde entscheiden wir gemeinsam."
+        }
+      ]
+    },
+    {
+      "id": "sprechen-20",
+      "title": "Für einen guten Zweck Kuchen verkaufen",
+      "situation": "Bei einem Schulfest möchten Sie mit einem Kuchenstand Geld für die Schulbibliothek sammeln.",
+      "structure": [
+        "Klären Sie, welche Kuchen Sie anbieten und wie Sie die Zutaten kennzeichnen.",
+        "Legen Sie Preise fest und organisieren Sie Kasse und Wechselgeld.",
+        "Verteilen Sie Backen, Aufbau und Verkauf.",
+        "Vereinbaren Sie, wer das Geld zählt und an die Schule übergibt."
+      ],
+      "phrases": [
+        "Wir sollten aufschreiben, welche Kuchen Nüsse enthalten.",
+        "Wenn jedes Stück zwei Euro kostet, ist das Bezahlen am Stand einfacher."
+      ],
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Ich würde beim Schulfest Apfelkuchen und Schokomuffins verkaufen. Was kannst du backen?"
+        },
+        {
+          "speaker": "B",
+          "text": "Ich kann einen Nusskuchen machen. Wir sollten aufschreiben, welche Kuchen Nüsse enthalten. Dann können die Eltern selbst nachsehen."
+        },
+        {
+          "speaker": "A",
+          "text": "Gut, ich mache Schilder mit den Zutaten. Was sollen wir für ein Stück verlangen?"
+        },
+        {
+          "speaker": "B",
+          "text": "Wenn jedes Stück zwei Euro kostet, ist das Bezahlen am Stand einfacher. Für die Muffins könnten wir denselben Preis nehmen."
+        },
+        {
+          "speaker": "A",
+          "text": "Einverstanden. Ich bringe Wechselgeld und eine Kasse. Wann wollen wir aufbauen?"
+        },
+        {
+          "speaker": "B",
+          "text": "Das Fest beginnt um zwei. Treffen wir uns um eins am Eingang? Ich kann dann bis vier beim Verkauf bleiben."
+        },
+        {
+          "speaker": "A",
+          "text": "Prima, danach übernehme ich. Wer zählt am Ende das Geld für die Schulbibliothek?"
+        },
+        {
+          "speaker": "B",
+          "text": "Das machen wir zusammen. Ich gebe es danach im Schulbüro ab."
+        }
+      ]
+    },
+    {
+      "id": "sprechen-21",
+      "title": "Nach einem verpassten Anschluss umplanen",
+      "situation": "Auf dem Weg zu einem Konzert haben Sie Ihren Anschlusszug verpasst. Sie möchten möglichst noch vor Beginn ankommen.",
+      "structure": [
+        "Prüfen Sie, wie viel Zeit bis zum Konzert bleibt und wo es stattfindet.",
+        "Vergleichen Sie eine spätere Bahnverbindung mit einer anderen Anfahrt.",
+        "Wählen Sie eine bezahlbare Möglichkeit und planen Sie den restlichen Weg.",
+        "Entscheiden Sie, wer am Veranstaltungsort nach einem späteren Einlass fragt."
+      ],
+      "phrases": [
+        "Wenn wir die nächste Bahn nehmen, kommen wir erst nach Beginn an.",
+        "Ich rufe beim Veranstalter an und frage, ob wir später noch in den Saal dürfen."
+      ],
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Das Konzert beginnt um acht, und wir haben noch fünfunddreißig Minuten. Wann fährt die nächste Bahn?"
+        },
+        {
+          "speaker": "B",
+          "text": "Wenn wir die nächste Bahn nehmen, kommen wir erst nach Beginn an. Sie fährt erst in zwanzig Minuten, und die Fahrt dauert eine halbe Stunde."
+        },
+        {
+          "speaker": "A",
+          "text": "Ein Taxi braucht etwa fünfundzwanzig Minuten, kostet aber dreißig Euro. Wäre die Hälfte für dich in Ordnung?"
+        },
+        {
+          "speaker": "B",
+          "text": "Fünfzehn Euro gehen. Wenn gleich ein Taxi da ist, haben wir noch Zeit bis zum Einlass."
+        },
+        {
+          "speaker": "A",
+          "text": "Ich sehe am Ausgang nach, ob dort eins steht. Kannst du so lange klären, was bei einer Verspätung passiert?"
+        },
+        {
+          "speaker": "B",
+          "text": "Ich rufe beim Veranstalter an und frage, ob wir später noch in den Saal dürfen. Dann wissen wir, ob sich die Fahrt auch bei Stau lohnt."
+        },
+        {
+          "speaker": "A",
+          "text": "Gut, die Adresse habe ich auf dem Ticket. Vom Taxistand vor der Halle sind es zwei Minuten zu Fuß."
+        },
+        {
+          "speaker": "B",
+          "text": "Dann treffen wir uns jetzt am Bahnhofsausgang und nehmen ein Taxi, sobald eins frei ist."
+        }
+      ]
+    },
+    {
+      "id": "sprechen-22",
+      "title": "Einen Spielenachmittag im Seniorenheim gestalten",
+      "situation": "Sie besuchen ein Seniorenheim und dürfen dort einen gemeinsamen Spielenachmittag anbieten.",
+      "structure": [
+        "Wählen Sie Spiele, die man leicht erklären und im Sitzen spielen kann.",
+        "Klären Sie mit dem Heim, wie viele Personen teilnehmen und wie lange Sie bleiben.",
+        "Planen Sie Material, Getränke und Pausen.",
+        "Verteilen Sie, wer die Spiele anleitet und wer bei Fragen hilft."
+      ],
+      "phrases": [
+        "Ein Bilderquiz wäre gut, weil auch größere Gruppen mitmachen können.",
+        "Ich kann die Regeln erklären, während du die Karten verteilst."
+      ],
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Welche Spiele könnten wir für den Nachmittag im Seniorenheim mitbringen?"
+        },
+        {
+          "speaker": "B",
+          "text": "Ein Bilderquiz wäre gut, weil auch größere Gruppen mitmachen können. Danach könnten wir Karten spielen, falls sich eine kleinere Gruppe dafür findet."
+        },
+        {
+          "speaker": "A",
+          "text": "Gern. Ich frage das Heim, wie viele Personen teilnehmen und ob eine Stunde passt."
+        },
+        {
+          "speaker": "B",
+          "text": "Gut. Ich drucke große Bilder aus und bringe ein Kartenspiel mit. Gibt es dort Getränke?"
+        },
+        {
+          "speaker": "A",
+          "text": "Ich kläre das beim Anruf. Nach dem Quiz könnten wir zehn Minuten Pause machen."
+        },
+        {
+          "speaker": "B",
+          "text": "Das passt. Ich kann die Regeln erklären, während du die Karten verteilst."
+        },
+        {
+          "speaker": "A",
+          "text": "Einverstanden. Beim Quiz halte ich die Bilder hoch und helfe denen, die sie schlecht sehen."
+        },
+        {
+          "speaker": "B",
+          "text": "Prima. Sobald das Heim die Zeit bestätigt, treffen wir uns eine Viertelstunde früher zum Aufbau."
+        }
+      ]
+    },
+    {
+      "id": "sprechen-23",
+      "title": "Im Viertel Müll sammeln",
+      "situation": "Auf dem Spielplatz und den Wegen in Ihrem Viertel liegt viel Müll. Sie möchten mit Nachbarn eine gemeinsame Aufräumaktion organisieren.",
+      "structure": [
+        "Grenzen Sie das Gebiet ein und vereinbaren Sie einen Treffpunkt.",
+        "Klären Sie, welche Ausrüstung Sie für die Aktion benötigen.",
+        "Besprechen Sie, wie Sie Helfer finden und das Sammelgebiet aufteilen.",
+        "Vereinbaren Sie, wer sich bei der Stadt nach der Abholung der Säcke erkundigt."
+      ],
+      "phrases": [
+        "Wir teilen uns am besten in zwei Gruppen auf, damit wir beide Wege schaffen.",
+        "Ich erkundige mich bei der Stadt, wo wir die vollen Müllsäcke abstellen können."
+      ],
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Auf dem Spielplatz und auf den beiden Wegen liegt viel Müll. Wollen wir uns am Samstag um zehn am Spielplatz treffen?"
+        },
+        {
+          "speaker": "B",
+          "text": "Ja. Wir teilen uns am besten in zwei Gruppen auf, damit wir beide Wege schaffen. Eine Gruppe kann zuerst den Spielplatz sauber machen."
+        },
+        {
+          "speaker": "A",
+          "text": "Gut. Ich bringe Handschuhe und Müllsäcke mit. Kennst du jemanden, der Greifzangen hat?"
+        },
+        {
+          "speaker": "B",
+          "text": "Das Nachbarschaftszentrum verleiht welche. Ich frage dort nach und hänge einen Zettel im Supermarkt auf."
+        },
+        {
+          "speaker": "A",
+          "text": "Prima. Ich schreibe auch in den Hauschat. Wohin bringen wir danach die Säcke?"
+        },
+        {
+          "speaker": "B",
+          "text": "Ich erkundige mich bei der Stadt, wo wir die vollen Müllsäcke abstellen können. Vielleicht kann der Stadtservice sie direkt abholen."
+        },
+        {
+          "speaker": "A",
+          "text": "Dann teilen wir die Gruppen am Treffpunkt ein und sammeln bis zwölf."
+        },
+        {
+          "speaker": "B",
+          "text": "Einverstanden. Sobald die Stadt antwortet, schreibe ich allen, wo wir die Säcke abgeben."
+        }
+      ]
+    },
+    {
+      "id": "sprechen-24",
+      "title": "Einen gebrauchten Schreibtisch abholen",
+      "situation": "Sie haben online einen gebrauchten Schreibtisch gefunden. Er muss bis Freitag abgeholt werden und passt wahrscheinlich nicht ins Auto.",
+      "structure": [
+        "Klären Sie Maße, Preis und mögliche Abholzeiten mit dem Verkäufer.",
+        "Besprechen Sie, ob der Tisch zerlegt werden kann oder ob Sie ein größeres Fahrzeug brauchen.",
+        "Entscheiden Sie, wer Werkzeug und Hilfe zum Tragen organisiert.",
+        "Legen Sie einen Abholtermin fest und vereinbaren Sie, wer ihn bestätigt."
+      ],
+      "phrases": [
+        "Könnten wir den Tisch vor Ort auseinanderbauen, damit er ins Auto passt?",
+        "Falls das nicht geht, frage ich meinen Bruder, ob er uns seinen Transporter leiht."
+      ],
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Der Verkäufer möchte vierzig Euro und hat am Donnerstag nach sechs Zeit. Der Tisch ist aber anderthalb Meter breit."
+        },
+        {
+          "speaker": "B",
+          "text": "Könnten wir den Tisch vor Ort auseinanderbauen, damit er ins Auto passt? Dann brauchen wir kein größeres Auto."
+        },
+        {
+          "speaker": "A",
+          "text": "Ich frage den Verkäufer, ob man die Beine abschrauben kann. Wer bringt das Werkzeug?"
+        },
+        {
+          "speaker": "B",
+          "text": "Ich nehme einen Schraubendreher mit. Falls das nicht geht, frage ich meinen Bruder, ob er uns seinen Transporter leiht."
+        },
+        {
+          "speaker": "A",
+          "text": "Danke. Die Tischplatte ist schwer. Kann dein Bruder auch beim Tragen helfen?"
+        },
+        {
+          "speaker": "B",
+          "text": "Ich frage ihn. Wenn er keine Zeit hat, kommt Tim bestimmt mit."
+        },
+        {
+          "speaker": "A",
+          "text": "Gut. Dann bestätige ich dem Verkäufer Donnerstag um halb sieben und schicke dir die Adresse."
+        },
+        {
+          "speaker": "B",
+          "text": "Abgemacht. Ich gebe dir heute Abend Bescheid, mit welchem Auto wir fahren und wer mitkommt."
+        }
+      ]
+    },
+    {
+      "id": "sprechen-25",
+      "title": "Eine Fotoausstellung vorbereiten",
+      "situation": "In Ihrem Deutschkurs haben alle Fotos zum Thema „Mein Alltag“ gemacht. In der Sprachschule soll daraus eine kleine Ausstellung entstehen.",
+      "structure": [
+        "Einigen Sie sich darauf, wie viele Fotos gezeigt und wie sie ausgewählt werden.",
+        "Planen Sie kurze Bildtexte und klären Sie, wer Druck und Material organisiert.",
+        "Vereinbaren Sie einen Termin für den Aufbau und besprechen Sie die Einladungen.",
+        "Verteilen Sie die Aufgaben bei der Eröffnung und planen Sie den Abbau."
+      ],
+      "phrases": [
+        "Zu jedem Foto könnten wir zwei Sätze schreiben, damit die Besucher die Geschichte dahinter verstehen.",
+        "Wenn du die Einladungen verschickst, kümmere ich mich um den Druck."
+      ],
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Wir haben dreißig Fotos aus dem Kurs. Wie viele passen in den Flur der Sprachschule?"
+        },
+        {
+          "speaker": "B",
+          "text": "Zwölf müssten passen. Wir könnten im Kurs abstimmen und darauf achten, dass möglichst viele Leute vertreten sind."
+        },
+        {
+          "speaker": "A",
+          "text": "Gute Idee. Zu jedem Foto könnten wir zwei Sätze schreiben, damit die Besucher die Geschichte dahinter verstehen."
+        },
+        {
+          "speaker": "B",
+          "text": "Ja, ich bitte alle, zu ihrem ausgewählten Bild einen kurzen Text zu schreiben. Wer organisiert den Druck?"
+        },
+        {
+          "speaker": "A",
+          "text": "Wenn du die Einladungen verschickst, kümmere ich mich um den Druck. Kannst du auch nachfragen, ob wir die Wand am Donnerstag nutzen dürfen?"
+        },
+        {
+          "speaker": "B",
+          "text": "Mache ich. Wenn wir am Donnerstag aufbauen, könnten wir die Ausstellung am Freitag nach dem Kurs eröffnen."
+        },
+        {
+          "speaker": "A",
+          "text": "Passt. Ich begrüße am Freitag die Gäste. Kannst du am Montag beim Abhängen und Aufräumen helfen?"
+        },
+        {
+          "speaker": "B",
+          "text": "Klar. Ich sage der Schule Bescheid und bringe zum Aufbau Klebepunkte und eine Schere mit."
+        }
+      ]
+    }
+  ]
+}

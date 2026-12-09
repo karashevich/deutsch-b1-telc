@@ -1,8 +1,12 @@
 import { copyFile, mkdir } from 'node:fs/promises';
+import { dirname } from 'node:path';
 
-const files = ['index.html', 'styles.css', 'app.mjs', 'i18n.mjs', 'progress.mjs', 'sprachbausteine-teil-2.json'];
+import { siteFiles } from './site-files.mjs';
+
 const dist = new URL('./dist/', import.meta.url);
 
-await mkdir(dist, { recursive: true });
-await Promise.all(files.map((file) => copyFile(new URL(file, import.meta.url), new URL(file, dist))));
+await Promise.all(siteFiles.map(async (file) => {
+  await mkdir(new URL(dirname(file) + '/', dist), { recursive: true });
+  await copyFile(new URL(file, import.meta.url), new URL(file, dist));
+}));
 console.log('Static site built in dist/');

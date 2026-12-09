@@ -1,0 +1,31 @@
+{
+  "exercises": [
+    {
+      "id": "sprechen-intro",
+      "title": "Einander kennenlernen",
+      "situation": "Lernen Sie Ihr Gegenüber kennen. Erzählen Sie etwas über sich, stellen Sie Fragen und gehen Sie auf die Antworten ein. Diese Stichpunkte helfen Ihnen. Die Prüfenden können auch eine weitere Frage stellen.",
+      "structure": [
+        "Begrüßen Sie Ihr Gegenüber und nennen Sie Ihren Namen.",
+        "Erzählen Sie, woher Sie kommen und wie Sie heute wohnen.",
+        "Sprechen Sie über Ihre Familie oder Ihren Alltag in der Schule, im Studium oder im Beruf.",
+        "Erzählen Sie, wo Sie Deutsch gelernt haben und welche Sprachen Sie sprechen. Sagen Sie zum Beispiel, seit wann und warum Sie sie lernen.",
+        "Stellen Sie Ihrem Gegenüber Fragen und reagieren Sie auf eine Antwort mit einem Kommentar oder einer Rückfrage."
+      ],
+      "phrases": [
+        "Ich komme ursprünglich aus … und wohne seit … in …",
+        "Ich arbeite als … / Zurzeit mache ich eine Ausbildung als …",
+        "Ich lerne Deutsch, weil …",
+        "Und wie ist das bei dir?",
+        "Das klingt interessant. Wie lange machst du das schon?"
+      ],
+      "dialogue": [
+        { "speaker": "A", "text": "Hallo, ich heiße Julia. Ich komme aus Krakau und wohne seit einem Jahr in Leipzig. Woher kommst du?" },
+        { "speaker": "B", "text": "Ich bin Samir und komme aus Tunis. Jetzt wohne ich in Halle. Wohnst du allein in Leipzig?" },
+        { "speaker": "A", "text": "Nein, ich wohne mit meiner Schwester in einer kleinen Wohnung. Ich arbeite in einem Hotel. Was machst du beruflich?" },
+        { "speaker": "B", "text": "Ich mache eine Ausbildung als Elektriker. Mein Deutschkurs ist abends. Wo hast du Deutsch gelernt?" },
+        { "speaker": "A", "text": "Zuerst in Polen, jetzt in einem Kurs in Leipzig. Ich spreche außerdem Polnisch und Englisch. Was machst du in deiner Freizeit?" },
+        { "speaker": "B", "text": "Am Wochenende spiele ich oft Fußball. Seit dem Kurs spiele ich manchmal auch mit anderen aus meiner Klasse." }
+      ]
+    }
+  ]
+}

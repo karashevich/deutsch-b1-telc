@@ -1,0 +1,1557 @@
+{
+  "level": "B1",
+  "section": "Lesen",
+  "part": 2,
+  "exercises": [
+    {
+      "id": "lesen-teil-2-01",
+      "title": "Eine Bibliothek für Dinge",
+      "text": "Als Nora Klein in ihre erste eigene Wohnung zog, brauchte sie eine Bohrmaschine, um Regale aufzuhängen. Für diesen einen Nachmittag wollte sie keine kaufen. In der Stadtbibliothek hörte sie von einem neuen Angebot: Dort kann man neben Büchern auch Werkzeuge und andere Gegenstände ausleihen.\n\nAngefangen hat das Projekt mit zwanzig Gegenständen, die der örtliche Handwerkerverein gespendet hat. Mittlerweile gibt es auch Nähmaschinen, Spiele und einen Beamer. Wer einen gültigen Bibliotheksausweis besitzt, bezahlt für das Ausleihen nichts extra. Anders als Bücher darf man die Gegenstände aber nur eine Woche behalten. Eine Verlängerung ist nur möglich, wenn niemand auf den Gegenstand wartet.\n\nNora reservierte die Bohrmaschine online. Abholen musste sie sie am Schalter, wo ein Mitarbeiter ihr auch die Bedienung erklärte. Zurückbringen darf man die Geräte nur während der Öffnungszeiten, weil das Team sie sofort auf Schäden prüft. Für den Sommer plant die Bibliothek außerdem kurze Kurse, in denen Interessierte lernen können, kleine Reparaturen selbst durchzuführen.",
+      "questions": [
+        {
+          "number": 1,
+          "prompt": "Warum wollte Nora eine Bohrmaschine ausleihen?",
+          "options": {
+            "a": "Sie wollte mit ihr einen Kurs besuchen.",
+            "b": "Ihre eigene Maschine war kaputt.",
+            "c": "Sie brauchte sie nur für eine kurze Arbeit."
+          },
+          "answer": "c",
+          "evidence": "Für diesen einen Nachmittag wollte sie keine kaufen."
+        },
+        {
+          "number": 2,
+          "prompt": "Woher kamen die ersten Gegenstände?",
+          "options": {
+            "a": "Aus einem Baumarkt in der Nähe.",
+            "b": "Von den Mitarbeitenden der Bibliothek.",
+            "c": "Von einem Verein aus der Stadt."
+          },
+          "answer": "c",
+          "evidence": "die der örtliche Handwerkerverein gespendet hat"
+        },
+        {
+          "number": 3,
+          "prompt": "Wann darf man ein Gerät länger behalten?",
+          "options": {
+            "a": "Wenn es niemand anderes reserviert hat.",
+            "b": "Wenn man es online bestellt hat.",
+            "c": "Wenn man dafür extra bezahlt."
+          },
+          "answer": "a",
+          "evidence": "wenn niemand auf den Gegenstand wartet"
+        },
+        {
+          "number": 4,
+          "prompt": "Was erfuhr Nora bei der Abholung?",
+          "options": {
+            "a": "Wie man online reserviert.",
+            "b": "Wie man das Gerät benutzt.",
+            "c": "Wo sie ein Regal kaufen kann."
+          },
+          "answer": "b",
+          "evidence": "wo ein Mitarbeiter ihr auch die Bedienung erklärte"
+        },
+        {
+          "number": 5,
+          "prompt": "Warum ist eine Rückgabe nachts nicht möglich?",
+          "options": {
+            "a": "Die Geräte passen nicht in den Rückgabekasten.",
+            "b": "Die Geräte müssen bei der Rückgabe kontrolliert werden.",
+            "c": "Die Rückgabe muss online angemeldet werden."
+          },
+          "answer": "b",
+          "evidence": "weil das Team sie sofort auf Schäden prüft"
+        }
+      ]
+    },
+    {
+      "id": "lesen-teil-2-02",
+      "title": "Ein neuer Weg zur Arbeit",
+      "text": "In Lindau wohnen viele Beschäftigte außerhalb der Innenstadt. Früher kam auch der Krankenpfleger David Meier fast immer mit dem Auto zur Arbeit. Der erste Bus fuhr zwar früh genug, aber nach seinem Spätdienst gab es keine Verbindung mehr in sein Dorf. Seit März testet der Landkreis deshalb einen Kleinbus, der nur fährt, wenn ihn jemand bestellt.\n\nEine Fahrt muss spätestens dreißig Minuten vor der Abfahrt gebucht werden. Wer kein Smartphone hat, kann die Zentrale anrufen. Man wählt eine Haltestelle in der Nähe, denn der Bus hält nicht direkt vor der Haustür. Bei der Buchung erfährt man, wann man an der Haltestelle sein soll. Unterwegs kann der Bus einen kleinen Umweg machen, um weitere Personen mitzunehmen.\n\nDavid nutzt das Angebot zwei- bis dreimal pro Woche. Wenn seine Kollegin zur gleichen Zeit Feierabend hat, fahren sie weiterhin zusammen in ihrem Auto. Der Landkreis entscheidet nach sechs Monaten, ob das Angebot bleibt. Dafür zählt er nicht nur die Fahrgäste, sondern fragt sie auch, zu welchen Zeiten ihnen noch Verbindungen fehlen.",
+      "questions": [
+        {
+          "number": 1,
+          "prompt": "Warum fuhr David früher meist mit dem Auto?",
+          "options": {
+            "a": "Nach späten Schichten kam er mit dem Bus nicht mehr nach Hause.",
+            "b": "Er musste sein Auto während der Arbeit benutzen.",
+            "c": "Vor Dienstbeginn fuhr kein Bus in die Stadt."
+          },
+          "answer": "a",
+          "evidence": "nach seinem Spätdienst gab es keine Verbindung mehr in sein Dorf"
+        },
+        {
+          "number": 2,
+          "prompt": "Wie kann man ohne Smartphone buchen?",
+          "options": {
+            "a": "Man meldet sich beim Fahrer.",
+            "b": "Man kauft ein Ticket an der Haltestelle.",
+            "c": "Man bestellt die Fahrt telefonisch."
+          },
+          "answer": "c",
+          "evidence": "Wer kein Smartphone hat, kann die Zentrale anrufen."
+        },
+        {
+          "number": 3,
+          "prompt": "Wo steigt man ein?",
+          "options": {
+            "a": "Direkt vor dem eigenen Haus.",
+            "b": "Immer am Hauptbahnhof.",
+            "c": "An einer ausgewählten Haltestelle."
+          },
+          "answer": "c",
+          "evidence": "Man wählt eine Haltestelle in der Nähe"
+        },
+        {
+          "number": 4,
+          "prompt": "Warum kann die Fahrt länger dauern?",
+          "options": {
+            "a": "Der Bus holt unterwegs andere Fahrgäste ab.",
+            "b": "Der Bus muss an jeder Haltestelle warten.",
+            "c": "Der Fahrer macht auf jeder Fahrt eine Pause."
+          },
+          "answer": "a",
+          "evidence": "um weitere Personen mitzunehmen"
+        },
+        {
+          "number": 5,
+          "prompt": "Was möchte der Landkreis zusätzlich zu den Fahrgastzahlen wissen?",
+          "options": {
+            "a": "Wann weitere Fahrten gebraucht werden.",
+            "b": "Wie lange die Fahrer schon dort arbeiten.",
+            "c": "Wie die Fahrgäste von dem Bus erfahren haben."
+          },
+          "answer": "a",
+          "evidence": "zu welchen Zeiten ihnen noch Verbindungen fehlen"
+        }
+      ]
+    },
+    {
+      "id": "lesen-teil-2-03",
+      "title": "Brot vom Vortag",
+      "text": "In einer Bäckerei in Kassel fiel der Verkäuferin Lale Yilmaz auf, dass abends oft ganze Körbe mit Brötchen übrig blieben. Die meisten waren noch gut. Für den nächsten Morgen erwarteten die Kundinnen und Kunden jedoch frische Ware. Deshalb schlug Lale vor, die übrigen Backwaren über eine App günstiger anzubieten.\n\nDie Nutzer buchen eine Tüte und bezahlen direkt in der App. Was genau in der Tüte steckt, erfahren sie erst bei der Abholung. Die Bäckerei weiß vorher nämlich selbst nicht, welche Produkte übrig bleiben. Abgeholt werden die Tüten in den letzten zwanzig Minuten vor Ladenschluss. So kann das Team fast bis zum Ende normal verkaufen.\n\nNicht alles landet in den Tüten: Sahnetorten werden wegen der kurzen Haltbarkeit nicht auf diesem Weg abgegeben. Was am Abend danach noch essbar ist, holt am nächsten Morgen eine soziale Einrichtung ab. Lale freut sich über die geringere Menge an Abfall. Inzwischen bringt ein Teil der Kundschaft eigene Stoffbeutel mit. Das war keine Voraussetzung für die Teilnahme, spart der Bäckerei aber zusätzlich Papier.",
+      "questions": [
+        {
+          "number": 1,
+          "prompt": "Was wollte Lale mit ihrer Idee erreichen?",
+          "options": {
+            "a": "Dass alle Waren morgens billiger verkauft werden.",
+            "b": "Dass die Bäckerei früher schließen kann.",
+            "c": "Dass genießbare Backwaren noch genutzt werden."
+          },
+          "answer": "c",
+          "evidence": "Deshalb schlug Lale vor, die übrigen Backwaren über eine App günstiger anzubieten."
+        },
+        {
+          "number": 2,
+          "prompt": "Warum kann man den Inhalt nicht vorab wählen?",
+          "options": {
+            "a": "Die App zeigt nur Fotos und keine Produktnamen.",
+            "b": "Die Tüten kommen aus einer anderen Filiale.",
+            "c": "Er hängt davon ab, was abends noch da ist."
+          },
+          "answer": "c",
+          "evidence": "Die Bäckerei weiß vorher nämlich selbst nicht, welche Produkte übrig bleiben."
+        },
+        {
+          "number": 3,
+          "prompt": "Wann holt man eine gebuchte Tüte ab?",
+          "options": {
+            "a": "Vor dem ersten Verkauf am Morgen.",
+            "b": "Kurz bevor der Laden schließt.",
+            "c": "Zu jeder Zeit nach dem Onlinekauf."
+          },
+          "answer": "b",
+          "evidence": "in den letzten zwanzig Minuten vor Ladenschluss"
+        },
+        {
+          "number": 4,
+          "prompt": "Welches Produkt fehlt in diesen Tüten grundsätzlich?",
+          "options": {
+            "a": "Brot.",
+            "b": "Brötchen.",
+            "c": "Sahnetorte."
+          },
+          "answer": "c",
+          "evidence": "Sahnetorten werden wegen der kurzen Haltbarkeit nicht auf diesem Weg abgegeben."
+        },
+        {
+          "number": 5,
+          "prompt": "Was gilt für mitgebrachte Stoffbeutel?",
+          "options": {
+            "a": "Sie sind freiwillig und verringern den Papierverbrauch.",
+            "b": "Sie werden gegen eine Gebühr verliehen.",
+            "c": "Sie sind nötig, um eine Tüte abzuholen."
+          },
+          "answer": "a",
+          "evidence": "Das war keine Voraussetzung für die Teilnahme, spart der Bäckerei aber zusätzlich Papier."
+        }
+      ]
+    },
+    {
+      "id": "lesen-teil-2-04",
+      "title": "Schwimmen lernen als Erwachsene",
+      "text": "Mariam Haddad hat das Schwimmen als Kind nie gelernt. Im Urlaub blieb sie immer am Ufer, auch wenn ihre Freundinnen ins Wasser gingen. Als sie von einem Schwimmkurs für Erwachsene erfuhr, meldete sie sich an. Wichtig war ihr, dass der Kurs nach Feierabend stattfand und auch für Menschen gedacht war, die noch nie in einem Schwimmbad waren.\n\nIn der ersten Stunde lernten die Teilnehmenden keine Schwimmtechnik. Stattdessen übten sie im flachen Becken, ruhig auszuatmen und kurz das Gesicht ins Wasser zu halten. Erst ab der dritten Stunde arbeitete die Trainerin mit Schwimmbrettern. Wer sich bei einer Übung unsicher fühlte, konnte am Beckenrand bleiben und später wieder mitmachen.\n\nNach acht Terminen schaffte Mariam eine Bahn ohne Pause. Ein Schwimmabzeichen bekam sie dafür nicht, weil der Kurs ohne Prüfung endete. Sie geht jetzt sonntags mit einer Kursteilnehmerin ins Bad. Zusammen zu üben hilft ihr, regelmäßig hinzugehen. Für den Aufbaukurs hat sie sich schon angemeldet. Dort möchte sie lernen, längere Strecken zu schwimmen, ohne danach völlig müde zu sein.",
+      "questions": [
+        {
+          "number": 1,
+          "prompt": "Was war Mariam bei der Wahl des Kurses wichtig?",
+          "options": {
+            "a": "Ihre Freundinnen hatten denselben Kurs gebucht.",
+            "b": "Der Termin passte nach der Arbeit, und Anfänger waren willkommen.",
+            "c": "Der Kurs fand am Wochenende im Freien statt."
+          },
+          "answer": "b",
+          "evidence": "dass der Kurs nach Feierabend stattfand und auch für Menschen gedacht war, die noch nie in einem Schwimmbad waren"
+        },
+        {
+          "number": 2,
+          "prompt": "Was stand zu Beginn des Kurses im Mittelpunkt?",
+          "options": {
+            "a": "Eine bestimmte Schwimmart zu beherrschen.",
+            "b": "Mit einem Brett eine ganze Bahn zurückzulegen.",
+            "c": "Sich im Wasser an Atmung und Bewegungen zu gewöhnen."
+          },
+          "answer": "c",
+          "evidence": "ruhig auszuatmen und kurz das Gesicht ins Wasser zu halten"
+        },
+        {
+          "number": 3,
+          "prompt": "Was durften unsichere Teilnehmer tun?",
+          "options": {
+            "a": "Ihre Übung in einem tieferen Becken machen.",
+            "b": "Bei einer Übung aussetzen und danach weitermachen.",
+            "c": "Die letzte Stunde durch eine Prüfung ersetzen."
+          },
+          "answer": "b",
+          "evidence": "konnte am Beckenrand bleiben und später wieder mitmachen"
+        },
+        {
+          "number": 4,
+          "prompt": "Warum erhielt Mariam kein Abzeichen?",
+          "options": {
+            "a": "Es gab gar keine Prüfung.",
+            "b": "Sie konnte noch keine ganze Bahn schwimmen.",
+            "c": "Sie hatte nicht alle Termine besucht."
+          },
+          "answer": "a",
+          "evidence": "weil der Kurs ohne Prüfung endete"
+        },
+        {
+          "number": 5,
+          "prompt": "Was möchte Mariam im nächsten Kurs verbessern?",
+          "options": {
+            "a": "Ihre Ausdauer beim Schwimmen.",
+            "b": "Den Sprung vom Beckenrand.",
+            "c": "Das Tauchen im tiefen Wasser."
+          },
+          "answer": "a",
+          "evidence": "längere Strecken zu schwimmen, ohne danach völlig müde zu sein"
+        }
+      ]
+    },
+    {
+      "id": "lesen-teil-2-05",
+      "title": "Gemüse vom Dach",
+      "text": "Auf dem Dach eines Parkhauses in Erfurt wachsen seit April Tomaten, Bohnen und Kräuter. Die Idee stammt von einer Gruppe aus dem Viertel. Sie hatte lange nach einer freien Fläche gesucht. Das Dach wurde gewählt, weil der obere Teil des Parkhauses selten voll war. Bevor die Stadt zustimmte, musste ein Fachmann allerdings prüfen, wie viel Gewicht das Gebäude tragen kann.\n\nDas Gemüse wächst in leichten Holzkisten. In mehreren Tonnen sammelt die Gruppe Regenwasser. In heißen Wochen reicht es nicht aus. Dann erlaubt die Hausverwaltung den Gärtnern, den Wasserhahn im Erdgeschoss zu benutzen. Für das Gießen gibt es einen Plan: Jeder trägt sich für einen Abend pro Woche ein. Wer verhindert ist, sucht selbst jemanden, der den Termin übernimmt.\n\nEs gibt keine Beete für einzelne Personen. Was reif ist, wird beim Treffen am Samstag aufgeteilt. Die Gruppe verschenkt noch übrig gebliebenes Gemüse an das Café neben dem Parkhaus. Für Besucher ist der Garten einmal im Monat geöffnet. Interessierte dürfen dann Fragen stellen und sich auf die Warteliste setzen lassen.",
+      "questions": [
+        {
+          "number": 1,
+          "prompt": "Warum kam das Dach für den Garten infrage?",
+          "options": {
+            "a": "Die oberste Parkebene hatte oft freie Plätze.",
+            "b": "Die Gruppe besaß das ganze Gebäude.",
+            "c": "Dort gab es bereits einen fertigen Garten."
+          },
+          "answer": "a",
+          "evidence": "weil der obere Teil des Parkhauses selten voll war"
+        },
+        {
+          "number": 2,
+          "prompt": "Was wurde vor der Zustimmung kontrolliert?",
+          "options": {
+            "a": "Ob es genug Parkplätze im Viertel gibt.",
+            "b": "Wie stark das Dach belastet werden kann.",
+            "c": "Wie hoch die Pflanzen werden können."
+          },
+          "answer": "b",
+          "evidence": "wie viel Gewicht das Gebäude tragen kann"
+        },
+        {
+          "number": 3,
+          "prompt": "Was geschieht, wenn das gesammelte Regenwasser nicht ausreicht?",
+          "options": {
+            "a": "Der Garten wird für mehrere Wochen geschlossen.",
+            "b": "Die Gruppe holt Wasser aus dem Gebäude.",
+            "c": "Die Stadt liefert Wasser in neuen Tonnen."
+          },
+          "answer": "b",
+          "evidence": "den Wasserhahn im Erdgeschoss zu benutzen"
+        },
+        {
+          "number": 4,
+          "prompt": "Wer organisiert Ersatz, wenn jemand nicht gießen kann?",
+          "options": {
+            "a": "Das Café neben dem Parkhaus.",
+            "b": "Die Person, die an dem Abend eingetragen ist.",
+            "c": "Die Hausverwaltung im Erdgeschoss."
+          },
+          "answer": "b",
+          "evidence": "Wer verhindert ist, sucht selbst jemanden, der den Termin übernimmt."
+        },
+        {
+          "number": 5,
+          "prompt": "Wie wird die Ernte verteilt?",
+          "options": {
+            "a": "Das gesamte Gemüse geht an das Café.",
+            "b": "Die Gruppe teilt sie beim wöchentlichen Treffen.",
+            "c": "Jeder erntet nur in seinem eigenen Beet."
+          },
+          "answer": "b",
+          "evidence": "Was reif ist, wird beim Treffen am Samstag aufgeteilt."
+        }
+      ]
+    },
+    {
+      "id": "lesen-teil-2-06",
+      "title": "Später ins Museum",
+      "text": "Das Stadtmuseum in Lübeck schloss lange Zeit um 17 Uhr. Bei einer Umfrage gaben viele Menschen an, dass sie es wegen ihrer Arbeitszeiten kaum besuchen konnten. Seit Mai bleibt das Museum deshalb donnerstags bis 21 Uhr geöffnet. An den anderen Tagen ändern sich die Zeiten nicht. Der Eintritt kostet abends genauso viel wie am Nachmittag.\n\nUm 19 Uhr gibt es eine kurze Führung durch einen einzigen Raum. Jeden Donnerstag ist ein anderer Raum an der Reihe. Das Museumsteam hat dieses Format gewählt, damit Besucherinnen und Besucher auch mit wenig Zeit etwas über die Sammlung erfahren. Die Teilnahme ist im Eintritt enthalten, die Plätze für die Führung müssen aber bis zum Vortag online reserviert werden.\n\nFür Eltern ist noch eine zweite Neuerung interessant: Kinder ab sechs Jahren können von 18 bis 20 Uhr in der Werkstatt malen, während ihre Eltern die Ausstellung besuchen. Das Material ist kostenlos. Wer nach dem Besuch noch etwas trinken will, sollte allerdings nicht mit dem Museumscafé rechnen. Es schließt weiterhin jeden Tag um 17 Uhr.",
+      "questions": [
+        {
+          "number": 1,
+          "prompt": "Was war der Anlass für die längere Öffnung?",
+          "options": {
+            "a": "Die Ausstellung benötigte einen neuen Raum.",
+            "b": "Viele Berufstätige konnten vorher kaum kommen.",
+            "c": "Die Besucher wollten morgens später beginnen."
+          },
+          "answer": "b",
+          "evidence": "dass sie es wegen ihrer Arbeitszeiten kaum besuchen konnten"
+        },
+        {
+          "number": 2,
+          "prompt": "Was passiert bei der Donnerstagsführung?",
+          "options": {
+            "a": "Die Gruppe sieht jedes Mal die ganze Sammlung.",
+            "b": "In kurzer Zeit wird ein Ausstellungsraum vorgestellt.",
+            "c": "Die Besucher planen selbst ihren Rundgang."
+          },
+          "answer": "b",
+          "evidence": "eine kurze Führung durch einen einzigen Raum"
+        },
+        {
+          "number": 3,
+          "prompt": "Was muss man für die Führung tun?",
+          "options": {
+            "a": "Um 18 Uhr persönlich im Café einen Platz bestellen.",
+            "b": "Den Platz spätestens am Tag davor im Internet buchen.",
+            "c": "Ein zweites Ticket am Eingang kaufen."
+          },
+          "answer": "b",
+          "evidence": "bis zum Vortag online reserviert werden"
+        },
+        {
+          "number": 4,
+          "prompt": "Was können Schulkinder am Abend im Museum machen?",
+          "options": {
+            "a": "Sie können in der Werkstatt malen.",
+            "b": "Sie können im Café Getränke verkaufen.",
+            "c": "Sie können die Führung selbst leiten."
+          },
+          "answer": "a",
+          "evidence": "Kinder ab sechs Jahren können von 18 bis 20 Uhr in der Werkstatt malen"
+        },
+        {
+          "number": 5,
+          "prompt": "Welches Angebot steht abends nicht zur Verfügung?",
+          "options": {
+            "a": "Der Malbetrieb bis 20 Uhr.",
+            "b": "Der Besuch der Ausstellung.",
+            "c": "Das Museumscafé."
+          },
+          "answer": "c",
+          "evidence": "Es schließt weiterhin jeden Tag um 17 Uhr."
+        }
+      ]
+    },
+    {
+      "id": "lesen-teil-2-07",
+      "title": "Helfen im Tierheim",
+      "text": "Als Tom Berger sich beim Tierheim meldete, wollte er sofort mit den Hunden spazieren gehen. Die Leiterin erklärte ihm, dass neue Freiwillige zuerst eine Einführung besuchen müssen. Dort erfahren sie unter anderem, wie sie einen ängstlichen Hund erkennen und was sie tun sollen, wenn ihnen unterwegs ein anderes Tier begegnet.\n\nDie Einführung fand an einem Samstag statt. Danach begleitete Tom zweimal eine erfahrene Helferin. Erst anschließend bekam er einen festen Termin am Dienstagabend. Das Tierheim verteilt die Termine so, dass sich nicht zu viele Menschen gleichzeitig um dieselben Tiere kümmern. Wer arbeiten muss oder krank ist, soll dem Team möglichst früh Bescheid geben.\n\nInzwischen übernimmt Tom manchmal auch Aufgaben im Gebäude, etwa Decken aus der Wäsche holen oder Futter vorbereiten. Im Winter fällt das Gassigehen an manchen Tagen aus, weil die Wege bei Eis zu gefährlich sind. Dann können Helfer mit den Hunden im Innenhof spielen. Tom hat zu Hause selbst keinen Hund. Gerade deshalb gefällt ihm, dass er die Tiere regelmäßig sehen kann, ohne jeden Tag für eines verantwortlich zu sein.",
+      "questions": [
+        {
+          "number": 1,
+          "prompt": "Was brauchen neue Helfer vor dem ersten Einsatz?",
+          "options": {
+            "a": "Eine Einführung in den Umgang mit den Tieren.",
+            "b": "Eine Bescheinigung über einen eigenen Hund.",
+            "c": "Einen festen Termin für jeden Werktag."
+          },
+          "answer": "a",
+          "evidence": "dass neue Freiwillige zuerst eine Einführung besuchen müssen"
+        },
+        {
+          "number": 2,
+          "prompt": "Was tat Tom direkt nach der Einführung?",
+          "options": {
+            "a": "Er begann, die Termine für das ganze Team zu planen.",
+            "b": "Er führte sofort allein mehrere Hunde aus.",
+            "c": "Er ging bei zwei Einsätzen mit einer erfahrenen Person mit."
+          },
+          "answer": "c",
+          "evidence": "Danach begleitete Tom zweimal eine erfahrene Helferin."
+        },
+        {
+          "number": 3,
+          "prompt": "Warum werden feste Termine verteilt?",
+          "options": {
+            "a": "Damit die Arbeit mit den Tieren über die Zeit verteilt ist.",
+            "b": "Damit die Tiere immer mit denselben Menschen zusammenbleiben.",
+            "c": "Damit jede Person nur im Winter helfen kann."
+          },
+          "answer": "a",
+          "evidence": "dass sich nicht zu viele Menschen gleichzeitig um dieselben Tiere kümmern"
+        },
+        {
+          "number": 4,
+          "prompt": "Warum kann ein Spaziergang ausfallen?",
+          "options": {
+            "a": "Im Innenhof findet ein Kurs statt.",
+            "b": "Glatte Wege können zu gefährlich sein.",
+            "c": "Die Decken sind noch nicht gewaschen."
+          },
+          "answer": "b",
+          "evidence": "weil die Wege bei Eis zu gefährlich sind"
+        },
+        {
+          "number": 5,
+          "prompt": "Warum passt diese Arbeit gut zu Tom?",
+          "options": {
+            "a": "Er hat Kontakt zu Hunden, ohne dauerhaft einen versorgen zu müssen.",
+            "b": "Er kann seine Arbeit im Tierheim jeden Tag erledigen.",
+            "c": "Er möchte seinen eigenen Hund dort unterbringen."
+          },
+          "answer": "a",
+          "evidence": "ohne jeden Tag für eines verantwortlich zu sein"
+        }
+      ]
+    },
+    {
+      "id": "lesen-teil-2-08",
+      "title": "Bücher im Zug",
+      "text": "Als der Regionalzug zwischen zwei Kleinstädten modernisiert wurde, blieb in einem Wagen eine schmale Ecke frei. Die Zugbegleiterin Ines Vogt schlug vor, dort ein kleines Bücherregal einzubauen. Auf dieser Strecke fahren viele Schülerinnen und Schüler, die längere Zeit im Zug verbringen. Ines wollte ihnen und den anderen Fahrgästen eine Beschäftigung anbieten.\n\nDie Bücher stammen von einer örtlichen Buchhandlung und von Fahrgästen. Jeder darf sich ein Buch nehmen und es mit nach Hause bringen. Auch eine Rückgabe bei der nächsten Fahrt ist möglich. Anders als in einer Bibliothek wird nicht aufgeschrieben, wer welches Buch mitnimmt. Wer ein Buch beisteuern möchte, soll es direkt ins Regal stellen, aber höchstens zwei Bücher pro Fahrt mitbringen.\n\nAm Anfang war das Regal oft leer. Inzwischen kümmert sich eine Schulklasse einmal im Monat darum, beschädigte Bücher auszusortieren und neue zu holen. Besonders gefragt sind Krimis und Comics. Nach den Ferien soll eine zweite Klasse kurze Empfehlungen für die Bücher schreiben. Die Zettel werden dann am Regal aufgehängt, damit andere schneller etwas finden, das ihnen gefällt.",
+      "questions": [
+        {
+          "number": 1,
+          "prompt": "Was war die Idee hinter dem Regal?",
+          "options": {
+            "a": "Die Bücher der Zugbegleiterin zu verkaufen.",
+            "b": "Bücher an die Schulkantine zu liefern.",
+            "c": "Den Fahrgästen etwas für die Fahrt anzubieten."
+          },
+          "answer": "c",
+          "evidence": "Ines wollte ihnen und den anderen Fahrgästen eine Beschäftigung anbieten."
+        },
+        {
+          "number": 2,
+          "prompt": "Was gilt für mitgenommene Bücher?",
+          "options": {
+            "a": "Sie müssen noch im selben Zug zurückgegeben werden.",
+            "b": "Man braucht einen Bibliotheksausweis.",
+            "c": "Die Ausleihe wird nicht dokumentiert."
+          },
+          "answer": "c",
+          "evidence": "wird nicht aufgeschrieben, wer welches Buch mitnimmt"
+        },
+        {
+          "number": 3,
+          "prompt": "Wie viele Bücher darf ein Fahrgast auf einmal beisteuern?",
+          "options": {
+            "a": "So viele, wie ins Regal passen.",
+            "b": "Maximal drei.",
+            "c": "Maximal zwei."
+          },
+          "answer": "c",
+          "evidence": "höchstens zwei Bücher pro Fahrt mitbringen"
+        },
+        {
+          "number": 4,
+          "prompt": "Was erledigt die erste Schulklasse?",
+          "options": {
+            "a": "Sie verkauft Krimis am Bahnhof.",
+            "b": "Sie tauscht beschädigte Bücher aus.",
+            "c": "Sie kontrolliert, wer die Bücher ausleiht."
+          },
+          "answer": "b",
+          "evidence": "beschädigte Bücher auszusortieren und neue zu holen"
+        },
+        {
+          "number": 5,
+          "prompt": "Wobei sollen die Zettel am Regal helfen?",
+          "options": {
+            "a": "Die richtige Zugverbindung zu finden.",
+            "b": "Das Rückgabedatum auszurechnen.",
+            "c": "Ein interessantes Buch auszuwählen."
+          },
+          "answer": "c",
+          "evidence": "damit andere schneller etwas finden, das ihnen gefällt"
+        }
+      ]
+    },
+    {
+      "id": "lesen-teil-2-09",
+      "title": "Ein Kino für das Dorf",
+      "text": "In dem Dorf Hohenried gibt es seit Jahren kein Kino mehr. Die nächste Stadt ist eine halbe Stunde entfernt, und nach 20 Uhr fahren keine Busse zurück. Deshalb hat der Kulturverein begonnen, an jedem zweiten Freitag einen Film in der Turnhalle zu zeigen. Am Nachmittag baut ein Team die Leinwand und die Stühle auf. Vorher findet dort noch der Schulsport statt.\n\nBeim ersten Film kamen mehr Personen als erwartet, und mehrere Besucher mussten wieder gehen. Seitdem gibt es kostenlose Platzkarten, die man bis Donnerstag im Dorfladen bekommt. Wer keine Karte hat, kann am Freitag zehn Minuten vor Beginn nach freien Plätzen fragen. Die Plätze von Personen, die bis dahin nicht da sind, werden dann weitergegeben.\n\nDie Filme werden immer für drei Monate im Voraus ausgewählt. Wer einen Vorschlag machen möchte, kann einen Zettel in den Briefkasten am Dorfladen werfen. Der Verein prüft zuerst, ob er den Film öffentlich zeigen darf und wie viel die Vorführung kostet. Danach stimmen die Mitglieder über die möglichen Filme ab.",
+      "questions": [
+        {
+          "number": 1,
+          "prompt": "Warum organisiert der Verein Filmabende im Dorf?",
+          "options": {
+            "a": "Das Kino in der Stadt zeigt nur Kinderfilme.",
+            "b": "Die Turnhalle ist seit Jahren ungenutzt.",
+            "c": "Der Kinobesuch in der Stadt ist abends ohne Auto schwierig."
+          },
+          "answer": "c",
+          "evidence": "Die nächste Stadt ist eine halbe Stunde entfernt, und nach 20 Uhr fahren keine Busse zurück"
+        },
+        {
+          "number": 2,
+          "prompt": "Weshalb beginnt der Aufbau erst am Nachmittag?",
+          "options": {
+            "a": "Die Leinwand wird erst am Abend geliefert.",
+            "b": "Die Halle wird zuvor für die Schule genutzt.",
+            "c": "Die Filme werden am selben Tag ausgewählt."
+          },
+          "answer": "b",
+          "evidence": "Vorher findet dort noch der Schulsport statt."
+        },
+        {
+          "number": 3,
+          "prompt": "Warum wurden Platzkarten eingeführt?",
+          "options": {
+            "a": "Beim ersten Abend reichten die Plätze nicht aus.",
+            "b": "Der Dorfladen wollte Eintrittsgeld einnehmen.",
+            "c": "Die Vorführung wurde in einen kleineren Raum verlegt."
+          },
+          "answer": "a",
+          "evidence": "mehrere Besucher mussten wieder gehen"
+        },
+        {
+          "number": 4,
+          "prompt": "Was kann man ohne Platzkarte tun?",
+          "options": {
+            "a": "Jederzeit einen Stuhl von zu Hause mitbringen.",
+            "b": "Kurz vor dem Start nach einem verfügbaren Sitz fragen.",
+            "c": "Am Freitagmorgen eine Karte im Dorfladen abholen."
+          },
+          "answer": "b",
+          "evidence": "kann am Freitag zehn Minuten vor Beginn nach freien Plätzen fragen"
+        },
+        {
+          "number": 5,
+          "prompt": "Was klärt der Verein vor der Abstimmung?",
+          "options": {
+            "a": "Ob die Vorführung erlaubt und bezahlbar ist.",
+            "b": "Ob der Film bereits in der Schule gezeigt wurde.",
+            "c": "Wie lang die Fahrt in die nächste Stadt dauert."
+          },
+          "answer": "a",
+          "evidence": "ob er den Film öffentlich zeigen darf und wie viel die Vorführung kostet"
+        }
+      ]
+    },
+    {
+      "id": "lesen-teil-2-10",
+      "title": "Frühstück in der Schule",
+      "text": "An der Linden-Schule öffnet die Mensa seit Januar schon um sieben Uhr dreißig. Früher gab es dort nur Mittagessen. Die Idee für das neue Frühstück entstand, als Lehrkräfte bemerkten, dass einige Kinder morgens noch nichts gegessen hatten und sich im Unterricht schlecht konzentrieren konnten. Die Schule wollte jedoch vermeiden, dass sich einzelne Kinder vor anderen erklären müssen. Deshalb können alle das Angebot nutzen.\n\nEine Anmeldung ist nicht nötig. Es gibt Brot, Obst und ungesüßten Tee. Wegen einer Umbauphase in der Küche werden zurzeit keine warmen Speisen angeboten. Zwei Eltern helfen morgens beim Verteilen. Die Lebensmittel kommen teilweise von einem Supermarkt aus der Nähe. Was zusätzlich gebraucht wird, bezahlt ein Verein, der die Schule unterstützt.\n\nAuf den Tischen stehen kleine Boxen für Rückmeldungen. Dort können die Kinder aufschreiben, was ihnen gefällt oder fehlt. Nach den ersten Wochen wünschten sich viele, länger bleiben zu dürfen. Da um acht Uhr der Unterricht beginnt, kann die Mensa die Frühstückszeit morgens aber nicht verlängern. Deshalb dürfen die Kinder künftig ein vorbereitetes Brot für die erste Pause mitnehmen.",
+      "questions": [
+        {
+          "number": 1,
+          "prompt": "Welches Problem beobachteten die Lehrkräfte?",
+          "options": {
+            "a": "Die Eltern brachten die Kinder zu spät zur Schule.",
+            "b": "Manche Kinder begannen den Unterricht hungrig.",
+            "c": "Die Mensa hatte zu wenig Platz fürs Mittagessen."
+          },
+          "answer": "b",
+          "evidence": "dass einige Kinder morgens noch nichts gegessen hatten"
+        },
+        {
+          "number": 2,
+          "prompt": "Warum dürfen alle am Frühstück teilnehmen?",
+          "options": {
+            "a": "Der Supermarkt verlangt eine feste Anzahl von Anmeldungen.",
+            "b": "Das Frühstück soll den Unterricht ersetzen.",
+            "c": "Kein Kind soll begründen müssen, warum es kommt."
+          },
+          "answer": "c",
+          "evidence": "dass sich einzelne Kinder vor anderen erklären müssen"
+        },
+        {
+          "number": 3,
+          "prompt": "Warum gibt es kein warmes Essen?",
+          "options": {
+            "a": "Die Eltern möchten nur kalte Speisen verteilen.",
+            "b": "Die Küche wird gerade umgebaut.",
+            "c": "Der Supermarkt liefert ausschließlich Obst."
+          },
+          "answer": "b",
+          "evidence": "Wegen einer Umbauphase in der Küche werden zurzeit keine warmen Speisen angeboten."
+        },
+        {
+          "number": 4,
+          "prompt": "Wer bezahlt Lebensmittel, die sonst noch fehlen?",
+          "options": {
+            "a": "Alle Kinder, die mitessen.",
+            "b": "Ein Verein, der der Schule hilft.",
+            "c": "Die Eltern an der Ausgabe."
+          },
+          "answer": "b",
+          "evidence": "Was zusätzlich gebraucht wird, bezahlt ein Verein"
+        },
+        {
+          "number": 5,
+          "prompt": "Wie reagiert die Schule auf den Wunsch nach mehr Zeit?",
+          "options": {
+            "a": "Die Schule beginnt bald eine halbe Stunde später.",
+            "b": "Die Mensa bleibt morgens länger geöffnet.",
+            "c": "Die Kinder dürfen etwas für die Pause mitnehmen."
+          },
+          "answer": "c",
+          "evidence": "ein vorbereitetes Brot für die erste Pause mitnehmen"
+        }
+      ]
+    },
+    {
+      "id": "lesen-teil-2-11",
+      "title": "Ein Zimmer für Studierende",
+      "text": "Die Rentnerin Ruth Hansen lebt seit dem Auszug ihrer Tochter allein in einer großen Wohnung. Ein freies Zimmer einfach zu vermieten, kam für sie zuerst nicht infrage. Sie wollte vorher wissen, ob das Zusammenleben klappen würde. Bei einem städtischen Projekt lernte sie die Studentin Emilia kennen. Beide trafen sich mehrmals, bevor Emilia einzog.\n\nEmilia zahlt weniger Miete als für ein ähnliches Zimmer auf dem freien Markt. Dafür hilft sie Ruth einige Stunden im Monat. Welche Aufgaben sie übernimmt, haben beide schriftlich festgehalten. Emilia kauft ein und trägt volle Wäschekörbe nach unten. Medizinische Hilfe gehört ausdrücklich nicht zur Vereinbarung. Wenn Emilia in der Prüfungszeit wenig Zeit hat, kann sie Aufgaben nach Absprache in der nächsten Woche erledigen.\n\nAm Anfang aßen die beiden häufig zusammen. Mittlerweile kochen sie meistens getrennt, weil Emilia oft erst spät nach Hause kommt. Am Sonntag frühstücken sie weiterhin gemeinsam. Ruth gefällt besonders, dass sie jemanden fragen kann, wenn ihr Handy nicht richtig funktioniert. Emilia schätzt neben der günstigen Miete, dass sie zu Fuß zur Hochschule gehen kann.",
+      "questions": [
+        {
+          "number": 1,
+          "prompt": "Warum wartete Ruth mit der Vermietung?",
+          "options": {
+            "a": "Sie musste das Zimmer nach dem Auszug renovieren.",
+            "b": "Sie wollte erst einen höheren Mietpreis vereinbaren.",
+            "c": "Sie wollte erst herausfinden, ob sie mit der anderen Person gut zusammenleben kann."
+          },
+          "answer": "c",
+          "evidence": "Sie wollte vorher wissen, ob das Zusammenleben klappen würde."
+        },
+        {
+          "number": 2,
+          "prompt": "Was bietet Emilia im Gegenzug für die niedrigere Miete?",
+          "options": {
+            "a": "Sie kocht jeden Abend für Ruth.",
+            "b": "Sie hilft bei vereinbarten Alltagsaufgaben.",
+            "c": "Sie versorgt Ruth medizinisch."
+          },
+          "answer": "b",
+          "evidence": "Dafür hilft sie Ruth einige Stunden im Monat."
+        },
+        {
+          "number": 3,
+          "prompt": "Was ist in der Prüfungszeit nach Absprache möglich?",
+          "options": {
+            "a": "Manche Aufgaben auf die folgende Woche zu verschieben.",
+            "b": "Den Mietpreis für einen Monat zu erhöhen.",
+            "c": "Das Zimmer an andere Studierende abzugeben."
+          },
+          "answer": "a",
+          "evidence": "Aufgaben nach Absprache in der nächsten Woche erledigen"
+        },
+        {
+          "number": 4,
+          "prompt": "Warum kochen die beiden meist nicht mehr zusammen?",
+          "options": {
+            "a": "Emilia darf die Küche nur sonntags benutzen.",
+            "b": "Ruth frühstückt lieber allein.",
+            "c": "Emilia kehrt oft spät zurück."
+          },
+          "answer": "c",
+          "evidence": "weil Emilia oft erst spät nach Hause kommt"
+        },
+        {
+          "number": 5,
+          "prompt": "Welchen weiteren Vorteil hat die Wohnung für Emilia?",
+          "options": {
+            "a": "Ihre Tochter wohnt in derselben Straße.",
+            "b": "Sie kann die Wohnung bald günstig kaufen.",
+            "c": "Ihr Weg zur Hochschule ist zu Fuß machbar."
+          },
+          "answer": "c",
+          "evidence": "dass sie zu Fuß zur Hochschule gehen kann"
+        }
+      ]
+    },
+    {
+      "id": "lesen-teil-2-12",
+      "title": "Das Handy bleibt in der Tasche",
+      "text": "Im Jugendzentrum gibt es jeden Mittwoch einen offenen Spielenachmittag. Früher schaute ein Teil der Jugendlichen während der Brettspiele ständig aufs Handy. Manche verpassten, wenn sie an der Reihe waren. Die Gruppe einigte sich deshalb darauf, während der Spielrunden keine Nachrichten zu lesen. Die Geräte werden nicht eingesammelt, sondern bleiben lautlos in den Taschen.\n\nWer auf einen wichtigen Anruf wartet, darf vorher Bescheid sagen und zum Telefonieren kurz auf den Flur gehen. Zwischen zwei Spielen gibt es außerdem eine Pause, in der alle ihr Handy benutzen können. Niemand muss erklären, mit wem er in der Pause schreibt. So wollten die Jugendlichen vermeiden, dass die neue Regel zu Streit über private Nachrichten führt.\n\nZunächst wurde die Regel vier Wochen lang ausprobiert. Danach besprachen alle gemeinsam, wie es gelaufen war. Mehrere Jugendliche fanden, dass die Runden jetzt schneller gehen. Einige baten darum, einmal im Monat auch Handyspiele in kleinen Gruppen zu spielen. Deshalb gibt es seitdem einen besonderen Termin dafür. An den anderen Mittwochen bleibt es beim gewohnten Brettspielangebot.",
+      "questions": [
+        {
+          "number": 1,
+          "prompt": "Was störte die Gruppe früher?",
+          "options": {
+            "a": "Spieler bemerkten ihren Zug teilweise nicht.",
+            "b": "Die Brettspiele dauerten nur wenige Minuten.",
+            "c": "Es gab zu wenige Handys für alle."
+          },
+          "answer": "a",
+          "evidence": "Manche verpassten, wenn sie an der Reihe waren."
+        },
+        {
+          "number": 2,
+          "prompt": "Was geschieht während einer normalen Spielrunde mit den Handys?",
+          "options": {
+            "a": "Die Jugendlichen geben sie am Eingang ab.",
+            "b": "Die Jugendlichen behalten die Geräte bei sich, schalten sie aber lautlos.",
+            "c": "Die Leitung legt sie in einen Schrank."
+          },
+          "answer": "b",
+          "evidence": "Die Geräte werden nicht eingesammelt, sondern bleiben lautlos in den Taschen."
+        },
+        {
+          "number": 3,
+          "prompt": "Was gilt bei einem erwarteten wichtigen Anruf?",
+          "options": {
+            "a": "Nach vorheriger Absprache darf man auf dem Flur telefonieren.",
+            "b": "Man muss bis zum nächsten Mittwoch warten.",
+            "c": "Man soll den Anruf am Spieltisch annehmen."
+          },
+          "answer": "a",
+          "evidence": "darf vorher Bescheid sagen und zum Telefonieren kurz auf den Flur gehen"
+        },
+        {
+          "number": 4,
+          "prompt": "Was berichteten mehrere Jugendliche nach der Testzeit?",
+          "options": {
+            "a": "Die Spiele dauern jetzt weniger lang.",
+            "b": "Es nehmen deutlich mehr Leute teil.",
+            "c": "Die Pausen wurden kürzer."
+          },
+          "answer": "a",
+          "evidence": "dass die Runden jetzt schneller gehen"
+        },
+        {
+          "number": 5,
+          "prompt": "Wie reagierte das Zentrum auf den Wunsch nach Handyspielen?",
+          "options": {
+            "a": "Es ließ Handyspiele nur in den Pausen zu.",
+            "b": "Es ersetzte alle Brettspiele durch Apps.",
+            "c": "Es richtete dafür einen monatlichen Termin ein."
+          },
+          "answer": "c",
+          "evidence": "Einige baten darum, einmal im Monat auch Handyspiele in kleinen Gruppen zu spielen. Deshalb gibt es seitdem einen besonderen Termin dafür."
+        }
+      ]
+    },
+    {
+      "id": "lesen-teil-2-13",
+      "title": "Eine Werkstatt für alte Fahrräder",
+      "text": "Früher standen im Keller des Bahnhofgebäudes ungenutzte Möbel. Seit zwei Jahren betreibt ein Verein dort eine Fahrradwerkstatt. Die meisten Räder bekommt er von Privatleuten, die sie nicht mehr fahren. Das Team nimmt allerdings nur Räder an, deren Rahmen in Ordnung ist. Bei einem kaputten Rahmen wäre die Reparatur zu teuer oder zu unsicher.\n\nEin Teil der Räder wird günstig verkauft. Mit dem Geld kauft der Verein Ersatzteile. Andere Räder gehen an Menschen, die sich auch ein günstiges Rad im Moment nicht leisten können. Wer eines erhält, bekommt dazu eine kurze Einführung in die Pflege. Dort lernen die neuen Besitzer beispielsweise, den Reifendruck zu kontrollieren.\n\nMittwochs kann jede Person mit dem eigenen Fahrrad vorbeikommen. Die Freiwilligen zeigen dann, wie man einen Schlauch wechselt. Sie möchten, dass Besucher die Arbeit möglichst selbst machen. Wer nur den Reifen aufpumpen muss, darf die Pumpe jederzeit während der Öffnungszeiten verwenden, auch ohne Termin. Im Winter finden die Treffen seltener statt, weil die Räume nicht geheizt werden können.",
+      "questions": [
+        {
+          "number": 1,
+          "prompt": "Welche gespendeten Fahrräder nimmt die Werkstatt an?",
+          "options": {
+            "a": "Räder mit einem unbeschädigten Rahmen.",
+            "b": "Ausschließlich Räder, die sofort fahrbereit sind.",
+            "c": "Nur Räder mit neuen Reifen."
+          },
+          "answer": "a",
+          "evidence": "deren Rahmen in Ordnung ist"
+        },
+        {
+          "number": 2,
+          "prompt": "Wofür verwendet der Verein die Einnahmen aus dem Verkauf?",
+          "options": {
+            "a": "Für Teile, die man beim Reparieren braucht.",
+            "b": "Für neue Fahrräder im Bahnhofsladen.",
+            "c": "Für Unterrichtsmaterial an Schulen."
+          },
+          "answer": "a",
+          "evidence": "Mit dem Geld kauft der Verein Ersatzteile."
+        },
+        {
+          "number": 3,
+          "prompt": "Was erhalten Menschen zusätzlich zum Fahrrad?",
+          "options": {
+            "a": "Einen Gutschein für ein zweites Rad.",
+            "b": "Eine Erklärung, wie sie es in gutem Zustand halten.",
+            "c": "Eine Jahreskarte für die Bahn."
+          },
+          "answer": "b",
+          "evidence": "bekommt dazu eine kurze Einführung in die Pflege"
+        },
+        {
+          "number": 4,
+          "prompt": "Wie helfen die Freiwilligen mittwochs bei einem kaputten Schlauch?",
+          "options": {
+            "a": "Sie bestellen für jeden Besucher ein anderes Fahrrad.",
+            "b": "Sie leiten die Besucher an, ihn selbst zu wechseln.",
+            "c": "Sie nehmen Räder an und reparieren sie erst am nächsten Tag."
+          },
+          "answer": "b",
+          "evidence": "Sie möchten, dass Besucher die Arbeit möglichst selbst machen."
+        },
+        {
+          "number": 5,
+          "prompt": "Warum wird die Werkstatt im Winter seltener genutzt?",
+          "options": {
+            "a": "Es fehlen Pumpen für Winterreifen.",
+            "b": "Im Bahnhof arbeitet dann ein anderer Verein.",
+            "c": "Die Räume bleiben kalt."
+          },
+          "answer": "c",
+          "evidence": "weil die Räume nicht geheizt werden können"
+        }
+      ]
+    },
+    {
+      "id": "lesen-teil-2-14",
+      "title": "Ein Nachmittag im Waldkindergarten",
+      "text": "Als der Waldkindergarten am Stadtrand eröffnete, fragten viele Eltern, was bei schlechtem Wetter passiert. Die Kinder verbringen fast den ganzen Vormittag draußen. Für gewöhnlichen Regen bringen sie wasserdichte Kleidung mit. Bei einem angekündigten Gewitter bleibt die Gruppe dagegen in einem Raum der nahe gelegenen Schule. Der Bauwagen am Waldrand dient dann nur als Lager für Spielsachen.\n\nJeden Freitag findet ein gemeinsamer Nachmittag statt, zu dem Familien eingeladen sind. Teilnehmen können auch Eltern, deren Kind noch keinen Platz im Kindergarten hat. Sie melden sich vorher an, damit die Leitung weiß, wie groß die Gruppe wird. Für das erste Treffen empfiehlt das Team feste Schuhe und ausreichend Wasser. Spielzeug darf zu Hause bleiben, denn die Kinder bauen mit Ästen und anderen Materialien, die sie im Wald finden.\n\nErzieherin Anne beobachtet, dass neue Kinder anfangs oft nach fertigen Spielsachen fragen. Nach einigen Tagen haben viele schon eigene Ideen. Anne erklärt den Eltern, dass sie bei einem Treffen vor allem zusehen sollen. Die Kinder lernen, sich selbst zu einigen, etwa darüber, wer beim Bauen welche Aufgabe übernimmt.",
+      "questions": [
+        {
+          "number": 1,
+          "prompt": "Wo bleibt die Gruppe bei Gewitter?",
+          "options": {
+            "a": "Im Bauwagen am Waldrand.",
+            "b": "Unter einem Dach im Wald.",
+            "c": "In einem Raum der Schule."
+          },
+          "answer": "c",
+          "evidence": "bleibt die Gruppe dagegen in einem Raum der nahe gelegenen Schule"
+        },
+        {
+          "number": 2,
+          "prompt": "Welche Familien dürfen am Freitag ebenfalls kommen?",
+          "options": {
+            "a": "Familien, deren Kinder dort noch nicht betreut werden.",
+            "b": "Ausschließlich Familien mit älteren Schulkindern.",
+            "c": "Nur Familien, die sich bereits für den nächsten Winter angemeldet haben."
+          },
+          "answer": "a",
+          "evidence": "auch Eltern, deren Kind noch keinen Platz im Kindergarten hat"
+        },
+        {
+          "number": 3,
+          "prompt": "Wozu dient die Anmeldung zum Familiennachmittag?",
+          "options": {
+            "a": "Die Schule kann Plätze für den Unterricht vergeben.",
+            "b": "Das Team kann die Schuhgrößen erfassen.",
+            "c": "Die Leitung kann die Gruppengröße abschätzen."
+          },
+          "answer": "c",
+          "evidence": "damit die Leitung weiß, wie groß die Gruppe wird"
+        },
+        {
+          "number": 4,
+          "prompt": "Warum müssen Kinder kein Spielzeug mitbringen?",
+          "options": {
+            "a": "Eltern dürfen dort nur zuschauen.",
+            "b": "Sie nutzen Dinge, die sie draußen finden.",
+            "c": "Im Bauwagen werden neue Spielsachen verteilt."
+          },
+          "answer": "b",
+          "evidence": "denn die Kinder bauen mit Ästen und anderen Materialien, die sie im Wald finden"
+        },
+        {
+          "number": 5,
+          "prompt": "Wie sollen sich Eltern beim gemeinsamen Nachmittag verhalten?",
+          "options": {
+            "a": "Sie sollen die Kinder überwiegend beobachten.",
+            "b": "Sie sollen den Kindern zeigen, welche Äste sie brauchen.",
+            "c": "Sie sollen die Aufgaben beim Bauen verteilen."
+          },
+          "answer": "a",
+          "evidence": "dass sie bei einem Treffen vor allem zusehen sollen"
+        }
+      ]
+    },
+    {
+      "id": "lesen-teil-2-15",
+      "title": "Urlaub ohne eigenes Auto",
+      "text": "Für die Ferien hatte Familie Richter zuerst eine Unterkunft direkt an der Küste gesucht. Die Preise dort waren aber höher als erwartet. Schließlich buchte die Familie eine Wohnung in einem Dorf weiter im Landesinneren. Obwohl sie kein Auto hat, entschied sie sich für diesen Ort: Mit der Gästekarte, die der Vermieter bei der Ankunft ausgibt, können Urlauber die meisten Busse in der Gegend kostenlos benutzen.\n\nAm ersten Tag wollten die Richters zu einem Strand fahren. Sie hatten übersehen, dass der Bus am Sonntag seltener fährt. Statt lange zu warten, liehen sie im Dorf Fahrräder aus und fuhren zu einem Badesee. Die Fahrräder waren nicht in der Gästekarte enthalten. Auf dem Rückweg kauften sie im Nachbarort ein, da der Dorfladen sonntags geschlossen ist.\n\nFür den Rest der Woche planten sie ihre Ausflüge am Abend vorher. Dabei prüften sie auch, wann die letzte Rückfahrt möglich war. Besonders gut gefiel ihnen ein Ausflug, bei dem sie an einer Haltestelle loswanderten und an einer anderen wieder einstiegen. So mussten sie am Ende nicht zum Ausgangspunkt zurücklaufen.",
+      "questions": [
+        {
+          "number": 1,
+          "prompt": "Warum buchten die Richters weiter weg von der Küste?",
+          "options": {
+            "a": "Sie konnten an der Küste keine Fahrräder ausleihen.",
+            "b": "An der Küste war nur sonntags eine Wohnung frei.",
+            "c": "Unterkünfte direkt am Meer kosteten mehr als gedacht."
+          },
+          "answer": "c",
+          "evidence": "Die Preise dort waren aber höher als erwartet. Schließlich buchte die Familie eine Wohnung in einem Dorf weiter im Landesinneren."
+        },
+        {
+          "number": 2,
+          "prompt": "Was ermöglicht die Gästekarte?",
+          "options": {
+            "a": "Kostenlose Fahrten mit vielen Bussen in der Region.",
+            "b": "Kostenlose Fahrräder im Dorf.",
+            "c": "Billigere Einkäufe im Nachbarort."
+          },
+          "answer": "a",
+          "evidence": "die meisten Busse in der Gegend kostenlos benutzen"
+        },
+        {
+          "number": 3,
+          "prompt": "Weshalb änderte die Familie am Sonntag ihr Ziel?",
+          "options": {
+            "a": "Der Vermieter hatte noch keine Gästekarten ausgegeben.",
+            "b": "Der Bus zum Strand fuhr seltener als gedacht.",
+            "c": "Wegen schlechten Wetters war der Strand gesperrt."
+          },
+          "answer": "b",
+          "evidence": "Sie hatten übersehen, dass der Bus am Sonntag seltener fährt."
+        },
+        {
+          "number": 4,
+          "prompt": "Warum kaufte die Familie im Nachbarort ein?",
+          "options": {
+            "a": "Das Geschäft in ihrem Dorf war am Sonntag zu.",
+            "b": "Der Fahrradverleih verkaufte keine Fahrkarten.",
+            "c": "Die Gästekarte galt nur im Nachbarort."
+          },
+          "answer": "a",
+          "evidence": "da der Dorfladen sonntags geschlossen ist"
+        },
+        {
+          "number": 5,
+          "prompt": "Was war an der Wanderung praktisch?",
+          "options": {
+            "a": "Für alle Wanderer gab es kostenlos Fahrräder.",
+            "b": "Die Gäste mussten vorher keinen Fahrplan prüfen.",
+            "c": "Start und Ende konnten an verschiedenen Haltestellen liegen."
+          },
+          "answer": "c",
+          "evidence": "an einer Haltestelle loswanderten und an einer anderen wieder einstiegen"
+        }
+      ]
+    },
+    {
+      "id": "lesen-teil-2-16",
+      "title": "Arbeit im geteilten Büro",
+      "text": "Lina arbeitet als Übersetzerin und braucht dafür meistens nur ihren Laptop. Zu Hause konnte sie sich gut konzentrieren, vermisste aber den Kontakt zu anderen Menschen. Seit Oktober arbeitet sie an zwei Tagen pro Woche in einem Büro, in dem Berufstätige aus verschiedenen Bereichen einen Platz mieten können.\n\nLina hat keinen festen Schreibtisch. Wenn sie ankommt, setzt sie sich an einen freien Platz. Für Gespräche mit Kunden gibt es kleine Räume, die man stundenweise buchen kann. Am offenen Schreibtisch sind nur kurze Telefonate erlaubt. Das wurde so geregelt, weil viele gleichzeitig lesen, schreiben oder rechnen müssen und längere Gespräche sie stören.\n\nEinmal im Monat essen die Mieter zusammen zu Mittag. Jede Person bringt ihr eigenes Essen mit. Bei einem solchen Treffen lernte Lina einen Grafiker kennen. Er brauchte jemanden, der die Texte für seine Webseite ins Englische übersetzt. Lina bekam dadurch einen Auftrag. Sie möchte trotzdem weiter zum Teil von zu Hause arbeiten: An Tagen, an denen sie viele Kundengespräche hat, ist es dort einfacher, weil sie keinen Raum reservieren muss.",
+      "questions": [
+        {
+          "number": 1,
+          "prompt": "Warum suchte Lina einen Arbeitsplatz außerhalb ihrer Wohnung?",
+          "options": {
+            "a": "Ihr eigener Laptop funktionierte zu Hause nicht.",
+            "b": "Sie konnte sich dort überhaupt nicht konzentrieren.",
+            "c": "Ihr fehlte die Begegnung mit anderen Leuten."
+          },
+          "answer": "c",
+          "evidence": "vermisste aber den Kontakt zu anderen Menschen"
+        },
+        {
+          "number": 2,
+          "prompt": "Wo sitzt Lina im Büro?",
+          "options": {
+            "a": "In einem Raum nur für Übersetzer.",
+            "b": "Immer an demselben Tisch.",
+            "c": "Dort, wo bei ihrer Ankunft etwas frei ist."
+          },
+          "answer": "c",
+          "evidence": "Wenn sie ankommt, setzt sie sich an einen freien Platz."
+        },
+        {
+          "number": 3,
+          "prompt": "Warum sind lange Telefonate am offenen Schreibtisch nicht erlaubt?",
+          "options": {
+            "a": "Andere sollen in Ruhe arbeiten können.",
+            "b": "Telefonate kosten dort besonders viel.",
+            "c": "Die Verbindung funktioniert nur wenige Minuten."
+          },
+          "answer": "a",
+          "evidence": "längere Gespräche sie stören"
+        },
+        {
+          "number": 4,
+          "prompt": "Was ergab sich für Lina aus einem gemeinsamen Mittagessen?",
+          "options": {
+            "a": "Sie wechselte ihren Beruf.",
+            "b": "Sie mietete einen eigenen Büroraum.",
+            "c": "Sie fand einen neuen Kunden."
+          },
+          "answer": "c",
+          "evidence": "Lina bekam dadurch einen Auftrag."
+        },
+        {
+          "number": 5,
+          "prompt": "Wann arbeitet Lina lieber in ihrer Wohnung?",
+          "options": {
+            "a": "Wenn das gemeinsame Mittagessen stattfindet.",
+            "b": "Wenn sie mit mehreren Kunden sprechen muss.",
+            "c": "Wenn am Bürotisch viel geschrieben wird."
+          },
+          "answer": "b",
+          "evidence": "An Tagen, an denen sie viele Kundengespräche hat, ist es dort einfacher"
+        }
+      ]
+    },
+    {
+      "id": "lesen-teil-2-17",
+      "title": "Die kleine Bühne im Park",
+      "text": "Der Stadtpark war früher abends oft leer. Im letzten Sommer stellte der Jugendrat dort eine kleine Bühne auf. Sie wird für Konzerte und Lesungen genutzt. Für die Musikerinnen und Musiker gibt es keine Bezahlung. Die Auftritte bleiben dafür für das Publikum kostenlos. Getränke dürfen Besucher mitbringen, solange sie keine Glasflaschen verwenden. Nach einem Konzert waren einmal Scherben auf der Wiese liegen geblieben.\n\nDie Bühne kann von Gruppen aus der Stadt reserviert werden. Wer auftreten möchte, muss eine kurze Aufnahme schicken. Der Jugendrat hört sie an und plant die Termine so, dass sich Musik und andere Beiträge abwechseln. Weil Wohnhäuser nicht weit entfernt sind, muss jede Veranstaltung spätestens um 21 Uhr enden. Bei starkem Regen wird sie in die Aula der Berufsschule verlegt, wenn diese frei ist.\n\nErst war nur ein Sommer vorgesehen. Weil sich viele Gruppen meldeten und die Anwohner insgesamt zufrieden waren, hat die Stadt das Projekt um ein Jahr verlängert. Im nächsten Sommer sollen auch Nachmittage für Familien angeboten werden. Damit möchte der Jugendrat Menschen erreichen, die abends selten Zeit haben.",
+      "questions": [
+        {
+          "number": 1,
+          "prompt": "Was bezahlen Besucher für einen Auftritt?",
+          "options": {
+            "a": "Sie zahlen je nach Länge der Veranstaltung.",
+            "b": "Sie müssen ein Getränk kaufen.",
+            "c": "Sie müssen keinen Eintritt bezahlen."
+          },
+          "answer": "c",
+          "evidence": "Die Auftritte bleiben dafür für das Publikum kostenlos."
+        },
+        {
+          "number": 2,
+          "prompt": "Warum sind Glasflaschen nicht erlaubt?",
+          "options": {
+            "a": "Weil zerbrochenes Glas auf der Wiese gefunden wurde.",
+            "b": "Weil im Park selbst Getränke in Glas verkauft werden.",
+            "c": "Weil Besucher ihre Getränke am Eingang abgeben sollen."
+          },
+          "answer": "a",
+          "evidence": "Scherben auf der Wiese liegen geblieben"
+        },
+        {
+          "number": 3,
+          "prompt": "Was müssen Gruppen schicken, wenn sie auftreten wollen?",
+          "options": {
+            "a": "Eine kurze Probe ihres Beitrags.",
+            "b": "Eine Liste mit den erwarteten Gästen.",
+            "c": "Eine Bestätigung aus der Berufsschule."
+          },
+          "answer": "a",
+          "evidence": "muss eine kurze Aufnahme schicken"
+        },
+        {
+          "number": 4,
+          "prompt": "Warum gibt es eine feste Uhrzeit für das Ende?",
+          "options": {
+            "a": "Die Bühne liegt in der Nähe von Wohnungen.",
+            "b": "Die Aufnahmen müssen direkt danach geprüft werden.",
+            "c": "Die Aula öffnet erst nach 21 Uhr."
+          },
+          "answer": "a",
+          "evidence": "Weil Wohnhäuser nicht weit entfernt sind"
+        },
+        {
+          "number": 5,
+          "prompt": "Wen sollen die neuen Termine zusätzlich ansprechen?",
+          "options": {
+            "a": "Musiker, die für ihren Auftritt Geld verlangen.",
+            "b": "Personen, die am Abend wenig Zeit haben.",
+            "c": "Gruppen, die nicht aus der Stadt kommen."
+          },
+          "answer": "b",
+          "evidence": "Menschen erreichen, die abends selten Zeit haben"
+        }
+      ]
+    },
+    {
+      "id": "lesen-teil-2-18",
+      "title": "Ein Paket für die Nachbarin",
+      "text": "Im Haus von Carlos Pereira waren tagsüber viele Wohnungen leer. Der Paketdienst brachte Sendungen oft in einen Laden, der am frühen Abend schloss. Wer länger arbeitete, musste bis Samstag warten. Deshalb schlug Carlos bei einem Treffen vor, eine Liste mit Personen anzulegen, die für andere im Haus Pakete annehmen würden. Die Mitwirkung ist freiwillig.\n\nAuf der Liste stehen nur die Wohnungsnummern und die Zeiten, zu denen meistens jemand da ist. Namen und Telefonnummern wollte die Gruppe nicht im Eingangsbereich zeigen. Wer den Dienst nutzen will, trägt eine passende Wohnungsnummer beim Paketdienst als mögliche Abgabestelle ein. Die Nachbarn unterschreiben für das Paket, wenn es bei ihnen abgegeben wird. Sehr große oder schwere Sendungen dürfen sie ablehnen.\n\nAm Anfang klingelte der Bote häufig bei derselben Bewohnerin. Sie fühlte sich gestört, obwohl sie gern half. Seitdem wechselt die Ansprechperson für die besonders häufig gewählte Zeit am Nachmittag jede Woche. Carlos übernimmt den Freitag. Wenn er ausnahmsweise nicht zu Hause ist, nimmt er seine Nummer für diesen Tag von der Liste.",
+      "questions": [
+        {
+          "number": 1,
+          "prompt": "Warum war die frühere Abholung für Berufstätige schwierig?",
+          "options": {
+            "a": "Der Paketdienst fuhr nie am Wochenende.",
+            "b": "Der Laden war zu weit vom Haus entfernt.",
+            "c": "Der Laden schloss für manche zu früh."
+          },
+          "answer": "c",
+          "evidence": "Wer länger arbeitete, musste bis Samstag warten."
+        },
+        {
+          "number": 2,
+          "prompt": "Was steht auf der Liste im Eingangsbereich?",
+          "options": {
+            "a": "Vollständige Namen und Handynummern.",
+            "b": "Alle Sendungsnummern dieser Woche.",
+            "c": "Wohnungsnummern und ungefähre Zeiten."
+          },
+          "answer": "c",
+          "evidence": "nur die Wohnungsnummern und die Zeiten"
+        },
+        {
+          "number": 3,
+          "prompt": "Was müssen Nutzer des Angebots beim Paketdienst hinterlegen?",
+          "options": {
+            "a": "Das Gewicht aller erwarteten Sendungen.",
+            "b": "Eine Wohnungsnummer, bei der abgegeben werden darf.",
+            "c": "Die Nummer des Geschäfts im Nachbarort."
+          },
+          "answer": "b",
+          "evidence": "trägt eine passende Wohnungsnummer beim Paketdienst als mögliche Abgabestelle ein"
+        },
+        {
+          "number": 4,
+          "prompt": "Welche Pakete dürfen die Helfer zurückweisen?",
+          "options": {
+            "a": "Sendungen, für die sie unterschreiben sollen.",
+            "b": "Sendungen, die viel Platz brauchen oder schwer sind.",
+            "c": "Sendungen, die erst am Freitag kommen."
+          },
+          "answer": "b",
+          "evidence": "Sehr große oder schwere Sendungen dürfen sie ablehnen."
+        },
+        {
+          "number": 5,
+          "prompt": "Was änderte sich für die gefragte Zeit am Nachmittag?",
+          "options": {
+            "a": "Pakete gehen in dieser Zeit grundsätzlich in den Laden.",
+            "b": "Die Liste gilt dann nur noch am Freitag.",
+            "c": "Die zuständige Person wechselt wöchentlich."
+          },
+          "answer": "c",
+          "evidence": "wechselt die Ansprechperson für die besonders häufig gewählte Zeit am Nachmittag jede Woche"
+        }
+      ]
+    },
+    {
+      "id": "lesen-teil-2-19",
+      "title": "Ein Laden mit leeren Gläsern",
+      "text": "Vor einem Jahr eröffnete in Neuss ein Laden, in dem viele Waren ohne Verpackung verkauft werden. Nudeln, Reis und Nüsse stehen dort in großen Behältern. Die Kundschaft füllt die gewünschte Menge in eigene Dosen oder Gläser. Damit nur der Inhalt bezahlt wird, wiegt man die leeren Gefäße am Eingang und schreibt ihr Gewicht auf einen Aufkleber.\n\nAuch ohne eigenes Gefäß kann man dort einkaufen. Auf einem Regal stehen saubere Gläser, die andere Kunden abgegeben haben. Man darf sie kostenlos mitnehmen. Wer ein Glas zurückbringt, soll den Deckel vorher kontrollieren, weil schlecht schließende Gefäße nicht wieder in das Regal kommen.\n\nIn den ersten Monaten kauften viele nur kleine Mengen, um das Angebot auszuprobieren. Mittlerweile kommen manche regelmäßig und bringen Listen mit. Samstags waren die Wartezeiten an der einzigen Waage besonders lang. Deshalb stellte die Inhaberin eine zweite Waage neben die Tür. Außerdem zeigt sie neuen Kunden auf Wunsch, wie sie die Menge abschätzen können. So müssen sie später weniger wegwerfen, wenn sie ein Lebensmittel nur für ein einzelnes Rezept brauchen.",
+      "questions": [
+        {
+          "number": 1,
+          "prompt": "Warum wiegt man die Gefäße vor dem Befüllen?",
+          "options": {
+            "a": "Damit das Gewicht der Verpackung nicht berechnet wird.",
+            "b": "Damit man möglichst große Mengen kauft.",
+            "c": "Damit der Laden die Gefäße später zurückfordern kann."
+          },
+          "answer": "a",
+          "evidence": "Damit nur der Inhalt bezahlt wird"
+        },
+        {
+          "number": 2,
+          "prompt": "Was können Kunden ohne eigenes Gefäß tun?",
+          "options": {
+            "a": "Ein gebrauchtes sauberes Glas gratis nehmen.",
+            "b": "Für den nächsten Tag ein Glas bestellen.",
+            "c": "Nudeln nur mit einer Plastiktüte kaufen."
+          },
+          "answer": "a",
+          "evidence": "Man darf sie kostenlos mitnehmen."
+        },
+        {
+          "number": 3,
+          "prompt": "Welches Glas eignet sich nicht für die Rückgabe ins Regal?",
+          "options": {
+            "a": "Eines, dessen Deckel nicht richtig schließt.",
+            "b": "Eines, das bereits einen Aufkleber hat.",
+            "c": "Eines, in dem vorher Reis war."
+          },
+          "answer": "a",
+          "evidence": "schlecht schließende Gefäße nicht wieder in das Regal kommen"
+        },
+        {
+          "number": 4,
+          "prompt": "Was unternahm die Ladeninhaberin gegen lange Wartezeiten?",
+          "options": {
+            "a": "Sie verkürzte samstags die Öffnungszeiten.",
+            "b": "Sie nahm Reis und Nudeln aus dem Angebot.",
+            "c": "Sie stellte ein weiteres Gerät zum Wiegen auf."
+          },
+          "answer": "c",
+          "evidence": "Deshalb stellte die Inhaberin eine zweite Waage neben die Tür."
+        },
+        {
+          "number": 5,
+          "prompt": "Warum erklärt die Inhaberin, wie man Mengen einschätzt?",
+          "options": {
+            "a": "Damit Kunden für ein Gericht nicht unnötig viel kaufen.",
+            "b": "Damit Kunden mehr verschiedene Behälter benutzen.",
+            "c": "Damit die Waagen auch ohne Aufkleber funktionieren."
+          },
+          "answer": "a",
+          "evidence": "So müssen sie später weniger wegwerfen"
+        }
+      ]
+    },
+    {
+      "id": "lesen-teil-2-20",
+      "title": "Nähmaschinen am Samstag",
+      "text": "Im Bürgerhaus gibt es samstags einen offenen Nähtreff. Fatma Demir kam zuerst hin, weil der Reißverschluss ihrer Jacke kaputt war. Sie dachte, jemand würde ihn für sie wechseln. Kursleiterin Jana zeigte ihr aber jeden Schritt und ließ sie selbst an der Maschine arbeiten. Ziel des Treffens ist, dass Besucherinnen und Besucher einfache Reparaturen später allein erledigen können.\n\nDie Geräte im Raum kann man kostenlos nutzen. Nadeln, Garn und kleine Stoffreste sind ebenfalls vorhanden. Besondere Teile wie Reißverschlüsse müssen die Teilnehmenden selbst besorgen. Wer vorab ein Foto vom kaputten Kleidungsstück schickt, bekommt einen Hinweis darauf, was nötig ist. Die Leiterin kauft das Material jedoch nicht für die Gruppe.\n\nInzwischen kommt Fatma regelmäßig und hat schon zwei Hosen gekürzt. Samstags arbeitet sie manchmal bis zwölf Uhr. Das ist kein Problem, denn man muss nicht gleich zu Beginn da sein. Um lange Wartezeiten zu vermeiden, gibt es eine Liste mit freien Terminen von je fünfundvierzig Minuten. Wer für ein größeres Projekt mehr Zeit braucht, soll dafür an mehreren Samstagen kommen.",
+      "questions": [
+        {
+          "number": 1,
+          "prompt": "Was wollte Fatma bei ihrem ersten Besuch ursprünglich?",
+          "options": {
+            "a": "Jemand sollte ihre Jacke für sie reparieren.",
+            "b": "Sie wollte Jana zeigen, wie man eine Hose kürzt.",
+            "c": "Sie wollte mit ihrer eigenen Maschine üben."
+          },
+          "answer": "a",
+          "evidence": "Sie dachte, jemand würde ihn für sie wechseln."
+        },
+        {
+          "number": 2,
+          "prompt": "Was sollen die Teilnehmer beim Nähtreff lernen?",
+          "options": {
+            "a": "Kleine Schäden an Kleidung selbst zu beheben.",
+            "b": "Neue Maschinen für das Bürgerhaus zu kaufen.",
+            "c": "Fotos von Kleidung für einen Verkauf zu machen."
+          },
+          "answer": "a",
+          "evidence": "einfache Reparaturen später allein erledigen können"
+        },
+        {
+          "number": 3,
+          "prompt": "Was muss man bei Bedarf selbst kaufen?",
+          "options": {
+            "a": "Kleine Stoffreste.",
+            "b": "Einen passenden Reißverschluss.",
+            "c": "Eine Nähmaschine."
+          },
+          "answer": "b",
+          "evidence": "Besondere Teile wie Reißverschlüsse müssen die Teilnehmenden selbst besorgen."
+        },
+        {
+          "number": 4,
+          "prompt": "Welchen Vorteil bringt ein Foto vor dem Treffen?",
+          "options": {
+            "a": "Die Leiterin bringt automatisch Ersatzkleidung mit.",
+            "b": "Man erhält einen längeren Termin.",
+            "c": "Man erfährt, welches Material man besorgen soll."
+          },
+          "answer": "c",
+          "evidence": "bekommt einen Hinweis darauf, was nötig ist"
+        },
+        {
+          "number": 5,
+          "prompt": "Wie plant man eine Reparatur, die länger dauert?",
+          "options": {
+            "a": "Man verteilt sie auf mehrere Besuche.",
+            "b": "Man bleibt nach dem Schließen allein im Haus.",
+            "c": "Man reserviert alle Termine am gleichen Samstag."
+          },
+          "answer": "a",
+          "evidence": "soll dafür an mehreren Samstagen kommen"
+        }
+      ]
+    },
+    {
+      "id": "lesen-teil-2-21",
+      "title": "Ein Chor ohne Noten",
+      "text": "Seit zwei Jahren probt im Gemeindehaus ein Chor, der keine Notenblätter verwendet. Die Leiterin Eva singt eine kurze Zeile vor, und die Gruppe wiederholt sie. Dann kommt die nächste Zeile dazu. Manche Mitglieder hatten vor dem ersten Termin Sorge, dass sie zu wenig Erfahrung haben. Eva verlangt aber weder Vorkenntnisse noch ein Vorsingen.\n\nDie Proben sind offen. Wer am Montag keine Zeit hat, kommt einfach in der nächsten Woche. Nur für den Auftritt beim Stadtfest gilt eine zusätzliche Regel: Wer auf der Bühne stehen möchte, muss an den letzten drei Proben teilnehmen. Dort übt der Chor vor allem die Einsätze, die beim Auftritt ohne Evas Hilfe klappen sollen.\n\nÜber die Lieder entscheidet Eva nicht allein. Jeden Monat darf die Gruppe aus drei Vorschlägen wählen. Einer davon kommt von den Mitgliedern. Letzten Monat fiel die Wahl auf ein Lied auf Spanisch. Eine Sängerin sprach den Text langsam vor und erklärte, worum es darin geht. Die Gruppe machte eine Tonaufnahme für die Mitglieder, damit sie auch zwischen den Proben üben konnten.",
+      "questions": [
+        {
+          "number": 1,
+          "prompt": "Wie lernen die Mitglieder ein Lied?",
+          "options": {
+            "a": "Sie lesen zuerst gemeinsam die Noten.",
+            "b": "Sie lernen den Text vor der ersten Probe auswendig.",
+            "c": "Sie singen einzelne Zeilen nach."
+          },
+          "answer": "c",
+          "evidence": "Die Leiterin Eva singt eine kurze Zeile vor, und die Gruppe wiederholt sie."
+        },
+        {
+          "number": 2,
+          "prompt": "Was gilt für neue Interessierte?",
+          "options": {
+            "a": "Sie müssen sich für jeden Montag verpflichten.",
+            "b": "Sie können ohne musikalische Erfahrung kommen.",
+            "c": "Sie müssen zuerst allein vorsingen."
+          },
+          "answer": "b",
+          "evidence": "Eva verlangt aber weder Vorkenntnisse noch ein Vorsingen."
+        },
+        {
+          "number": 3,
+          "prompt": "Was ist für die Teilnahme am Stadtfest nötig?",
+          "options": {
+            "a": "Drei Lieder selbst auszuwählen.",
+            "b": "Bei den drei letzten Proben dabei zu sein.",
+            "c": "Eine eigene Aufnahme zu schicken."
+          },
+          "answer": "b",
+          "evidence": "muss an den letzten drei Proben teilnehmen"
+        },
+        {
+          "number": 4,
+          "prompt": "Wer wählt das Lied des Monats aus?",
+          "options": {
+            "a": "Die Leiterin bestimmt es jedes Mal allein.",
+            "b": "Der Chor entscheidet gemeinsam zwischen mehreren Möglichkeiten.",
+            "c": "Das Publikum des Stadtfests stimmt darüber ab."
+          },
+          "answer": "b",
+          "evidence": "Jeden Monat darf die Gruppe aus drei Vorschlägen wählen."
+        },
+        {
+          "number": 5,
+          "prompt": "Wozu diente die Aufnahme des spanischen Lieds?",
+          "options": {
+            "a": "Die Mitglieder konnten außerhalb der Probe damit lernen.",
+            "b": "Die Sängerin brauchte sie für ein anderes Konzert.",
+            "c": "Der Chor wollte die Aufnahme beim Stadtfest verkaufen."
+          },
+          "answer": "a",
+          "evidence": "damit sie auch zwischen den Proben üben konnten"
+        }
+      ]
+    },
+    {
+      "id": "lesen-teil-2-22",
+      "title": "Ein Kurs in der Stadtteilküche",
+      "text": "Das Nachbarschaftshaus bietet im Herbst einen Kochkurs für Menschen an, die zum ersten Mal allein wohnen. Im Mittelpunkt stehen günstige Gerichte, die mit wenigen Zutaten auskommen. Neben dem Kochen sprechen die Teilnehmenden darüber, was sie zu Hause im Kühlschrank haben und wie sie daraus eine Mahlzeit machen können. Für jeden Abend gibt es einen Plan, aber Reste aus dem Kühlschrank dürfen gerne mitgebracht werden.\n\nKursleiter Paul bittet die Teilnehmenden, beim Anmelden anzugeben, wenn sie bestimmte Lebensmittel nicht essen dürfen. Dann passt er die Zutaten an. In der Küche arbeiten immer zwei Personen zusammen. Eine Person bekommt das Rezept und erklärt die Schritte, die andere kocht. Beim nächsten Treffen wechseln die beiden ihre Aufgaben.\n\nAnders als geplant essen die Teilnehmenden am Ende nicht gemeinsam im Haus. Seit dem Umbau gibt es dort keinen Raum mehr, in dem alle an einem Tisch Platz haben. Deshalb füllen sie die Gerichte in mitgebrachte Dosen und nehmen sie mit. Beim letzten Kurstermin soll im Garten gegessen werden, sofern es trocken bleibt.",
+      "questions": [
+        {
+          "number": 1,
+          "prompt": "Für wen wurde der Kochkurs geplant?",
+          "options": {
+            "a": "Für erfahrene Köche aus Restaurants.",
+            "b": "Für Personen, die gerade zum ersten Mal einen eigenen Haushalt führen.",
+            "c": "Für Familien, die für viele Gäste kochen wollen."
+          },
+          "answer": "b",
+          "evidence": "für Menschen an, die zum ersten Mal allein wohnen"
+        },
+        {
+          "number": 2,
+          "prompt": "Was darf zusätzlich in die Küche gebracht werden?",
+          "options": {
+            "a": "Ein fertiges Essen für alle Teilnehmenden.",
+            "b": "Zutaten, die zu Hause übrig sind.",
+            "c": "Eine neue Küchenausstattung für den Kursleiter."
+          },
+          "answer": "b",
+          "evidence": "Reste aus dem Kühlschrank dürfen gerne mitgebracht werden"
+        },
+        {
+          "number": 3,
+          "prompt": "Wann soll man Paul über unverträgliche Lebensmittel informieren?",
+          "options": {
+            "a": "Erst nach dem ersten Essen.",
+            "b": "Schon bei der Anmeldung.",
+            "c": "Am letzten gemeinsamen Termin."
+          },
+          "answer": "b",
+          "evidence": "beim Anmelden anzugeben, wenn sie bestimmte Lebensmittel nicht essen dürfen"
+        },
+        {
+          "number": 4,
+          "prompt": "Wie verteilen die Paare die Arbeit beim nächsten Treffen?",
+          "options": {
+            "a": "Beide Paare erhalten dasselbe Rezept zum Abschreiben.",
+            "b": "Wer erklärt und wer kocht, wird getauscht.",
+            "c": "Die erfahrenere Person kocht weiterhin."
+          },
+          "answer": "b",
+          "evidence": "Beim nächsten Treffen wechseln die beiden ihre Aufgaben."
+        },
+        {
+          "number": 5,
+          "prompt": "Warum nehmen die Teilnehmer das Essen normalerweise mit?",
+          "options": {
+            "a": "Die Gerichte müssen bis zum nächsten Tag abkühlen.",
+            "b": "Im Haus fehlt ein Raum für alle zum gemeinsamen Essen.",
+            "c": "Der Garten wird jeden Abend für andere Gruppen gebraucht."
+          },
+          "answer": "b",
+          "evidence": "keinen Raum mehr, in dem alle an einem Tisch Platz haben"
+        }
+      ]
+    },
+    {
+      "id": "lesen-teil-2-23",
+      "title": "Zwischen Schule und Ausbildung",
+      "text": "Jonas war im letzten Schuljahr unsicher, welchen Beruf er lernen wollte. Sein Lehrer empfahl ihm ein einwöchiges Praktikum in einem Betrieb, der Fenster herstellt. Jonas hatte erwartet, dass er dort nur zuschauen würde. Schon am zweiten Tag durfte er jedoch unter Anleitung Material ausmessen und beim Zusammenbau eines Rahmens helfen.\n\nAm besten gefiel ihm die Arbeit in der Werkstatt. Die Fahrten zu Kunden fand er dagegen anstrengend, weil das Team sehr früh losfahren musste. Ein Mitarbeiter erklärte ihm, dass Lehrlinge in den ersten Monaten hauptsächlich im Betrieb arbeiten. Später begleiten sie auch das Team zu den Kunden, um zu sehen, wie die Fenster eingebaut werden.\n\nNach dem Praktikum bot die Chefin Jonas noch keinen Ausbildungsplatz an. Sie bat ihn, sich wie alle anderen schriftlich zu bewerben. In seiner Bewerbung sollte er beschreiben, was er in der Woche gelernt hatte. Jonas bewirbt sich nun sowohl bei diesem Betrieb als auch bei einer Firma, die Türen herstellt. Er möchte beide kennenlernen, bevor er sich für einen Ausbildungsplatz entscheidet.",
+      "questions": [
+        {
+          "number": 1,
+          "prompt": "Was überraschte Jonas im Praktikum?",
+          "options": {
+            "a": "Dass er schon früh bei praktischen Arbeiten mithelfen durfte.",
+            "b": "Dass er die ganze Woche nur beobachten sollte.",
+            "c": "Dass der Betrieb keine Fenster herstellte."
+          },
+          "answer": "a",
+          "evidence": "Schon am zweiten Tag durfte er jedoch unter Anleitung Material ausmessen"
+        },
+        {
+          "number": 2,
+          "prompt": "Warum mochte Jonas die Fahrten zu Kunden weniger?",
+          "options": {
+            "a": "Er musste selbst den Wagen fahren.",
+            "b": "Die Fahrten fanden immer nach Feierabend statt.",
+            "c": "Das Team brach morgens sehr früh auf."
+          },
+          "answer": "c",
+          "evidence": "weil das Team sehr früh losfahren musste"
+        },
+        {
+          "number": 3,
+          "prompt": "Was ist in der ersten Zeit der Ausbildung üblich?",
+          "options": {
+            "a": "Lehrlinge fahren täglich mit zu Kunden.",
+            "b": "Die meiste Arbeit findet im Betrieb statt.",
+            "c": "Lehrlinge bauen Fenster allein beim Kunden ein."
+          },
+          "answer": "b",
+          "evidence": "dass Lehrlinge in den ersten Monaten hauptsächlich im Betrieb arbeiten"
+        },
+        {
+          "number": 4,
+          "prompt": "Was erwartet die Chefin von Jonas?",
+          "options": {
+            "a": "Eine schriftliche Bewerbung über seine Erfahrungen im Praktikum.",
+            "b": "Eine Entscheidung für den Betrieb noch am selben Tag.",
+            "c": "Eine mündliche Vorstellung ohne Unterlagen."
+          },
+          "answer": "a",
+          "evidence": "Sie bat ihn, sich wie alle anderen schriftlich zu bewerben. In seiner Bewerbung sollte er beschreiben, was er in der Woche gelernt hatte."
+        },
+        {
+          "number": 5,
+          "prompt": "Warum bewirbt sich Jonas auf zwei Stellen?",
+          "options": {
+            "a": "Er hat vom Fensterbetrieb schon eine Absage erhalten.",
+            "b": "Er plant, beide Ausbildungen gleichzeitig zu machen.",
+            "c": "Er möchte die Betriebe vor seiner Wahl kennenlernen."
+          },
+          "answer": "c",
+          "evidence": "Er möchte beide kennenlernen, bevor er sich für einen Ausbildungsplatz entscheidet."
+        }
+      ]
+    },
+    {
+      "id": "lesen-teil-2-24",
+      "title": "Wasser für die Straßenbäume",
+      "text": "Nach einem trockenen Sommer stellte das Grünflächenamt fest, dass viele junge Bäume in der Stadt nicht genug Wasser bekamen. Die städtischen Teams konnten nicht an jedem heißen Tag durch alle Straßen fahren. Das Amt bat deshalb die Anwohner, bei Bedarf Bäume vor ihrer Haustür zu gießen. Besonders junge Bäume brauchen Hilfe, weil ihre Wurzeln noch nicht tief genug reichen.\n\nWer mitmacht, findet auf einer Karte die geeigneten Bäume. Markierungen zeigen außerdem, welche bereits von einer Person betreut werden. Zum Gießen empfiehlt das Amt, lieber einmal gründlich zu wässern, als jeden Tag nur eine kleine Menge zu verteilen. In einigen Straßen wurden Säcke am Stamm angebracht. Sie geben das Wasser langsam an den Boden ab und werden durch eine Öffnung oben gefüllt.\n\nIm Herbst wirkten einige Bäume trotz des Gießens schwach. Eine Mitarbeiterin erklärte bei einem Rundgang, dass man den Erfolg oft erst im nächsten Frühjahr erkennt. Dann lässt sich sehen, bei welchen Bäumen neue Blätter wachsen. Die Stadt möchte das Programm im Sommer wiederholen und zusätzliche Bäume in die Karte aufnehmen.",
+      "questions": [
+        {
+          "number": 1,
+          "prompt": "Warum bat die Stadt um Unterstützung?",
+          "options": {
+            "a": "Das Personal konnte bei Hitze nicht überall regelmäßig gießen.",
+            "b": "Die Anwohner wollten Bäume in ihren Gärten fällen.",
+            "c": "Die Stadt hatte keine Karte mit den Straßen mehr."
+          },
+          "answer": "a",
+          "evidence": "Die städtischen Teams konnten nicht an jedem heißen Tag durch alle Straßen fahren."
+        },
+        {
+          "number": 2,
+          "prompt": "Warum brauchen besonders junge Bäume Hilfe?",
+          "options": {
+            "a": "Ihre Blätter wachsen grundsätzlich erst im Herbst.",
+            "b": "Ihre Wurzeln kommen noch nicht tief genug in den Boden.",
+            "c": "Ihre Stämme passen nicht in die Wassersäcke."
+          },
+          "answer": "b",
+          "evidence": "weil ihre Wurzeln noch nicht tief genug reichen"
+        },
+        {
+          "number": 3,
+          "prompt": "Was kann man auf der Karte erkennen?",
+          "options": {
+            "a": "Wann die Straße für Autos gesperrt wird.",
+            "b": "Ob sich bereits jemand um einen Baum kümmert.",
+            "c": "Wie viele Blätter jeder Baum hat."
+          },
+          "answer": "b",
+          "evidence": "welche bereits von einer Person betreut werden"
+        },
+        {
+          "number": 4,
+          "prompt": "Wie funktionieren die Säcke am Baum?",
+          "options": {
+            "a": "Sie sammeln abgefallene Blätter bis zum Frühjahr.",
+            "b": "Sie geben das Wasser auf einmal an den Stamm ab.",
+            "c": "Sie lassen das eingefüllte Wasser nach und nach in die Erde gelangen."
+          },
+          "answer": "c",
+          "evidence": "Sie geben das Wasser langsam an den Boden ab"
+        },
+        {
+          "number": 5,
+          "prompt": "Wann kann man oft besser beurteilen, ob die Hilfe erfolgreich war?",
+          "options": {
+            "a": "Wenn man im folgenden Frühling sieht, welche Bäume neue Blätter bekommen.",
+            "b": "Am Ende der ersten heißen Woche.",
+            "c": "Gleich nach dem ersten Gießen."
+          },
+          "answer": "a",
+          "evidence": "dass man den Erfolg oft erst im nächsten Frühjahr erkennt"
+        }
+      ]
+    },
+    {
+      "id": "lesen-teil-2-25",
+      "title": "Ein Sprachcafé auf dem Markt",
+      "text": "Jeden Dienstag stehen in einer Ecke der Markthalle mehrere Tische mit bunten Schildern. Dort findet ein Sprachcafé statt. Es richtet sich an Menschen, die Deutsch im Alltag sprechen möchten. Die Idee hatte die Marktverwaltung, nachdem mehrere Verkäufer berichteten, dass neue Nachbarn am Stand oft nur sehr kurz bestellten, obwohl sie gern länger mit anderen reden würden.\n\nDas Café hat keine Anmeldung und keine festen Gruppen. Auf jedem Schild steht ein Gesprächsthema, zum Beispiel Reisen, Einkaufen oder Arbeit. Die Besucher setzen sich zu einem Thema, das sie interessiert, und können später den Tisch wechseln. An jedem Tisch hilft jemand dabei, das Gespräch in Gang zu bringen. Fehler werden nur erklärt, wenn die betreffende Person danach fragt.\n\nEinige Teilnehmende wünschten sich Hilfe beim Lesen von Briefen. Seit Kurzem gibt es dafür einmal im Monat einen eigenen Termin im Bürgerhaus. In der Markthalle wäre dafür zu wenig Ruhe. Das Sprachcafé bleibt trotzdem am gewohnten Ort. Viele schätzen gerade, dass sie nach dem Einkauf ohne großen Aufwand für ein paar Minuten sitzen bleiben können.",
+      "questions": [
+        {
+          "number": 1,
+          "prompt": "Warum wurde das Sprachcafé eingerichtet?",
+          "options": {
+            "a": "Weil es auf dem Markt zu wenige Kunden gab.",
+            "b": "Weil manche Nachbarn gerne mehr auf Deutsch sprechen wollten.",
+            "c": "Weil Händler eine neue Marktsprache lernen mussten."
+          },
+          "answer": "b",
+          "evidence": "obwohl sie gern länger mit anderen reden würden"
+        },
+        {
+          "number": 2,
+          "prompt": "Wie suchen sich Besucher ihren Platz aus?",
+          "options": {
+            "a": "Sie wählen einen Tisch mit einem passenden Thema.",
+            "b": "Sie setzen sich nach dem Beruf an einen zugewiesenen Tisch.",
+            "c": "Sie melden sich am Eingang für eine feste Gruppe an."
+          },
+          "answer": "a",
+          "evidence": "Die Besucher setzen sich zu einem Thema, das sie interessiert"
+        },
+        {
+          "number": 3,
+          "prompt": "Wann erklärt jemand einen Sprachfehler?",
+          "options": {
+            "a": "Ausschließlich nach dem Gespräch im Bürgerhaus.",
+            "b": "Bei jedem Fehler und vor der ganzen Gruppe.",
+            "c": "Wenn die Person selbst um eine Erklärung bittet."
+          },
+          "answer": "c",
+          "evidence": "Fehler werden nur erklärt, wenn die betreffende Person danach fragt."
+        },
+        {
+          "number": 4,
+          "prompt": "Warum wird die Hilfe mit Briefen im Bürgerhaus angeboten?",
+          "options": {
+            "a": "Dort kann man ruhiger lesen und sprechen.",
+            "b": "Die Markthalle ist dienstags geschlossen.",
+            "c": "Dort gibt es mehr Händler, die Briefe schreiben."
+          },
+          "answer": "a",
+          "evidence": "In der Markthalle wäre dafür zu wenig Ruhe."
+        },
+        {
+          "number": 5,
+          "prompt": "Was gefällt vielen am Standort in der Markthalle?",
+          "options": {
+            "a": "Sie können dort bis spät in die Nacht Deutschkurse besuchen.",
+            "b": "Sie können vom Bürgerhaus kostenlos zum Markt fahren.",
+            "c": "Sie können den Besuch leicht mit ihrem Einkauf verbinden."
+          },
+          "answer": "c",
+          "evidence": "dass sie nach dem Einkauf ohne großen Aufwand für ein paar Minuten sitzen bleiben können"
+        }
+      ]
+    }
+  ]
+}
