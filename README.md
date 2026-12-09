@@ -14,6 +14,44 @@ node --run dev
 
 Open [the trainer on localhost](http://127.0.0.1:4173).
 
+## Exam structure and trainer coverage
+
+The tree shows the standard **Zertifikat Deutsch / telc Deutsch B1** exam. Each task is marked **Available** or **Missing** in this trainer. [Official exam structure](https://shop.telc.net/media/catalog/product/file/2/0/20201225_5061-b00-010301_web.pdf#page=7)
+
+```text
+telc Deutsch B1
+├── Written exam · about 150 min, no break
+│   ├── Reading (Lesen) + Language Elements (Sprachbausteine) · 90 min shared
+│   │   ├── Reading
+│   │   │   ├── Part 1 · Match headings to short texts (5 items)           [Missing]
+│   │   │   ├── Part 2 · Read for detail (5 multiple-choice items)        [Available]
+│   │   │   └── Part 3 · Match situations to advertisements (10 items)      [Missing]
+│   │   └── Language Elements
+│   │       ├── Part 1 · Choose the correct grammar forms (10 gaps)         [Missing]
+│   │       └── Part 2 · Fill gaps from a shared word bank (10 gaps)       [Available]
+│   ├── Listening (Hören) · about 30 min
+│   │   ├── Part 1 · Listen for the main idea (5 true/false items)          [Missing]
+│   │   ├── Part 2 · Listen for details (10 true/false items)               [Missing]
+│   │   └── Part 3 · Listen for specific information (5 true/false items)   [Missing]
+│   └── Writing (Schreiben) · 30 min
+│       └── Reply to an email and address four points                     [Available]
+└── Oral exam · 20 min preparation + about 15 min speaking in pairs
+    └── Speaking (Sprechen)
+        ├── Part 1 · Get to know each other (about 3 min)                  [Available]
+        ├── Part 2 · Discuss a topic (about 6 min)                         [Available]
+        └── Part 3 · Plan something together (about 6 min)                [Available]
+```
+
+In the written exam, you move from Reading and Language Elements to Listening, then to Writing. In the official mock exam, you hear the recordings once in Listening Part 1 and twice in Parts 2 and 3. In the oral exam, candidates prepare individually, then normally speak in pairs with two licensed telc examiners. To pass, you need at least **135 of 225 points** in the written exam and **45 of 75 points** in the oral exam. [Written exam procedure](https://shop.telc.net/media/catalog/product/file/2/0/20201225_5061-b00-010301_web.pdf#page=31) · [Listening instructions](https://shop.telc.net/media/catalog/product/file/2/0/20201225_5061-b00-010301_web.pdf#page=16) · [Oral exam procedure](https://shop.telc.net/media/catalog/product/file/2/0/20201225_5061-b00-010301_web.pdf#page=32) · [Scoring](https://shop.telc.net/media/catalog/product/file/2/0/20201225_5061-b00-010301_web.pdf#page=41)
+
+The trainer currently offers individual exercises. A continuous timed mock exam with official scoring is also missing.
+
+### Official telc resources
+
+- Exam overview, timings, and the free mock exam download with audio. [telc Deutsch B1 exam page](https://www.telc.net/en/language-examinations/certificate-exams/german/certificate-german-telc-german-b1/)
+- Complete sample paper, answer key, exam instructions, and assessment criteria. [telc Deutsch B1 Mock Examination 1 (PDF)](https://shop.telc.net/media/catalog/product/file/2/0/20201225_5061-b00-010301_web.pdf)
+- Registration, exam centres, and general exam-day questions. [telc exam FAQ](https://www.telc.net/en/language-examinations/language-examinations-support-faq/)
+
 ## What you can practise
 
 | Section | Exercises |
@@ -21,7 +59,7 @@ Open [the trainer on localhost](http://127.0.0.1:4173).
 | Reading, Part 2 | Read 25 texts and answer five questions per text. The feedback highlights the passage that supports each answer. |
 | Language Elements, Part 2 | Work through 25 gap-fill texts. Choose from a shared word bank and check the explanation for each gap. |
 | Writing | Reply to 10 emails. Each task gives you four points to cover and a sample reply with a breakdown. |
-| Speaking | Get to know your partner, discuss a topic from two different cards, and agree on a plan together. Sample dialogues and useful phrases are available in guest mode. |
+| Speaking | Practise one get-to-know-you task, 15 discussion topics with A/B cards, and 25 planning scenarios. Sample dialogues and useful phrases are available in guest mode. |
 
 Quick practice lets you work through individual reading questions. Full practice gives you a complete set to check at once. The Review tab collects missed reading and gap-fill questions so you can try them again. Progress and drafts are stored in the browser for the site's address.
 
@@ -66,5 +104,3 @@ The [`voice/`](voice/) folder holds the browser code for recording and playback 
 Run `node --run check` to check the JavaScript syntax and `node --run build` to write the static site to `dist/`. Static hosting supports the exercises and sample dialogues. Live voice practice requires the local Node.js server.
 
 To export the committed source for Lovable, create an archive with `git archive --format=zip -o telc-b1-lovable.zip HEAD` and upload it through the code import flow. [Lovable code import](https://docs.lovable.dev/features/projects/import-project) · [Lovable GitHub integration](https://docs.lovable.dev/integrations/github)
-
-[Official telc Deutsch B1 exam format and mock exam](https://www.telc.net/en/language-examinations/certificate-exams/german/certificate-german-telc-german-b1/)
