@@ -16,7 +16,7 @@ export function assignWord(answers, number, word) {
 
 export function recordAttempt(progress, exercise, answers) {
   let score = 0;
-  for (const gap of exercise.gaps) {
+  for (const gap of exercise.questions ?? exercise.gaps) {
     const chosen = answers[gap.number];
     if (chosen === gap.answer.toLowerCase()) {
       score += 1;

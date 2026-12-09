@@ -1,79 +1,394 @@
 import { STORAGE_KEY, emptyProgress, assignWord, recordAttempt, recordReview } from './progress.mjs';
 
 import { message, supportedLanguage } from './i18n.mjs';
+import { languageElementsFile, readingFile, writingFile, speakingFiles, speakingExercisesFrom } from './exercises.mjs';
+import { mountVoicePractice } from './voice/browser.mjs';
 
 const app = document.querySelector('#app');
 const languagePicker = document.querySelector('#language');
+const sessionKey = STORAGE_KEY + ':session';
+const languageKey = STORAGE_KEY + ':language';
+const account = document.querySelector('#account');
+const dialog = document.querySelector('#profile-dialog');
+const nameInput = document.querySelector('#profile-name');
+const tokenKey = sessionKey + ':token';
+const pendingExerciseKey = sessionKey + ':exercise';
+let token = '';
+let profile = '';
+let preferredLanguage;
 let storageAvailable = true;
 let progress = emptyProgress();
 try {
-  const saved = JSON.parse(localStorage.getItem(STORAGE_KEY));
+  token = sessionStorage.getItem(tokenKey) || '';
+  profile = token ? sessionStorage.getItem(sessionKey) || '' : '';
+  preferredLanguage = sessionStorage.getItem(languageKey);
+  const saved = JSON.parse(localStorage.getItem(progressKey()));
   if (saved?.exercises && saved?.mistakes) progress = saved;
 } catch {
   storageAvailable = false;
 }
 
+function progressKey() {
+  return profile ? STORAGE_KEY + ':profile:' + profile : STORAGE_KEY;
+}
+
 function save() {
   try {
-    localStorage.setItem(STORAGE_KEY, JSON.stringify(progress));
+    localStorage.setItem(progressKey(), JSON.stringify(progress));
   } catch {
     storageAvailable = false;
     localizePage();
   }
 }
 
-let language = supportedLanguage(progress.language) ? progress.language : 'ru';
+let language = supportedLanguage(preferredLanguage) ? preferredLanguage : supportedLanguage(progress.language) ? progress.language : 'ru';
 let refresh = () => {};
 const t = (key, values) => message(language, key, values);
 
 // Storage keys still use the original exam numbers so existing attempts remain valid.
 const gapNumber = (number) => number - 30;
 
+const sectionNames = { practice: 'wordsName', lesen: 'startReadingTitle', sprechen: 'startSpeakingTitle', schreiben: 'writingName' };
+const sectionTitle = section => t(sectionNames[section]) + ' · ' + t('part') + ' 2';
+const speakingRoutes = new Map([['talk', 1], ['sprechen', 1], ['talk-2', 2], ['talk-3', 3]]);
+const wordCount = text => text.trim().split(/\s+/).filter(Boolean).length;
+
 function localizePage() {
   document.documentElement.lang = language;
   languagePicker.value = language;
+  account.querySelector('span').textContent = t(profile ? 'logout' : 'login');
+  account.title = profile || t('profile');
+  document.querySelector('#profile-title').textContent = profile ? t('profile') + ' · ' + profile : t('profile');
+  document.querySelector('#profile-info').textContent = t(profile ? 'logoutHint' : 'loginHint');
+  document.querySelector('#profile-label').hidden = nameInput.disabled = Boolean(profile);
+  document.querySelector('#profile-label span').textContent = t('profileName');
+  document.querySelector('#profile-cancel').textContent = t('cancel');
+  document.querySelector('#profile-submit').textContent = t(profile ? 'logout' : 'login');
   languagePicker.setAttribute('aria-label', t('language'));
   document.querySelector('.brand').setAttribute('aria-label', t('brand'));
   document.querySelector('#brand-caption').textContent = t('prep');
   document.querySelector('.tabs').setAttribute('aria-label', t('nav'));
-  document.querySelector('#practice-label').textContent = t('practice');
+  for (const [section, label] of Object.entries(sectionNames)) {
+    document.getElementById(section + '-link').textContent = t(label);
+  }
   document.querySelector('#review-label').textContent = t('review');
   document.querySelector('#storage-note').textContent = t(storageAvailable ? 'saved' : 'unsaved');
   const status = app.querySelector('[data-status]');
   if (status) status.textContent = t(status.dataset.status);
 }
 
-languagePicker.addEventListener('change', () => {
-  language = languagePicker.value;
+function changeLanguage(value) {
+  if (!supportedLanguage(value) || language === value) return;
+  language = value;
   progress.language = language;
+  try { sessionStorage.setItem(languageKey, language); } catch { /* Local preferences still work. */ }
   save();
   localizePage();
   refresh();
+}
+
+account.addEventListener('click', () => {
+  document.querySelector('#profile-error').hidden = true;
+  nameInput.value = '';
+  dialog.showModal();
+  if (!profile) nameInput.focus();
 });
+document.querySelector('#profile-cancel').addEventListener('click', () => dialog.close());
+function signOut() {
+  sessionStorage.removeItem(tokenKey);
+  sessionStorage.removeItem(sessionKey);
+  location.reload();
+}
+
+document.querySelector('#profile-form').addEventListener('submit', async event => {
+  event.preventDefault();
+  const submit = document.querySelector('#profile-submit');
+  if (submit.disabled) return;
+  submit.disabled = true;
+  const name = nameInput.value.trim().normalize('NFC');
+  try {
+    if (profile) {
+      await fetch('./api/session', { method:'DELETE', headers:{ Authorization: 'Bearer '+token },
+        signal: AbortSignal.timeout(4000) }).catch(() => {});
+      signOut();
+      return;
+    }
+    const response = await fetch('./api/session', {
+      method:'POST', headers:{ 'Content-Type':'application/json' },
+      body: JSON.stringify({name}), signal: AbortSignal.timeout(8000),
+    });
+    if (!response.ok) throw new Error('server');
+    const data = await response.json();
+    if (!data.token) throw new Error('server');
+    sessionStorage.setItem(languageKey, language);
+    sessionStorage.setItem(sessionKey, name);
+    sessionStorage.setItem(tokenKey, data.token);
+    const speakingExercise = app.querySelector('[data-speaking-exercise]')?.dataset.speakingExercise;
+    if (speakingExercise) {
+      const role = app.querySelector('#speaking-role')?.value;
+      sessionStorage.setItem(pendingExerciseKey, JSON.stringify({ id: speakingExercise, role }));
+    }
+    location.reload();
+  } catch (reason) {
+    const error = document.querySelector('#profile-error');
+    error.textContent = t(reason.name === 'SecurityError' ? 'profileError' : 'loginUnavailable');
+    error.hidden = false;
+  } finally {
+    submit.disabled = false;
+  }
+});
+
+languagePicker.addEventListener('change', () => changeLanguage(languagePicker.value));
 localizePage();
 
 const escape = (value) => String(value).replace(/[&<>"']/g, (character) => ({
   '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;',
 })[character]);
 
-let exercises;
-try {
-  const response = await fetch('./sprachbausteine-teil-2.json');
+async function loadExercises(file) {
+  const response = await fetch(file);
   if (!response.ok) throw new Error('Exercises unavailable');
-  ({ exercises } = await response.json());
-} catch {
-  app.innerHTML = '<p class="load-error" role="alert" data-status="loadError"></p>';
-  localizePage();
+  return (await response.json()).exercises;
 }
 
-if (exercises) start();
+async function loadSpeaking(file, part) {
+  const response = await fetch(file);
+  if (!response.ok) throw new Error('Exercises unavailable');
+  return speakingExercisesFrom(await response.json(), part);
+}
 
-function start() {
-  const byId = new Map(exercises.map((exercise) => [exercise.id, exercise]));
+const mic = '<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="9" y="2" width="6" height="13" rx="3"/><path d="M5 10v2a7 7 0 0 0 14 0v-2M12 19v3M9 22h6"/></svg>';
+
+function mountFocus(app, { section, list, part, progress, language, t, escape: esc, save }) {
+  const tr = (ru, de, en) => ({ ru, de, en })[language];
+  const reading = section === 'lesen', speaking = section === 'sprechen';
+  const key = speaking ? (part === 2 ? 'activeDiscussion' : 'activeSpeaking') : 'activeReading';
+  const state = progress.focus ??= {};
+  let pos = part === 1 ? 0 : Math.max(0, list.findIndex(x => x.id === progress[key]));
+  if (speaking && profile) {
+    const pending = sessionStorage.getItem(pendingExerciseKey);
+    if (pending !== null) {
+      try {
+        const { id, role } = JSON.parse(pending);
+        const index = list.findIndex(exercise => exercise.id === id);
+        if (index >= 0) {
+          pos = index;
+          if (part !== 1) progress[key] = id;
+          if (part === 2) progress.discussionRole = role;
+          save();
+        }
+      } catch {
+        // A pending selection from an older app session can be ignored.
+      }
+    }
+    sessionStorage.removeItem(pendingExerciseKey);
+  }
+  let discussionRole = progress.discussionRole === 'B' ? 'B' : 'A';
+  let stopVoice;
+  const controller = new AbortController();
+  const { signal } = controller;
+  const next = tr('Дальше', 'Weiter', 'Continue');
+  const finish = tr('Результат', 'Ergebnis', 'Results');
+  const full = tr('Полный вариант', 'Ganze Aufgabe', 'Full exercise');
+  const dots = [5,10,17,9,21,32,14,39,23,11,20,32,14,24,10,16,7,5]
+    .map((h,i) => `<i style="--height:${h}px;animation-delay:-${i * .14}s"></i>`).join('');
+  const button = (action, label, cls = 'flink') =>
+    `<button type="button" class="${cls}" data-do="${action}">${label}</button>`;
+  function cleanup() {
+    stopVoice?.();
+    stopVoice = undefined;
+  }
+  function draw() {
+    cleanup();
+    const ex = list[pos];
+    const speakingNav = speaking ? `<nav class="speaking-parts" aria-label="${t('startSpeakingTitle')}">
+      ${[1, 2, 3].map(number => `<a href="#talk${number === 1 ? '' : '-' + number}" ${number === part ? 'aria-current="page"' : ''}>
+        <small>${t('part')} ${number} · ${t('speakingMinutes', { number: number === 1 ? 3 : 6 })}</small>
+        <span>${t('speakingPart' + number)}</span>
+      </a>`).join('')}
+    </nav>` : '';
+    if (!ex) {
+      app.innerHTML = `<section class="fokus">${speakingNav}<p class="load-error" role="alert">${t('loadError')}</p></section>`;
+      return;
+    }
+    const run = reading ? (state[ex.id] ??= { answers: [], index: 0 }) : null;
+    app.innerHTML = `<section class="fokus">
+      ${speakingNav}
+      ${part !== 1 ? `<div class="ftop ${speaking ? 'ftop-speaking' : ''}">
+        <select id="fvariant" lang="de" aria-label="${t('exercise',{number: pos+1,total:list.length})}">
+          ${list.map((x,i) => `<option value="${i}" ${i===pos?'selected':''}>${String(i+1).padStart(2,'0')} · ${esc(x.title)}</option>`).join('')}
+        </select>
+        ${reading ? `<div class="fmeter">${sectionTitle(section)}</div><a href="#lesen">${full} ↗</a>` : ''}
+        ${part === 2 ? `<label class="speaking-role-control" for="speaking-role">${t('discussionRole')}
+          <select id="speaking-role">
+            ${['A', 'B'].map(role => `<option ${role === discussionRole ? 'selected' : ''}>${role}</option>`).join('')}
+          </select>
+        </label>` : ''}
+      </div>` : ''}
+      ${speaking ? talk(ex) : run.index === ex.questions.length ? result(ex,run) : task(ex,run,ex.questions[run.index])}
+    </section>`;
+    if (speaking && !profile) {
+      app.querySelector('[data-login]').onclick = () => account.click();
+    } else if (speaking) {
+      const panel = app.querySelector('#voice-practice');
+      stopVoice = mountVoicePractice(panel, { exerciseId: ex.id, role: part === 2 ? discussionRole : undefined },
+        app.querySelectorAll('[data-voice-step]'), t, draw, token, signOut);
+    }
+  }
+  function result(ex, run) {
+    const score = run.answers.filter((a,i) => a === (ex.questions ?? ex.gaps)[i].answer.toLowerCase()).length;
+    return `<div class="fcenter"><div class="fcaption">${esc(ex.title)}</div><h1>${score} / ${run.index}</h1>
+      <div class="fchoices">${button('repeat', t('retry'),'foption')}
+      ${pos+1<list.length ? button('nextSet',t('next')+' →','primary') : ''}</div>
+      <a class="flink" href="#review">${t('review')} →</a></div>`;
+  }
+  function task(ex,run,q) {
+    const chosen = run.answers[run.index], right = q.answer.toLowerCase();
+    const correct = chosen === right;
+    const options = Object.entries(q.options);
+    const choices = options.map(([value,label]) => {
+      const status = chosen && value===right ? 'good' : chosen===value ? 'wrong' : '';
+      return `<button class="foption ${status}" data-choice="${esc(value)}" ${chosen?'disabled':''} lang="de">
+        <small>${value.toUpperCase()}</small>${esc(label)}${status ? (status==='good'?' ✓':' ×') : ''}</button>`;
+    }).join('');
+    const complete = ex.questions.every((_,i) => run.answers[i]);
+    const pager = `<nav class="questions-nav" aria-label="${t('readingQuestions')}">${ex.questions.map(({number},i) =>
+      `<button data-question="${i}" aria-label="${t('question',{number})}" ${run.index===i?'aria-current="step"':''} class="${run.answers[i]?'answered':''}">${number}</button>`
+    ).join('')}</nav>`;
+    const feedback = chosen ? `<div class="fback" role="status"><strong class="${correct?'good':'wrong'}">${correct?t('right'):t('tryAgain')}</strong>
+      <q class="fevidence" lang="de">${esc(q.evidence)}</q>
+      <div>${button('continue',(complete ? finish : next)+' →','primary')}</div></div>` : '';
+    return `<div class="fread"><article lang="de"><h1>${esc(ex.title)}</h1><div>${passage(ex,q,chosen)}</div></article>
+      <aside><div class="question-body"><h2 lang="de" tabindex="-1">${esc(q.prompt)}</h2>${choices}</div>${pager}${feedback}</aside></div>`;
+  }
+  function passage(ex,q,chosen) {
+    const text = esc(ex.text);
+    return chosen ? text.replace(esc(q.evidence),match=>'<mark>'+match+'</mark>') : text;
+  }
+  function showQuestion(ex,run,index) {
+    run.index=index;
+    progress[key]=ex.id;
+    save();
+    const q=ex.questions[index];
+    const pane=app.querySelector('.fread aside');
+    if(!q || !pane) {
+      draw();
+      window.scrollTo(0,0);
+      return;
+    }
+    const template=document.createElement('template');
+    template.innerHTML=task(ex,run,q);
+    pane.replaceChildren(...template.content.querySelector('aside').childNodes);
+    app.querySelector('.fread article div').innerHTML=passage(ex,q,run.answers[index]);
+    pane.querySelector('h2').focus({preventScroll:true});
+  }
+  function talk(ex) {
+    const card = ex.cards?.[discussionRole];
+    const plan = `<details class="fplan" open><summary>${t('speakingStructure')}</summary><ol lang="de">${ex.structure.map(s=>`<li data-voice-step><span class="voice-step-label">${esc(s)}</span><span class="voice-step-check" hidden> ✓</span><span class="voice-step-status" hidden>${t(part === 3 ? 'voiceStepCompleted' : 'voiceStepCovered')}</span></li>`).join('')}</ol></details>`;
+    return `<div class="ftalk" data-speaking-exercise="${esc(ex.id)}">
+      <h1 lang="de">${esc(part === 3 ? ex.situation : ex.title)}</h1>
+      ${part !== 3 ? `<p class="speaking-instructions" lang="de">${esc(ex.situation)}</p>` : ''}
+      ${card ? `<figure class="sheet discussion-card" lang="de">
+        <blockquote>„${esc(card.text)}“</blockquote>
+        <figcaption>${esc(card.source)}</figcaption>
+      </figure>` : ''}
+      ${plan}
+      ${!profile ? `<div class="voice-login">
+        <p>${t('voiceLogin')}</p>
+        <button class="primary" data-login aria-haspopup="dialog">${mic}${t('login')}</button>
+      </div>` : `<section id="voice-practice" ${progress.hidePartnerText?'data-hide-partner-text':''}>
+        <ol class="speaking-turns" aria-live="polite"></ol>
+        <div class="fwave" aria-hidden="true">${dots}</div>
+        <button class="fmic" data-voice-record aria-label="${t('voiceRecord')}" disabled>${mic}</button>
+        <div class="voice-meter" data-voice-meter hidden><span class="voice-meter-track"><span class="voice-meter-fill"></span></span></div>
+        <p role="status"></p><button class="primary" data-voice-retry hidden>${t('voiceRetry')}</button>
+        <p class="fcaption">${t('voiceHint')}</p>
+        <label><input type="checkbox" id="voice-show-partner-text" ${progress.hidePartnerText?'':'checked'}> ${t('voiceShowPartnerText')}</label>
+        <button class="flink" data-voice-reset>${t('voiceReset')}</button></section>`}
+      <details><summary>${t('speakingPhrases')}</summary><ul lang="de">${ex.phrases.map(s=>`<li>${esc(s)}</li>`).join('')}</ul></details>
+      ${ex.dialogue ? `<details><summary>${t('speakingDialogue')}</summary><ol class="speaking-turns">${ex.dialogue.map(({speaker,text})=>
+        `<li class="speaking-turn speaking-turn-${speaker.toLowerCase()}" lang="de">${speaker} · ${esc(text)}</li>`).join('')}</ol></details>` : ''}
+    </div>`;
+  }
+  function select(index) {
+    pos=index;
+    progress[key]=list[pos].id;
+    save();
+    draw();
+    window.scrollTo(0,0);
+  }
+  app.addEventListener('change',e=>{
+    if(e.target.id==='fvariant') {
+      select(Number(e.target.value));
+      app.querySelector('#fvariant').focus({preventScroll:true});
+    } else if (e.target.id === 'speaking-role') {
+      discussionRole = e.target.value;
+      progress.discussionRole = discussionRole;
+      save();
+      draw();
+      app.querySelector('#speaking-role').focus({preventScroll:true});
+    }
+  },{signal});
+  app.addEventListener('click',e=>{
+    const b=e.target.closest('button');
+    if(!b||b.disabled)return;
+    const ex=list[pos],run=state[ex.id],action=b.dataset.do;
+    if(b.dataset.question!==undefined){
+      showQuestion(ex,run,Number(b.dataset.question));
+    }else if(b.dataset.choice){
+      const q=(ex.questions??ex.gaps)[run.index];
+      const choice=b.dataset.choice;
+      run.answers[run.index]=choice;
+      progress[key]=ex.id;
+      if(choice!==q.answer.toLowerCase()){
+        const id=ex.id+':'+q.number;
+        progress.mistakes[id]={exerciseId:ex.id,number:q.number,wrongWord:choice,pending:true,count:(progress.mistakes[id]?.count??0)+1};
+      }
+      showQuestion(ex,run,run.index);
+      app.querySelector('[data-do="continue"]').focus({preventScroll:true});
+    }else if(action==='continue'){
+      const total=ex.questions.length;
+      let target=total;
+      for(let offset=1;offset<=total;offset++){
+        const i=(run.index+offset)%total;
+        if(!run.answers[i]){target=i;break}
+      }
+      showQuestion(ex,run,target);
+    }else if(action==='repeat'){
+      state[ex.id]={index:0,answers:[]};
+      select(pos);
+    }else if(action==='nextSet')select(pos+1);
+  },{signal});
+  document.addEventListener('keydown',e=>{
+    if(e.repeat||e.altKey||e.ctrlKey||e.metaKey||e.target.matches('select,input,textarea')||speaking)return;
+    const option=app.querySelectorAll('[data-choice]')[Number(e.key)-1];
+    if(option&&!option.disabled)option.click();
+  },{signal});
+  draw();
+  return ()=>{controller.abort();cleanup()};
+}
+
+const [languageElements, reading, writing, ...speaking] = await Promise.allSettled([
+  loadExercises(languageElementsFile),
+  loadExercises(readingFile),
+  loadExercises(writingFile),
+  ...speakingFiles.map((file, index) => loadSpeaking(file, index + 1)),
+]);
+const questionsOf = (exercise) => exercise?.questions ?? exercise?.gaps ?? [];
+
+start(languageElements.value ?? [], reading.value ?? [], speaking.map(result => result.value ?? []), writing.value ?? []);
+
+function start(exercises, readingExercises, speakingExercises, writingExercises) {
+  const sections = ['lesen', 'practice', 'schreiben', 'sprechen', 'review'];
+  let activeSection;
+  const byId = new Map([...exercises, ...readingExercises].map((exercise) => [exercise.id, exercise]));
   const validMistakes = () => Object.entries(progress.mistakes).filter(([, mistake]) =>
-    byId.get(mistake.exerciseId)?.gaps.some((gap) => gap.number === mistake.number));
+    questionsOf(byId.get(mistake.exerciseId)).some(({ number }) => number === mistake.number));
   const pending = () => validMistakes().filter(([, mistake]) => mistake.pending);
-  let current = byId.get(progress.active) ?? exercises[0];
+  let current = exercises.find(({ id }) => id === progress.active) ?? exercises[0];
+  let currentReading = readingExercises.find(({ id }) => id === progress.activeReading) ?? readingExercises[0];
+  let disposeVoice;
+  let writingPosition = Math.max(0, writingExercises.findIndex(({ id }) => id === progress.activeWriting));
   let selected = null;
   let reviewKey = null;
   let reviewResult = null;
@@ -87,15 +402,203 @@ function start() {
     else render();
   }
 
-  function render() {
-    const review = location.hash === '#review';
-    for (const [id, active] of [['practice-link', !review], ['review-link', review]]) {
-      const link = document.getElementById(id);
-      if (active) link.setAttribute('aria-current', 'page');
+  function render(writingAnswerOpen = false) {
+    const route = location.hash.slice(1);
+    const hash = route === 'words' ? 'practice' : route || 'start';
+    const part = speakingRoutes.get(hash);
+    const focus = part ? 'sprechen' : hash === 'read' ? 'lesen' : undefined;
+    const directSection = sections.includes(hash) || Boolean(focus);
+    activeSection = focus || (directSection ? hash : 'start');
+    for (const section of sections) {
+      const link = document.getElementById(`${section}-link`);
+      if (section === activeSection) link.setAttribute('aria-current', 'page');
       else link.removeAttribute('aria-current');
     }
+    const home = document.querySelector('.brand');
+    if (activeSection === 'start') home.setAttribute('aria-current', 'page');
+    else home.removeAttribute('aria-current');
+    disposeVoice?.();
+    disposeVoice = undefined;
     document.querySelector('#review-count').textContent = pending().length;
-    app.innerHTML = review ? renderReview() : renderExercise();
+    if (hash === 'practice' && current?.id !== progress.active && progress.active) {
+      current = exercises.find(x => x.id === progress.active) ?? current;
+      selected = null;
+    }
+    if (hash === 'lesen') currentReading = readingExercises.find(x => x.id === progress.activeReading) ?? currentReading;
+    if (focus) {
+      disposeVoice = mountFocus(app, {
+        section: focus, part, list: part ? speakingExercises[part - 1] : readingExercises,
+        progress, language, t, escape, save: () => {
+          save();
+          document.querySelector('#review-count').textContent = pending().length;
+        },
+      });
+    } else if (activeSection === 'start') app.innerHTML = renderStart();
+    else if (activeSection === 'review' && byId.size) app.innerHTML = renderReview();
+    else if (activeSection === 'lesen' && currentReading) app.innerHTML = renderReading();
+    else if (activeSection === 'schreiben' && writingExercises.length) app.innerHTML = renderWriting(writingAnswerOpen);
+    else if (activeSection === 'practice' && current) app.innerHTML = renderExercise();
+    else app.innerHTML = `<p class="load-error" role="alert">${t('loadError')}</p>`;
+  }
+
+  function renderStart() {
+    const cards = [
+      { section: 'lesen', title: 'startReadingTitle', detail: 'startReading', icon: '<path d="M12 6v14m0-14c-3-3-7-3-10-2v14c3-1 7-1 10 2 3-3 7-3 10-2V4c-3-1-7-1-10 2Z"/>' },
+      { section: 'practice', title: 'wordsName', detail: 'startWords', icon: '<path d="M4 5h16M8 5v14m8-14v14M5 19h6m2 0h6"/>' },
+      { section: 'schreiben', title: 'writingName', detail: 'startWriting', icon: '<rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7 8 6 8-6"/>' },
+      { section: 'sprechen', title: 'startSpeakingTitle', detail: 'startSpeaking', icon: '<path d="M20 11.5a7.5 7.5 0 0 1-7.5 7.5H6l-3 2 1.4-5.3A7.5 7.5 0 1 1 20 11.5Z"/><path d="M8 11.5h8"/>' },
+    ];
+    return `
+      <section class="start-page" aria-labelledby="start-title">
+        <div class="start-header">
+          <div>
+            <h1 id="start-title">${t('startTitle')}</h1>
+            <p class="intro-copy">${t('startIntro')}</p>
+          </div>
+        </div>
+        <div class="language-flags" role="group" aria-label="${t('startLanguage')}">
+          ${Array.from(languagePicker.options,({value,text,dataset})=>`<button data-lang="${value}" lang="${value}" aria-pressed="${language===value}"><span aria-hidden="true">${dataset.flag}</span>${escape(text.replace(dataset.flag,'').trim())}</button>`).join('')}
+        </div>
+        <div class="start-cards">
+          ${cards.map(({ section, title, detail, icon }) => `
+            <a class="sheet start-card" href="#${({ practice: 'words', lesen: 'read', sprechen: 'talk', schreiben: 'schreiben' })[section]}">
+              <span class="start-card-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">${icon}</svg>
+              </span>
+              <h2>${t(title)}</h2>
+              <p>${t(detail)}</p>
+              <span class="start-card-arrow" aria-hidden="true">→</span>
+            </a>`).join('')}
+        </div>
+      </section>`;
+  }
+
+  function renderWriting(answerOpen) {
+    const { title, incoming, subject, greeting, opening, closing, structure, points, phrases } = writingExercises[writingPosition];
+    const choices = writingExercises.map((exercise, index) =>
+      `<option value="${index}" ${index === writingPosition ? 'selected' : ''}>${String(index + 1).padStart(2, '0')} · ${escape(exercise.title)}</option>`).join('');
+    const draft = progress.drafts?.[writingExercises[writingPosition].id] ?? '';
+    return `
+      <section class="fokus compose">
+        <div class="ftop">
+          <select id="writing-exercise" lang="de" aria-label="${t('writingName')}">${choices}</select>
+          <div class="fmeter">${t('writingName')} <progress value="${writingPosition+1}" max="${writingExercises.length}"></progress> ${writingPosition+1} / ${writingExercises.length}</div>
+          <button class="flink" data-letter-next>${t('nextLetter')} →</button>
+        </div>
+        <div class="fread">
+          <article lang="de">
+            <h1>${escape(title)}</h1>
+            ${paragraphs(incoming)}
+          </article>
+          <div class="reply">
+            <h2>${t('writingPoints')}</h2>
+            <ol class="writing-list" lang="de">${points.map(({ question }) => `<li>${escape(question)}</li>`).join('')}</ol>
+            <div class="draft-label"><label for="draft">${t('yourReply')}</label><span>${t('wordCount')} · <output id="draft-count">${wordCount(draft)}</output></span></div>
+            <textarea id="draft" lang="de" rows="7" placeholder="Betreff: …">${escape(draft)}</textarea>
+            <details class="tips"><summary>${t('writingTips')}</summary>
+              <p>${t('writingFormat')}</p><p>${t('writingParagraphGuide')}</p>
+            </details>
+          </div>
+        </div>
+        <details class="writing-answer" id="writing-answer" ${answerOpen ? 'open' : ''}>
+          <summary>${t('writingReveal')}</summary>
+          <section aria-labelledby="writing-model-title">
+            <h3 id="writing-model-title">${t('writingModel')}</h3>
+            <p class="writing-note">${t('writingNumberedAnswers')}</p>
+            <div class="letter writing-model" lang="de">
+              <p><strong>Betreff: ${escape(subject)}</strong></p>
+              ${paragraphs(`${greeting}\n${opening}`)}
+              <ol class="writing-list writing-replies">
+                ${points.map((point) => `<li>${markedWritingAnswer(point)}</li>`).join('')}
+              </ol>
+              ${paragraphs(closing)}
+            </div>
+          </section>
+          <section aria-labelledby="writing-analysis-title">
+            <h3 id="writing-analysis-title">${t('writingAnalysis')}</h3>
+            <p>${escape(structure[language])}</p>
+            <ol class="writing-list writing-analysis">
+              ${points.map(({ question, explanations }) => `
+                <li>
+                  <strong lang="de">${escape(question)}</strong>
+                  <p>${escape(explanations[language])}</p>
+                </li>`).join('')}
+            </ol>
+          </section>
+          <section aria-labelledby="writing-phrases-title">
+            <h3 id="writing-phrases-title">${t('writingPhrases')}</h3>
+            <ul class="writing-list writing-phrases">
+              ${phrases.map(({ pattern, explanations }) => `
+                <li>
+                  <strong lang="de">${escape(pattern)}</strong>
+                  <p>${escape(explanations[language])}</p>
+                </li>`).join('')}
+            </ul>
+          </section>
+        </details>
+      </section>`;
+  }
+
+  function renderReading() {
+    const { id, title, text, questions } = currentReading;
+    const attempt = progress.exercises[id] ?? {};
+    const answers = attempt.answers ?? {};
+    const checked = attempt.result !== undefined;
+    const total = questions.length;
+    const position = readingExercises.indexOf(currentReading);
+    const finished = readingExercises.filter(({ id }) => progress.exercises[id]?.best !== undefined).length;
+    const choices = readingExercises.map((exercise, index) => {
+      const best = progress.exercises[exercise.id]?.best;
+      return `<option value="${exercise.id}" ${exercise.id === id ? 'selected' : ''}>${String(index + 1).padStart(2, '0')} · ${escape(exercise.title)}${best === undefined ? '' : ` (${best}/${exercise.questions.length})`}</option>`;
+    }).join('');
+
+    return `
+      <section class="intro">
+        <div><p class="eyebrow" >${sectionTitle('lesen')}</p><h1>${t('readingTitle')}</h1>
+          <p class="intro-copy">${t('readingIntro')}</p></div>
+        <div class="progress-box">
+          <div><span>${t('completed')}</span><strong>${finished} <span>/ ${readingExercises.length}</span></strong></div>
+          <progress aria-label="${t('completed')}" value="${finished}" max="${readingExercises.length}"></progress>
+        </div>
+      </section>
+      <div class="workspace reading-workspace">
+        <article class="sheet reading-article">
+          <div class="sheet-header">
+            <label for="reading-exercise">${t('exercise', { number: position + 1, total: readingExercises.length })}</label>
+            <select id="reading-exercise" lang="de">${choices}</select>
+          </div>
+          <h2 lang="de">${escape(title)}</h2>
+          <div class="letter" lang="de">${paragraphs(text)}</div>
+        </article>
+        <section class="bank reading-questions" aria-labelledby="questions-title">
+          <div class="bank-heading"><h2 id="questions-title" tabindex="-1">${t(checked ? 'result' : 'readingQuestions')}</h2>
+            <strong id="reading-count">${checked ? `${attempt.result} / ${total}` : t('answered', { number: Object.keys(answers).length, total })}</strong></div>
+          ${checked ? `<p>${t(attempt.result === total ? 'readingPerfect' : 'added')}</p>` : ''}
+          ${questions.map((question) => readingQuestion(question, answers[question.number], checked)).join('')}
+          <div class="actions">
+            ${checked ? `
+              ${position < readingExercises.length - 1 ? `<button class="primary" data-reading-next>${t('next')}</button>` : ''}
+              <button class="secondary" data-reading-retry>${t('retry')}</button>
+              ${pending().length ? `<a class="text-link" href="#review">${t('reviewErrors')}</a>` : ''}` :
+              `<button class="primary" data-reading-check ${Object.keys(answers).length === total ? '' : 'disabled'}>${t('check')}</button>`}
+          </div>
+        </section>
+      </div>`;
+  }
+
+  function readingQuestion(question, chosen, checked) {
+    const { number, prompt, options, answer } = question;
+    return `<fieldset class="reading-question" ${checked ? 'disabled' : ''}>
+      <legend lang="de">${number}. ${escape(prompt)}</legend>
+      ${Object.entries(options).map(([key, option]) => {
+        const status = checked && key === answer ? 'correct' : checked && key === chosen ? 'incorrect' : '';
+        return `<label class="reading-option ${status}">
+          <input type="radio" name="question-${number}" data-reading-answer="${number}" value="${key}" ${chosen === key ? 'checked' : ''}>
+          <span lang="de">${key}) ${escape(option)}</span>${status ? `<span aria-label="${t(status === 'correct' ? 'right' : 'wrong')}">${status === 'correct' ? '✓' : '✗'}</span>` : ''}
+        </label>`;
+      }).join('')}
+      ${checked ? `<p class="reading-evidence">${t('readingEvidence')} <q lang="de">${escape(question.evidence)}</q></p>` : ''}
+    </fieldset>`;
   }
 
   function renderExercise() {
@@ -111,24 +614,14 @@ function start() {
     }).join('');
 
     return `
-      <section class="intro">
-        <div>
-          <p class="eyebrow">Sprachbausteine · Teil 2</p>
-          <h1>${t('title')}</h1>
-          <p class="intro-copy">${t('intro')}</p>
-        </div>
-        <div class="progress-box">
-          <div><span>${t('completed')}</span><strong>${finished} <span>/ ${exercises.length}</span></strong></div>
-          <progress aria-label="${t('completed')}" value="${finished}" max="${exercises.length}"></progress>
-        </div>
-      </section>
-
-      <div class="workspace">
+      <div class="ftop grammar-top">
+        <select id="exercise" lang="de" aria-label="${t('exercise', { number: position + 1, total: exercises.length })}">${choices}</select>
+        <div class="fmeter">${sectionTitle('practice')} <progress aria-label="${t('wordBank')}" value="${complete}" max="10"></progress> ${complete} / 10</div>
+        <span>${t('completed')} · ${finished} / ${exercises.length}</span>
+      </div>
+      <div class="workspace grammar">
         <section class="sheet" aria-label="${t('letter')}">
-          <div class="sheet-header">
-            <label for="exercise">${t('exercise', { number: position + 1, total: exercises.length })}</label>
-            <select id="exercise">${choices}</select>
-          </div>
+          <h1 lang="de">${escape(current.title)}</h1>
           <aside class="notice"><span>Anzeige</span><p lang="de">${escape(current.prompt)}</p></aside>
           <div class="letter" lang="de">${paragraphs(current.text, (number) => {
             const gap = current.gaps.find((item) => item.number === number);
@@ -155,7 +648,7 @@ function start() {
               ${pending().length ? `<a class="text-link" href="#review">${t('reviewErrors')}</a>` : ''}
             </div>` :
           `<div class="bank-heading"><h2>${t('wordBank')}</h2><span>${t('filled', { number: complete })}</span></div>
-           <p>${selected === null ? t('pickGap') : t('pickWord', { number: gapNumber(selected) })}</p>
+           <p>${selected === null ? t('intro') + ' ' + t('pickGap') : t('pickWord', { number: gapNumber(selected) })}</p>
            <div class="words" lang="de">${current.wordBank.map((word) => {
             const used = Object.values(answers).includes(word);
             return `<button data-word="${escape(word)}" ${selected === null ? 'disabled' : ''} class="word ${used ? 'used' : ''}">${escape(word)}</button>`;
@@ -176,22 +669,47 @@ function start() {
     if (!reviewKey) {
       const mistakes = validMistakes();
       return `<section class="intro"><div>
-        <p class="eyebrow">Sprachbausteine · Teil 2</p><h1>${t('reviewTitle')}</h1>
-        <p class="intro-copy">${t('reviewIntro')}</p>
+        <h1>${t('reviewTitle')}</h1>
+        <p class="intro-copy">${t('reviewBoth')}</p>
         </div><div class="progress-box"><div><span>${t('pending')}</span><strong>${pending().length}</strong></div></div></section>
         <section class="review-list">${mistakes.length === 0 ?
-          `<div class="sheet empty"><h2>${t('emptyTitle')}</h2><p>${t('emptyIntro')}</p><a class="primary" href="#practice">${t('toPractice')}</a></div>` :
+          `<div class="sheet empty"><h2>${t('emptyTitle')}</h2><p>${t('emptyBoth')}</p><a class="primary" href="#words">${t('wordsName')}</a> <a class="secondary" href="#read">${t('startReadingTitle')}</a></div>` :
           pending().length ? `<button class="primary" data-start-review>${t('startReview')}</button>` :
             `<p class="all-done" role="status">${t('allReviewed')}</p>`}
-        ${mistakes.map(([key, mistake]) => `<div class="review-row"><div>
-          <strong lang="de">${escape(byId.get(mistake.exerciseId).title)}</strong>
-          <span>${t('gap', { number: gapNumber(mistake.number) })} · ${t('previousWord')} <b lang="de">${escape(mistake.wrongWord)}</b> · ${t('errors')}: ${mistake.count}</span>
+        ${mistakes.map(([key, mistake]) => {
+          const exercise = byId.get(mistake.exerciseId);
+          const question = exercise.questions?.find(({ number }) => number === mistake.number);
+          const label = question ? t('question', { number: mistake.number }) : t('gap', { number: gapNumber(mistake.number) });
+          const previous = question ? question.options[mistake.wrongWord] : mistake.wrongWord;
+          return `<div class="review-row"><div>
+          <strong lang="de">${escape(exercise.title)}</strong>
+          <span>${label} · ${t(question ? 'previousAnswer' : 'previousWord')} <b lang="de">${escape(previous)}</b> · ${t('errors')}: ${mistake.count}</span>
         </div>${mistake.pending ? `<button class="secondary" data-review="${escape(key)}">${t('reviewOne')}</button>` :
-          `<span class="resolved">${t('reviewed')}</span>`}</div>`).join('')}</section>`;
+          `<span class="resolved">${t('reviewed')}</span>`}</div>`;
+        }).join('')}</section>`;
     }
 
     const mistake = progress.mistakes[reviewKey];
     const exercise = byId.get(mistake.exerciseId);
+    if (exercise.questions) {
+      const question = exercise.questions.find(({ number }) => number === mistake.number);
+      return `<section class="intro"><div>
+        <p class="eyebrow" >${sectionTitle('lesen')}</p><h1 lang="de">${escape(exercise.title)}</h1>
+        </div><button class="secondary" data-review-list>${t('backToReview')}</button></section>
+        <div class="workspace reading-workspace">
+          <article class="sheet reading-article"><div class="letter" lang="de">${paragraphs(exercise.text)}</div></article>
+          <section class="bank reading-questions">
+            <h2>${reviewResult ? t(reviewResult.correct ? 'right' : 'tryAgain') : t('question', { number: question.number })}</h2>
+            ${reviewResult ? `${readingQuestion(question, reviewResult.chosen, true)}
+              <div class="actions">${pending().some(([key]) => key !== reviewKey) ?
+                `<button class="primary" data-next-review>${t('nextError')}</button>` : ''}
+                <button class="secondary" data-review-list>${t('backToReview')}</button></div>` :
+              `<p lang="de">${escape(question.prompt)}</p>
+              ${Object.entries(question.options).map(([key, option]) =>
+                `<button class="word" lang="de" data-review-word="${key}">${key}) ${escape(option)}</button>`).join('')}`}
+          </section>
+        </div>`;
+    }
     const gap = exercise.gaps.find(({ number }) => number === mistake.number);
     return `<section class="intro"><div>
       <p class="eyebrow">${t('reviewGap', { number: gapNumber(gap.number) })}</p><h1 lang="de">${escape(exercise.title)}</h1>
@@ -225,31 +743,93 @@ function start() {
     app.querySelector('[data-review-word]')?.focus();
   }
 
+  app.addEventListener('input', ({ target }) => {
+    if (target.id !== 'draft') return;
+    const id = writingExercises[writingPosition].id;
+    progress.drafts ??= {};
+    progress.drafts[id] = target.value;
+    progress.activeWriting = id;
+    app.querySelector('#draft-count').textContent = wordCount(target.value);
+    save();
+  });
+
   app.addEventListener('change', ({ target }) => {
-    if (target.id === 'exercise' && byId.has(target.value)) {
+    if (target.id === 'exercise') {
       openExercise(target.value);
       app.querySelector('#exercise').focus();
+    } else if (target.id === 'reading-exercise') {
+      openReading(byId.get(target.value));
+    } else if (target.id === 'voice-show-partner-text') {
+      progress.hidePartnerText = !target.checked;
+      app.querySelector('#voice-practice').toggleAttribute('data-hide-partner-text', progress.hidePartnerText);
+      save();
+    } else if (target.id === 'writing-exercise') {
+      const position = Number(target.value);
+      if (!writingExercises[position]) return;
+      writingPosition = position;
+      progress.activeWriting = writingExercises[position].id;
+      save();
+      render();
+      app.querySelector('#writing-exercise').focus();
+    } else if (target.dataset.readingAnswer) {
+      const { id, questions } = currentReading;
+      const attempt = progress.exercises[id] ?? {};
+      const answers = { ...attempt.answers, [target.dataset.readingAnswer]: target.value };
+      progress.exercises[id] = { ...attempt, answers };
+      progress.activeReading = id;
+      save();
+      const number = Object.keys(answers).length;
+      app.querySelector('#reading-count').textContent = t('answered', { number, total: questions.length });
+      app.querySelector('[data-reading-check]').disabled = number !== questions.length;
     }
   });
+
+  function openReading(exercise) {
+    currentReading = exercise;
+    progress.activeReading = exercise.id;
+    save();
+    render();
+    app.querySelector('#reading-exercise').focus();
+  }
 
   app.addEventListener('click', (event) => {
     const button = event.target.closest('button');
     if (!button) return;
     const action = button.dataset;
-    const attempt = progress.exercises[current.id] ?? {};
-    if (action.gap) {
+    const attempt = progress.exercises[current?.id] ?? {};
+    if (action.lang) {
+      changeLanguage(action.lang);
+      app.querySelector('[data-lang][aria-pressed=true]').focus({preventScroll:true});
+    } else if ('letterNext' in action) {
+      const picker = app.querySelector('#writing-exercise');
+      picker.selectedIndex = (writingPosition + 1) % writingExercises.length;
+      picker.dispatchEvent(new Event('change', { bubbles: true }));
+      window.scrollTo(0, 0);
+    } else if ('readingCheck' in action) {
+      recordAttempt(progress, currentReading, progress.exercises[currentReading.id].answers);
+      save();
+      render();
+      app.querySelector('#questions-title').focus();
+    } else if ('readingRetry' in action) {
+      const { id } = currentReading;
+      progress.exercises[id] = { best: progress.exercises[id].best, answers: {} };
+      save();
+      render();
+      app.querySelector('[data-reading-answer]').focus();
+    } else if ('readingNext' in action) {
+      openReading(readingExercises[readingExercises.indexOf(currentReading) + 1]);
+    } else if (action.gap) {
       selected = Number(action.gap);
       render();
       app.querySelector('[data-word]:not(.used)')?.focus();
     } else if (action.word && selected !== null) {
-      const answered = selected;
       const answers = assignWord(attempt.answers, selected, action.word);
       progress.exercises[current.id] = { ...attempt, answers };
       progress.active = current.id;
-      selected = current.gaps.find(({ number }) => !answers[number])?.number ?? null;
+      selected = (current.gaps.find(({ number }) => number > selected && !answers[number]) ?? current.gaps.find(({ number }) => !answers[number]))?.number ?? null;
       save();
       render();
-      (selected === null ? app.querySelector('[data-check]') : app.querySelector(`[data-gap="${answered}"]`))?.focus();
+      (selected === null ? app.querySelector('[data-check]') : app.querySelector(`[data-gap="${selected}"]`))?.focus();
     } else if ('dismiss' in action) {
       const dismissed = selected;
       selected = null;
@@ -290,7 +870,7 @@ function start() {
       app.querySelector('[data-review-word]')?.focus();
     } else if (action.reviewWord && reviewKey && !reviewResult) {
       const mistake = progress.mistakes[reviewKey];
-      const gap = byId.get(mistake.exerciseId).gaps.find(({ number }) => number === mistake.number);
+      const gap = questionsOf(byId.get(mistake.exerciseId)).find(({ number }) => number === mistake.number);
       reviewResult = { chosen: action.reviewWord, correct: recordReview(mistake, gap, action.reviewWord) };
       save();
       render();
@@ -300,18 +880,38 @@ function start() {
   });
 
   window.addEventListener('hashchange', () => {
+    const previousSection = activeSection;
     reviewKey = null;
     reviewResult = null;
     render();
+    window.scrollTo(0, 0);
+    if (previousSection === 'start' || activeSection === 'start') {
+      const heading = app.querySelector('h1');
+      heading?.setAttribute('tabindex', '-1');
+      heading?.focus();
+    }
   });
-  refresh = render;
+  refresh = () => render(app.querySelector('#writing-answer')?.open);
   render();
 }
 
-function paragraphs(text, gapMarkup) {
+function paragraphs(text, gapMarkup = (number) => `[[${number}]]`) {
   return text.split('\n\n').map((paragraph) => `<p>${escape(paragraph)
     .replaceAll('\n', '<br>')
     .replace(/\[\[(\d+)\]\]/g, (_, number) => gapMarkup(Number(number)))}</p>`).join('');
+}
+
+function markedWritingAnswer({ answer, answerPhrases }) {
+  let html = '';
+  let end = 0;
+  for (const phrase of answerPhrases) {
+    const start = answer.indexOf(phrase, end);
+    if (start < 0) continue;
+    html += escape(answer.slice(end, start));
+    html += `<span class="writing-mark">${escape(phrase)}</span>`;
+    end = start + phrase.length;
+  }
+  return html + escape(answer.slice(end));
 }
 
 function explanation(gap, chosen) {

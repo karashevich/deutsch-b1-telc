@@ -3,36 +3,66 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Практика Sprachbausteine Teil 2 для telc Deutsch B1 с разбором и повторением ошибок.">
-  <meta name="theme-color" content="#f6f5f0">
-  <title>Sprachbausteine · Deutsch B1</title>
+  <meta name="description" content="Чтение, слова, письмо и разговор для telc Deutsch B1.">
+  <meta name="theme-color" content="#ffffff">
+  <title>Тренажёр Deutsch B1</title>
   <link rel="stylesheet" href="./styles.css">
 </head>
 <body>
   <header class="masthead">
     <div class="shell masthead-inner">
-      <a class="brand" href="#practice" aria-label="Deutsch B1, тренировка">
-        <span class="brand-mark" aria-hidden="true">B1</span>
-        <span><strong>Deutsch B1</strong><small id="brand-caption">Подготовка к telc</small></span>
+      <a class="brand" href="#start" aria-label="Deutsch B1, стартовая страница">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span><strong>Deutsch <em>B1</em></strong><small id="brand-caption">Подготовка к telc</small></span>
       </a>
       <div class="header-controls">
       <nav class="tabs" aria-label="Разделы тренажёра">
-        <a href="#practice" id="practice-link"><span id="practice-label">Тренировка</span></a>
+        <a href="#read" id="lesen-link">Чтение</a>
+        <a href="#words" id="practice-link">Слова</a>
+        <a href="#schreiben" id="schreiben-link">Письмо</a>
+        <a href="#talk" id="sprechen-link">Разговор</a>
         <a href="#review" id="review-link"><span id="review-label">Повторение</span> <span id="review-count" class="count">0</span></a>
       </nav>
+      <div class="account-tools">
       <select id="language" class="language" aria-label="Язык">
-        <option value="ru" lang="ru">Русский</option>
-        <option value="de" lang="de">Deutsch</option>
-        <option value="en" lang="en">English</option>
+        <option value="ru" lang="ru" data-flag="🇷🇺">🇷🇺 Русский</option>
+        <option value="de" lang="de" data-flag="🇩🇪">🇩🇪 Deutsch</option>
+        <option value="en" lang="en" data-flag="🇬🇧">🇬🇧 English</option>
       </select>
+      <button id="account" type="button" aria-haspopup="dialog">
+        <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 21v-2a6 6 0 0 1 6-6h4a6 6 0 0 1 6 6v2"/></svg>
+        <span></span>
+      </button>
+      </div>
       </div>
     </div>
   </header>
+  <dialog id="profile-dialog" aria-labelledby="profile-title" aria-describedby="profile-info">
+    <form id="profile-form">
+      <h2 id="profile-title"></h2>
+      <p id="profile-info"></p>
+      <label id="profile-label"><span></span><input id="profile-name" type="text" maxlength="32" autocomplete="off" required pattern=".*\S.*"></label>
+      <p id="profile-error" role="alert" hidden></p>
+      <div><button type="button" class="secondary" id="profile-cancel"></button><button type="submit" class="primary" id="profile-submit"></button></div>
+    </form>
+  </dialog>
   <main class="shell" id="app">
     <p role="status" data-status="loading">Загружаем задания…</p>
   </main>
-  <footer class="shell footer"><span>Deutsch B1 · Sprachbausteine</span><span id="storage-note">Прогресс сохраняется в этом браузере</span></footer>
+  <footer class="shell footer"><span>Deutsch B1 · telc</span><span id="storage-note">Прогресс сохраняется в этом браузере</span></footer>
   <noscript><p class="shell">Включите JavaScript, чтобы пользоваться тренажёром.</p></noscript>
+  <script>
+    if (location.protocol === 'file:') {
+      const status = document.querySelector('[data-status="loading"]');
+      const link = document.createElement('a');
+      link.href = 'http://127.0.0.1:4173/';
+      link.hash = location.hash;
+      link.textContent = 'Открыть тренажёр';
+      status.classList.add('load-error');
+      status.replaceChildren('Для загрузки заданий откройте сайт через локальный сервер. ', link);
+      status.removeAttribute('data-status');
+    }
+  </script>
   <script type="module" src="./app.mjs"></script>
 </body>
 </html>
