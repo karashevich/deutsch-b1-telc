@@ -6,6 +6,6 @@
     "dev": "node --env-file-if-exists=.env server.mjs",
     "build": "node build.mjs",
     "build:sites": "npm exec --yes --package=esbuild@0.27.2 -- node build-sites.mjs",
-    "check": "node --check app.mjs && node --check progress.mjs && node --check i18n.mjs && node --check exercises.mjs && node --check google-profile.mjs && node --check firebase-config.mjs && node --check voice/browser.mjs && node --check voice/server.mjs && node --check voice/request.mjs && node --check http.mjs && node --check server.mjs && node --check build.mjs && node --check build-sites.mjs && node --check sites/worker.mjs && node --check site-files.mjs"
+    "check": "node --check app.mjs && node --check progress.mjs && node --check i18n.mjs && node --check onboarding.mjs && node --check exercises.mjs && node --check google-profile.mjs && node --check firebase-config.mjs && node --check voice/browser.mjs && node --check voice/server.mjs && node --check voice/request.mjs && node --check http.mjs && node --check server.mjs && node --check build.mjs && node --check build-sites.mjs && node --check sites/worker.mjs && node --check site-files.mjs"
   }
 }
