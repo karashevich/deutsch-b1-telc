@@ -32,7 +32,7 @@ async function toWav(recording) {
   return new Blob([wav], { type: 'audio/wav' });
 }
 
-export function mountVoicePractice(panel, exercise, steps, t, reset, token, signOut) {
+export function mountVoicePractice(panel, exercise, steps, t, reset, getToken, signOut, getPartnerVoice = () => undefined) {
   const lifetime = new AbortController();
   const { signal } = lifetime;
   const recordButton = panel.querySelector('[data-voice-record]');
@@ -40,7 +40,13 @@ export function mountVoicePractice(panel, exercise, steps, t, reset, token, sign
   const resetButton = panel.querySelector('[data-voice-reset]');
   const status = panel.querySelector('[role="status"]');
   const meter = panel.querySelector('[data-voice-meter]');
-  const turns = panel.querySelector('ol');
+  const turns = panel.querySelector('[data-voice-turns]');
+  const controls = panel.querySelector('.voice-controls');
+  const page = document.documentElement;
+  const dock = new ResizeObserver(() => {
+    page.style.setProperty('--voice-controls-height', controls.offsetHeight + 'px');
+  });
+  dock.observe(controls);
   const history = [];
   let microphone;
   let recorder;
@@ -66,28 +72,28 @@ export function mountVoicePractice(panel, exercise, steps, t, reset, token, sign
   }
 
   async function request(step, payload) {
-    const headers = { Authorization: 'Bearer ' + token };
+    const headers = {};
     const options = { headers };
     if (payload !== undefined) {
       options.method = 'POST';
       headers['Content-Type'] = payload instanceof Blob ? payload.type : 'application/json';
       options.body = payload instanceof Blob ? payload : JSON.stringify(payload);
     }
-    const phase = panel.dataset.phase;
     const limit = step === 'status' ? 1 : 3;
     for (let number = 1; number <= limit; number++) {
       signal.throwIfAborted();
-      if (limit > 1) status.textContent = t(phase) + ' · ' + t('voiceAttempt', { number });
       try {
+        headers.Authorization = 'Bearer ' + await getToken();
         const response = await fetch(`./api/speaking/${step}`, {
           ...options, signal: AbortSignal.any([signal, AbortSignal.timeout(step === 'status' ? 6000 : 21000)]),
         });
         if (response.status === 401) {
-          if (!signal.aborted) signOut();
+          if (!signal.aborted) await signOut();
           throw new Error('voiceLogin');
         }
         if (!response.ok) {
           const { error } = await response.json().catch(() => ({}));
+          if (response.status === 429) throw new Error('voiceRate');
           if (error === 'key') throw new Error('voiceKey');
           if (error === 'unconfigured') throw new Error('voiceSetup');
           if (response.status >= 400 && response.status < 500 && ![408,429].includes(response.status)) {
@@ -107,7 +113,7 @@ export function mountVoicePractice(panel, exercise, steps, t, reset, token, sign
         return data;
       } catch (error) {
         signal.throwIfAborted();
-        if (['voiceKey','voiceLogin','voiceSetup','voiceUnavailable'].includes(error.message)) throw error;
+        if (['voiceKey','voiceLogin','voiceSetup','voiceUnavailable','voiceRate'].includes(error.message)) throw error;
         if (number === limit) throw new Error('voiceBackend');
         await new Promise(resolve => {
           const id = setTimeout(done, number * 1000);
@@ -119,6 +125,14 @@ export function mountVoicePractice(panel, exercise, steps, t, reset, token, sign
           signal.addEventListener('abort', done, { once: true });
         });
       }
+    }
+  }
+
+  function revealTurn(turn) {
+    if (getComputedStyle(controls).position === 'fixed') {
+      turn.scrollIntoView({ block: 'nearest' });
+    } else {
+      turns.scrollTop = turns.scrollHeight;
     }
   }
 
@@ -134,7 +148,7 @@ export function mountVoicePractice(panel, exercise, steps, t, reset, token, sign
     text.textContent = content;
     turn.append(label, text);
     turns.append(turn);
-    turns.scrollTop = turns.scrollHeight;
+    revealTurn(turn);
     return turn;
   }
 
@@ -145,7 +159,7 @@ export function mountVoicePractice(panel, exercise, steps, t, reset, token, sign
   async function loadSpeech(text, turn) {
     update('voiceSynthesizing');
     try {
-      const blob = await request('speech', { text });
+      const blob = await request('speech', { text, voice: getPartnerVoice() });
       if (signal.aborted) return;
       const player = document.createElement('audio');
       player.controls = true;
@@ -168,8 +182,8 @@ export function mountVoicePractice(panel, exercise, steps, t, reset, token, sign
         }
       });
       turn.append(player);
-      turns.scrollTop = turns.scrollHeight;
       update('voiceReady', { ready: true });
+      revealTurn(turn);
       // Keep native controls available if the browser blocks autoplay.
       player.play().catch(() => {});
     } catch (error) {
@@ -181,7 +195,7 @@ export function mountVoicePractice(panel, exercise, steps, t, reset, token, sign
   }
 
   function apiError(error) {
-    return ['voiceKey', 'voiceSetup', 'voiceBackend', 'voiceLogin'].includes(error.message) ? error.message : 'voiceUnavailable';
+    return ['voiceKey', 'voiceSetup', 'voiceBackend', 'voiceLogin', 'voiceRate'].includes(error.message) ? error.message : 'voiceUnavailable';
   }
 
   async function getReply() {
@@ -332,8 +346,8 @@ export function mountVoicePractice(panel, exercise, steps, t, reset, token, sign
         return;
       }
       update('voiceReady', { ready: true });
-    } catch {
-      update('loginUnavailable', { failedStep: connect });
+    } catch (error) {
+      if (error.message !== 'voiceLogin') update('voiceConnectUnavailable', { failedStep: connect });
     }
   }
 
@@ -347,6 +361,8 @@ export function mountVoicePractice(panel, exercise, steps, t, reset, token, sign
 
   return () => {
     lifetime.abort();
+    dock.disconnect();
+    page.style.removeProperty('--voice-controls-height');
     stopRecording();
     releaseMicrophone();
     pauseAudio();

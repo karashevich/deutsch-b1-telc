@@ -1,0 +1,1177 @@
+{
+  "level": "B1",
+  "section": "Lesen",
+  "part": 3,
+  "exercises": [
+    {
+      "id": "lesen-teil-3-01",
+      "title": "Kurse im Stadtteil",
+      "materialType": "ads",
+      "material": {
+        "a": {
+          "title": "Nähpraxis",
+          "text": "Freitags um 17 Uhr üben wir an euren eigenen Kleidungsstücken, wie man Hosen kürzt. Grundkenntnisse erforderlich."
+        },
+        "b": {
+          "title": "Deutsch im Café",
+          "text": "Montags um 18 Uhr treffen sich Erwachsene mit Deutschkenntnissen ab A2 zum lockeren Gespräch. Der Eintritt ist frei."
+        },
+        "c": {
+          "title": "Tanz für Einsteiger",
+          "text": "Mittwochs ab 19 Uhr lernen Erwachsene die ersten Schritte in Salsa. Anmeldung zu zweit oder allein möglich."
+        },
+        "d": {
+          "title": "Radwerkstatt Nord",
+          "text": "Samstags ab 10 Uhr zeigen wir, wie man einen kaputten Fahrradschlauch flickt. Werkzeug und Material sind da. Bringt euer eigenes Fahrrad mit."
+        },
+        "e": {
+          "title": "Radservice am Bahnhof",
+          "text": "Mo–Fr: Wir wechseln Reifen und Schläuche innerhalb eines Werktags. Abgabe bis 9 Uhr."
+        },
+        "f": {
+          "title": "Kochen ohne Fleisch",
+          "text": "Donnerstags kochen wir drei vegetarische Gerichte. Der Kurs ist ab 14 Jahren und die Zutaten sind im Preis enthalten."
+        },
+        "g": {
+          "title": "Schwimmkurs für Erwachsene",
+          "text": "Einsteiger lernen montags ab 20 Uhr in einer kleinen Gruppe, sich im Wasser sicher zu bewegen."
+        },
+        "h": {
+          "title": "Fototour Altstadt",
+          "text": "Sonntags um 9 Uhr üben wir mit Handy oder Kamera, Gebäude bei Tageslicht zu fotografieren. Treffpunkt vor dem Rathaus."
+        },
+        "i": {
+          "title": "Offenes Musikzimmer",
+          "text": "Probemöglichkeit für Bands am Samstag. Instrumente bitte selbst mitbringen."
+        },
+        "j": {
+          "title": "Deutschprüfung B1",
+          "text": "Kostenpflichtige Prüfung am Vormittag. Die Anmeldung endet vier Wochen vor dem Termin."
+        },
+        "k": {
+          "title": "Salsa für Fortgeschrittene",
+          "text": "Samstags Training für Paare mit mindestens zwei Jahren Tanzerfahrung."
+        },
+        "l": {
+          "title": "Zeichenatelier am Vormittag",
+          "text": "Dienstags von 10 bis 12 Uhr zeichnen Anfänger mit Bleistift. Papier und Stifte sind vorhanden."
+        }
+      },
+      "questions": [
+        {
+          "number": 11,
+          "prompt": "Pia sucht einen Onlinekurs für Fotografie, weil sie das Haus zurzeit kaum verlassen kann.",
+          "answer": "x",
+          "evidence": "Für diese Situation gibt es keine passende Anzeige."
+        },
+        {
+          "number": 12,
+          "prompt": "Ben will bei einem Spaziergang lernen, wie er mit seinem Handy bessere Fotos von Gebäuden macht.",
+          "answer": "h",
+          "evidence": "Sonntags um 9 Uhr üben wir mit Handy oder Kamera, Gebäude bei Tageslicht zu fotografieren. Treffpunkt vor dem Rathaus."
+        },
+        {
+          "number": 13,
+          "prompt": "Uwe möchte allein zu einem Salsa-Kurs gehen und hat noch nie Salsa getanzt.",
+          "answer": "c",
+          "evidence": "Mittwochs ab 19 Uhr lernen Erwachsene die ersten Schritte in Salsa. Anmeldung zu zweit oder allein möglich."
+        },
+        {
+          "number": 14,
+          "prompt": "Ayşe arbeitet tagsüber und sucht eine kostenlose Gelegenheit, abends Deutsch zu sprechen.",
+          "answer": "b",
+          "evidence": "Montags um 18 Uhr treffen sich Erwachsene mit Deutschkenntnissen ab A2 zum lockeren Gespräch. Der Eintritt ist frei."
+        },
+        {
+          "number": 15,
+          "prompt": "Jakob kann kaum schwimmen und sucht einen Kurs für Erwachsene nach der Arbeit.",
+          "answer": "g",
+          "evidence": "Einsteiger lernen montags ab 20 Uhr in einer kleinen Gruppe, sich im Wasser sicher zu bewegen."
+        },
+        {
+          "number": 16,
+          "prompt": "Marek sucht einen Gitarrenkurs für Kinder, bei dem eine Gitarre ausgeliehen werden kann.",
+          "answer": "x",
+          "evidence": "Für diese Situation gibt es keine passende Anzeige."
+        },
+        {
+          "number": 17,
+          "prompt": "Paul möchte vormittags mit dem Zeichnen anfangen und hat noch kein Material.",
+          "answer": "l",
+          "evidence": "Dienstags von 10 bis 12 Uhr zeichnen Anfänger mit Bleistift. Papier und Stifte sind vorhanden."
+        },
+        {
+          "number": 18,
+          "prompt": "Sofia kann schon nähen und will ihre zu lange Hose selbst kürzen.",
+          "answer": "a",
+          "evidence": "Freitags um 17 Uhr üben wir an euren eigenen Kleidungsstücken, wie man Hosen kürzt. Grundkenntnisse erforderlich."
+        },
+        {
+          "number": 19,
+          "prompt": "Nina hat am Wochenende Zeit und möchte lernen, wie sie einen platten Fahrradreifen selbst repariert.",
+          "answer": "d",
+          "evidence": "Samstags ab 10 Uhr zeigen wir, wie man einen kaputten Fahrradschlauch flickt. Werkzeug und Material sind da. Bringt euer eigenes Fahrrad mit."
+        },
+        {
+          "number": 20,
+          "prompt": "Lea ist 15 und möchte in einem Kurs lernen, vegetarisch zu kochen.",
+          "answer": "f",
+          "evidence": "Donnerstags kochen wir drei vegetarische Gerichte. Der Kurs ist ab 14 Jahren und die Zutaten sind im Preis enthalten."
+        }
+      ]
+    },
+    {
+      "id": "lesen-teil-3-02",
+      "title": "Ein Wochenende in der Region",
+      "materialType": "ads",
+      "material": {
+        "a": {
+          "title": "Bauernmarkt am Bahnhof",
+          "text": "Jeden Mittwoch ab 7 Uhr. Obst und Blumen aus der Region."
+        },
+        "b": {
+          "title": "Sonntags auf dem Hof",
+          "text": "Sonntags dürfen Kinder auf dem Lindenhof mithelfen, Ziegen und Kaninchen zu füttern. Besuch nur mit Anmeldung."
+        },
+        "c": {
+          "title": "Stadtführung bei Nacht",
+          "text": "Freitags und samstags um 21 Uhr erzählt ein Historiker Geschichten über die Altstadt. Treffpunkt am alten Tor."
+        },
+        "d": {
+          "title": "Bergtour zum Gipfel",
+          "text": "Samstag ab 9 Uhr. Fünf Stunden Wanderung mit steilem Anstieg. Trittsicherheit erforderlich."
+        },
+        "e": {
+          "title": "Moor mit Führung",
+          "text": "Samstag, 14 Uhr. Ein Ranger erklärt auf einem ebenen Holzweg die Natur des Moors. Die Runde dauert eine Stunde."
+        },
+        "f": {
+          "title": "Museum zum Anfassen",
+          "text": "Sonntags ab 11 Uhr erklärt eine Technikerin Kindern, wie einfache Maschinen funktionieren. Vieles kann ausprobiert werden."
+        },
+        "g": {
+          "title": "Bootsrunde am Abend",
+          "text": "Samstags startet um 19 Uhr eine einstündige Fahrt auf dem See. Der Einstieg ist mit Rollstuhl möglich."
+        },
+        "h": {
+          "title": "Jazz in der Halle",
+          "text": "Konzert am Samstag um 20 Uhr in der Stadthalle. Karten kosten 24 Euro."
+        },
+        "i": {
+          "title": "Bühne im Park",
+          "text": "Samstagabend spielt die Stadtband im Schlosspark. Sitzkissen mitbringen. Der Zugang ist kostenlos."
+        },
+        "j": {
+          "title": "Markt am Fluss",
+          "text": "Sonntags verkaufen Höfe der Region am Flussufer Käse, Brot und Obst. Von 8 bis 13 Uhr."
+        },
+        "k": {
+          "title": "Seeblick vom Dampfer",
+          "text": "Sonntags um 10 und 14 Uhr. Zum Einstieg muss man eine schmale Treppe benutzen."
+        },
+        "l": {
+          "title": "Familienfilm am Nachmittag",
+          "text": "Im Kino am Markt läuft am Sonntag um 14 Uhr ein Zeichentrickfilm ab sechs Jahren. Alle Plätze kosten fünf Euro."
+        }
+      },
+      "questions": [
+        {
+          "number": 11,
+          "prompt": "Nora sucht für Samstag eine kurze geführte Wanderung ohne steile Wege.",
+          "answer": "e",
+          "evidence": "Samstag, 14 Uhr. Ein Ranger erklärt auf einem ebenen Holzweg die Natur des Moors. Die Runde dauert eine Stunde."
+        },
+        {
+          "number": 12,
+          "prompt": "Farid braucht für Sonntag ein Fahrrad mit Kindersitz zum Ausleihen.",
+          "answer": "x",
+          "evidence": "Für diese Situation gibt es keine passende Anzeige."
+        },
+        {
+          "number": 13,
+          "prompt": "Alex möchte am Sonntag regionale Lebensmittel für ein Picknick kaufen.",
+          "answer": "j",
+          "evidence": "Sonntags verkaufen Höfe der Region am Flussufer Käse, Brot und Obst. Von 8 bis 13 Uhr."
+        },
+        {
+          "number": 14,
+          "prompt": "Finn ist neun und möchte in einem Museum selbst mit Maschinen experimentieren.",
+          "answer": "f",
+          "evidence": "Sonntags ab 11 Uhr erklärt eine Technikerin Kindern, wie einfache Maschinen funktionieren. Vieles kann ausprobiert werden."
+        },
+        {
+          "number": 15,
+          "prompt": "Eva möchte Samstagabend im Freien Musik hören, ohne Eintritt zu bezahlen.",
+          "answer": "i",
+          "evidence": "Samstagabend spielt die Stadtband im Schlosspark. Sitzkissen mitbringen. Der Zugang ist kostenlos."
+        },
+        {
+          "number": 16,
+          "prompt": "Kemal möchte seinem sechsjährigen Sohn zeigen, wie man Tiere auf einem Bauernhof versorgt.",
+          "answer": "b",
+          "evidence": "Sonntags dürfen Kinder auf dem Lindenhof mithelfen, Ziegen und Kaninchen zu füttern. Besuch nur mit Anmeldung."
+        },
+        {
+          "number": 17,
+          "prompt": "Tom sucht für Sonntag einen Film, den er mit seiner siebenjährigen Tochter anschauen kann.",
+          "answer": "l",
+          "evidence": "Im Kino am Markt läuft am Sonntag um 14 Uhr ein Zeichentrickfilm ab sechs Jahren. Alle Plätze kosten fünf Euro."
+        },
+        {
+          "number": 18,
+          "prompt": "Lina möchte am Wochenende einen Tagesausflug machen, bei dem sie ein Pferd reiten kann.",
+          "answer": "x",
+          "evidence": "Für diese Situation gibt es keine passende Anzeige."
+        },
+        {
+          "number": 19,
+          "prompt": "Rita sitzt im Rollstuhl und möchte am Samstagabend eine Bootsfahrt machen.",
+          "answer": "g",
+          "evidence": "Samstags startet um 19 Uhr eine einstündige Fahrt auf dem See. Der Einstieg ist mit Rollstuhl möglich."
+        },
+        {
+          "number": 20,
+          "prompt": "Helga hat Samstag tagsüber keine Zeit und möchte abends mehr über die Geschichte der Stadt erfahren.",
+          "answer": "c",
+          "evidence": "Freitags und samstags um 21 Uhr erzählt ein Historiker Geschichten über die Altstadt. Treffpunkt am alten Tor."
+        }
+      ]
+    },
+    {
+      "id": "lesen-teil-3-03",
+      "title": "Wohnung und Umzug",
+      "materialType": "ads",
+      "material": {
+        "a": {
+          "title": "Möbelhaus liefert",
+          "text": "Neue Möbel liefern wir für 25 Euro bis zur Haustür. Alte Möbel nehmen wir nicht mit."
+        },
+        "b": {
+          "title": "Wohnung mit Aufzug",
+          "text": "Zwei Zimmer in der Altstadt. Breite Türen, stufenloser Eingang und Aufzug. Bezug ab sofort."
+        },
+        "c": {
+          "title": "Haustiere willkommen",
+          "text": "Erdgeschosswohnung mit kleinem Garten. Hunde sind nach Absprache ausdrücklich erlaubt."
+        },
+        "d": {
+          "title": "Möbelabholung mit Spende",
+          "text": "Wir holen gut erhaltene Möbel kostenfrei ab und geben sie an Familien mit wenig Geld weiter. Abholung nach Absprache."
+        },
+        "e": {
+          "title": "Werkzeug zum Ausleihen",
+          "text": "Bohrmaschine, Leiter und mehr für Mitglieder der Stadtbibliothek. Maximal sieben Tage, kostenlos."
+        },
+        "f": {
+          "title": "Transporter stundenweise",
+          "text": "Kleine Lieferwagen können auch samstags für ein oder zwei Stunden gemietet werden. Führerschein Klasse B genügt."
+        },
+        "g": {
+          "title": "Wohnmobil für Ferien",
+          "text": "Vermietung ab sieben Tagen. Abholung am Samstag möglich."
+        },
+        "h": {
+          "title": "Zimmer am Campus",
+          "text": "Möbliertes Zimmer in einer Dreier-WG, zehn Minuten zu Fuß zur Universität. Ab September für ein Semester frei."
+        },
+        "i": {
+          "title": "Umzugskartons aus zweiter Hand",
+          "text": "Zwanzig stabile gebrauchte Kartons abzugeben. Abholung in der Rosenstraße. Komplett 15 Euro."
+        },
+        "j": {
+          "title": "Zimmer bei Familie",
+          "text": "Unmöbliert und 40 Minuten mit dem Bus zur Universität. Mindestmietzeit ein Jahr."
+        },
+        "k": {
+          "title": "Kurzer Aufenthalt am Park",
+          "text": "Vollständig ausgestattete Einzimmerwohnung mit Küche. Vermietung ab drei Tagen, auch für Messegäste."
+        },
+        "l": {
+          "title": "Appartement über den Dächern",
+          "text": "Ein Zimmer mit Küche und Balkon im fünften Stock. Das Haus hat keinen Aufzug."
+        }
+      },
+      "questions": [
+        {
+          "number": 11,
+          "prompt": "Ein Vater sucht kurzfristig eine Garage, in der er zwei Monate einen Oldtimer abstellen kann.",
+          "answer": "x",
+          "evidence": "Für diese Situation gibt es keine passende Anzeige."
+        },
+        {
+          "number": 12,
+          "prompt": "Ein Paar braucht eine kleine Wohnung, die mit dem Rollstuhl erreichbar ist.",
+          "answer": "b",
+          "evidence": "Zwei Zimmer in der Altstadt. Breite Türen, stufenloser Eingang und Aufzug. Bezug ab sofort."
+        },
+        {
+          "number": 13,
+          "prompt": "Anja benötigt etwa zwanzig günstige Kartons für ihren Umzug.",
+          "answer": "i",
+          "evidence": "Zwanzig stabile gebrauchte Kartons abzugeben. Abholung in der Rosenstraße. Komplett 15 Euro."
+        },
+        {
+          "number": 14,
+          "prompt": "Klara möchte ihr heiles Sofa verschenken und kann es selbst nicht transportieren.",
+          "answer": "d",
+          "evidence": "Wir holen gut erhaltene Möbel kostenfrei ab und geben sie an Familien mit wenig Geld weiter. Abholung nach Absprache."
+        },
+        {
+          "number": 15,
+          "prompt": "Min kommt zur Messe und sucht für vier Nächte eine Unterkunft mit eigener Küche.",
+          "answer": "k",
+          "evidence": "Vollständig ausgestattete Einzimmerwohnung mit Küche. Vermietung ab drei Tagen, auch für Messegäste."
+        },
+        {
+          "number": 16,
+          "prompt": "Eine Studentin sucht für das Herbstsemester ein möbliertes WG-Zimmer nahe der Uni.",
+          "answer": "h",
+          "evidence": "Möbliertes Zimmer in einer Dreier-WG, zehn Minuten zu Fuß zur Universität. Ab September für ein Semester frei."
+        },
+        {
+          "number": 17,
+          "prompt": "Johann hat einen Bibliotheksausweis und braucht einmalig eine Bohrmaschine.",
+          "answer": "e",
+          "evidence": "Bohrmaschine, Leiter und mehr für Mitglieder der Stadtbibliothek. Maximal sieben Tage, kostenlos."
+        },
+        {
+          "number": 18,
+          "prompt": "Selin möchte mit ihrem Hund in eine Wohnung mit eigenem kleinen Garten ziehen.",
+          "answer": "c",
+          "evidence": "Erdgeschosswohnung mit kleinem Garten. Hunde sind nach Absprache ausdrücklich erlaubt."
+        },
+        {
+          "number": 19,
+          "prompt": "Ellen sucht für den Umzug eine Firma, die auch ihr Klavier über eine enge Treppe trägt.",
+          "answer": "x",
+          "evidence": "Für diese Situation gibt es keine passende Anzeige."
+        },
+        {
+          "number": 20,
+          "prompt": "Lukas möchte am Samstag ein Regal abholen und braucht dafür kurz einen Transporter.",
+          "answer": "f",
+          "evidence": "Kleine Lieferwagen können auch samstags für ein oder zwei Stunden gemietet werden. Führerschein Klasse B genügt."
+        }
+      ]
+    },
+    {
+      "id": "lesen-teil-3-04",
+      "title": "Sport und Bewegung",
+      "materialType": "ads",
+      "material": {
+        "a": {
+          "title": "Yoga auf dem Stuhl",
+          "text": "Dienstagvormittags einfache Übungen für Menschen, die sich nicht gut auf den Boden setzen können."
+        },
+        "b": {
+          "title": "Klettern mit Betreuung",
+          "text": "Samstags Einführung für Kinder von acht bis zwölf Jahren. Gurt und Schuhe können in der Halle ausgeliehen werden."
+        },
+        "c": {
+          "title": "Rollstuhlbasketball",
+          "text": "Mittwochs könnt ihr das Training kostenlos testen. Sportrollstühle stehen nach Anmeldung bereit."
+        },
+        "d": {
+          "title": "Radeln nach Feierabend",
+          "text": "Donnerstags 18.30 Uhr, gemütliche Runde von rund 20 Kilometern auf Asphalt. Eigenes Fahrrad erforderlich."
+        },
+        "e": {
+          "title": "Schwimmen vor der Arbeit",
+          "text": "Das Hallenbad öffnet dienstags und donnerstags schon um 6 Uhr. Zwei Bahnen sind dann für zügige Schwimmer frei."
+        },
+        "f": {
+          "title": "Berglauf im Sommer",
+          "text": "Wettkampf über 18 Kilometer mit 800 Höhenmetern. Nur für trainierte Läufer."
+        },
+        "g": {
+          "title": "Tischtennis ohne Verein",
+          "text": "Freitagabends öffentliche Spielzeit in der Turnhalle. Eintritt 2 Euro, Schläger können geliehen werden."
+        },
+        "h": {
+          "title": "Sportbad spät offen",
+          "text": "Freitags bis 22 Uhr geöffnet. An Werktagen morgens Einlass ab 10 Uhr."
+        },
+        "i": {
+          "title": "Yoga im Garten",
+          "text": "Samstags dynamische Übungen auf der Matte. Vorkenntnisse empfohlen."
+        },
+        "j": {
+          "title": "Wanderung für Familien",
+          "text": "Sonntag, 10 Uhr. Vier Kilometer auf breiten Wegen. Die Strecke ist mit einem Kinderwagen gut befahrbar."
+        },
+        "k": {
+          "title": "Laufgruppe für Anfänger",
+          "text": "Montags um 18 Uhr rundenweise im Park. Gehpausen sind Teil des Trainings. Einstieg auch ohne Kondition."
+        },
+        "l": {
+          "title": "Klettern auf eigene Faust",
+          "text": "Freier Zutritt für Erwachsene mit Sicherungsnachweis. Ausrüstung muss mitgebracht werden."
+        }
+      },
+      "questions": [
+        {
+          "number": 11,
+          "prompt": "Gerd sucht einen Yogakurs, bei dem er während der Übungen sitzen kann.",
+          "answer": "a",
+          "evidence": "Dienstagvormittags einfache Übungen für Menschen, die sich nicht gut auf den Boden setzen können."
+        },
+        {
+          "number": 12,
+          "prompt": "Eine Mutter sucht für ihren zehnjährigen Sohn einen betreuten Einstieg ins Klettern mit Leihmaterial.",
+          "answer": "b",
+          "evidence": "Samstags Einführung für Kinder von acht bis zwölf Jahren. Gurt und Schuhe können in der Halle ausgeliehen werden."
+        },
+        {
+          "number": 13,
+          "prompt": "Anton möchte im Winter in der Region draußen Schlittschuh laufen.",
+          "answer": "x",
+          "evidence": "Für diese Situation gibt es keine passende Anzeige."
+        },
+        {
+          "number": 14,
+          "prompt": "Nabil will werktags früh vor der Arbeit ohne Kurs schwimmen.",
+          "answer": "e",
+          "evidence": "Das Hallenbad öffnet dienstags und donnerstags schon um 6 Uhr. Zwei Bahnen sind dann für zügige Schwimmer frei."
+        },
+        {
+          "number": 15,
+          "prompt": "Katja nutzt einen Rollstuhl und möchte ausprobieren, ob Basketball etwas für sie ist.",
+          "answer": "c",
+          "evidence": "Mittwochs könnt ihr das Training kostenlos testen. Sportrollstühle stehen nach Anmeldung bereit."
+        },
+        {
+          "number": 16,
+          "prompt": "Sarah hat noch nie regelmäßig trainiert und möchte langsam mit dem Laufen beginnen.",
+          "answer": "k",
+          "evidence": "Montags um 18 Uhr rundenweise im Park. Gehpausen sind Teil des Trainings. Einstieg auch ohne Kondition."
+        },
+        {
+          "number": 17,
+          "prompt": "Mira hat ein Fahrrad und möchte nach Feierabend in einer Gruppe eine kurze Runde fahren.",
+          "answer": "d",
+          "evidence": "Donnerstags 18.30 Uhr, gemütliche Runde von rund 20 Kilometern auf Asphalt. Eigenes Fahrrad erforderlich."
+        },
+        {
+          "number": 18,
+          "prompt": "Jo will am Freitag spontan Tischtennis spielen, ohne Mitglied in einem Verein zu werden.",
+          "answer": "g",
+          "evidence": "Freitagabends öffentliche Spielzeit in der Turnhalle. Eintritt 2 Euro, Schläger können geliehen werden."
+        },
+        {
+          "number": 19,
+          "prompt": "Ein Paar möchte mit seinem Baby im Kinderwagen am Sonntag an einer Wanderung teilnehmen.",
+          "answer": "j",
+          "evidence": "Sonntag, 10 Uhr. Vier Kilometer auf breiten Wegen. Die Strecke ist mit einem Kinderwagen gut befahrbar."
+        },
+        {
+          "number": 20,
+          "prompt": "Maja sucht einen Kurs, in dem sie mit ihrem Hund Agility trainieren kann.",
+          "answer": "x",
+          "evidence": "Für diese Situation gibt es keine passende Anzeige."
+        }
+      ]
+    },
+    {
+      "id": "lesen-teil-3-05",
+      "title": "Jobs und Engagement",
+      "materialType": "ads",
+      "material": {
+        "a": {
+          "title": "Praktikum im Blumenladen",
+          "text": "Zwei Wochen für Schülerinnen und Schüler ab 15 Jahren. Du lernst Blumen zu pflegen und Sträuße zu binden."
+        },
+        "b": {
+          "title": "Übungsleiter im Sportverein",
+          "text": "Bezahlt. Dienstags Kinderturnen leiten. Erfahrung mit Gruppen und ein Erste-Hilfe-Kurs sind erforderlich."
+        },
+        "c": {
+          "title": "Florist in Vollzeit gesucht",
+          "text": "Wir suchen ab Mai eine ausgebildete Fachkraft für Verkauf und Beratung."
+        },
+        "d": {
+          "title": "Gassi am Wochenende",
+          "text": "Ehrenamtliche Ausführzeiten für Tierheimhunde: Samstag und Sonntag."
+        },
+        "e": {
+          "title": "Tiere versorgen",
+          "text": "Das Tierheim sucht freitags freiwillige Helfer zum Füttern der Katzen. Eine Einweisung gibt es vor Ort."
+        },
+        "f": {
+          "title": "Buchladen sucht Leitung",
+          "text": "Vollzeitstelle mit Verantwortung für Bestellungen und Personal."
+        },
+        "g": {
+          "title": "Aushilfe beim Frühstück",
+          "text": "Ein Hotel sucht samstags und sonntags von 7 bis 11 Uhr Hilfe am Buffet. Erfahrung ist nicht nötig."
+        },
+        "h": {
+          "title": "Vorlesen im Kinderhaus",
+          "text": "Wir suchen Freiwillige, die einmal im Monat nachmittags fünf- bis siebenjährigen Kindern vorlesen."
+        },
+        "i": {
+          "title": "Büroarbeit von zu Hause",
+          "text": "Kleiner Verein sucht bezahlte Unterstützung für E-Mails und Terminplanung, rund acht Stunden pro Woche, remote."
+        },
+        "j": {
+          "title": "Fahrdienst für Senioren",
+          "text": "Ehrenamtliche fahren Senioren zu Arztterminen. Ein Vereinsauto ist verfügbar, Führerschein nötig."
+        },
+        "k": {
+          "title": "Rezeption am Nachmittag",
+          "text": "Unter der Woche von 15 bis 19 Uhr. Hotel sucht jemanden mit Berufserfahrung."
+        },
+        "l": {
+          "title": "Frühjahrsputz im Park",
+          "text": "Einmalige Aktion am Sonntag um 10 Uhr. Müllzangen und Handschuhe werden bereitgestellt."
+        }
+      },
+      "questions": [
+        {
+          "number": 11,
+          "prompt": "Günther fährt gern Auto und möchte ältere Menschen ehrenamtlich zu Terminen begleiten.",
+          "answer": "j",
+          "evidence": "Ehrenamtliche fahren Senioren zu Arztterminen. Ein Vereinsauto ist verfügbar, Führerschein nötig."
+        },
+        {
+          "number": 12,
+          "prompt": "Mila hat freitags Zeit und möchte Katzen im Tierheim helfen.",
+          "answer": "e",
+          "evidence": "Das Tierheim sucht freitags freiwillige Helfer zum Füttern der Katzen. Eine Einweisung gibt es vor Ort."
+        },
+        {
+          "number": 13,
+          "prompt": "Sami möchte einmal im Monat bei einer Telefonberatung für Jugendliche mitarbeiten.",
+          "answer": "x",
+          "evidence": "Für diese Situation gibt es keine passende Anzeige."
+        },
+        {
+          "number": 14,
+          "prompt": "Lukas hat einen Erste-Hilfe-Kurs und Erfahrung mit Kindergruppen und sucht bezahlte Arbeit im Sport.",
+          "answer": "b",
+          "evidence": "Bezahlt. Dienstags Kinderturnen leiten. Erfahrung mit Gruppen und ein Erste-Hilfe-Kurs sind erforderlich."
+        },
+        {
+          "number": 15,
+          "prompt": "Eren möchte gelegentlich ehrenamtlich mit Kindern arbeiten und liest gern vor.",
+          "answer": "h",
+          "evidence": "Wir suchen Freiwillige, die einmal im Monat nachmittags fünf- bis siebenjährigen Kindern vorlesen."
+        },
+        {
+          "number": 16,
+          "prompt": "Lia kann nur von zu Hause arbeiten und sucht ein paar bezahlte Stunden pro Woche.",
+          "answer": "i",
+          "evidence": "Kleiner Verein sucht bezahlte Unterstützung für E-Mails und Terminplanung, rund acht Stunden pro Woche, remote."
+        },
+        {
+          "number": 17,
+          "prompt": "Ein Schüler sucht ein bezahltes Praktikum in einer Autowerkstatt.",
+          "answer": "x",
+          "evidence": "Für diese Situation gibt es keine passende Anzeige."
+        },
+        {
+          "number": 18,
+          "prompt": "Daria sucht einen bezahlten Nebenjob am Wochenende und kann früh anfangen.",
+          "answer": "g",
+          "evidence": "Ein Hotel sucht samstags und sonntags von 7 bis 11 Uhr Hilfe am Buffet. Erfahrung ist nicht nötig."
+        },
+        {
+          "number": 19,
+          "prompt": "Eine Schülerin sucht ein kurzes Praktikum, bei dem sie mit Blumen arbeiten kann.",
+          "answer": "a",
+          "evidence": "Zwei Wochen für Schülerinnen und Schüler ab 15 Jahren. Du lernst Blumen zu pflegen und Sträuße zu binden."
+        },
+        {
+          "number": 20,
+          "prompt": "Hanna kann sich nur an einem einzelnen Sonntag engagieren und möchte im Park Müll sammeln.",
+          "answer": "l",
+          "evidence": "Einmalige Aktion am Sonntag um 10 Uhr. Müllzangen und Handschuhe werden bereitgestellt."
+        }
+      ]
+    },
+    {
+      "id": "lesen-teil-3-06",
+      "title": "Einkaufen und Reparieren",
+      "materialType": "ads",
+      "material": {
+        "a": {
+          "title": "Geschirr für das Fest",
+          "text": "Teller, Tassen und Besteck für bis zu 60 Personen am Wochenende entleihen. Rückgabe montags, auch ungespült."
+        },
+        "b": {
+          "title": "Smartphone-Sprechstunde",
+          "text": "Wir zeigen, wie man Apps einrichtet. Geräte werden weder verkauft noch repariert."
+        },
+        "c": {
+          "title": "Schneller Schlüsselservice",
+          "text": "Wir fertigen einfache Ersatzschlüssel innerhalb von 15 Minuten an. Abholung am selben Schalter."
+        },
+        "d": {
+          "title": "Kinderkleidung fürs Fest",
+          "text": "Neue Hemden und Kleider für besondere Anlässe. Im Winter sonntags geschlossen."
+        },
+        "e": {
+          "title": "Schuhe wieder tragbar",
+          "text": "Die Werkstatt in der Poststraße bringt neue Sohlen an Lederschuhen an. Kostenauskunft vor der Reparatur."
+        },
+        "f": {
+          "title": "Radverleih für Touristen",
+          "text": "Trekkingräder stundenweise. Reparaturen an privaten Rädern bieten wir nicht an."
+        },
+        "g": {
+          "title": "Reifenwechsel gleich vor Ort",
+          "text": "Der Fahrradladen am Platz wechselt kaputte Schläuche montags bis freitags ohne Termin. Wartezeit etwa eine Stunde."
+        },
+        "h": {
+          "title": "Handys mit Garantie",
+          "text": "Geprüfte gebrauchte Smartphones im Laden. Auf jedes Gerät geben wir zwölf Monate Garantie."
+        },
+        "i": {
+          "title": "Service für Nähmaschinen",
+          "text": "Samstags technischer Service für private Nähmaschinen. Bitte Maschine, Fußpedal und Kabel mitbringen."
+        },
+        "j": {
+          "title": "Winterkleidung für Kinder",
+          "text": "Samstag von 9 bis 13 Uhr. Secondhand-Basar mit Jacken, Stiefeln und Schneeanzügen bis Größe 152."
+        },
+        "k": {
+          "title": "Obst direkt vom Hof",
+          "text": "Äpfel und Birnen im Hofladen. Nur Abholung am Samstag zwischen 10 und 14 Uhr."
+        },
+        "l": {
+          "title": "Gemüsekiste an der Haustür",
+          "text": "Jeden Donnerstag bringen wir regionales Obst und Gemüse bis an die Haustür. Eine einzelne Testkiste ist bestellbar."
+        }
+      },
+      "questions": [
+        {
+          "number": 11,
+          "prompt": "Vera sucht einen Laden, der den Reißverschluss an ihrem Koffer austauscht.",
+          "answer": "x",
+          "evidence": "Für diese Situation gibt es keine passende Anzeige."
+        },
+        {
+          "number": 12,
+          "prompt": "Dion braucht sein Fahrrad heute noch und möchte den Schlauch wechseln lassen.",
+          "answer": "g",
+          "evidence": "Der Fahrradladen am Platz wechselt kaputte Schläuche montags bis freitags ohne Termin. Wartezeit etwa eine Stunde."
+        },
+        {
+          "number": 13,
+          "prompt": "Ruth sucht eine günstige gebrauchte Winterjacke für ihren Sohn.",
+          "answer": "j",
+          "evidence": "Samstag von 9 bis 13 Uhr. Secondhand-Basar mit Jacken, Stiefeln und Schneeanzügen bis Größe 152."
+        },
+        {
+          "number": 14,
+          "prompt": "Mina möchte einmal eine regionale Gemüsekiste probieren, die nach Hause geliefert wird.",
+          "answer": "l",
+          "evidence": "Jeden Donnerstag bringen wir regionales Obst und Gemüse bis an die Haustür. Eine einzelne Testkiste ist bestellbar."
+        },
+        {
+          "number": 15,
+          "prompt": "Toni möchte für einen Campingurlaub ein Zelt für sechs Personen mieten.",
+          "answer": "x",
+          "evidence": "Für diese Situation gibt es keine passende Anzeige."
+        },
+        {
+          "number": 16,
+          "prompt": "Mara will ihre Lederschuhe neu besohlen lassen und vorher wissen, was es kostet.",
+          "answer": "e",
+          "evidence": "Die Werkstatt in der Poststraße bringt neue Sohlen an Lederschuhen an. Kostenauskunft vor der Reparatur."
+        },
+        {
+          "number": 17,
+          "prompt": "Nils möchte ein gebrauchtes Smartphone mit Garantie kaufen.",
+          "answer": "h",
+          "evidence": "Geprüfte gebrauchte Smartphones im Laden. Auf jedes Gerät geben wir zwölf Monate Garantie."
+        },
+        {
+          "number": 18,
+          "prompt": "Lili braucht vor ihrer Abfahrt schnell einen zweiten Wohnungsschlüssel.",
+          "answer": "c",
+          "evidence": "Wir fertigen einfache Ersatzschlüssel innerhalb von 15 Minuten an. Abholung am selben Schalter."
+        },
+        {
+          "number": 19,
+          "prompt": "Ein Paar braucht für seine Feier am Samstag Geschirr für 40 Gäste und möchte es leihen.",
+          "answer": "a",
+          "evidence": "Teller, Tassen und Besteck für bis zu 60 Personen am Wochenende entleihen. Rückgabe montags, auch ungespült."
+        },
+        {
+          "number": 20,
+          "prompt": "Lina hat eine Nähmaschine, deren Motor nicht mehr startet, und möchte sie überprüfen lassen.",
+          "answer": "i",
+          "evidence": "Samstags technischer Service für private Nähmaschinen. Bitte Maschine, Fußpedal und Kabel mitbringen."
+        }
+      ]
+    },
+    {
+      "id": "lesen-teil-3-07",
+      "title": "Familienangebote",
+      "materialType": "ads",
+      "material": {
+        "a": {
+          "title": "Offenes Bilderbuchkino",
+          "text": "Freitags um 16 Uhr zeigen wir Kindern von drei bis fünf Jahren Bilder auf einer Leinwand und lesen die Geschichte dazu vor."
+        },
+        "b": {
+          "title": "Babytreff am Vormittag",
+          "text": "Mittwochs offener Treff für Eltern mit Babys bis zu einem Jahr. Die Familien können sich in Ruhe austauschen."
+        },
+        "c": {
+          "title": "Familienwanderung mit Picknick",
+          "text": "Sonntags geführte Runde von zwei Stunden. Bitte ein eigenes Picknick mitbringen. Kinder ab sechs Jahren."
+        },
+        "d": {
+          "title": "Elternabend im Netz",
+          "text": "An zwei Abenden erklärt eine Fachfrau online, wie Familien Regeln für die Mediennutzung vereinbaren können."
+        },
+        "e": {
+          "title": "Spielgruppe für Kleinkinder",
+          "text": "Dienstagsnachmittags für Kinder ab zwei Jahren. Anmeldung für ein Quartal."
+        },
+        "f": {
+          "title": "Väter und Kinder am Wochenende",
+          "text": "Samstags bauen Väter mit ihren Kindern kleine Vogelhäuschen. Werkzeug und Holz gibt es vor Ort."
+        },
+        "g": {
+          "title": "Kinderclub am Vormittag",
+          "text": "Ferienbetreuung von 8 bis 12 Uhr. Essen wird nicht angeboten."
+        },
+        "h": {
+          "title": "Nachhilfe vor dem Abitur",
+          "text": "Einzelunterricht in Mathematik für die Oberstufe. 28 Euro pro Stunde."
+        },
+        "i": {
+          "title": "Kindergeburtstag in der Töpferwerkstatt",
+          "text": "Ab acht Jahren können Gruppen kleine Schalen formen und bemalen. Kuchen darf mitgebracht werden."
+        },
+        "j": {
+          "title": "Mathe im Jugendhaus",
+          "text": "Ehrenamtliche helfen Schülerinnen und Schülern der Klassen fünf bis acht kostenlos bei den Mathehausaufgaben."
+        },
+        "k": {
+          "title": "Ferien im Wald",
+          "text": "Mo–Fr von 8 bis 16 Uhr für Kinder zwischen sieben und elf Jahren. Mittagessen und Material sind im Preis enthalten."
+        },
+        "l": {
+          "title": "Töpferkurs für Erwachsene",
+          "text": "Montagabends an der Drehscheibe. Jahreskurs für Fortgeschrittene."
+        }
+      },
+      "questions": [
+        {
+          "number": 11,
+          "prompt": "Ein Kind möchte am Geburtstag mit seinen Freunden töpfern und selbst Kuchen mitbringen.",
+          "answer": "i",
+          "evidence": "Ab acht Jahren können Gruppen kleine Schalen formen und bemalen. Kuchen darf mitgebracht werden."
+        },
+        {
+          "number": 12,
+          "prompt": "Eine Mutter arbeitet in den Ferien ganztags und sucht Betreuung mit Essen für ihre neunjährige Tochter.",
+          "answer": "k",
+          "evidence": "Mo–Fr von 8 bis 16 Uhr für Kinder zwischen sieben und elf Jahren. Mittagessen und Material sind im Preis enthalten."
+        },
+        {
+          "number": 13,
+          "prompt": "Joel ist in der siebten Klasse und sucht kostenlose Unterstützung in Mathematik.",
+          "answer": "j",
+          "evidence": "Ehrenamtliche helfen Schülerinnen und Schülern der Klassen fünf bis acht kostenlos bei den Mathehausaufgaben."
+        },
+        {
+          "number": 14,
+          "prompt": "Mel will vormittags andere Eltern mit Babys in ihrem Alter kennenlernen.",
+          "answer": "b",
+          "evidence": "Mittwochs offener Treff für Eltern mit Babys bis zu einem Jahr. Die Familien können sich in Ruhe austauschen."
+        },
+        {
+          "number": 15,
+          "prompt": "Faris sucht Beratung zu Handyregeln für Kinder und kann nur online teilnehmen.",
+          "answer": "d",
+          "evidence": "An zwei Abenden erklärt eine Fachfrau online, wie Familien Regeln für die Mediennutzung vereinbaren können."
+        },
+        {
+          "number": 16,
+          "prompt": "Doro möchte sonntags mit ihrem achtjährigen Sohn in einer Gruppe wandern und draußen essen.",
+          "answer": "c",
+          "evidence": "Sonntags geführte Runde von zwei Stunden. Bitte ein eigenes Picknick mitbringen. Kinder ab sechs Jahren."
+        },
+        {
+          "number": 17,
+          "prompt": "Ein Vater möchte eine deutsch-französische Spielgruppe für seinen Zweijährigen finden.",
+          "answer": "x",
+          "evidence": "Für diese Situation gibt es keine passende Anzeige."
+        },
+        {
+          "number": 18,
+          "prompt": "Ein Paar sucht einen Babysitter, der sein Kind am Samstag nach 22 Uhr zu Hause betreut.",
+          "answer": "x",
+          "evidence": "Für diese Situation gibt es keine passende Anzeige."
+        },
+        {
+          "number": 19,
+          "prompt": "Deniz möchte mit seiner Tochter am Wochenende etwas aus Holz bauen.",
+          "answer": "f",
+          "evidence": "Samstags bauen Väter mit ihren Kindern kleine Vogelhäuschen. Werkzeug und Holz gibt es vor Ort."
+        },
+        {
+          "number": 20,
+          "prompt": "Lea sucht für ihren vierjährigen Sohn am Freitagnachmittag eine Vorleseveranstaltung.",
+          "answer": "a",
+          "evidence": "Freitags um 16 Uhr zeigen wir Kindern von drei bis fünf Jahren Bilder auf einer Leinwand und lesen die Geschichte dazu vor."
+        }
+      ]
+    },
+    {
+      "id": "lesen-teil-3-08",
+      "title": "Reisen mit Bus und Bahn",
+      "materialType": "ads",
+      "material": {
+        "a": {
+          "title": "Flughafentransfer für Gruppen",
+          "text": "Kleinbus ab sechs Personen. Erste Abfahrt ab Hauptbahnhof um 6.30 Uhr."
+        },
+        "b": {
+          "title": "Abholservice fürs Hotel",
+          "text": "Gäste des Parkhotels können nach Anmeldung zwischen 16 und 22 Uhr kostenlos vom Bahnhof abgeholt werden."
+        },
+        "c": {
+          "title": "Gepäck am Bahnhof",
+          "text": "Schließfächer am Gleis 2 für bis zu 24 Stunden. Auch große Koffer passen hinein."
+        },
+        "d": {
+          "title": "Stadtrundgang am Rathaus",
+          "text": "Geführter Rundgang zu Fuß. Führungen ausschließlich auf Deutsch und Englisch."
+        },
+        "e": {
+          "title": "Monatskarte für Pendler",
+          "text": "Gültig für eine Person im Stadtgebiet. Übertragbar vor der ersten Nutzung."
+        },
+        "f": {
+          "title": "Radstellplatz im Zug",
+          "text": "Im Regionalexpress können Fahrräder an Werktagen ab 9 Uhr mitfahren. Für das Rad braucht man eine eigene Fahrkarte."
+        },
+        "g": {
+          "title": "Bahnhofsservice ohne Stufen",
+          "text": "Nach Anmeldung helfen Mitarbeitende Fahrgästen im Rollstuhl beim Ein- und Aussteigen am Hauptbahnhof."
+        },
+        "h": {
+          "title": "Frühbus zum Flughafen",
+          "text": "Täglich vom Hauptbahnhof um 4.20 und 5.20 Uhr. Tickets sind im Bus erhältlich. Fahrzeit 35 Minuten."
+        },
+        "i": {
+          "title": "Historische Bahn am Sonntag",
+          "text": "Fahrt mit der Dampflok ohne Fahrradmitnahme. Karten gibt es am Endbahnhof."
+        },
+        "j": {
+          "title": "Sparfahrt am Abend",
+          "text": "Der letzte Fernbus startet um 23 Uhr. Online-Tickets kosten bei Buchung bis zum Vortag mindestens 10 Euro weniger."
+        },
+        "k": {
+          "title": "Gruppenkarte für die Stadt",
+          "text": "Bis zu fünf Personen fahren an einem Kalendertag mit Bus und Straßenbahn. Gültig im gesamten Stadtgebiet."
+        },
+        "l": {
+          "title": "Bustour mit Audioguide",
+          "text": "Ab Hauptplatz alle 30 Minuten. Erklärungen zu den wichtigsten Sehenswürdigkeiten auch auf Spanisch."
+        }
+      },
+      "questions": [
+        {
+          "number": 11,
+          "prompt": "Bernd sucht einen Nachtzug mit Schlafwagen, der ihn bis in die Hauptstadt bringt.",
+          "answer": "x",
+          "evidence": "Für diese Situation gibt es keine passende Anzeige."
+        },
+        {
+          "number": 12,
+          "prompt": "Ein Rollstuhlfahrer braucht am Hauptbahnhof Hilfe beim Einstieg in seinen Zug.",
+          "answer": "g",
+          "evidence": "Nach Anmeldung helfen Mitarbeitende Fahrgästen im Rollstuhl beim Ein- und Aussteigen am Hauptbahnhof."
+        },
+        {
+          "number": 13,
+          "prompt": "Dina hat beim Umsteigen drei Stunden Zeit und möchte ihren großen Koffer am Bahnhof lassen.",
+          "answer": "c",
+          "evidence": "Schließfächer am Gleis 2 für bis zu 24 Stunden. Auch große Koffer passen hinein."
+        },
+        {
+          "number": 14,
+          "prompt": "Vier Freunde wollen an einem Tag mehrere Fahrten mit der Straßenbahn machen und ein gemeinsames Ticket kaufen.",
+          "answer": "k",
+          "evidence": "Bis zu fünf Personen fahren an einem Kalendertag mit Bus und Straßenbahn. Gültig im gesamten Stadtgebiet."
+        },
+        {
+          "number": 15,
+          "prompt": "Tariq möchte spät am Abend mit dem Fernbus fahren und vorab günstiger buchen.",
+          "answer": "j",
+          "evidence": "Der letzte Fernbus startet um 23 Uhr. Online-Tickets kosten bei Buchung bis zum Vortag mindestens 10 Euro weniger."
+        },
+        {
+          "number": 16,
+          "prompt": "Alba möchte bei einer Besichtigung im Bus Informationen auf Spanisch hören.",
+          "answer": "l",
+          "evidence": "Ab Hauptplatz alle 30 Minuten. Erklärungen zu den wichtigsten Sehenswürdigkeiten auch auf Spanisch."
+        },
+        {
+          "number": 17,
+          "prompt": "Eine Familie sucht eine Fähre, auf der sie ihr Auto mit auf die Insel nehmen kann.",
+          "answer": "x",
+          "evidence": "Für diese Situation gibt es keine passende Anzeige."
+        },
+        {
+          "number": 18,
+          "prompt": "Nora möchte an einem Werktag gegen Mittag mit Rad im Zug in die Nachbarstadt fahren.",
+          "answer": "f",
+          "evidence": "Im Regionalexpress können Fahrräder an Werktagen ab 9 Uhr mitfahren. Für das Rad braucht man eine eigene Fahrkarte."
+        },
+        {
+          "number": 19,
+          "prompt": "Ivo fliegt um 7 Uhr und möchte den Flughafen mit öffentlichen Verkehrsmitteln vor 5 Uhr erreichen.",
+          "answer": "h",
+          "evidence": "Täglich vom Hauptbahnhof um 4.20 und 5.20 Uhr. Tickets sind im Bus erhältlich. Fahrzeit 35 Minuten."
+        },
+        {
+          "number": 20,
+          "prompt": "Zwei Gäste des Parkhotels kommen um 20 Uhr am Bahnhof an und suchen einen Transfer zur Unterkunft.",
+          "answer": "b",
+          "evidence": "Gäste des Parkhotels können nach Anmeldung zwischen 16 und 22 Uhr kostenlos vom Bahnhof abgeholt werden."
+        }
+      ]
+    },
+    {
+      "id": "lesen-teil-3-09",
+      "title": "Digitale Hilfe",
+      "materialType": "ads",
+      "material": {
+        "a": {
+          "title": "Hilfe bei der ersten Website",
+          "text": "Samstags offenes Treffen für Vereine, die eine einfache Website einrichten möchten. Helfer erklären die ersten Schritte."
+        },
+        "b": {
+          "title": "Schnelles WLAN zum Lernen",
+          "text": "Die Bibliothek hat Arbeitsplätze mit Steckdosen und kostenlosem WLAN. Einen Laptop bitte selbst mitbringen."
+        },
+        "c": {
+          "title": "Bewerbung am Computer",
+          "text": "Das Lernzentrum hilft donnerstags, Lebensläufe zu erstellen und online zu verschicken. Computer stehen bereit."
+        },
+        "d": {
+          "title": "Professionelles Grafikseminar",
+          "text": "Kostenpflichtiger Kurs für Berufstätige mit eigener Ausrüstung und Erfahrung."
+        },
+        "e": {
+          "title": "Dateien richtig sichern",
+          "text": "Online-Kurs für Erwachsene am Montagabend. Wir erklären, wie man getrennte Sicherungskopien für wichtige Dateien anlegt."
+        },
+        "f": {
+          "title": "Tablet-Reparatur im Laden",
+          "text": "Wir reparieren zerbrochene Displays. Eine Einführung in Apps ist nicht im Angebot."
+        },
+        "g": {
+          "title": "Sicher einkaufen im Internet",
+          "text": "Kostenloser Abendvortrag über sichere Zahlungsmethoden und verdächtige Online-Shops."
+        },
+        "h": {
+          "title": "Fotos digital aufbewahren",
+          "text": "Am Samstag zeigen wir, wie man Papierfotos einscannt und in Ordnern sichert. Kleiner Kurs mit eigenem Übungsscanner."
+        },
+        "i": {
+          "title": "Online schreiben lernen",
+          "text": "Abendkurs zum schnellen Tippen mit zehn Fingern. Keine Hilfe bei Bewerbungen."
+        },
+        "j": {
+          "title": "Sprechstunde fürs Tablet",
+          "text": "Dienstags im Seniorenzentrum. Wir üben mit euch, wie ihr Videotelefonate einrichtet. Das eigene Tablet bitte mitbringen."
+        },
+        "k": {
+          "title": "Digitales Zeichnen für Jugendliche",
+          "text": "Ferienworkshop für 13- bis 16-Jährige mit Leih-Tablet und Zeichenstift. Keine Vorkenntnisse nötig."
+        },
+        "l": {
+          "title": "Fotos im Studio",
+          "text": "Porträts für Bewerbungen und Familien. Papierabzüge werden nicht digitalisiert."
+        }
+      },
+      "questions": [
+        {
+          "number": 11,
+          "prompt": "Felicitas möchte alte Familienbilder scannen und am Computer sortieren.",
+          "answer": "h",
+          "evidence": "Am Samstag zeigen wir, wie man Papierfotos einscannt und in Ordnern sichert. Kleiner Kurs mit eigenem Übungsscanner."
+        },
+        {
+          "number": 12,
+          "prompt": "Eine 14-Jährige will in den Ferien digitales Zeichnen ausprobieren und besitzt kein Gerät.",
+          "answer": "k",
+          "evidence": "Ferienworkshop für 13- bis 16-Jährige mit Leih-Tablet und Zeichenstift. Keine Vorkenntnisse nötig."
+        },
+        {
+          "number": 13,
+          "prompt": "Eine Seniorin sucht einen Hausbesuch zur Einrichtung ihres Druckers.",
+          "answer": "x",
+          "evidence": "Für diese Situation gibt es keine passende Anzeige."
+        },
+        {
+          "number": 14,
+          "prompt": "Claudia möchte zu Hause lernen, wie sie ihre Dokumente bei einem Computerdefekt vor Verlust schützt.",
+          "answer": "e",
+          "evidence": "Online-Kurs für Erwachsene am Montagabend. Wir erklären, wie man getrennte Sicherungskopien für wichtige Dateien anlegt."
+        },
+        {
+          "number": 15,
+          "prompt": "Ilhan hat keinen Computer und möchte mit Unterstützung einen Lebenslauf erstellen und versenden.",
+          "answer": "c",
+          "evidence": "Das Lernzentrum hilft donnerstags, Lebensläufe zu erstellen und online zu verschicken. Computer stehen bereit."
+        },
+        {
+          "number": 16,
+          "prompt": "Rosa möchte auf ihrem Tablet lernen, ihre Enkel per Video anzurufen.",
+          "answer": "j",
+          "evidence": "Dienstags im Seniorenzentrum. Wir üben mit euch, wie ihr Videotelefonate einrichtet. Das eigene Tablet bitte mitbringen."
+        },
+        {
+          "number": 17,
+          "prompt": "Vadim möchte in einem Präsenzkurs lernen, wie er Musik mit einem Computer aufnimmt.",
+          "answer": "x",
+          "evidence": "Für diese Situation gibt es keine passende Anzeige."
+        },
+        {
+          "number": 18,
+          "prompt": "David möchte mit seinem Laptop in Ruhe lernen und braucht kostenloses Internet.",
+          "answer": "b",
+          "evidence": "Die Bibliothek hat Arbeitsplätze mit Steckdosen und kostenlosem WLAN. Einen Laptop bitte selbst mitbringen."
+        },
+        {
+          "number": 19,
+          "prompt": "Ein Sportverein möchte am Wochenende Hilfe beim Aufbau seiner ersten Website bekommen.",
+          "answer": "a",
+          "evidence": "Samstags offenes Treffen für Vereine, die eine einfache Website einrichten möchten. Helfer erklären die ersten Schritte."
+        },
+        {
+          "number": 20,
+          "prompt": "Jan möchte nach der Arbeit erfahren, woran er betrügerische Online-Shops erkennt.",
+          "answer": "g",
+          "evidence": "Kostenloser Abendvortrag über sichere Zahlungsmethoden und verdächtige Online-Shops."
+        }
+      ]
+    },
+    {
+      "id": "lesen-teil-3-10",
+      "title": "Kultur und Veranstaltungen",
+      "materialType": "ads",
+      "material": {
+        "a": {
+          "title": "Filmabend mit Originalton",
+          "text": "Donnerstags zeigen wir französische Filme im Original mit deutschen Untertiteln. Karten an der Abendkasse."
+        },
+        "b": {
+          "title": "Offene Bühne am Mittwoch",
+          "text": "Ab 20 Uhr dürfen Musiker und Dichter je zehn Minuten auftreten. Anmeldung direkt vor Ort ab 19 Uhr."
+        },
+        "c": {
+          "title": "Abendführung im Theater",
+          "text": "Samstag ab 18 Uhr. Rundgang hinter der Bühne ohne Aufführung."
+        },
+        "d": {
+          "title": "Ausstellung im Freien",
+          "text": "Fotos aus dem Stadtarchiv sind bis Ende Juni jederzeit im Hof des Rathauses zu sehen. Eintritt frei."
+        },
+        "e": {
+          "title": "Kino für Kinder",
+          "text": "Samstags ab 15 Uhr wechseln deutsche Zeichentrickfilme. Keine Untertitel."
+        },
+        "f": {
+          "title": "Krimi-Tauschregal",
+          "text": "Gebrauchte Krimis kostenlos tauschen, täglich bis 17 Uhr. Keine Lesungen."
+        },
+        "g": {
+          "title": "Kunsthandwerk selber machen",
+          "text": "Sonntagskurs für Erwachsene. Wir bedrucken Stofftaschen mit eigenen einfachen Motiven. Material im Preis."
+        },
+        "h": {
+          "title": "Lesung im Buchladen",
+          "text": "Freitag um 19 Uhr liest eine Autorin aus ihrem neuen Krimi. Danach signiert sie Bücher. Eintritt 8 Euro."
+        },
+        "i": {
+          "title": "Stadttheater mit Induktionsanlage",
+          "text": "Bei allen Aufführungen im Großen Saal können kompatible Hörgeräte die Induktionsanlage nutzen. Beratung beim Kartenkauf."
+        },
+        "j": {
+          "title": "Kurze Führung durch die Galerie",
+          "text": "Dienstags um 12.30 Uhr geht es in 30 Minuten durch die aktuelle Ausstellung. Treffpunkt am Eingang."
+        },
+        "k": {
+          "title": "Orchesterprobe für Kinder",
+          "text": "Sonntag um 11 Uhr erklärt eine Musikerin Kindern die Instrumente. Anschließend dürfen sie bei einer Probe zuhören."
+        },
+        "l": {
+          "title": "Sommerkonzert am See",
+          "text": "Samstagabend spielen lokale Bands. Für einen Auftritt ist eine Bewerbung bis Mai nötig."
+        }
+      },
+      "questions": [
+        {
+          "number": 11,
+          "prompt": "Paul möchte am Samstag Karten für ein Ballett mit klassischer Musik kaufen.",
+          "answer": "x",
+          "evidence": "Für diese Situation gibt es keine passende Anzeige."
+        },
+        {
+          "number": 12,
+          "prompt": "Amir sucht eine Museumsführung auf Arabisch für seine Eltern.",
+          "answer": "x",
+          "evidence": "Für diese Situation gibt es keine passende Anzeige."
+        },
+        {
+          "number": 13,
+          "prompt": "Dilek sucht einen Workshop am Sonntag, in dem sie eine Stofftasche gestalten kann.",
+          "answer": "g",
+          "evidence": "Sonntagskurs für Erwachsene. Wir bedrucken Stofftaschen mit eigenen einfachen Motiven. Material im Preis."
+        },
+        {
+          "number": 14,
+          "prompt": "Roman hat nur in der Mittagspause Zeit und sucht eine kurze Führung durch eine Kunstausstellung.",
+          "answer": "j",
+          "evidence": "Dienstags um 12.30 Uhr geht es in 30 Minuten durch die aktuelle Ausstellung. Treffpunkt am Eingang."
+        },
+        {
+          "number": 15,
+          "prompt": "Ein Mann mit Hörgerät möchte eine Theateraufführung in einem Saal mit Induktionsanlage besuchen.",
+          "answer": "i",
+          "evidence": "Bei allen Aufführungen im Großen Saal können kompatible Hörgeräte die Induktionsanlage nutzen. Beratung beim Kartenkauf."
+        },
+        {
+          "number": 16,
+          "prompt": "Daria möchte mit wenig Geld früh am Morgen alte Stadtfotos ansehen.",
+          "answer": "d",
+          "evidence": "Fotos aus dem Stadtarchiv sind bis Ende Juni jederzeit im Hof des Rathauses zu sehen. Eintritt frei."
+        },
+        {
+          "number": 17,
+          "prompt": "Philipp sucht am Freitag eine Krimilesung und möchte ein signiertes Buch kaufen.",
+          "answer": "h",
+          "evidence": "Freitag um 19 Uhr liest eine Autorin aus ihrem neuen Krimi. Danach signiert sie Bücher. Eintritt 8 Euro."
+        },
+        {
+          "number": 18,
+          "prompt": "Sven möchte eigene Gedichte öffentlich vortragen und sich dafür am selben Abend anmelden.",
+          "answer": "b",
+          "evidence": "Ab 20 Uhr dürfen Musiker und Dichter je zehn Minuten auftreten. Anmeldung direkt vor Ort ab 19 Uhr."
+        },
+        {
+          "number": 19,
+          "prompt": "Eine Mutter möchte, dass ihre Kinder die Instrumente eines Orchesters kennenlernen und live hören.",
+          "answer": "k",
+          "evidence": "Sonntag um 11 Uhr erklärt eine Musikerin Kindern die Instrumente. Anschließend dürfen sie bei einer Probe zuhören."
+        },
+        {
+          "number": 20,
+          "prompt": "Laura möchte einen französischen Film in der Originalsprache sehen und dabei deutsche Untertitel lesen.",
+          "answer": "a",
+          "evidence": "Donnerstags zeigen wir französische Filme im Original mit deutschen Untertiteln. Karten an der Abendkasse."
+        }
+      ]
+    }
+  ]
+}

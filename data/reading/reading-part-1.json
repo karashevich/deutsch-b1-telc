@@ -1,0 +1,697 @@
+{
+  "level": "B1",
+  "section": "Lesen",
+  "part": 1,
+  "exercises": [
+    {
+      "id": "lesen-teil-1-01",
+      "title": "Stadtleben",
+      "materialType": "headings",
+      "material": {
+        "a": {
+          "title": "Mehr Platz für Fahrräder am Bahnhof"
+        },
+        "b": {
+          "title": "Ein Kino sucht Personal"
+        },
+        "c": {
+          "title": "Nachbarn teilen sich Werkzeuge"
+        },
+        "d": {
+          "title": "Ein Kino unter freiem Himmel"
+        },
+        "e": {
+          "title": "Ein Repair-Café für Elektrogeräte"
+        },
+        "f": {
+          "title": "Gemüse vom Dach"
+        },
+        "g": {
+          "title": "Neue Öffnungszeiten im Parkhaus"
+        },
+        "h": {
+          "title": "Ein Wochenmarkt zieht um"
+        },
+        "i": {
+          "title": "Gemeinsam gegen Lebensmittelverschwendung"
+        },
+        "j": {
+          "title": "Die Stadt verkauft günstige Fahrräder"
+        }
+      },
+      "questions": [
+        {
+          "number": 1,
+          "prompt": "In der Lindenstraße steht seit Mai ein Schrank mit Werkzeugen. Wer einen Hammer oder eine Säge braucht, kann sich den Schlüssel nebenan holen. Nach der Arbeit legt man das Werkzeug zurück, damit auch andere es nutzen können.",
+          "answer": "c",
+          "evidence": "ein Schrank mit Werkzeugen"
+        },
+        {
+          "number": 2,
+          "prompt": "Auf einem Parkhaus wachsen Tomaten und Salat. Die Stadt hat dort Hochbeete gebaut. Anwohner können eine kleine Fläche mieten und müssen sich selbst darum kümmern, dass die Pflanzen genug Wasser bekommen.",
+          "answer": "f",
+          "evidence": "Auf einem Parkhaus wachsen Tomaten und Salat."
+        },
+        {
+          "number": 3,
+          "prompt": "Vor dem Bahnhof waren morgens alle Fahrradständer voll. Jetzt gibt es neben dem Gleis 1 eine überdachte Anlage mit 200 zusätzlichen Plätzen. Die Nutzung kostet nichts.",
+          "answer": "a",
+          "evidence": "eine überdachte Anlage mit 200 zusätzlichen Plätzen"
+        },
+        {
+          "number": 4,
+          "prompt": "Im August zeigt das Kulturamt jeden Freitag einen Film auf dem Marktplatz. Die Besucher bringen ihre eigenen Stühle mit. Bei starkem Regen wird der Abend verschoben.",
+          "answer": "d",
+          "evidence": "einen Film auf dem Marktplatz"
+        },
+        {
+          "number": 5,
+          "prompt": "Zwei Bäckereien geben am Abend übrig gebliebenes Brot an eine Gruppe von Freiwilligen. Diese bringen es zu einem öffentlichen Kühlschrank. Dort darf sich jeder etwas nehmen.",
+          "answer": "i",
+          "evidence": "übrig gebliebenes Brot"
+        }
+      ]
+    },
+    {
+      "id": "lesen-teil-1-02",
+      "title": "Unterwegs",
+      "materialType": "headings",
+      "material": {
+        "a": {
+          "title": "Günstiger mit Bus und Museumsticket"
+        },
+        "b": {
+          "title": "Nachts mit dem Bus zum Flughafen"
+        },
+        "c": {
+          "title": "Leihfahrräder für Hotelgäste"
+        },
+        "d": {
+          "title": "Ein neuer Hafen für große Schiffe"
+        },
+        "e": {
+          "title": "Ein Ausflug auf dem Wasser"
+        },
+        "f": {
+          "title": "Ein Nachtzug fährt wieder"
+        },
+        "g": {
+          "title": "Wanderkarten kostenlos herunterladen"
+        },
+        "h": {
+          "title": "Mit dem Gepäck direkt ins Hotel"
+        },
+        "i": {
+          "title": "Das Museum bleibt sonntags geschlossen"
+        },
+        "j": {
+          "title": "Neue Schilder für Wanderer"
+        }
+      },
+      "questions": [
+        {
+          "number": 1,
+          "prompt": "Am Bahnhof können Urlauber ihre Koffer an einem Schalter abgeben. Ein Lieferdienst bringt das Gepäck bis zum Abend in die gebuchte Unterkunft. So können die Gäste sofort mit ihrem Stadtbesuch beginnen.",
+          "answer": "h",
+          "evidence": "bringt das Gepäck bis zum Abend in die gebuchte Unterkunft"
+        },
+        {
+          "number": 2,
+          "prompt": "Im Naturpark wurden die alten Wegweiser ersetzt. Auf den neuen Tafeln stehen die Gehzeit und die Entfernung bis zum nächsten Dorf. Auch der Weg zur nächsten Bushaltestelle ist markiert.",
+          "answer": "j",
+          "evidence": "Auf den neuen Tafeln stehen die Gehzeit und die Entfernung"
+        },
+        {
+          "number": 3,
+          "prompt": "Ein kleiner Verein bietet am Sonntag eine geführte Kanutour an. Die Strecke führt an drei Inseln vorbei und ist auch für Anfänger geeignet. Schwimmwesten sind im Preis enthalten.",
+          "answer": "e",
+          "evidence": "eine geführte Kanutour"
+        },
+        {
+          "number": 4,
+          "prompt": "Wer eine Tageskarte für den Stadtbus kauft, bekommt am selben Tag im Stadtmuseum Rabatt. Dafür muss man an der Museumskasse lediglich den Fahrschein zeigen.",
+          "answer": "a",
+          "evidence": "bekommt am selben Tag im Stadtmuseum Rabatt"
+        },
+        {
+          "number": 5,
+          "prompt": "Ab Dezember kann man abends in Freiburg einsteigen und am frühen Morgen in Hamburg ankommen. Die Verbindung gab es früher schon einmal. Reisende können auch ein Bett im Zug buchen.",
+          "answer": "f",
+          "evidence": "abends in Freiburg einsteigen und am frühen Morgen in Hamburg ankommen"
+        }
+      ]
+    },
+    {
+      "id": "lesen-teil-1-03",
+      "title": "Lernen und Arbeiten",
+      "materialType": "headings",
+      "material": {
+        "a": {
+          "title": "Neue Computer für eine Berufsschule"
+        },
+        "b": {
+          "title": "Neue Arbeitszeiten für Eltern"
+        },
+        "c": {
+          "title": "Mehr Geld für Überstunden"
+        },
+        "d": {
+          "title": "Sprachkurse am Computer"
+        },
+        "e": {
+          "title": "Die Bibliothek sucht Auszubildende"
+        },
+        "f": {
+          "title": "Ein Preis für gute Ideen am Arbeitsplatz"
+        },
+        "g": {
+          "title": "Berufe im Betrieb kennenlernen"
+        },
+        "h": {
+          "title": "Eine Firma bietet Ferienbetreuung an"
+        },
+        "i": {
+          "title": "Lernen mit einem Sprachpartner"
+        },
+        "j": {
+          "title": "Ein ruhiger Ort für die Prüfungsvorbereitung"
+        }
+      },
+      "questions": [
+        {
+          "number": 1,
+          "prompt": "Die Schule organisiert eine Woche, in der Jugendliche zwei Betriebe besuchen. Sie beobachten die Beschäftigten bei der Arbeit und dürfen einfache Aufgaben selbst ausprobieren. Am Freitag berichten sie ihrer Klasse davon.",
+          "answer": "g",
+          "evidence": "in der Jugendliche zwei Betriebe besuchen"
+        },
+        {
+          "number": 2,
+          "prompt": "Eine Firma erlaubt Angestellten mit Kindern, ihre Arbeitszeit innerhalb der Woche zu verschieben. Termine in der Schule lassen sich dadurch leichter organisieren. Insgesamt bleibt die Zahl der Arbeitsstunden gleich.",
+          "answer": "b",
+          "evidence": "ihre Arbeitszeit innerhalb der Woche zu verschieben"
+        },
+        {
+          "number": 3,
+          "prompt": "Das Stadtteilzentrum bringt Menschen zusammen, die unterschiedliche Muttersprachen sprechen. Sie treffen sich einmal pro Woche. Die erste Hälfte sprechen sie die eine Sprache, in der zweiten Hälfte wechseln sie.",
+          "answer": "i",
+          "evidence": "in der zweiten Hälfte wechseln sie"
+        },
+        {
+          "number": 4,
+          "prompt": "In der Stadtbibliothek kann man vor Prüfungen einen Einzelplatz reservieren. Der Raum liegt im obersten Stock. Dort darf man nicht telefonieren, damit alle konzentriert lernen können.",
+          "answer": "j",
+          "evidence": "vor Prüfungen einen Einzelplatz reservieren"
+        },
+        {
+          "number": 5,
+          "prompt": "In einer Werkstatt konnten Mitarbeitende Vorschläge für einfachere Arbeitsabläufe einreichen. Gewonnen hat eine Auszubildende, die einen neuen Platz für häufig benötigte Ersatzteile vorgeschlagen hat.",
+          "answer": "f",
+          "evidence": "Gewonnen hat eine Auszubildende"
+        }
+      ]
+    },
+    {
+      "id": "lesen-teil-1-04",
+      "title": "Gesund im Alltag",
+      "materialType": "headings",
+      "material": {
+        "a": {
+          "title": "Gemeinsam kochen mit kleinem Budget"
+        },
+        "b": {
+          "title": "Sicher mit dem Rad zur Schule"
+        },
+        "c": {
+          "title": "Bewegung in der Mittagspause"
+        },
+        "d": {
+          "title": "Kostenlose Fahrradreparaturen am Samstag"
+        },
+        "e": {
+          "title": "Ein Restaurant sucht Hilfe in der Küche"
+        },
+        "f": {
+          "title": "Gesundes Frühstück im Büro"
+        },
+        "g": {
+          "title": "Obst aus der Region für die Schule"
+        },
+        "h": {
+          "title": "Neue Regeln für Flaschen in der Schule"
+        },
+        "i": {
+          "title": "Ein Sportverein sucht Trainer"
+        },
+        "j": {
+          "title": "Wasser auffüllen unterwegs"
+        }
+      },
+      "questions": [
+        {
+          "number": 1,
+          "prompt": "In einem Büro treffen sich einige Kolleginnen und Kollegen nach dem Essen vor dem Gebäude. Zusammen gehen sie zwanzig Minuten durch den Park. Danach fühlen sie sich bei der Arbeit wacher.",
+          "answer": "c",
+          "evidence": "nach dem Essen vor dem Gebäude"
+        },
+        {
+          "number": 2,
+          "prompt": "Ein Obsthof bringt jeden Dienstag Kisten mit Äpfeln und Birnen in die Grundschule. Die Klassen teilen das Obst in der Pause. Im Herbst können sie den Hof besuchen und beim Pflücken helfen.",
+          "answer": "g",
+          "evidence": "Kisten mit Äpfeln und Birnen in die Grundschule"
+        },
+        {
+          "number": 3,
+          "prompt": "Mehrere Geschäfte haben einen blauen Aufkleber an ihrer Tür. Dort können Passanten ihre Trinkflaschen kostenlos mit Leitungswasser füllen lassen. Die Aktion soll Einwegflaschen sparen.",
+          "answer": "j",
+          "evidence": "ihre Trinkflaschen kostenlos mit Leitungswasser füllen lassen"
+        },
+        {
+          "number": 4,
+          "prompt": "Die Polizei übt mit Kindern das Abbiegen und Anhalten im Straßenverkehr. Danach fahren die Gruppen gemeinsam die Strecke zur Schule ab und sprechen über gefährliche Kreuzungen.",
+          "answer": "b",
+          "evidence": "die Strecke zur Schule ab"
+        },
+        {
+          "number": 5,
+          "prompt": "Ein Kurs im Nachbarschaftshaus zeigt, wie man aus günstigen Lebensmitteln ein warmes Essen macht. Die Teilnehmenden kaufen gemeinsam ein und bekommen am Ende die Rezepte mit nach Hause.",
+          "answer": "a",
+          "evidence": "aus günstigen Lebensmitteln ein warmes Essen macht"
+        }
+      ]
+    },
+    {
+      "id": "lesen-teil-1-05",
+      "title": "Kultur in der Region",
+      "materialType": "headings",
+      "material": {
+        "a": {
+          "title": "Konzerte in privaten Gärten"
+        },
+        "b": {
+          "title": "Ein Theater renoviert seinen Garten"
+        },
+        "c": {
+          "title": "Ein Chor sucht neue Mitglieder"
+        },
+        "d": {
+          "title": "Museum am Abend geöffnet"
+        },
+        "e": {
+          "title": "Bücherausleihe rund um die Uhr"
+        },
+        "f": {
+          "title": "Bücher tauschen im Wartezimmer"
+        },
+        "g": {
+          "title": "Alte Fotos zeigen die Geschichte des Viertels"
+        },
+        "h": {
+          "title": "Ein Museum eröffnet eine Bibliothek"
+        },
+        "i": {
+          "title": "Ein Theaterkurs endet auf der Bühne"
+        },
+        "j": {
+          "title": "Die Stadt verkauft alte Fotos"
+        }
+      },
+      "questions": [
+        {
+          "number": 1,
+          "prompt": "Im Juni stellen mehrere Familien ihre Gärten für kleine Konzerte zur Verfügung. Die Gäste melden sich vorher an, weil es nur wenige Plätze gibt. Der Eintritt ist frei, Spenden sind willkommen.",
+          "answer": "a",
+          "evidence": "ihre Gärten für kleine Konzerte zur Verfügung"
+        },
+        {
+          "number": 2,
+          "prompt": "Das Stadtteilarchiv hat Bilder von früheren Geschäften gesammelt. In einer Ausstellung hängen sie neben aktuellen Aufnahmen derselben Straßen. Besucher können auf einer Karte markieren, wo sie früher gewohnt haben.",
+          "answer": "g",
+          "evidence": "neben aktuellen Aufnahmen derselben Straßen"
+        },
+        {
+          "number": 3,
+          "prompt": "Eine Arztpraxis hat ein Regal eingerichtet, aus dem Patienten Bücher mit nach Hause nehmen dürfen. Wer möchte, stellt dafür ein eigenes Buch hinein. Die Idee stammt von einer Patientin.",
+          "answer": "f",
+          "evidence": "stellt dafür ein eigenes Buch hinein"
+        },
+        {
+          "number": 4,
+          "prompt": "Im Jugendhaus haben zwölf Erwachsene seit März Texte und Szenen geübt. Am Sonntag zeigen sie vor ihren Familien ein kurzes Stück. Danach erzählen sie, wie sie sich für ihre Rollen vorbereitet haben.",
+          "answer": "i",
+          "evidence": "zeigen sie vor ihren Familien ein kurzes Stück"
+        },
+        {
+          "number": 5,
+          "prompt": "Das Technikmuseum schließt am ersten Donnerstag im Monat erst um 22 Uhr. So können auch Berufstätige nach Feierabend kommen. Um 19 Uhr gibt es eine Führung zu alten Radios.",
+          "answer": "d",
+          "evidence": "erst um 22 Uhr"
+        }
+      ]
+    },
+    {
+      "id": "lesen-teil-1-06",
+      "title": "Umwelt und Energie",
+      "materialType": "headings",
+      "material": {
+        "a": {
+          "title": "Strom sparen beim Kochen"
+        },
+        "b": {
+          "title": "Wetterdaten aus dem eigenen Garten"
+        },
+        "c": {
+          "title": "Bienen im Klassenzimmer beobachten"
+        },
+        "d": {
+          "title": "Weniger Licht für Insekten"
+        },
+        "e": {
+          "title": "Eine Sporthalle bleibt im Winter zu"
+        },
+        "f": {
+          "title": "Eine Schule spart Heizenergie"
+        },
+        "g": {
+          "title": "Regenwasser für den Stadtgarten"
+        },
+        "h": {
+          "title": "Gemeinsam Strom vom eigenen Dach"
+        },
+        "i": {
+          "title": "Neue Heimat für Wildbienen"
+        },
+        "j": {
+          "title": "Neue Straßenlaternen mit Solarstrom"
+        }
+      },
+      "questions": [
+        {
+          "number": 1,
+          "prompt": "An zwei Fußwegen schaltet die Gemeinde die Lampen nach Mitternacht aus. Fachleute hoffen, dass sich nachtaktive Insekten dort besser orientieren können. An gefährlichen Kreuzungen bleiben die Lampen an.",
+          "answer": "d",
+          "evidence": "dass sich nachtaktive Insekten dort besser orientieren können"
+        },
+        {
+          "number": 2,
+          "prompt": "Ein Wohnhaus hat Solarmodule installiert. Bewohner können einen Teil des erzeugten Stroms direkt nutzen. Wer mitmacht, bekommt am Monatsende eine Übersicht über seinen Verbrauch.",
+          "answer": "h",
+          "evidence": "einen Teil des erzeugten Stroms direkt nutzen"
+        },
+        {
+          "number": 3,
+          "prompt": "Am Rand eines Sportplatzes hat ein Verein Wildblumen gesät und kleine Nisthilfen gebaut. Dort finden Bienen Nahrung und geschützte Plätze für ihren Nachwuchs. Die Wiese wird nur zweimal im Jahr gemäht.",
+          "answer": "i",
+          "evidence": "Dort finden Bienen Nahrung und geschützte Plätze"
+        },
+        {
+          "number": 4,
+          "prompt": "Schüler messen in ihren Klassenzimmern regelmäßig die Temperatur. Zusammen mit dem Hausmeister testen sie, wie lange sie lüften müssen. Ziel ist es, weniger Heizenergie zu verbrauchen und trotzdem frische Luft zu haben.",
+          "answer": "f",
+          "evidence": "weniger Heizenergie zu verbrauchen"
+        },
+        {
+          "number": 5,
+          "prompt": "Hinter dem Gartenhaus wurden zwei große Tonnen aufgestellt. Das Wasser vom Dach läuft direkt hinein. An trockenen Tagen nutzen die Gärtner dieses Wasser für die Beete.",
+          "answer": "g",
+          "evidence": "Das Wasser vom Dach läuft direkt hinein."
+        }
+      ]
+    },
+    {
+      "id": "lesen-teil-1-07",
+      "title": "Familie und Freizeit",
+      "materialType": "headings",
+      "material": {
+        "a": {
+          "title": "Ein Kochbuch aus der Stadtbibliothek"
+        },
+        "b": {
+          "title": "Ein neuer Spielplatz ohne Eltern"
+        },
+        "c": {
+          "title": "Ferienbetreuung für Haustiere"
+        },
+        "d": {
+          "title": "Schwimmkurse für Eltern mit Babys"
+        },
+        "e": {
+          "title": "Spielen für alle Altersgruppen"
+        },
+        "f": {
+          "title": "Ein Fest mit Gerichten aus vielen Ländern"
+        },
+        "g": {
+          "title": "Kostenlose Hilfe bei den Hausaufgaben"
+        },
+        "h": {
+          "title": "Das Jugendzentrum streicht einen Kurs"
+        },
+        "i": {
+          "title": "Ein Pass für Ferienangebote"
+        },
+        "j": {
+          "title": "Ein Schwimmbad mit ruhiger Stunde"
+        }
+      },
+      "questions": [
+        {
+          "number": 1,
+          "prompt": "Auf dem Spielplatz am Fluss stehen jetzt neben der Rutsche auch Geräte für Erwachsene. Während die Kinder spielen, können Eltern und Großeltern einfache Übungen machen. Eine Tafel erklärt die Benutzung.",
+          "answer": "e",
+          "evidence": "auch Geräte für Erwachsene"
+        },
+        {
+          "number": 2,
+          "prompt": "Zweimal pro Woche kommen Studierende ins Jugendzentrum. Dort helfen sie Schulkindern bei Mathematik und Deutsch. Familien können ihre Kinder für einen festen Nachmittag anmelden.",
+          "answer": "g",
+          "evidence": "helfen sie Schulkindern bei Mathematik und Deutsch"
+        },
+        {
+          "number": 3,
+          "prompt": "Für das Sommerfest bringen Familien Speisen mit, die sie aus ihren Herkunftsländern kennen. Zu jedem Gericht gibt es eine Karte mit den Zutaten. Nach dem Essen können Interessierte Rezepte austauschen.",
+          "answer": "f",
+          "evidence": "Speisen mit, die sie aus ihren Herkunftsländern kennen"
+        },
+        {
+          "number": 4,
+          "prompt": "Dienstags verzichtet das Hallenbad in der ersten Stunde auf Musik und laute Durchsagen. Das Angebot richtet sich an Gäste, die Lärm schlecht vertragen. Die Zahl der Besucher in dieser Stunde ist begrenzt.",
+          "answer": "j",
+          "evidence": "verzichtet das Hallenbad in der ersten Stunde auf Musik"
+        },
+        {
+          "number": 5,
+          "prompt": "Mit einer Karte der Stadt können Kinder in den Ferien an mehreren Kursen teilnehmen. Zur Auswahl stehen Basteln, Fußball und ein Besuch im Zoo. Familien kaufen den Pass einmal und melden sich dann einzeln für die Angebote an.",
+          "answer": "i",
+          "evidence": "Mit einer Karte der Stadt können Kinder in den Ferien an mehreren Kursen teilnehmen."
+        }
+      ]
+    },
+    {
+      "id": "lesen-teil-1-08",
+      "title": "Einkaufen und Tauschen",
+      "materialType": "headings",
+      "material": {
+        "a": {
+          "title": "Reste vom Wochenmarkt günstig kaufen"
+        },
+        "b": {
+          "title": "Ein Flohmarkt nur für Spielsachen"
+        },
+        "c": {
+          "title": "Kleidertausch in der Schule"
+        },
+        "d": {
+          "title": "Einkäufe kostenlos nach Hause liefern lassen"
+        },
+        "e": {
+          "title": "Ein Hofladen bleibt rund um die Uhr offen"
+        },
+        "f": {
+          "title": "Ein Bauernhof nimmt Besucher auf"
+        },
+        "g": {
+          "title": "Lebensmittel ohne Einwegverpackung kaufen"
+        },
+        "h": {
+          "title": "Eine Turnhalle bekommt neue Geräte"
+        },
+        "i": {
+          "title": "Kleidung reparieren lernen"
+        },
+        "j": {
+          "title": "Gutscheine für mehrere Geschäfte"
+        }
+      },
+      "questions": [
+        {
+          "number": 1,
+          "prompt": "In einem Laden zeigt eine Schneiderin am Abend, wie man Knöpfe annäht und kleine Löcher schließt. Die Gäste bringen kaputte Kleidungsstücke mit. Nähzeug und Stoffreste liegen bereit.",
+          "answer": "i",
+          "evidence": "wie man Knöpfe annäht und kleine Löcher schließt"
+        },
+        {
+          "number": 2,
+          "prompt": "Im neuen Geschäft bringen Kunden eigene Behälter für Reis, Nüsse und andere Waren mit. Die Behälter werden zuerst leer gewogen. Bezahlt wird nur das Gewicht des Inhalts.",
+          "answer": "g",
+          "evidence": "bringen Kunden eigene Behälter"
+        },
+        {
+          "number": 3,
+          "prompt": "In der Turnhalle bieten Kinder gebrauchte Puppen, Brettspiele und Fahrzeuge an. Die Preise schreiben sie selbst auf kleine Schilder. Kleidung und Haushaltsgeräte dürfen an diesem Tag nicht verkauft werden.",
+          "answer": "b",
+          "evidence": "Kinder gebrauchte Puppen, Brettspiele und Fahrzeuge"
+        },
+        {
+          "number": 4,
+          "prompt": "An der Straße zum Dorf hat eine Familie einen Automaten aufgestellt. Reisende können dort auch nachts Eier, Milch und Kartoffeln kaufen. Der Automat wird morgens und abends neu gefüllt.",
+          "answer": "e",
+          "evidence": "auch nachts Eier, Milch und Kartoffeln kaufen"
+        },
+        {
+          "number": 5,
+          "prompt": "Die Händler der Innenstadt verkaufen gemeinsam einen Gutschein. Man kann ihn in über dreißig Läden einlösen und den Betrag auf mehrere Einkäufe verteilen. Eine Liste zeigt, welche Läden mitmachen.",
+          "answer": "j",
+          "evidence": "in über dreißig Läden einlösen"
+        }
+      ]
+    },
+    {
+      "id": "lesen-teil-1-09",
+      "title": "Digitaler Alltag",
+      "materialType": "headings",
+      "material": {
+        "a": {
+          "title": "Online einen Platz im Bürgerbüro buchen"
+        },
+        "b": {
+          "title": "Fotowettbewerb mit dem Handy"
+        },
+        "c": {
+          "title": "Abfall direkt online verkaufen"
+        },
+        "d": {
+          "title": "Ein Internetcafé am Radweg"
+        },
+        "e": {
+          "title": "Eine App zeigt den richtigen Abholtag"
+        },
+        "f": {
+          "title": "Neue Handys im Bürgerbüro ausleihen"
+        },
+        "g": {
+          "title": "Radfahren mit Karten ohne Internet"
+        },
+        "h": {
+          "title": "Hilfe beim ersten Smartphone"
+        },
+        "i": {
+          "title": "Ein Kurs gegen falsche Nachrichten"
+        },
+        "j": {
+          "title": "Ausweis ohne Termin abholen"
+        }
+      },
+      "questions": [
+        {
+          "number": 1,
+          "prompt": "Freiwillige erklären im Seniorentreff, wie man Nachrichten verschickt und Fotos speichert. Die Besucher bringen ihr eigenes Gerät mit. Für Fragen bleibt nach der Einführung genug Zeit.",
+          "answer": "h",
+          "evidence": "wie man Nachrichten verschickt und Fotos speichert"
+        },
+        {
+          "number": 2,
+          "prompt": "Die Stadt bietet im Internet eine Terminübersicht an. Wer einen Ausweis beantragen möchte, wählt eine freie Uhrzeit und bekommt eine Bestätigung per E-Mail. Das soll lange Wartezeiten vermeiden.",
+          "answer": "a",
+          "evidence": "wählt eine freie Uhrzeit und bekommt eine Bestätigung"
+        },
+        {
+          "number": 3,
+          "prompt": "Wer seine Straße in die neue Anwendung eingibt, sieht, wann Papier und Restmüll abgeholt werden. Am Abend davor kann das Handy eine Erinnerung anzeigen. Der normale Kalender aus Papier bleibt erhältlich.",
+          "answer": "e",
+          "evidence": "wann Papier und Restmüll abgeholt werden"
+        },
+        {
+          "number": 4,
+          "prompt": "Der Tourismusverein bietet digitale Radkarten zum Herunterladen an. Nach dem Speichern kann man sie auch in Gegenden ohne Empfang nutzen. Die Karten zeigen Brunnen und geeignete Rastplätze.",
+          "answer": "g",
+          "evidence": "auch in Gegenden ohne Empfang nutzen"
+        },
+        {
+          "number": 5,
+          "prompt": "In der Volkshochschule vergleichen die Teilnehmer Meldungen aus verschiedenen Quellen. Sie üben, Bilder zurückzuverfolgen und den ursprünglichen Absender zu finden. Der Kurs ist kostenlos.",
+          "answer": "i",
+          "evidence": "vergleichen die Teilnehmer Meldungen aus verschiedenen Quellen"
+        }
+      ]
+    },
+    {
+      "id": "lesen-teil-1-10",
+      "title": "Zusammen im Viertel",
+      "materialType": "headings",
+      "material": {
+        "a": {
+          "title": "Ein Café braucht mehr Personal"
+        },
+        "b": {
+          "title": "Ein Verein begleitet Ältere zum Einkauf"
+        },
+        "c": {
+          "title": "Ein Treffpunkt für Menschen mit Hunden"
+        },
+        "d": {
+          "title": "Junge Leute verteilen warme Mahlzeiten"
+        },
+        "e": {
+          "title": "Neue Bewohner lernen das Viertel kennen"
+        },
+        "f": {
+          "title": "Ein Einkaufszentrum eröffnet am Park"
+        },
+        "g": {
+          "title": "Ein freier Tisch für lange Gespräche"
+        },
+        "h": {
+          "title": "Neue Regeln für Hunde im Bus"
+        },
+        "i": {
+          "title": "Ein Verein bietet Kochunterricht für Jugendliche an"
+        },
+        "j": {
+          "title": "Günstige Wohnungen für junge Menschen"
+        }
+      },
+      "questions": [
+        {
+          "number": 1,
+          "prompt": "Ein Verein lädt Menschen ein, die gerade hergezogen sind. Beim Spaziergang zeigt er wichtige Orte und erklärt, wo man Rat bekommt. Zum Schluss trinken alle gemeinsam Kaffee.",
+          "answer": "e",
+          "evidence": "Menschen ein, die gerade hergezogen sind"
+        },
+        {
+          "number": 2,
+          "prompt": "Hinter dem Park eröffnet die Stadt eine eingezäunte Fläche. Dort können Hunde ohne Leine laufen und sich bewegen. Für die Halter stehen zwei Bänke und ein Trinkbrunnen bereit.",
+          "answer": "c",
+          "evidence": "Hunde ohne Leine laufen"
+        },
+        {
+          "number": 3,
+          "prompt": "In einem Café steht jeden Mittwoch ein Schild auf einem Tisch. Es bedeutet, dass man sich dazusetzen und mit anderen Gästen unterhalten darf. Eine Reservierung ist nicht nötig.",
+          "answer": "g",
+          "evidence": "dazusetzen und mit anderen Gästen unterhalten"
+        },
+        {
+          "number": 4,
+          "prompt": "Freiwillige holen Menschen ab, denen der Weg zum Supermarkt allein zu anstrengend ist. Sie tragen auf Wunsch die Taschen bis zur Wohnung. Die Teilnehmer bezahlen nur ihren Einkauf.",
+          "answer": "b",
+          "evidence": "denen der Weg zum Supermarkt allein zu anstrengend ist"
+        },
+        {
+          "number": 5,
+          "prompt": "Eine Jugendgruppe bereitet sonntags in der Gemeindeküche Suppe zu. Abends bringt sie die Portionen zu einer Anlaufstelle für Menschen ohne Wohnung. Lebensmittel kommen aus Spenden.",
+          "answer": "d",
+          "evidence": "zu einer Anlaufstelle für Menschen ohne Wohnung"
+        }
+      ]
+    }
+  ]
+}

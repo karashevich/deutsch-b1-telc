@@ -23,11 +23,11 @@ telc Deutsch B1
 ├── Written exam · about 150 min, no break
 │   ├── Reading (Lesen) + Language Elements (Sprachbausteine) · 90 min shared
 │   │   ├── Reading
-│   │   │   ├── Part 1 · Match headings to short texts (5 items)           [Missing]
+│   │   │   ├── Part 1 · Match headings to short texts (5 items)           [Available]
 │   │   │   ├── Part 2 · Read for detail (5 multiple-choice items)        [Available]
-│   │   │   └── Part 3 · Match situations to advertisements (10 items)      [Missing]
+│   │   │   └── Part 3 · Match situations to advertisements (10 items)      [Available]
 │   │   └── Language Elements
-│   │       ├── Part 1 · Choose the correct grammar forms (10 gaps)         [Missing]
+│   │       ├── Part 1 · Choose the correct grammar forms (10 gaps)         [Available]
 │   │       └── Part 2 · Fill gaps from a shared word bank (10 gaps)       [Available]
 │   ├── Listening (Hören) · about 30 min
 │   │   ├── Part 1 · Listen for the main idea (5 true/false items)          [Missing]
@@ -56,14 +56,19 @@ The trainer currently offers individual exercises. A continuous timed mock exam 
 
 | Section | Exercises |
 | --- | --- |
+| Reading, Part 1 | Match five texts to headings in each of 10 exercises. |
 | Reading, Part 2 | Read 25 texts and answer five questions per text. The feedback highlights the passage that supports each answer. |
+| Reading, Part 3 | Match ten situations to advertisements in each of 10 exercises. |
+| Language Elements, Part 1 | Choose one of three options per gap in each of 10 texts. |
 | Language Elements, Part 2 | Work through 25 gap-fill texts. Choose from a shared word bank and check the explanation for each gap. |
 | Writing | Reply to 10 emails. Each task gives you four points to cover and a sample reply with a breakdown. |
 | Speaking | Practise one get-to-know-you task, 15 discussion topics with A/B cards, and 25 planning scenarios. Sample dialogues and useful phrases are available in guest mode. |
 
-Quick practice lets you work through individual reading questions. Full practice gives you a complete set to check at once. The Review tab collects missed reading and gap-fill questions so you can try them again. Progress and drafts are stored in the browser for the site's address.
+Open Reading and Language Elements to switch among all five parts. The five suggested times add up to the shared 90-minute exam block. Quick practice in Reading Part 2 lets you work through individual questions. Full practice gives you a complete set to check at once. The Review tab collects missed reading and gap-fill questions so you can try them again. Progress and drafts are stored in the browser for the site's address.
 
-## Set up the voice partner
+On the hosted trainer, sign in with Google to use the voice partner. Progress for each signed-in profile is stored in the current browser.
+
+## Set up the voice partner locally
 
 1. Sign in to OpenRouter and create one API key. Creating a key is free. The default models work without buying credits, subject to the free usage limits. [Create an API key](https://openrouter.ai/settings/keys) · [Free usage limits](https://openrouter.ai/collections/free-models/)
 2. In the repository root, next to `package.json`, create a file named `.env`. If it does not exist yet, you can copy the blank template with `cp .env.example .env`. Paste your key after the equals sign.
@@ -101,6 +106,8 @@ The [`voice/`](voice/) folder holds the browser code for recording and playback 
 
 ## Build or export
 
-Run `node --run check` to check the JavaScript syntax and `node --run build` to write the static site to `dist/`. Static hosting supports the exercises and sample dialogues. Live voice practice requires the local Node.js server.
+Run `node --run check` to check the JavaScript syntax and `node --run build` to write the static site to `dist/`. Static hosting supports the exercises and sample dialogues. The local Node.js server and the ChatGPT Sites Worker also support live voice practice.
+
+For ChatGPT Sites, run `node --run build:sites` to build the Worker at `dist/server/index.js`. Configure `OPENROUTER_API_KEY` as a Sites runtime secret. The Worker verifies Firebase sign-in before it sends voice requests to OpenRouter.
 
 To export the committed source for Lovable, create an archive with `git archive --format=zip -o telc-b1-lovable.zip HEAD` and upload it through the code import flow. [Lovable code import](https://docs.lovable.dev/features/projects/import-project) · [Lovable GitHub integration](https://docs.lovable.dev/integrations/github)

@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Чтение, слова, письмо и разговор для telc Deutsch B1.">
+  <meta name="description" content="Чтение, языковые элементы, письмо и разговор для telc Deutsch B1.">
   <meta name="theme-color" content="#ffffff">
   <title>Тренажёр Deutsch B1</title>
   <link rel="stylesheet" href="./styles.css">
@@ -17,10 +17,10 @@
       </a>
       <div class="header-controls">
       <nav class="tabs" aria-label="Разделы тренажёра">
-        <a href="#read" id="lesen-link">Чтение</a>
-        <a href="#words" id="practice-link">Слова</a>
-        <a href="#schreiben" id="schreiben-link">Письмо</a>
-        <a href="#talk" id="sprechen-link">Разговор</a>
+        <a href="#lesen-1" id="lesen-link"><span>Чтение и языковые элементы</span><small>90 мин</small></a>
+        <a href="#hoeren" id="hoeren-link"><span>Аудирование</span><small>≈ 30 мин</small></a>
+        <a href="#schreiben" id="schreiben-link"><span>Письмо</span><small>30 мин</small></a>
+        <a href="#talk" id="sprechen-link"><span>Разговор</span><small>≈ 15 мин</small></a>
         <a href="#review" id="review-link"><span id="review-label">Повторение</span> <span id="review-count" class="count">0</span></a>
       </nav>
       <div class="account-tools">
@@ -29,6 +29,9 @@
         <option value="de" lang="de" data-flag="🇩🇪">🇩🇪 Deutsch</option>
         <option value="en" lang="en" data-flag="🇬🇧">🇬🇧 English</option>
       </select>
+      <button id="settings" type="button" aria-haspopup="dialog" aria-label="Настройки" title="Настройки">
+        <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 3h4l.6 2.4 2 .9L19 5.2l2 3.5-1.7 1.8v3l1.7 1.8-2 3.5-2.4-1.1-2 .9L14 21h-4l-.6-2.4-2-.9L5 18.8l-2-3.5 1.7-1.8v-3L3 8.7l2-3.5 2.4 1.1 2-.9L10 3Z"/><circle cx="12" cy="12" r="3"/></svg>
+      </button>
       <button id="account" type="button" aria-haspopup="dialog">
         <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 21v-2a6 6 0 0 1 6-6h4a6 6 0 0 1 6 6v2"/></svg>
         <span></span>
@@ -37,6 +40,15 @@
       </div>
     </div>
   </header>
+  <dialog id="settings-dialog" aria-labelledby="settings-title">
+    <form method="dialog" class="settings-form">
+      <h2 id="settings-title">Настройки</h2>
+      <label for="partner-voice" id="partner-voice-label">Голос собеседника</label>
+      <select id="partner-voice" aria-describedby="partner-voice-hint" autofocus></select>
+      <p id="partner-voice-hint"></p>
+      <button type="submit" class="primary" id="settings-close">Готово</button>
+    </form>
+  </dialog>
   <dialog id="profile-dialog" aria-labelledby="profile-title" aria-describedby="profile-info">
     <form id="profile-form">
       <h2 id="profile-title"></h2>
