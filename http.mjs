@@ -1,9 +1,5 @@
-export class RequestError extends Error {
-  constructor(status, code) {
-    super(code);
-    this.status = status;
-  }
-}
+import { RequestError } from './voice/request.mjs';
+export { RequestError, hasText } from './voice/request.mjs';
 
 export function json(response, value, status = 200) {
   response.writeHead(status, { 'Content-Type': 'application/json', 'Cache-Control': 'no-store' });
@@ -23,8 +19,6 @@ export async function body(request, maxBytes) {
   }
   return Buffer.concat(chunks, total);
 }
-
-export const hasText = (value) => typeof value === 'string' && value.trim().length > 0;
 
 export async function jsonBody(request, maxBytes) {
   if (request.headers['content-type'] !== 'application/json') throw new RequestError(415, 'invalid');

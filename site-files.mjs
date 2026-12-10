@@ -1,6 +1,7 @@
-import { languageElementsFile, readingFile, writingFile, speakingFiles } from './exercises.mjs';
+import { choiceFiles, languageElementsFile, writingFile, speakingFiles } from './exercises.mjs';
 
 export const siteFiles = [
-  'index.html', 'styles.css', 'app.mjs', 'i18n.mjs', 'progress.mjs', 'exercises.mjs', 'voice/browser.mjs',
-  languageElementsFile, readingFile, writingFile, ...speakingFiles,
+  'index.html', 'styles.css', 'app.mjs', 'i18n.mjs', 'progress.mjs', 'exercises.mjs', 'google-profile.mjs',
+  'firebase-config.mjs', 'voice/browser.mjs', 'voice/voices.mjs',
+  ...Object.values(choiceFiles), languageElementsFile, writingFile, ...speakingFiles,
 ];

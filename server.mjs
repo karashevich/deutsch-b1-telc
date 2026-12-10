@@ -2,9 +2,11 @@ import { randomBytes } from 'node:crypto';
 import { readFile } from 'node:fs/promises';
 import { createServer } from 'node:http';
 import { extname } from 'node:path';
+import { Readable } from 'node:stream';
 import { siteFiles } from './site-files.mjs';
+import { speakingFiles, speakingExercisesFrom } from './exercises.mjs';
 import { RequestError, hasText, json, jsonBody } from './http.mjs';
-import { voiceConfigured, voiceEndpoints } from './voice/server.mjs';
+import { createVoiceService } from './voice/server.mjs';
 
 const port = Number(process.env.PORT ?? 4173);
 const contentTypes = {
@@ -13,6 +15,15 @@ const contentTypes = {
   '.mjs': 'text/javascript; charset=utf-8',
   '.json': 'application/json',
 };
+const exerciseGroups = await Promise.all(speakingFiles.map(async (file, index) => {
+  const data = JSON.parse(await readFile(new URL(file, import.meta.url), 'utf8'));
+  return speakingExercisesFrom(data, index + 1);
+}));
+const voice = createVoiceService({
+  apiKey: process.env.OPENROUTER_API_KEY,
+  chatModel: process.env.OPENROUTER_CHAT_MODEL,
+  speakingExercises: new Map(exerciseGroups.flat().map(exercise => [exercise.id, exercise])),
+});
 
 // A local profile is passwordless. Only a live server session may use the provider.
 const sessions = new Map();
@@ -51,17 +62,17 @@ const server = createServer(async (request, response) => {
       sessions.set(token, Date.now() + sessionLifetime);
       return json(response, { token });
     }
-    if (path.startsWith('/api/speaking/')) requireSession(request);
-    if (request.method === 'GET' && path === '/api/speaking/status') {
-      json(response, { configured: voiceConfigured });
-      return;
-    }
-    const endpoint = voiceEndpoints.get(path);
-    if (endpoint) {
-      if (request.method !== 'POST') throw new RequestError(405, 'invalid');
+    if (path.startsWith('/api/speaking/')) {
+      requireSession(request);
       if (request.headers.origin && request.headers.origin !== `http://${host}`) throw new RequestError(403, 'invalid');
-      if (!voiceConfigured) throw new RequestError(503, 'unconfigured');
-      await endpoint(request, response, disconnected.signal);
+      const body = request.method === 'POST' ? Readable.toWeb(request) : undefined;
+      const incoming = new Request(`http://${host}${path}`, {
+        method: request.method, headers: request.headers, body, duplex: 'half', signal: disconnected.signal,
+      });
+      const result = await voice(incoming, path);
+      const bytes = Buffer.from(await result.arrayBuffer());
+      response.writeHead(result.status, Object.fromEntries(result.headers));
+      response.end(bytes);
       return;
     }
     const file = path === '/' ? 'index.html' : path.slice(1);
@@ -72,6 +83,7 @@ const server = createServer(async (request, response) => {
     response.end(request.method === 'HEAD' ? undefined : bytes);
   } catch (error) {
     if (response.destroyed) return;
+    request.resume();
     if (error instanceof RequestError) json(response, { error: error.message }, error.status);
     else {
       console.error(`Request failed: ${error.name}`);

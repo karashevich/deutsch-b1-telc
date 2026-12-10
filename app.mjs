@@ -1,8 +1,9 @@
 import { STORAGE_KEY, emptyProgress, assignWord, recordAttempt, recordReview } from './progress.mjs';
 
 import { message, supportedLanguage } from './i18n.mjs';
-import { languageElementsFile, readingFile, writingFile, speakingFiles, speakingExercisesFrom } from './exercises.mjs';
+import { choiceFiles, languageElementsFile, writingFile, speakingFiles, speakingExercisesFrom } from './exercises.mjs';
 import { mountVoicePractice } from './voice/browser.mjs';
+import { defaultPartnerVoice, partnerVoices } from './voice/voices.mjs';
 
 const app = document.querySelector('#app');
 const languagePicker = document.querySelector('#language');
@@ -11,25 +12,52 @@ const languageKey = STORAGE_KEY + ':language';
 const account = document.querySelector('#account');
 const dialog = document.querySelector('#profile-dialog');
 const nameInput = document.querySelector('#profile-name');
+const settings = document.querySelector('#settings');
+const settingsDialog = document.querySelector('#settings-dialog');
+const partnerVoicePicker = document.querySelector('#partner-voice');
+const partnerVoiceKey = STORAGE_KEY + ':partner-voice';
+const googleHosted = location.hostname === 'deutsch-b1-telc.sergeykarashevich.chatgpt.site';
 const tokenKey = sessionKey + ':token';
 const pendingExerciseKey = sessionKey + ':exercise';
 let token = '';
 let profile = '';
+let googleUser;
+let googleAuth;
+let googleAuthFailed = false;
 let preferredLanguage;
+let partnerVoice = defaultPartnerVoice;
 let storageAvailable = true;
-let progress = emptyProgress();
+let progress;
 try {
-  token = sessionStorage.getItem(tokenKey) || '';
-  profile = token ? sessionStorage.getItem(sessionKey) || '' : '';
-  preferredLanguage = sessionStorage.getItem(languageKey);
-  const saved = JSON.parse(localStorage.getItem(progressKey()));
-  if (saved?.exercises && saved?.mistakes) progress = saved;
+  const savedVoice = localStorage.getItem(partnerVoiceKey);
+  if (partnerVoices.has(savedVoice)) partnerVoice = savedVoice;
 } catch {
   storageAvailable = false;
 }
+try {
+  if (!googleHosted) {
+    token = sessionStorage.getItem(tokenKey) || '';
+    profile = token ? sessionStorage.getItem(sessionKey) || '' : '';
+  }
+  preferredLanguage = sessionStorage.getItem(languageKey);
+} catch {
+  storageAvailable = false;
+}
+loadProgress();
 
 function progressKey() {
+  if (googleUser) return STORAGE_KEY + ':google:' + googleUser.uid;
   return profile ? STORAGE_KEY + ':profile:' + profile : STORAGE_KEY;
+}
+
+function loadProgress() {
+  progress = emptyProgress();
+  try {
+    const saved = JSON.parse(localStorage.getItem(progressKey()));
+    if (saved?.exercises && saved?.mistakes) progress = saved;
+  } catch {
+    storageAvailable = false;
+  }
 }
 
 function save() {
@@ -48,28 +76,70 @@ const t = (key, values) => message(language, key, values);
 // Storage keys still use the original exam numbers so existing attempts remain valid.
 const gapNumber = (number) => number - 30;
 
-const sectionNames = { practice: 'wordsName', lesen: 'startReadingTitle', sprechen: 'startSpeakingTitle', schreiben: 'writingName' };
-const sectionTitle = section => t(sectionNames[section]) + ' · ' + t('part') + ' 2';
+const sectionNames = { lesen: 'readingBlock', hoeren: 'listeningName', schreiben: 'writingName', sprechen: 'startSpeakingTitle' };
+const sectionTimes = {
+  lesen: ['minutes', 90],
+  hoeren: ['approxMinutes', 30],
+  schreiben: ['minutes', 30],
+  sprechen: ['approxMinutes', 15],
+};
+const sectionTime = (section) => {
+  const [key, number] = sectionTimes[section];
+  return t(key, { number });
+};
+const writtenParts = {
+  'lesen-1': { group: 'startReadingTitle', part: 1, title: 'readingPart1', intro: 'matchHeadings', minutes: 15 },
+  lesen: { group: 'startReadingTitle', part: 2, title: 'readingPart2', intro: 'readingIntro', minutes: 30, selection: 'activeReading' },
+  'lesen-3': { group: 'startReadingTitle', part: 3, title: 'readingPart3', intro: 'matchAds', minutes: 25 },
+  'practice-1': { group: 'wordsName', part: 1, title: 'languagePart1', intro: 'chooseGrammar', minutes: 10 },
+  practice: { group: 'wordsName', part: 2, title: 'languagePart2', minutes: 10 },
+};
+const partTitle = (route) => {
+  const { group, part } = writtenParts[route];
+  return `${t(group)} · ${t('part')} ${part}`;
+};
+
+function writtenNavigation(currentRoute) {
+  return `<nav class="written-nav" aria-label="${t('readingBlock')}">
+    <p>${t('sharedMinutes', { time: sectionTime('lesen') })} · ${t('suggestedTime')}</p>
+    <div class="written-groups">
+      ${['startReadingTitle', 'wordsName'].map(group => `<section>
+        <h2>${t(group)}</h2>
+        <ul>${Object.entries(writtenParts).filter(([, part]) => part.group === group)
+          .map(([route, part]) => `<li><a href="#${route}" ${route === currentRoute ? 'aria-current="page"' : ''}>
+            ${t('part')} ${part.part} · ${t(part.title)}<small>${t('minutes', { number: part.minutes })}</small>
+          </a></li>`).join('')}</ul></section>`).join('')}
+    </div>
+  </nav>`;
+}
 const speakingRoutes = new Map([['talk', 1], ['sprechen', 1], ['talk-2', 2], ['talk-3', 3]]);
 const wordCount = text => text.trim().split(/\s+/).filter(Boolean).length;
 
 function localizePage() {
   document.documentElement.lang = language;
   languagePicker.value = language;
+  settings.title = t('settings');
+  settings.setAttribute('aria-label', settings.title);
+  document.querySelector('#settings-title').textContent = settings.title;
+  document.querySelector('#partner-voice-label').textContent = t('partnerVoice');
+  document.querySelector('#partner-voice-hint').textContent = t('partnerVoiceHint');
+  document.querySelector('#settings-close').textContent = t('settingsDone');
   account.querySelector('span').textContent = t(profile ? 'logout' : 'login');
   account.title = profile || t('profile');
   document.querySelector('#profile-title').textContent = profile ? t('profile') + ' · ' + profile : t('profile');
-  document.querySelector('#profile-info').textContent = t(profile ? 'logoutHint' : 'loginHint');
-  document.querySelector('#profile-label').hidden = nameInput.disabled = Boolean(profile);
+  document.querySelector('#profile-info').textContent = t(profile ? 'logoutHint' : googleHosted ? 'googleLoginHint' : 'loginHint');
+  document.querySelector('#profile-label').hidden = nameInput.disabled = googleHosted || Boolean(profile);
   document.querySelector('#profile-label span').textContent = t('profileName');
   document.querySelector('#profile-cancel').textContent = t('cancel');
-  document.querySelector('#profile-submit').textContent = t(profile ? 'logout' : 'login');
+  document.querySelector('#profile-submit').textContent = t(profile ? 'logout' : googleHosted ? 'googleLogin' : 'login');
   languagePicker.setAttribute('aria-label', t('language'));
   document.querySelector('.brand').setAttribute('aria-label', t('brand'));
   document.querySelector('#brand-caption').textContent = t('prep');
   document.querySelector('.tabs').setAttribute('aria-label', t('nav'));
   for (const [section, label] of Object.entries(sectionNames)) {
-    document.getElementById(section + '-link').textContent = t(label);
+    const link = document.getElementById(section + '-link');
+    link.querySelector('span').textContent = t(label);
+    link.querySelector('small').textContent = sectionTime(section);
   }
   document.querySelector('#review-label').textContent = t('review');
   document.querySelector('#storage-note').textContent = t(storageAvailable ? 'saved' : 'unsaved');
@@ -87,14 +157,30 @@ function changeLanguage(value) {
   refresh();
 }
 
+for (const voice of partnerVoices.keys()) partnerVoicePicker.add(new Option(voice, voice));
+partnerVoicePicker.value = partnerVoice;
+settings.addEventListener('click', () => settingsDialog.showModal());
+partnerVoicePicker.addEventListener('change', () => {
+  partnerVoice = partnerVoicePicker.value;
+  try {
+    localStorage.setItem(partnerVoiceKey, partnerVoice);
+  } catch {
+    storageAvailable = false;
+    localizePage();
+  }
+});
+
 account.addEventListener('click', () => {
-  document.querySelector('#profile-error').hidden = true;
+  const error = document.querySelector('#profile-error');
+  error.hidden = !googleAuthFailed;
+  if (googleAuthFailed) error.textContent = t('googleLoginUnavailable');
   nameInput.value = '';
   dialog.showModal();
-  if (!profile) nameInput.focus();
+  if (!googleHosted && !profile) nameInput.focus();
 });
 document.querySelector('#profile-cancel').addEventListener('click', () => dialog.close());
 function signOut() {
+  if (googleHosted) return googleAuth.signOutFromGoogleProfile();
   sessionStorage.removeItem(tokenKey);
   sessionStorage.removeItem(sessionKey);
   location.reload();
@@ -105,8 +191,16 @@ document.querySelector('#profile-form').addEventListener('submit', async event =
   const submit = document.querySelector('#profile-submit');
   if (submit.disabled) return;
   submit.disabled = true;
+  const error = document.querySelector('#profile-error');
+  error.hidden = true;
   const name = nameInput.value.trim().normalize('NFC');
   try {
+    if (googleHosted) {
+      if (googleUser) await googleAuth.signOutFromGoogleProfile();
+      else await googleAuth.signInWithGoogle();
+      dialog.close();
+      return;
+    }
     if (profile) {
       await fetch('./api/session', { method:'DELETE', headers:{ Authorization: 'Bearer '+token },
         signal: AbortSignal.timeout(4000) }).catch(() => {});
@@ -130,9 +224,11 @@ document.querySelector('#profile-form').addEventListener('submit', async event =
     }
     location.reload();
   } catch (reason) {
-    const error = document.querySelector('#profile-error');
-    error.textContent = t(reason.name === 'SecurityError' ? 'profileError' : 'loginUnavailable');
-    error.hidden = false;
+    if (reason.code !== 'auth/popup-closed-by-user') {
+      error.textContent = t(googleHosted ? 'googleLoginUnavailable' :
+        reason.name === 'SecurityError' ? 'profileError' : 'loginUnavailable');
+      error.hidden = false;
+    }
   } finally {
     submit.disabled = false;
   }
@@ -140,6 +236,27 @@ document.querySelector('#profile-form').addEventListener('submit', async event =
 
 languagePicker.addEventListener('change', () => changeLanguage(languagePicker.value));
 localizePage();
+if (googleHosted) {
+  const submit = document.querySelector('#profile-submit');
+  submit.disabled = true;
+  import('./google-profile.mjs').then(auth => {
+    googleAuth = auth;
+    auth.watchGoogleProfile(user => {
+      submit.disabled = false;
+      if (googleUser?.uid === user?.uid) return;
+      googleUser = user;
+      profile = user ? user.displayName || user.email || t('profile') : '';
+      loadProgress();
+      localizePage();
+      refresh({ profileChanged: true });
+    });
+  }).catch(() => {
+    googleAuthFailed = true;
+    const error = document.querySelector('#profile-error');
+    error.textContent = t('googleLoginUnavailable');
+    error.hidden = false;
+  });
+}
 
 const escape = (value) => String(value).replace(/[&<>"']/g, (character) => ({
   '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;',
@@ -206,7 +323,7 @@ function mountFocus(app, { section, list, part, progress, language, t, escape: e
         <small>${t('part')} ${number} · ${t('speakingMinutes', { number: number === 1 ? 3 : 6 })}</small>
         <span>${t('speakingPart' + number)}</span>
       </a>`).join('')}
-    </nav>` : '';
+    </nav>` : writtenNavigation('lesen');
     if (!ex) {
       app.innerHTML = `<section class="fokus">${speakingNav}<p class="load-error" role="alert">${t('loadError')}</p></section>`;
       return;
@@ -218,7 +335,7 @@ function mountFocus(app, { section, list, part, progress, language, t, escape: e
         <select id="fvariant" lang="de" aria-label="${t('exercise',{number: pos+1,total:list.length})}">
           ${list.map((x,i) => `<option value="${i}" ${i===pos?'selected':''}>${String(i+1).padStart(2,'0')} · ${esc(x.title)}</option>`).join('')}
         </select>
-        ${reading ? `<div class="fmeter">${sectionTitle(section)}</div><a href="#lesen">${full} ↗</a>` : ''}
+        ${reading ? `<div class="fmeter">${partTitle('lesen')}</div><a href="#lesen">${full} ↗</a>` : ''}
         ${part === 2 ? `<label class="speaking-role-control" for="speaking-role">${t('discussionRole')}
           <select id="speaking-role">
             ${['A', 'B'].map(role => `<option ${role === discussionRole ? 'selected' : ''}>${role}</option>`).join('')}
@@ -227,12 +344,15 @@ function mountFocus(app, { section, list, part, progress, language, t, escape: e
       </div>` : ''}
       ${speaking ? talk(ex) : run.index === ex.questions.length ? result(ex,run) : task(ex,run,ex.questions[run.index])}
     </section>`;
-    if (speaking && !profile) {
+    if (!speaking) return;
+    if (!profile) {
       app.querySelector('[data-login]').onclick = () => account.click();
-    } else if (speaking) {
+    } else {
       const panel = app.querySelector('#voice-practice');
+      const getToken = googleHosted ? () => googleUser.getIdToken() : () => token;
+      const voiceText = (key, values) => t(googleHosted && key === 'voiceSetup' ? 'voiceHostedUnavailable' : key, values);
       stopVoice = mountVoicePractice(panel, { exerciseId: ex.id, role: part === 2 ? discussionRole : undefined },
-        app.querySelectorAll('[data-voice-step]'), t, draw, token, signOut);
+        app.querySelectorAll('[data-voice-step]'), voiceText, draw, getToken, signOut, () => partnerVoice);
     }
   }
   function result(ex, run) {
@@ -295,16 +415,22 @@ function mountFocus(app, { section, list, part, progress, language, t, escape: e
       ${plan}
       ${!profile ? `<div class="voice-login">
         <p>${t('voiceLogin')}</p>
-        <button class="primary" data-login aria-haspopup="dialog">${mic}${t('login')}</button>
+        <button class="primary" data-login aria-haspopup="dialog">${mic}${t(googleHosted ? 'googleLogin' : 'login')}</button>
       </div>` : `<section id="voice-practice" ${progress.hidePartnerText?'data-hide-partner-text':''}>
-        <ol class="speaking-turns" aria-live="polite"></ol>
-        <div class="fwave" aria-hidden="true">${dots}</div>
-        <button class="fmic" data-voice-record aria-label="${t('voiceRecord')}" disabled>${mic}</button>
-        <div class="voice-meter" data-voice-meter hidden><span class="voice-meter-track"><span class="voice-meter-fill"></span></span></div>
-        <p role="status"></p><button class="primary" data-voice-retry hidden>${t('voiceRetry')}</button>
+        <div class="voice-controls">
+          <div class="fwave" aria-hidden="true">${dots}</div>
+          <button class="fmic" data-voice-record aria-label="${t('voiceRecord')}" disabled>${mic}</button>
+          <div class="voice-control-status">
+            <p role="status"></p>
+            <div class="voice-meter" data-voice-meter hidden><span class="voice-meter-track"><span class="voice-meter-fill"></span></span></div>
+            <button class="primary" data-voice-retry hidden>${t('voiceRetry')}</button>
+          </div>
+        </div>
+        <ol class="speaking-turns" data-voice-turns aria-label="${t('voiceTranscript')}" aria-live="polite"></ol>
         <p class="fcaption">${t('voiceHint')}</p>
         <label><input type="checkbox" id="voice-show-partner-text" ${progress.hidePartnerText?'':'checked'}> ${t('voiceShowPartnerText')}</label>
-        <button class="flink" data-voice-reset>${t('voiceReset')}</button></section>`}
+        <button class="flink" data-voice-reset>${t('voiceReset')}</button>
+      </section>`}
       <details><summary>${t('speakingPhrases')}</summary><ul lang="de">${ex.phrases.map(s=>`<li>${esc(s)}</li>`).join('')}</ul></details>
       ${ex.dialogue ? `<details><summary>${t('speakingDialogue')}</summary><ol class="speaking-turns">${ex.dialogue.map(({speaker,text})=>
         `<li class="speaking-turn speaking-turn-${speaker.toLowerCase()}" lang="de">${speaker} · ${esc(text)}</li>`).join('')}</ol></details>` : ''}
@@ -360,7 +486,7 @@ function mountFocus(app, { section, list, part, progress, language, t, escape: e
     }else if(action==='nextSet')select(pos+1);
   },{signal});
   document.addEventListener('keydown',e=>{
-    if(e.repeat||e.altKey||e.ctrlKey||e.metaKey||e.target.matches('select,input,textarea')||speaking)return;
+    if(e.repeat||e.altKey||e.ctrlKey||e.metaKey||e.target.closest('dialog,select,input,textarea')||speaking)return;
     const option=app.querySelectorAll('[data-choice]')[Number(e.key)-1];
     if(option&&!option.disabled)option.click();
   },{signal});
@@ -368,25 +494,34 @@ function mountFocus(app, { section, list, part, progress, language, t, escape: e
   return ()=>{controller.abort();cleanup()};
 }
 
-const [languageElements, reading, writing, ...speaking] = await Promise.allSettled([
+const [languageElements, writing, ...groups] = await Promise.allSettled([
   loadExercises(languageElementsFile),
-  loadExercises(readingFile),
   loadExercises(writingFile),
+  ...Object.values(choiceFiles).map(loadExercises),
   ...speakingFiles.map((file, index) => loadSpeaking(file, index + 1)),
 ]);
 const questionsOf = (exercise) => exercise?.questions ?? exercise?.gaps ?? [];
 
-start(languageElements.value ?? [], reading.value ?? [], speaking.map(result => result.value ?? []), writing.value ?? []);
+const choiceRoutes = Object.keys(choiceFiles);
+const choiceGroups = Object.fromEntries(choiceRoutes.map((route, index) => [route, groups[index].value ?? []]));
+start(languageElements.value ?? [], groups.slice(choiceRoutes.length).map(result => result.value ?? []), writing.value ?? []);
 
-function start(exercises, readingExercises, speakingExercises, writingExercises) {
-  const sections = ['lesen', 'practice', 'schreiben', 'sprechen', 'review'];
+function start(exercises, speakingExercises, writingExercises) {
+  const sections = [...Object.keys(sectionNames), 'review'];
   let activeSection;
-  const byId = new Map([...exercises, ...readingExercises].map((exercise) => [exercise.id, exercise]));
+  const byId = new Map([...exercises, ...Object.values(choiceGroups).flat()].map((exercise) => [exercise.id, exercise]));
+  const routeById = new Map(Object.entries(choiceGroups).flatMap(([route, list]) => list.map(({ id }) => [id, route])));
   const validMistakes = () => Object.entries(progress.mistakes).filter(([, mistake]) =>
     questionsOf(byId.get(mistake.exerciseId)).some(({ number }) => number === mistake.number));
   const pending = () => validMistakes().filter(([, mistake]) => mistake.pending);
   let current = exercises.find(({ id }) => id === progress.active) ?? exercises[0];
-  let currentReading = readingExercises.find(({ id }) => id === progress.activeReading) ?? readingExercises[0];
+  let choiceRoute;
+  let choiceExercises = [];
+  let currentChoice;
+
+  function choiceSelectionKey(route) {
+    return writtenParts[route].selection ?? route;
+  }
   let disposeVoice;
   let writingPosition = Math.max(0, writingExercises.findIndex(({ id }) => id === progress.activeWriting));
   let selected = null;
@@ -407,8 +542,13 @@ function start(exercises, readingExercises, speakingExercises, writingExercises)
     const hash = route === 'words' ? 'practice' : route || 'start';
     const part = speakingRoutes.get(hash);
     const focus = part ? 'sprechen' : hash === 'read' ? 'lesen' : undefined;
-    const directSection = sections.includes(hash) || Boolean(focus);
-    activeSection = focus || (directSection ? hash : 'start');
+    const writtenRoute = Object.hasOwn(writtenParts, hash) ? hash : undefined;
+    activeSection = focus ?? (writtenRoute ? 'lesen' : sections.includes(hash) ? hash : 'start');
+    choiceRoute = Object.hasOwn(choiceGroups, hash) ? hash : undefined;
+    choiceExercises = choiceGroups[choiceRoute] ?? [];
+    currentChoice = choiceRoute
+      ? choiceExercises.find(({ id }) => id === progress[choiceSelectionKey(choiceRoute)]) ?? choiceExercises[0]
+      : undefined;
     for (const section of sections) {
       const link = document.getElementById(`${section}-link`);
       if (section === activeSection) link.setAttribute('aria-current', 'page');
@@ -424,10 +564,9 @@ function start(exercises, readingExercises, speakingExercises, writingExercises)
       current = exercises.find(x => x.id === progress.active) ?? current;
       selected = null;
     }
-    if (hash === 'lesen') currentReading = readingExercises.find(x => x.id === progress.activeReading) ?? currentReading;
     if (focus) {
       disposeVoice = mountFocus(app, {
-        section: focus, part, list: part ? speakingExercises[part - 1] : readingExercises,
+        section: focus, part, list: part ? speakingExercises[part - 1] : choiceGroups.lesen,
         progress, language, t, escape, save: () => {
           save();
           document.querySelector('#review-count').textContent = pending().length;
@@ -435,38 +574,39 @@ function start(exercises, readingExercises, speakingExercises, writingExercises)
       });
     } else if (activeSection === 'start') app.innerHTML = renderStart();
     else if (activeSection === 'review' && byId.size) app.innerHTML = renderReview();
-    else if (activeSection === 'lesen' && currentReading) app.innerHTML = renderReading();
+    else if (currentChoice) app.innerHTML = writtenNavigation(choiceRoute) + renderChoiceExercise();
+    else if (activeSection === 'hoeren') app.innerHTML = `<section class="intro"><div><h1>${t('listeningName')}</h1>
+      <p class="intro-copy">${sectionTime('hoeren')} · ${t('listeningUnavailable')}</p></div></section>`;
     else if (activeSection === 'schreiben' && writingExercises.length) app.innerHTML = renderWriting(writingAnswerOpen);
-    else if (activeSection === 'practice' && current) app.innerHTML = renderExercise();
-    else app.innerHTML = `<p class="load-error" role="alert">${t('loadError')}</p>`;
+    else if (writtenRoute === 'practice' && current) app.innerHTML = writtenNavigation('practice') + renderExercise();
+    else app.innerHTML = (writtenRoute ? writtenNavigation(writtenRoute) : '') + `<p class="load-error" role="alert">${t('loadError')}</p>`;
   }
 
   function renderStart() {
     const cards = [
-      { section: 'lesen', title: 'startReadingTitle', detail: 'startReading', icon: '<path d="M12 6v14m0-14c-3-3-7-3-10-2v14c3-1 7-1 10 2 3-3 7-3 10-2V4c-3-1-7-1-10 2Z"/>' },
-      { section: 'practice', title: 'wordsName', detail: 'startWords', icon: '<path d="M4 5h16M8 5v14m8-14v14M5 19h6m2 0h6"/>' },
-      { section: 'schreiben', title: 'writingName', detail: 'startWriting', icon: '<rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7 8 6 8-6"/>' },
-      { section: 'sprechen', title: 'startSpeakingTitle', detail: 'startSpeaking', icon: '<path d="M20 11.5a7.5 7.5 0 0 1-7.5 7.5H6l-3 2 1.4-5.3A7.5 7.5 0 1 1 20 11.5Z"/><path d="M8 11.5h8"/>' },
+      { section: 'lesen', title: 'readingBlock', icon: '<path d="M12 6v14m0-14c-3-3-7-3-10-2v14c3-1 7-1 10 2 3-3 7-3 10-2V4c-3-1-7-1-10 2Z"/>' },
+      { section: 'hoeren', title: 'listeningName', icon: '<path d="M4 14v-2a8 8 0 0 1 16 0v2M4 14a2 2 0 0 1 2-2h1v7H6a2 2 0 0 1-2-2Zm16 0a2 2 0 0 0-2-2h-1v7h1a2 2 0 0 0 2-2Z"/>' },
+      { section: 'schreiben', title: 'writingName', icon: '<rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7 8 6 8-6"/>' },
+      { section: 'sprechen', title: 'startSpeakingTitle', icon: '<path d="M20 11.5a7.5 7.5 0 0 1-7.5 7.5H6l-3 2 1.4-5.3A7.5 7.5 0 1 1 20 11.5Z"/><path d="M8 11.5h8"/>' },
     ];
     return `
       <section class="start-page" aria-labelledby="start-title">
         <div class="start-header">
           <div>
             <h1 id="start-title">${t('startTitle')}</h1>
-            <p class="intro-copy">${t('startIntro')}</p>
           </div>
         </div>
         <div class="language-flags" role="group" aria-label="${t('startLanguage')}">
           ${Array.from(languagePicker.options,({value,text,dataset})=>`<button data-lang="${value}" lang="${value}" aria-pressed="${language===value}"><span aria-hidden="true">${dataset.flag}</span>${escape(text.replace(dataset.flag,'').trim())}</button>`).join('')}
         </div>
         <div class="start-cards">
-          ${cards.map(({ section, title, detail, icon }) => `
-            <a class="sheet start-card" href="#${({ practice: 'words', lesen: 'read', sprechen: 'talk', schreiben: 'schreiben' })[section]}">
+          ${cards.map(({ section, title, icon }) => `
+            <a class="sheet start-card" href="#${({ lesen: 'lesen-1', sprechen: 'talk' })[section] ?? section}">
               <span class="start-card-icon" aria-hidden="true">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">${icon}</svg>
               </span>
               <h2>${t(title)}</h2>
-              <p>${t(detail)}</p>
+              <p>${sectionTime(section)}</p>
               <span class="start-card-arrow" aria-hidden="true">→</span>
             </a>`).join('')}
         </div>
@@ -539,45 +679,46 @@ function start(exercises, readingExercises, speakingExercises, writingExercises)
       </section>`;
   }
 
-  function renderReading() {
-    const { id, title, text, questions } = currentReading;
+  function renderChoiceExercise() {
+    const { id, title, questions } = currentChoice;
+    const { title: partName, intro } = writtenParts[choiceRoute];
     const attempt = progress.exercises[id] ?? {};
     const answers = attempt.answers ?? {};
     const checked = attempt.result !== undefined;
     const total = questions.length;
-    const position = readingExercises.indexOf(currentReading);
-    const finished = readingExercises.filter(({ id }) => progress.exercises[id]?.best !== undefined).length;
-    const choices = readingExercises.map((exercise, index) => {
+    const position = choiceExercises.indexOf(currentChoice);
+    const finished = choiceExercises.filter(({ id }) => progress.exercises[id]?.best !== undefined).length;
+    const choices = choiceExercises.map((exercise, index) => {
       const best = progress.exercises[exercise.id]?.best;
       return `<option value="${exercise.id}" ${exercise.id === id ? 'selected' : ''}>${String(index + 1).padStart(2, '0')} · ${escape(exercise.title)}${best === undefined ? '' : ` (${best}/${exercise.questions.length})`}</option>`;
     }).join('');
 
     return `
       <section class="intro">
-        <div><p class="eyebrow" >${sectionTitle('lesen')}</p><h1>${t('readingTitle')}</h1>
-          <p class="intro-copy">${t('readingIntro')}</p></div>
+        <div><p class="eyebrow" >${partTitle(choiceRoute)}</p><h1>${t(partName)}</h1>
+          <p class="intro-copy">${t(intro)}</p>${choiceRoute === 'lesen' ? `<a class="text-link" href="#read">${t('quickReading')}</a>` : ''}</div>
         <div class="progress-box">
-          <div><span>${t('completed')}</span><strong>${finished} <span>/ ${readingExercises.length}</span></strong></div>
-          <progress aria-label="${t('completed')}" value="${finished}" max="${readingExercises.length}"></progress>
+          <div><span>${t('completed')}</span><strong>${finished} <span>/ ${choiceExercises.length}</span></strong></div>
+          <progress aria-label="${t('completed')}" value="${finished}" max="${choiceExercises.length}"></progress>
         </div>
       </section>
       <div class="workspace reading-workspace">
         <article class="sheet reading-article">
           <div class="sheet-header">
-            <label for="reading-exercise">${t('exercise', { number: position + 1, total: readingExercises.length })}</label>
+            <label for="reading-exercise">${t('exercise', { number: position + 1, total: choiceExercises.length })}</label>
             <select id="reading-exercise" lang="de">${choices}</select>
           </div>
           <h2 lang="de">${escape(title)}</h2>
-          <div class="letter" lang="de">${paragraphs(text)}</div>
+          ${exerciseMaterial(currentChoice, checked)}
         </article>
         <section class="bank reading-questions" aria-labelledby="questions-title">
-          <div class="bank-heading"><h2 id="questions-title" tabindex="-1">${t(checked ? 'result' : 'readingQuestions')}</h2>
+          <div class="bank-heading"><h2 id="questions-title" tabindex="-1">${t(checked ? 'result' : choiceRoute === 'practice-1' ? 'answerOptions' : 'readingQuestions')}</h2>
             <strong id="reading-count">${checked ? `${attempt.result} / ${total}` : t('answered', { number: Object.keys(answers).length, total })}</strong></div>
           ${checked ? `<p>${t(attempt.result === total ? 'readingPerfect' : 'added')}</p>` : ''}
-          ${questions.map((question) => readingQuestion(question, answers[question.number], checked)).join('')}
+          ${questions.map((question) => readingQuestion(question, answers[question.number], checked, currentChoice)).join('')}
           <div class="actions">
             ${checked ? `
-              ${position < readingExercises.length - 1 ? `<button class="primary" data-reading-next>${t('next')}</button>` : ''}
+              ${position < choiceExercises.length - 1 ? `<button class="primary" data-reading-next>${t('next')}</button>` : ''}
               <button class="secondary" data-reading-retry>${t('retry')}</button>
               ${pending().length ? `<a class="text-link" href="#review">${t('reviewErrors')}</a>` : ''}` :
               `<button class="primary" data-reading-check ${Object.keys(answers).length === total ? '' : 'disabled'}>${t('check')}</button>`}
@@ -586,8 +727,37 @@ function start(exercises, readingExercises, speakingExercises, writingExercises)
       </div>`;
   }
 
-  function readingQuestion(question, chosen, checked) {
-    const { number, prompt, options, answer } = question;
+  function exerciseMaterial(exercise, checked = false) {
+    if (!exercise.material) return `<div class="letter" lang="de">${paragraphs(exercise.text, number => {
+      const gap = exercise.questions.find(question => question.number === number);
+      const word = checked && gap ? escape(gap.options[gap.answer]) : '…';
+      return `<mark class="choice-gap">(${number}) ${word}</mark>`;
+    })}</div>`;
+    return `<h3>${t(exercise.materialType)}</h3><dl class="match-material" lang="de">${Object.entries(exercise.material)
+      .map(([key, { title, text }]) => `<div><dt>${key.toUpperCase()}) ${escape(title)}</dt>${text ? `<dd>${escape(text)}</dd>` : ''}</div>`).join('')}</dl>`;
+  }
+
+  function questionOptions(question, exercise) {
+    if (question.options) return question.options;
+    const options = Object.fromEntries(Object.entries(exercise.material).map(([key, { title }]) => [key, title]));
+    if (exercise.materialType === 'ads') options.x = t('noAd');
+    return options;
+  }
+
+  function readingQuestion(question, chosen, checked, exercise) {
+    const { number, prompt, answer } = question;
+    const options = questionOptions(question, exercise);
+    const matching = Boolean(exercise.material);
+    const feedback = checked ? `<p class="reading-evidence">${t(matching || exercise.materialType === 'grammar' ? 'answerClue' : 'readingEvidence')}
+      <q lang="de">${escape(question.evidence)}</q></p>` : '';
+    if (matching) return `<div class="reading-question match-question">
+      <label for="match-${number}" lang="de">${number}. ${escape(prompt)}</label>
+      <select id="match-${number}" data-reading-answer="${number}" ${checked ? 'disabled' : ''}>
+        <option value="">${t('chooseAnswer')}</option>${Object.entries(options).map(([key, label]) =>
+          `<option value="${key}" ${chosen === key ? 'selected' : ''} ${!checked && key !== chosen && key !== 'x' &&
+            Object.values(progress.exercises[exercise.id]?.answers ?? {}).includes(key) ? 'disabled' : ''}>${key.toUpperCase()}) ${escape(label)}</option>`).join('')}
+      </select>${checked ? `<p class="${chosen === answer ? 'match-right' : 'match-wrong'}">
+        ${t(chosen === answer ? 'right' : 'wrong')} · ${answer.toUpperCase()}) ${escape(options[answer])}</p>` : ''}${feedback}</div>`;
     return `<fieldset class="reading-question" ${checked ? 'disabled' : ''}>
       <legend lang="de">${number}. ${escape(prompt)}</legend>
       ${Object.entries(options).map(([key, option]) => {
@@ -597,7 +767,7 @@ function start(exercises, readingExercises, speakingExercises, writingExercises)
           <span lang="de">${key}) ${escape(option)}</span>${status ? `<span aria-label="${t(status === 'correct' ? 'right' : 'wrong')}">${status === 'correct' ? '✓' : '✗'}</span>` : ''}
         </label>`;
       }).join('')}
-      ${checked ? `<p class="reading-evidence">${t('readingEvidence')} <q lang="de">${escape(question.evidence)}</q></p>` : ''}
+      ${feedback}
     </fieldset>`;
   }
 
@@ -616,7 +786,7 @@ function start(exercises, readingExercises, speakingExercises, writingExercises)
     return `
       <div class="ftop grammar-top">
         <select id="exercise" lang="de" aria-label="${t('exercise', { number: position + 1, total: exercises.length })}">${choices}</select>
-        <div class="fmeter">${sectionTitle('practice')} <progress aria-label="${t('wordBank')}" value="${complete}" max="10"></progress> ${complete} / 10</div>
+        <div class="fmeter">${partTitle('practice')} <progress aria-label="${t('wordBank')}" value="${complete}" max="10"></progress> ${complete} / 10</div>
         <span>${t('completed')} · ${finished} / ${exercises.length}</span>
       </div>
       <div class="workspace grammar">
@@ -680,7 +850,7 @@ function start(exercises, readingExercises, speakingExercises, writingExercises)
           const exercise = byId.get(mistake.exerciseId);
           const question = exercise.questions?.find(({ number }) => number === mistake.number);
           const label = question ? t('question', { number: mistake.number }) : t('gap', { number: gapNumber(mistake.number) });
-          const previous = question ? question.options[mistake.wrongWord] : mistake.wrongWord;
+          const previous = question ? questionOptions(question, exercise)[mistake.wrongWord] : mistake.wrongWord;
           return `<div class="review-row"><div>
           <strong lang="de">${escape(exercise.title)}</strong>
           <span>${label} · ${t(question ? 'previousAnswer' : 'previousWord')} <b lang="de">${escape(previous)}</b> · ${t('errors')}: ${mistake.count}</span>
@@ -694,18 +864,18 @@ function start(exercises, readingExercises, speakingExercises, writingExercises)
     if (exercise.questions) {
       const question = exercise.questions.find(({ number }) => number === mistake.number);
       return `<section class="intro"><div>
-        <p class="eyebrow" >${sectionTitle('lesen')}</p><h1 lang="de">${escape(exercise.title)}</h1>
+        <p class="eyebrow" >${partTitle(routeById.get(exercise.id))}</p><h1 lang="de">${escape(exercise.title)}</h1>
         </div><button class="secondary" data-review-list>${t('backToReview')}</button></section>
         <div class="workspace reading-workspace">
-          <article class="sheet reading-article"><div class="letter" lang="de">${paragraphs(exercise.text)}</div></article>
+          <article class="sheet reading-article">${exerciseMaterial(exercise)}</article>
           <section class="bank reading-questions">
             <h2>${reviewResult ? t(reviewResult.correct ? 'right' : 'tryAgain') : t('question', { number: question.number })}</h2>
-            ${reviewResult ? `${readingQuestion(question, reviewResult.chosen, true)}
+            ${reviewResult ? `${readingQuestion(question, reviewResult.chosen, true, exercise)}
               <div class="actions">${pending().some(([key]) => key !== reviewKey) ?
                 `<button class="primary" data-next-review>${t('nextError')}</button>` : ''}
                 <button class="secondary" data-review-list>${t('backToReview')}</button></div>` :
               `<p lang="de">${escape(question.prompt)}</p>
-              ${Object.entries(question.options).map(([key, option]) =>
+              ${Object.entries(questionOptions(question, exercise)).map(([key, option]) =>
                 `<button class="word" lang="de" data-review-word="${key}">${key}) ${escape(option)}</button>`).join('')}`}
           </section>
         </div>`;
@@ -758,7 +928,7 @@ function start(exercises, readingExercises, speakingExercises, writingExercises)
       openExercise(target.value);
       app.querySelector('#exercise').focus();
     } else if (target.id === 'reading-exercise') {
-      openReading(byId.get(target.value));
+      openChoiceExercise(byId.get(target.value));
     } else if (target.id === 'voice-show-partner-text') {
       progress.hidePartnerText = !target.checked;
       app.querySelector('#voice-practice').toggleAttribute('data-hide-partner-text', progress.hidePartnerText);
@@ -772,21 +942,29 @@ function start(exercises, readingExercises, speakingExercises, writingExercises)
       render();
       app.querySelector('#writing-exercise').focus();
     } else if (target.dataset.readingAnswer) {
-      const { id, questions } = currentReading;
+      const { id, questions } = currentChoice;
       const attempt = progress.exercises[id] ?? {};
-      const answers = { ...attempt.answers, [target.dataset.readingAnswer]: target.value };
+      const answers = { ...attempt.answers };
+      const numberKey = target.dataset.readingAnswer;
+      if (target.value) answers[numberKey] = target.value;
+      else delete answers[numberKey];
       progress.exercises[id] = { ...attempt, answers };
-      progress.activeReading = id;
+      progress[choiceSelectionKey(choiceRoute)] = id;
       save();
+      if (currentChoice.material) {
+        render();
+        app.querySelector(`#match-${numberKey}`).focus();
+        return;
+      }
       const number = Object.keys(answers).length;
       app.querySelector('#reading-count').textContent = t('answered', { number, total: questions.length });
       app.querySelector('[data-reading-check]').disabled = number !== questions.length;
     }
   });
 
-  function openReading(exercise) {
-    currentReading = exercise;
-    progress.activeReading = exercise.id;
+  function openChoiceExercise(exercise) {
+    currentChoice = exercise;
+    progress[choiceSelectionKey(choiceRoute)] = exercise.id;
     save();
     render();
     app.querySelector('#reading-exercise').focus();
@@ -806,18 +984,18 @@ function start(exercises, readingExercises, speakingExercises, writingExercises)
       picker.dispatchEvent(new Event('change', { bubbles: true }));
       window.scrollTo(0, 0);
     } else if ('readingCheck' in action) {
-      recordAttempt(progress, currentReading, progress.exercises[currentReading.id].answers);
+      recordAttempt(progress, currentChoice, progress.exercises[currentChoice.id].answers);
       save();
       render();
       app.querySelector('#questions-title').focus();
     } else if ('readingRetry' in action) {
-      const { id } = currentReading;
+      const { id } = currentChoice;
       progress.exercises[id] = { best: progress.exercises[id].best, answers: {} };
       save();
       render();
       app.querySelector('[data-reading-answer]').focus();
     } else if ('readingNext' in action) {
-      openReading(readingExercises[readingExercises.indexOf(currentReading) + 1]);
+      openChoiceExercise(choiceExercises[choiceExercises.indexOf(currentChoice) + 1]);
     } else if (action.gap) {
       selected = Number(action.gap);
       render();
@@ -891,7 +1069,16 @@ function start(exercises, readingExercises, speakingExercises, writingExercises)
       heading?.focus();
     }
   });
-  refresh = () => render(app.querySelector('#writing-answer')?.open);
+  refresh = ({ profileChanged = false } = {}) => {
+    if (profileChanged) {
+      current = exercises.find(({ id }) => id === progress.active) ?? exercises[0];
+      writingPosition = Math.max(0, writingExercises.findIndex(({ id }) => id === progress.activeWriting));
+      selected = null;
+      reviewKey = null;
+      reviewResult = null;
+    }
+    render(!profileChanged && app.querySelector('#writing-answer')?.open);
+  };
   render();
 }
 

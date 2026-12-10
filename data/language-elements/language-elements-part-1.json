@@ -1,0 +1,1187 @@
+{
+  "level": "B1",
+  "section": "Sprachbausteine",
+  "part": 1,
+  "exercises": [
+    {
+      "id": "sprachbausteine-teil-1-01",
+      "title": "Einladung zum Einzug",
+      "materialType": "grammar",
+      "text": "Hallo Lena,\n[[21]] zwei Wochen wohne ich in meiner neuen Wohnung.\nIch bin froh, [[22]] der Umzug gut geklappt hat.\nAm Samstag möchte ich mit [[23]] Freunden feiern.\n\nKannst du um 18 Uhr [[24]]?\nIch habe für das Fest schon Getränke [[25]].\n[[26]] du etwas essen möchtest, sag mir bitte vorher Bescheid.\nIch möchte nämlich wissen, [[27]] viele Portionen ich vorbereiten soll.\n\nDie Wohnung liegt gegenüber [[28]] Rathaus.\nKlingel bitte bei mir, [[29]] du vor der Tür stehst.\nIch freue mich [[30]] deinen Besuch.\nLiebe Grüße\nMira",
+      "questions": [
+        {
+          "number": 21,
+          "prompt": "…",
+          "options": {
+            "a": "gegen",
+            "b": "seit",
+            "c": "für"
+          },
+          "answer": "b",
+          "evidence": "seit zwei Wochen wohne ich in meiner neuen Wohnung."
+        },
+        {
+          "number": 22,
+          "prompt": "…",
+          "options": {
+            "a": "trotzdem",
+            "b": "denn",
+            "c": "dass"
+          },
+          "answer": "c",
+          "evidence": "Ich bin froh, dass der Umzug gut geklappt hat."
+        },
+        {
+          "number": 23,
+          "prompt": "…",
+          "options": {
+            "a": "meine",
+            "b": "meiner",
+            "c": "meinen"
+          },
+          "answer": "c",
+          "evidence": "Am Samstag möchte ich mit meinen Freunden feiern."
+        },
+        {
+          "number": 24,
+          "prompt": "…",
+          "options": {
+            "a": "kommst",
+            "b": "gekommen",
+            "c": "kommen"
+          },
+          "answer": "c",
+          "evidence": "Kannst du um 18 Uhr kommen?"
+        },
+        {
+          "number": 25,
+          "prompt": "…",
+          "options": {
+            "a": "kaufte",
+            "b": "gekauft",
+            "c": "kaufen"
+          },
+          "answer": "b",
+          "evidence": "Ich habe für das Fest schon Getränke gekauft."
+        },
+        {
+          "number": 26,
+          "prompt": "…",
+          "options": {
+            "a": "Damit",
+            "b": "Seitdem",
+            "c": "Falls"
+          },
+          "answer": "c",
+          "evidence": "Falls du etwas essen möchtest, sag mir bitte vorher Bescheid."
+        },
+        {
+          "number": 27,
+          "prompt": "…",
+          "options": {
+            "a": "wann",
+            "b": "wie",
+            "c": "wo"
+          },
+          "answer": "b",
+          "evidence": "Ich möchte nämlich wissen, wie viele Portionen ich vorbereiten soll."
+        },
+        {
+          "number": 28,
+          "prompt": "…",
+          "options": {
+            "a": "des",
+            "b": "dem",
+            "c": "den"
+          },
+          "answer": "b",
+          "evidence": "Die Wohnung liegt gegenüber dem Rathaus."
+        },
+        {
+          "number": 29,
+          "prompt": "…",
+          "options": {
+            "a": "trotzdem",
+            "b": "sobald",
+            "c": "damit"
+          },
+          "answer": "b",
+          "evidence": "Klingel bitte bei mir, sobald du vor der Tür stehst."
+        },
+        {
+          "number": 30,
+          "prompt": "…",
+          "options": {
+            "a": "an",
+            "b": "mit",
+            "c": "auf"
+          },
+          "answer": "c",
+          "evidence": "Ich freue mich auf deinen Besuch."
+        }
+      ]
+    },
+    {
+      "id": "sprachbausteine-teil-1-02",
+      "title": "Rückfrage zum Schwimmkurs",
+      "materialType": "grammar",
+      "text": "Sehr geehrte Damen und Herren,\nich interessiere mich [[21]] Ihren Schwimmkurs für Erwachsene.\nIch habe gehört, dass man auch als Anfänger teilnehmen [[22]].\nKönnten Sie mir bitte sagen, [[23]] der Kurs beginnt?\n\nAm Montag arbeite ich bis 19 Uhr, [[24]] könnte ich erst später kommen.\nWenn es noch [[25]] Platz am Mittwoch gibt, würde ich mich gern anmelden.\nBrauche ich außer [[26]] Badehose noch etwas?\n\nIch [[27]] meine letzte Schwimmstunde vor vielen Jahren gehabt.\nGibt es vor dem Kurs ein Gespräch, [[28]] dem ich meine Fragen stellen kann?\nBitte teilen Sie mir auch mit, bis wann ich die Gebühr [[29]] muss.\nVielen Dank [[30]] Voraus.\nMit freundlichen Grüßen\nNiko Wagner",
+      "questions": [
+        {
+          "number": 21,
+          "prompt": "…",
+          "options": {
+            "a": "für",
+            "b": "bei",
+            "c": "mit"
+          },
+          "answer": "a",
+          "evidence": "ich interessiere mich für Ihren Schwimmkurs für Erwachsene."
+        },
+        {
+          "number": 22,
+          "prompt": "…",
+          "options": {
+            "a": "gekonnt",
+            "b": "kann",
+            "c": "können"
+          },
+          "answer": "b",
+          "evidence": "Ich habe gehört, dass man auch als Anfänger teilnehmen kann."
+        },
+        {
+          "number": 23,
+          "prompt": "…",
+          "options": {
+            "a": "was",
+            "b": "wem",
+            "c": "wann"
+          },
+          "answer": "c",
+          "evidence": "Könnten Sie mir bitte sagen, wann der Kurs beginnt?"
+        },
+        {
+          "number": 24,
+          "prompt": "…",
+          "options": {
+            "a": "weil",
+            "b": "deshalb",
+            "c": "obwohl"
+          },
+          "answer": "b",
+          "evidence": "Am Montag arbeite ich bis 19 Uhr, deshalb könnte ich erst später kommen."
+        },
+        {
+          "number": 25,
+          "prompt": "…",
+          "options": {
+            "a": "einen",
+            "b": "einem",
+            "c": "ein"
+          },
+          "answer": "a",
+          "evidence": "Wenn es noch einen Platz am Mittwoch gibt, würde ich mich gern anmelden."
+        },
+        {
+          "number": 26,
+          "prompt": "…",
+          "options": {
+            "a": "eine",
+            "b": "einen",
+            "c": "einer"
+          },
+          "answer": "c",
+          "evidence": "Brauche ich außer einer Badehose noch etwas?"
+        },
+        {
+          "number": 27,
+          "prompt": "…",
+          "options": {
+            "a": "habe",
+            "b": "bin",
+            "c": "werde"
+          },
+          "answer": "a",
+          "evidence": "Ich habe meine letzte Schwimmstunde vor vielen Jahren gehabt."
+        },
+        {
+          "number": 28,
+          "prompt": "…",
+          "options": {
+            "a": "seit",
+            "b": "ohne",
+            "c": "bei"
+          },
+          "answer": "c",
+          "evidence": "Gibt es vor dem Kurs ein Gespräch, bei dem ich meine Fragen stellen kann?"
+        },
+        {
+          "number": 29,
+          "prompt": "…",
+          "options": {
+            "a": "überwiesen",
+            "b": "überweise",
+            "c": "überweisen"
+          },
+          "answer": "c",
+          "evidence": "Bitte teilen Sie mir auch mit, bis wann ich die Gebühr überweisen muss."
+        },
+        {
+          "number": 30,
+          "prompt": "…",
+          "options": {
+            "a": "am",
+            "b": "zum",
+            "c": "im"
+          },
+          "answer": "c",
+          "evidence": "Vielen Dank im Voraus."
+        }
+      ]
+    },
+    {
+      "id": "sprachbausteine-teil-1-03",
+      "title": "Ein geliehenes Fahrrad",
+      "materialType": "grammar",
+      "text": "Hallo Sam,\ndanke, dass du [[21]] dein Fahrrad geliehen hast.\nIch bin gestern damit [[22]] Arbeit gefahren und habe es danach vor dem Büro abgestellt.\nAls ich abends zurückkam, [[23]] der hintere Reifen platt.\n\nIch wollte dich anrufen, [[24]] mein Handy hatte keinen Akku mehr.\nMorgen bringe ich das Rad in die Werkstatt, [[25]] ich es dir am Freitag repariert zurückgeben kann.\nNatürlich bezahle [[26]] die Reparatur selbst.\n\nKannst du mir kurz schreiben, [[27]] du das Fahrrad am Donnerstag brauchst?\nDann [[28]] ich dir vorübergehend mein altes Rad leihen.\nEs steht neben [[29]] Garage.\nDen Schlüssel habe ich dir gestern [[30]].\nViele Grüße\nJonas",
+      "questions": [
+        {
+          "number": 21,
+          "prompt": "…",
+          "options": {
+            "a": "mich",
+            "b": "mein",
+            "c": "mir"
+          },
+          "answer": "c",
+          "evidence": "danke, dass du mir dein Fahrrad geliehen hast."
+        },
+        {
+          "number": 22,
+          "prompt": "…",
+          "options": {
+            "a": "beim",
+            "b": "vom",
+            "c": "zur"
+          },
+          "answer": "c",
+          "evidence": "Ich bin gestern damit zur Arbeit gefahren und habe es danach vor dem Büro abgestellt."
+        },
+        {
+          "number": 23,
+          "prompt": "…",
+          "options": {
+            "a": "war",
+            "b": "sein",
+            "c": "waren"
+          },
+          "answer": "a",
+          "evidence": "Als ich abends zurückkam, war der hintere Reifen platt."
+        },
+        {
+          "number": 24,
+          "prompt": "…",
+          "options": {
+            "a": "damit",
+            "b": "aber",
+            "c": "weil"
+          },
+          "answer": "b",
+          "evidence": "Ich wollte dich anrufen, aber mein Handy hatte keinen Akku mehr."
+        },
+        {
+          "number": 25,
+          "prompt": "…",
+          "options": {
+            "a": "denn",
+            "b": "ob",
+            "c": "damit"
+          },
+          "answer": "c",
+          "evidence": "Morgen bringe ich das Rad in die Werkstatt, damit ich es dir am Freitag repariert zurückgeben kann."
+        },
+        {
+          "number": 26,
+          "prompt": "…",
+          "options": {
+            "a": "ich",
+            "b": "mir",
+            "c": "mich"
+          },
+          "answer": "a",
+          "evidence": "Natürlich bezahle ich die Reparatur selbst."
+        },
+        {
+          "number": 27,
+          "prompt": "…",
+          "options": {
+            "a": "seit",
+            "b": "ob",
+            "c": "denn"
+          },
+          "answer": "b",
+          "evidence": "Kannst du mir kurz schreiben, ob du das Fahrrad am Donnerstag brauchst?"
+        },
+        {
+          "number": 28,
+          "prompt": "…",
+          "options": {
+            "a": "könntest",
+            "b": "könnte",
+            "c": "könnten"
+          },
+          "answer": "b",
+          "evidence": "Dann könnte ich dir vorübergehend mein altes Rad leihen."
+        },
+        {
+          "number": 29,
+          "prompt": "…",
+          "options": {
+            "a": "deinen",
+            "b": "deiner",
+            "c": "deine"
+          },
+          "answer": "b",
+          "evidence": "Es steht neben deiner Garage."
+        },
+        {
+          "number": 30,
+          "prompt": "…",
+          "options": {
+            "a": "gegeben",
+            "b": "gibst",
+            "c": "geben"
+          },
+          "answer": "a",
+          "evidence": "Den Schlüssel habe ich dir gestern gegeben."
+        }
+      ]
+    },
+    {
+      "id": "sprachbausteine-teil-1-04",
+      "title": "Ein Termin beim Bürgerbüro",
+      "materialType": "grammar",
+      "text": "Sehr geehrte Damen und Herren,\nich habe online einen Termin [[21]], um einen neuen Ausweis zu beantragen.\nDer Termin ist [[22]] kommenden Donnerstag um 10 Uhr.\nLeider hat sich mein Dienstplan geändert, [[23]] ich zu dieser Zeit arbeiten muss.\n\nWäre es möglich, den Termin [[24]] Freitagnachmittag zu verschieben?\nIch habe an diesem Tag [[25]] 14 Uhr frei und kann bis zur Schließung bei Ihnen vorbeikommen.\nBitte schreiben Sie mir auch, [[26]] Unterlagen ich für den Antrag brauche.\n\nDen alten Ausweis werde ich selbstverständlich [[27]].\nIch möchte die Gebühr gern [[28]] Karte bezahlen.\nKönnten Sie mir sagen, ob Ihr Kartenlesegerät zurzeit [[29]]?\nVielen Dank für [[30]] Hilfe.\nMit freundlichen Grüßen\nLaura Mai",
+      "questions": [
+        {
+          "number": 21,
+          "prompt": "…",
+          "options": {
+            "a": "vereinbart",
+            "b": "vereinbare",
+            "c": "vereinbaren"
+          },
+          "answer": "a",
+          "evidence": "ich habe online einen Termin vereinbart, um einen neuen Ausweis zu beantragen."
+        },
+        {
+          "number": 22,
+          "prompt": "…",
+          "options": {
+            "a": "am",
+            "b": "um",
+            "c": "im"
+          },
+          "answer": "a",
+          "evidence": "Der Termin ist am kommenden Donnerstag um 10 Uhr."
+        },
+        {
+          "number": 23,
+          "prompt": "…",
+          "options": {
+            "a": "damit",
+            "b": "obwohl",
+            "c": "sodass"
+          },
+          "answer": "c",
+          "evidence": "Leider hat sich mein Dienstplan geändert, sodass ich zu dieser Zeit arbeiten muss."
+        },
+        {
+          "number": 24,
+          "prompt": "…",
+          "options": {
+            "a": "seit",
+            "b": "auf",
+            "c": "zu"
+          },
+          "answer": "b",
+          "evidence": "Wäre es möglich, den Termin auf Freitagnachmittag zu verschieben?"
+        },
+        {
+          "number": 25,
+          "prompt": "…",
+          "options": {
+            "a": "nach",
+            "b": "aus",
+            "c": "für"
+          },
+          "answer": "a",
+          "evidence": "Ich habe an diesem Tag nach 14 Uhr frei und kann bis zur Schließung bei Ihnen vorbeikommen."
+        },
+        {
+          "number": 26,
+          "prompt": "…",
+          "options": {
+            "a": "welche",
+            "b": "welcher",
+            "c": "welchem"
+          },
+          "answer": "a",
+          "evidence": "Bitte schreiben Sie mir auch, welche Unterlagen ich für den Antrag brauche."
+        },
+        {
+          "number": 27,
+          "prompt": "…",
+          "options": {
+            "a": "mitbringen",
+            "b": "mitbringe",
+            "c": "mitgebracht"
+          },
+          "answer": "a",
+          "evidence": "Den alten Ausweis werde ich selbstverständlich mitbringen."
+        },
+        {
+          "number": 28,
+          "prompt": "…",
+          "options": {
+            "a": "zu",
+            "b": "von",
+            "c": "mit"
+          },
+          "answer": "c",
+          "evidence": "Ich möchte die Gebühr gern mit Karte bezahlen."
+        },
+        {
+          "number": 29,
+          "prompt": "…",
+          "options": {
+            "a": "funktioniert",
+            "b": "funktionieren",
+            "c": "funktioniertet"
+          },
+          "answer": "a",
+          "evidence": "Könnten Sie mir sagen, ob Ihr Kartenlesegerät zurzeit funktioniert?"
+        },
+        {
+          "number": 30,
+          "prompt": "…",
+          "options": {
+            "a": "Ihnen",
+            "b": "Ihre",
+            "c": "Ihrer"
+          },
+          "answer": "b",
+          "evidence": "Vielen Dank für Ihre Hilfe."
+        }
+      ]
+    },
+    {
+      "id": "sprachbausteine-teil-1-05",
+      "title": "Ein Nachmittag im Museum",
+      "materialType": "grammar",
+      "text": "Liebe Nadine,\nam Sonntag [[21]] ich mit meiner Schwester ins Technikmuseum gegangen.\nSie wollte zum ersten Mal sehen, [[22]] eine alte Dampfmaschine funktioniert.\nWir haben uns für eine Führung entschieden, [[23]] etwa eine Stunde dauerte.\n\nDer Mann, [[24]] die Führung leitete, erklärte alles sehr anschaulich.\nBesonders gut [[25]] mir gefallen, dass wir am Ende selbst ein kleines Modell ausprobieren durften.\nEr hat uns auch erklärt, [[26]] Wasser für diese Maschine wichtig ist.\n\nNach [[27]] Führung haben wir noch Kaffee getrunken.\nWenn du das Museum besuchen möchtest, [[28]] ich dir das Ticket für die Führung empfehlen.\nDie Buchung über [[29]] Internetseite ist einfach.\nIch schicke dir den Link, sobald ich wieder zu Hause [[30]].\nBis bald\nTina",
+      "questions": [
+        {
+          "number": 21,
+          "prompt": "…",
+          "options": {
+            "a": "werde",
+            "b": "bin",
+            "c": "habe"
+          },
+          "answer": "b",
+          "evidence": "am Sonntag bin ich mit meiner Schwester ins Technikmuseum gegangen."
+        },
+        {
+          "number": 22,
+          "prompt": "…",
+          "options": {
+            "a": "wie",
+            "b": "wer",
+            "c": "wen"
+          },
+          "answer": "a",
+          "evidence": "Sie wollte zum ersten Mal sehen, wie eine alte Dampfmaschine funktioniert."
+        },
+        {
+          "number": 23,
+          "prompt": "…",
+          "options": {
+            "a": "das",
+            "b": "der",
+            "c": "die"
+          },
+          "answer": "c",
+          "evidence": "Wir haben uns für eine Führung entschieden, die etwa eine Stunde dauerte."
+        },
+        {
+          "number": 24,
+          "prompt": "…",
+          "options": {
+            "a": "der",
+            "b": "dem",
+            "c": "den"
+          },
+          "answer": "a",
+          "evidence": "Der Mann, der die Führung leitete, erklärte alles sehr anschaulich."
+        },
+        {
+          "number": 25,
+          "prompt": "…",
+          "options": {
+            "a": "ist",
+            "b": "hat",
+            "c": "haben"
+          },
+          "answer": "b",
+          "evidence": "Besonders gut hat mir gefallen, dass wir am Ende selbst ein kleines Modell ausprobieren durften."
+        },
+        {
+          "number": 26,
+          "prompt": "…",
+          "options": {
+            "a": "warum",
+            "b": "wohin",
+            "c": "wer"
+          },
+          "answer": "a",
+          "evidence": "Er hat uns auch erklärt, warum Wasser für diese Maschine wichtig ist."
+        },
+        {
+          "number": 27,
+          "prompt": "…",
+          "options": {
+            "a": "die",
+            "b": "den",
+            "c": "der"
+          },
+          "answer": "c",
+          "evidence": "Nach der Führung haben wir noch Kaffee getrunken."
+        },
+        {
+          "number": 28,
+          "prompt": "…",
+          "options": {
+            "a": "kann",
+            "b": "können",
+            "c": "kannst"
+          },
+          "answer": "a",
+          "evidence": "Wenn du das Museum besuchen möchtest, kann ich dir das Ticket für die Führung empfehlen."
+        },
+        {
+          "number": 29,
+          "prompt": "…",
+          "options": {
+            "a": "die",
+            "b": "der",
+            "c": "den"
+          },
+          "answer": "a",
+          "evidence": "Die Buchung über die Internetseite ist einfach."
+        },
+        {
+          "number": 30,
+          "prompt": "…",
+          "options": {
+            "a": "bin",
+            "b": "warst",
+            "c": "sein"
+          },
+          "answer": "a",
+          "evidence": "Ich schicke dir den Link, sobald ich wieder zu Hause bin."
+        }
+      ]
+    },
+    {
+      "id": "sprachbausteine-teil-1-06",
+      "title": "Fragen zu einer Ferienwohnung",
+      "materialType": "grammar",
+      "text": "Guten Tag,\nwir fahren im Juli [[21]] zwei Kindern an die Ostsee.\nIhre Ferienwohnung gefällt [[22]], weil sie nah am Strand liegt.\nIst die Wohnung vom 6. bis zum 13. Juli noch [[23]]?\n\nWir würden am Samstag wahrscheinlich erst spät [[24]].\nKönnten wir den Schlüssel bei [[25]] auch nach 20 Uhr abholen?\nAußerdem wüsste ich gern, [[26]] Handtücher im Preis enthalten sind.\n\nUnser Sohn ist erst drei Jahre alt, [[27]] wäre ein Kinderbett sehr praktisch.\nHaben Sie ein Bett, [[28]] wir für die Woche ausleihen können?\nWenn Sie noch Informationen von uns brauchen, schreiben Sie uns bitte [[29]] E-Mail.\nAm Telefon sind wir werktags erst [[30]] 16 Uhr erreichbar.\nFreundliche Grüße\nFamilie Koch",
+      "questions": [
+        {
+          "number": 21,
+          "prompt": "…",
+          "options": {
+            "a": "mit",
+            "b": "für",
+            "c": "seit"
+          },
+          "answer": "a",
+          "evidence": "wir fahren im Juli mit zwei Kindern an die Ostsee."
+        },
+        {
+          "number": 22,
+          "prompt": "…",
+          "options": {
+            "a": "unser",
+            "b": "wir",
+            "c": "uns"
+          },
+          "answer": "c",
+          "evidence": "Ihre Ferienwohnung gefällt uns, weil sie nah am Strand liegt."
+        },
+        {
+          "number": 23,
+          "prompt": "…",
+          "options": {
+            "a": "freie",
+            "b": "freier",
+            "c": "frei"
+          },
+          "answer": "c",
+          "evidence": "Ist die Wohnung vom 6. bis zum 13. Juli noch frei?"
+        },
+        {
+          "number": 24,
+          "prompt": "…",
+          "options": {
+            "a": "ankommen",
+            "b": "angekommen",
+            "c": "ankommt"
+          },
+          "answer": "a",
+          "evidence": "Wir würden am Samstag wahrscheinlich erst spät ankommen."
+        },
+        {
+          "number": 25,
+          "prompt": "…",
+          "options": {
+            "a": "Ihrer",
+            "b": "Ihnen",
+            "c": "Sie"
+          },
+          "answer": "b",
+          "evidence": "Könnten wir den Schlüssel bei Ihnen auch nach 20 Uhr abholen?"
+        },
+        {
+          "number": 26,
+          "prompt": "…",
+          "options": {
+            "a": "wenn",
+            "b": "ob",
+            "c": "als"
+          },
+          "answer": "b",
+          "evidence": "Außerdem wüsste ich gern, ob Handtücher im Preis enthalten sind."
+        },
+        {
+          "number": 27,
+          "prompt": "…",
+          "options": {
+            "a": "weil",
+            "b": "deshalb",
+            "c": "damit"
+          },
+          "answer": "b",
+          "evidence": "Unser Sohn ist erst drei Jahre alt, deshalb wäre ein Kinderbett sehr praktisch."
+        },
+        {
+          "number": 28,
+          "prompt": "…",
+          "options": {
+            "a": "den",
+            "b": "dem",
+            "c": "das"
+          },
+          "answer": "c",
+          "evidence": "Haben Sie ein Bett, das wir für die Woche ausleihen können?"
+        },
+        {
+          "number": 29,
+          "prompt": "…",
+          "options": {
+            "a": "eine",
+            "b": "einer",
+            "c": "einen"
+          },
+          "answer": "a",
+          "evidence": "Wenn Sie noch Informationen von uns brauchen, schreiben Sie uns bitte eine E-Mail."
+        },
+        {
+          "number": 30,
+          "prompt": "…",
+          "options": {
+            "a": "während",
+            "b": "seit",
+            "c": "ab"
+          },
+          "answer": "c",
+          "evidence": "Am Telefon sind wir werktags erst ab 16 Uhr erreichbar."
+        }
+      ]
+    },
+    {
+      "id": "sprachbausteine-teil-1-07",
+      "title": "Ein Fest im Innenhof",
+      "materialType": "grammar",
+      "text": "Liebe Nachbarinnen und Nachbarn,\nwir möchten am letzten Samstag im Juni ein Fest [[21]] unserem Innenhof veranstalten.\nAlle, [[22]] im Haus wohnen, sind herzlich eingeladen.\nDie Feier beginnt [[23]] 16 Uhr.\n\nWer möchte, kann etwas [[24]] Essen mitbringen.\nGetränke haben wir bereits [[25]].\nDamit wir genug Stühle bereitstellen können, gebt uns bitte Bescheid, [[26]] viele Personen aus eurer Wohnung kommen.\n\nWir kümmern uns gemeinsam [[27]] den Aufbau.\nBei starkem Regen treffen wir uns im Gemeinschaftsraum, [[28]] ihr im Erdgeschoss findet.\nDie Musik machen wir spätestens um 21 Uhr aus, [[29]] die Kinder in Ruhe schlafen können.\nVielen Dank [[30]] alle, die bei der Vorbereitung helfen.\nHerzliche Grüße\nDie Hausgemeinschaft",
+      "questions": [
+        {
+          "number": 21,
+          "prompt": "…",
+          "options": {
+            "a": "um",
+            "b": "in",
+            "c": "auf"
+          },
+          "answer": "b",
+          "evidence": "wir möchten am letzten Samstag im Juni ein Fest in unserem Innenhof veranstalten."
+        },
+        {
+          "number": 22,
+          "prompt": "…",
+          "options": {
+            "a": "die",
+            "b": "den",
+            "c": "der"
+          },
+          "answer": "a",
+          "evidence": "Alle, die im Haus wohnen, sind herzlich eingeladen."
+        },
+        {
+          "number": 23,
+          "prompt": "…",
+          "options": {
+            "a": "im",
+            "b": "um",
+            "c": "am"
+          },
+          "answer": "b",
+          "evidence": "Die Feier beginnt um 16 Uhr."
+        },
+        {
+          "number": 24,
+          "prompt": "…",
+          "options": {
+            "a": "beim",
+            "b": "von",
+            "c": "zum"
+          },
+          "answer": "c",
+          "evidence": "Wer möchte, kann etwas zum Essen mitbringen."
+        },
+        {
+          "number": 25,
+          "prompt": "…",
+          "options": {
+            "a": "bestellt",
+            "b": "bestellen",
+            "c": "bestellst"
+          },
+          "answer": "a",
+          "evidence": "Getränke haben wir bereits bestellt."
+        },
+        {
+          "number": 26,
+          "prompt": "…",
+          "options": {
+            "a": "ob",
+            "b": "wer",
+            "c": "wie"
+          },
+          "answer": "c",
+          "evidence": "Damit wir genug Stühle bereitstellen können, gebt uns bitte Bescheid, wie viele Personen aus eurer Wohnung kommen."
+        },
+        {
+          "number": 27,
+          "prompt": "…",
+          "options": {
+            "a": "an",
+            "b": "um",
+            "c": "für"
+          },
+          "answer": "b",
+          "evidence": "Wir kümmern uns gemeinsam um den Aufbau."
+        },
+        {
+          "number": 28,
+          "prompt": "…",
+          "options": {
+            "a": "den",
+            "b": "dem",
+            "c": "des"
+          },
+          "answer": "a",
+          "evidence": "Bei starkem Regen treffen wir uns im Gemeinschaftsraum, den ihr im Erdgeschoss findet."
+        },
+        {
+          "number": 29,
+          "prompt": "…",
+          "options": {
+            "a": "obwohl",
+            "b": "damit",
+            "c": "weil"
+          },
+          "answer": "b",
+          "evidence": "Die Musik machen wir spätestens um 21 Uhr aus, damit die Kinder in Ruhe schlafen können."
+        },
+        {
+          "number": 30,
+          "prompt": "…",
+          "options": {
+            "a": "an",
+            "b": "mit",
+            "c": "bei"
+          },
+          "answer": "a",
+          "evidence": "Vielen Dank an alle, die bei der Vorbereitung helfen."
+        }
+      ]
+    },
+    {
+      "id": "sprachbausteine-teil-1-08",
+      "title": "Hilfe beim Computer",
+      "materialType": "grammar",
+      "text": "Hallo Felix,\ndu hattest mir angeboten, [[21]] bei meinem Computer zu helfen.\nSeit gestern lässt sich das Gerät nicht mehr [[22]].\nIch habe ein anderes Kabel ausprobiert, [[23]] der Bildschirm bleibt trotzdem dunkel.\n\nKannst du heute nach [[24]] Abendessen kurz vorbeikommen?\nIch muss bis Freitag eine Präsentation [[25]].\nMeine Dateien habe ich zum Glück [[26]] einem USB-Stick gespeichert, der neben dem Computer liegt.\n\nWenn du keine Zeit hast, [[27]] du mir vielleicht eine Werkstatt empfehlen.\nIch suche einen Laden, [[28]] auch samstags geöffnet hat.\nSag mir bitte Bescheid, [[29]] du weißt, ob du kommen kannst.\nVielen Dank für [[30]] Unterstützung.\nLiebe Grüße\nAlex",
+      "questions": [
+        {
+          "number": 21,
+          "prompt": "…",
+          "options": {
+            "a": "mir",
+            "b": "mein",
+            "c": "mich"
+          },
+          "answer": "a",
+          "evidence": "du hattest mir angeboten, mir bei meinem Computer zu helfen."
+        },
+        {
+          "number": 22,
+          "prompt": "…",
+          "options": {
+            "a": "eingeschaltet",
+            "b": "einschaltet",
+            "c": "einschalten"
+          },
+          "answer": "c",
+          "evidence": "Seit gestern lässt sich das Gerät nicht mehr einschalten."
+        },
+        {
+          "number": 23,
+          "prompt": "…",
+          "options": {
+            "a": "weil",
+            "b": "aber",
+            "c": "denn"
+          },
+          "answer": "b",
+          "evidence": "Ich habe ein anderes Kabel ausprobiert, aber der Bildschirm bleibt trotzdem dunkel."
+        },
+        {
+          "number": 24,
+          "prompt": "…",
+          "options": {
+            "a": "dem",
+            "b": "das",
+            "c": "den"
+          },
+          "answer": "a",
+          "evidence": "Kannst du heute nach dem Abendessen kurz vorbeikommen?"
+        },
+        {
+          "number": 25,
+          "prompt": "…",
+          "options": {
+            "a": "fertigstellen",
+            "b": "fertigstellst",
+            "c": "fertiggestellt"
+          },
+          "answer": "a",
+          "evidence": "Ich muss bis Freitag eine Präsentation fertigstellen."
+        },
+        {
+          "number": 26,
+          "prompt": "…",
+          "options": {
+            "a": "seit",
+            "b": "auf",
+            "c": "aus"
+          },
+          "answer": "b",
+          "evidence": "Meine Dateien habe ich zum Glück auf einem USB-Stick gespeichert, der neben dem Computer liegt."
+        },
+        {
+          "number": 27,
+          "prompt": "…",
+          "options": {
+            "a": "könnte",
+            "b": "könnten",
+            "c": "könntest"
+          },
+          "answer": "c",
+          "evidence": "Wenn du keine Zeit hast, könntest du mir vielleicht eine Werkstatt empfehlen."
+        },
+        {
+          "number": 28,
+          "prompt": "…",
+          "options": {
+            "a": "dem",
+            "b": "der",
+            "c": "den"
+          },
+          "answer": "b",
+          "evidence": "Ich suche einen Laden, der auch samstags geöffnet hat."
+        },
+        {
+          "number": 29,
+          "prompt": "…",
+          "options": {
+            "a": "damit",
+            "b": "denn",
+            "c": "sobald"
+          },
+          "answer": "c",
+          "evidence": "Sag mir bitte Bescheid, sobald du weißt, ob du kommen kannst."
+        },
+        {
+          "number": 30,
+          "prompt": "…",
+          "options": {
+            "a": "deine",
+            "b": "deinen",
+            "c": "deiner"
+          },
+          "answer": "a",
+          "evidence": "Vielen Dank für deine Unterstützung."
+        }
+      ]
+    },
+    {
+      "id": "sprachbausteine-teil-1-09",
+      "title": "Ein Wechsel im Dienstplan",
+      "materialType": "grammar",
+      "text": "Hallo Jana,\nich habe eine Frage zu [[21]] Dienstplan.\nAm nächsten Dienstag habe ich [[22]] wichtigen Termin beim Zahnarzt.\nDer Termin lässt sich leider nicht [[23]].\n\nKönntest du am Dienstag meinen Dienst übernehmen, [[24]] ich dafür am Donnerstag für dich arbeite?\nIch habe gesehen, dass du am Donnerstag ab 14 Uhr arbeiten [[25]].\nDiese Schicht würde [[26]] gern übernehmen.\n\nIch frage zuerst dich, bevor ich mit [[27]] Chefin spreche.\nSie muss den Wechsel schriftlich [[28]].\nBitte antworte mir bis morgen, [[29]] ich ihr rechtzeitig Bescheid sagen kann.\nDanke, dass du dir [[30]] Zeit nimmst, meine Nachricht zu lesen.\nViele Grüße\nRobert",
+      "questions": [
+        {
+          "number": 21,
+          "prompt": "…",
+          "options": {
+            "a": "unserem",
+            "b": "unserer",
+            "c": "unseren"
+          },
+          "answer": "a",
+          "evidence": "ich habe eine Frage zu unserem Dienstplan."
+        },
+        {
+          "number": 22,
+          "prompt": "…",
+          "options": {
+            "a": "einen",
+            "b": "eines",
+            "c": "einem"
+          },
+          "answer": "a",
+          "evidence": "Am nächsten Dienstag habe ich einen wichtigen Termin beim Zahnarzt."
+        },
+        {
+          "number": 23,
+          "prompt": "…",
+          "options": {
+            "a": "verschieben",
+            "b": "verschoben",
+            "c": "verschiebe"
+          },
+          "answer": "a",
+          "evidence": "Der Termin lässt sich leider nicht verschieben."
+        },
+        {
+          "number": 24,
+          "prompt": "…",
+          "options": {
+            "a": "trotzdem",
+            "b": "denn",
+            "c": "wenn"
+          },
+          "answer": "c",
+          "evidence": "Könntest du am Dienstag meinen Dienst übernehmen, wenn ich dafür am Donnerstag für dich arbeite?"
+        },
+        {
+          "number": 25,
+          "prompt": "…",
+          "options": {
+            "a": "müsst",
+            "b": "müssen",
+            "c": "musst"
+          },
+          "answer": "c",
+          "evidence": "Ich habe gesehen, dass du am Donnerstag ab 14 Uhr arbeiten musst."
+        },
+        {
+          "number": 26,
+          "prompt": "…",
+          "options": {
+            "a": "ich",
+            "b": "mich",
+            "c": "mir"
+          },
+          "answer": "a",
+          "evidence": "Diese Schicht würde ich gern übernehmen."
+        },
+        {
+          "number": 27,
+          "prompt": "…",
+          "options": {
+            "a": "unserer",
+            "b": "unseren",
+            "c": "unsere"
+          },
+          "answer": "a",
+          "evidence": "Ich frage zuerst dich, bevor ich mit unserer Chefin spreche."
+        },
+        {
+          "number": 28,
+          "prompt": "…",
+          "options": {
+            "a": "bestätigt",
+            "b": "bestätige",
+            "c": "bestätigen"
+          },
+          "answer": "c",
+          "evidence": "Sie muss den Wechsel schriftlich bestätigen."
+        },
+        {
+          "number": 29,
+          "prompt": "…",
+          "options": {
+            "a": "damit",
+            "b": "denn",
+            "c": "obwohl"
+          },
+          "answer": "a",
+          "evidence": "Bitte antworte mir bis morgen, damit ich ihr rechtzeitig Bescheid sagen kann."
+        },
+        {
+          "number": 30,
+          "prompt": "…",
+          "options": {
+            "a": "den",
+            "b": "die",
+            "c": "der"
+          },
+          "answer": "b",
+          "evidence": "Danke, dass du dir die Zeit nimmst, meine Nachricht zu lesen."
+        }
+      ]
+    },
+    {
+      "id": "sprachbausteine-teil-1-10",
+      "title": "Ein Wochenende am See",
+      "materialType": "grammar",
+      "text": "Lieber Oskar,\nich möchte dir von [[21]] Wochenende am See erzählen.\nWir sind mit der Bahn gefahren, [[22]] wir das Auto nicht benutzen wollten.\n[[23]] es unterwegs stark geregnet hat, waren wir rechtzeitig am Ziel.\n\nDie Unterkunft lag direkt [[24]] Seeufer.\nAm Samstag haben wir Fahrräder [[25]] und sind einmal um den See gefahren.\nIn einem kleinen Ort, [[26]] dem jedes Wochenende ein Markt stattfindet, haben wir frisches Brot gekauft.\n\nAm Abend war es [[27]] warm, dass wir draußen essen konnten.\nIch wollte am Sonntag noch einmal schwimmen gehen, [[28]] das Wasser war zu kalt.\nAuf der Rückfahrt haben wir schon überlegt, [[29]] wir beim nächsten Mal fahren könnten.\nHättest du Lust, beim nächsten Ausflug [[30]]?\nHerzliche Grüße\nMarta",
+      "questions": [
+        {
+          "number": 21,
+          "prompt": "…",
+          "options": {
+            "a": "unseren",
+            "b": "unserem",
+            "c": "unserer"
+          },
+          "answer": "b",
+          "evidence": "ich möchte dir von unserem Wochenende am See erzählen."
+        },
+        {
+          "number": 22,
+          "prompt": "…",
+          "options": {
+            "a": "deshalb",
+            "b": "weil",
+            "c": "denn"
+          },
+          "answer": "b",
+          "evidence": "Wir sind mit der Bahn gefahren, weil wir das Auto nicht benutzen wollten."
+        },
+        {
+          "number": 23,
+          "prompt": "…",
+          "options": {
+            "a": "Obwohl",
+            "b": "Damit",
+            "c": "Sobald"
+          },
+          "answer": "a",
+          "evidence": "Obwohl es unterwegs stark geregnet hat, waren wir rechtzeitig am Ziel."
+        },
+        {
+          "number": 24,
+          "prompt": "…",
+          "options": {
+            "a": "am",
+            "b": "im",
+            "c": "zum"
+          },
+          "answer": "a",
+          "evidence": "Die Unterkunft lag direkt am Seeufer."
+        },
+        {
+          "number": 25,
+          "prompt": "…",
+          "options": {
+            "a": "mietest",
+            "b": "mieten",
+            "c": "gemietet"
+          },
+          "answer": "c",
+          "evidence": "Am Samstag haben wir Fahrräder gemietet und sind einmal um den See gefahren."
+        },
+        {
+          "number": 26,
+          "prompt": "…",
+          "options": {
+            "a": "aus",
+            "b": "von",
+            "c": "in"
+          },
+          "answer": "c",
+          "evidence": "In einem kleinen Ort, in dem jedes Wochenende ein Markt stattfindet, haben wir frisches Brot gekauft."
+        },
+        {
+          "number": 27,
+          "prompt": "…",
+          "options": {
+            "a": "zu",
+            "b": "so",
+            "c": "als"
+          },
+          "answer": "b",
+          "evidence": "Am Abend war es so warm, dass wir draußen essen konnten."
+        },
+        {
+          "number": 28,
+          "prompt": "…",
+          "options": {
+            "a": "weil",
+            "b": "damit",
+            "c": "doch"
+          },
+          "answer": "c",
+          "evidence": "Ich wollte am Sonntag noch einmal schwimmen gehen, doch das Wasser war zu kalt."
+        },
+        {
+          "number": 29,
+          "prompt": "…",
+          "options": {
+            "a": "wessen",
+            "b": "womit",
+            "c": "wohin"
+          },
+          "answer": "c",
+          "evidence": "Auf der Rückfahrt haben wir schon überlegt, wohin wir beim nächsten Mal fahren könnten."
+        },
+        {
+          "number": 30,
+          "prompt": "…",
+          "options": {
+            "a": "mitkommen",
+            "b": "mitgekommen",
+            "c": "mitzukommen"
+          },
+          "answer": "c",
+          "evidence": "Hättest du Lust, beim nächsten Ausflug mitzukommen?"
+        }
+      ]
+    }
+  ]
+}
