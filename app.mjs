@@ -143,6 +143,7 @@ function localizePage() {
   document.querySelector('#profile-submit').textContent = t(profile ? 'logout' : googleHosted ? 'googleLogin' : 'login');
   languagePicker.setAttribute('aria-label', t('language'));
   document.querySelector('.brand').setAttribute('aria-label', t('brand'));
+  document.querySelector('#brand-caption').textContent = t('prep');
   document.querySelector('.tabs').setAttribute('aria-label', t('nav'));
   for (const [section, label] of Object.entries(sectionNames)) {
     const link = document.getElementById(section + '-link');
@@ -748,7 +749,7 @@ function start(exercises, speakingExercises, writingExercises) {
     const examUrl = language === 'de'
       ? 'https://www.telc.net/sprachpruefungen/deutsch/zertifikat-deutsch-telc-deutsch-b1/'
       : 'https://www.telc.net/en/language-examinations/certificate-exams/german/certificate-german-telc-german-b1/';
-    const exam = `<a class="start-exam-link" href="${examUrl}" lang="de">telc Deutsch B1</a>`;
+    const telc = `<a class="start-exam-link" href="${examUrl}">telc</a>`;
     return `
       <section class="start-page" aria-labelledby="start-title">
         <div class="start-header">
@@ -759,8 +760,8 @@ function start(exercises, speakingExercises, writingExercises) {
               <use class="start-logo-trace" href="./bretzel-b1.svg#pretzel-rope"/>
               <use class="start-logo-one" href="./bretzel-b1.svg#pretzel-one"/>
             </svg>
-            <h1 id="start-title" lang="en">B1 Exam</h1>
-            <p class="start-description">${t('startDescription', { exam })}</p>
+            <h1 id="start-title">${t('startTitle', { telc })}</h1>
+            <p class="start-description">${t('startDescription')}</p>
           </div>
         </div>
         <div class="language-flags" role="group" aria-label="${t('startLanguage')}">
@@ -774,6 +775,7 @@ function start(exercises, speakingExercises, writingExercises) {
               </span>
               <h2>${t(title)}</h2>
               <p>${sectionTime(section)}</p>
+              <span class="start-card-arrow" aria-hidden="true">→</span>
             </a>`).join('')}
         </div>
       </section>`;
