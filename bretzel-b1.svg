@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 60">
+  <defs>
+    <mask id="pretzel-crossing" maskUnits="userSpaceOnUse" x="0" y="0" width="72" height="60">
+      <path fill="#fff" d="M0 0h72v60H0Z"/>
+      <path d="M36 26l-9 9" fill="none" stroke="#000" stroke-width="11.9"/>
+    </mask>
+  </defs>
+  <g fill="none" stroke="#275bce" stroke-width="8.1" stroke-linecap="round" stroke-linejoin="round">
+    <path mask="url(#pretzel-crossing)" d="M8 16C16 14 22 20 27 25L36 34C46 44 40 54 28 54C14 54 9 44 9 31V29C9 16 14 6 28 6C40 6 46 16 36 26L27 35C21 41 15 46 8 44"/>
+    <path d="M36 26l-9 9M51 20l8-8v36"/>
+  </g>
+</svg>
