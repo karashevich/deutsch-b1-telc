@@ -128,14 +128,6 @@ export function mountVoicePractice(panel, exercise, steps, t, reset, getToken, s
     }
   }
 
-  function revealTurn(turn) {
-    if (getComputedStyle(controls).position === 'fixed') {
-      turn.scrollIntoView({ block: 'nearest' });
-    } else {
-      turns.scrollTop = turns.scrollHeight;
-    }
-  }
-
   function addTurn(role, content) {
     history.push({ role, content });
     const turn = document.createElement('li');
@@ -148,7 +140,8 @@ export function mountVoicePractice(panel, exercise, steps, t, reset, getToken, s
     text.textContent = content;
     turn.append(label, text);
     turns.append(turn);
-    revealTurn(turn);
+    turns.tabIndex = 0;
+    turns.scrollTop = turns.scrollHeight;
     return turn;
   }
 
@@ -183,7 +176,7 @@ export function mountVoicePractice(panel, exercise, steps, t, reset, getToken, s
       });
       turn.append(player);
       update('voiceReady', { ready: true });
-      revealTurn(turn);
+      turns.scrollTop = turns.scrollHeight;
       // Keep native controls available if the browser blocks autoplay.
       player.play().catch(() => {});
     } catch (error) {
@@ -280,6 +273,9 @@ export function mountVoicePractice(panel, exercise, steps, t, reset, getToken, s
   }
 
   async function recordTurn() {
+    if (getComputedStyle(controls).position === 'fixed') {
+      panel.closest('.conversation-workspace').scrollIntoView({ block: 'start' });
+    }
     pauseAudio();
     update('voiceMicRequest');
     try {

@@ -31,8 +31,8 @@ h1, h2, p { margin: 0; }
 .masthead-inner { min-height: 76px; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
 .brand { display: flex; align-items: center; gap: 8px; text-decoration: none; line-height: 1.25; }
 .brand strong { display: block; letter-spacing: -.025em; }
-.brand small { color: var(--muted); font-size: .8125rem; }
 .brand-mark { display: block; flex: none; }
+body:has(.start-page) .brand-mark { display: none; }
 .tabs { display: flex; gap: 6px; align-items: center; }
 .tabs a { padding: .5rem .85rem; text-decoration: none; border-radius: 8px; color: var(--muted); font-size: .875rem; font-weight: 650; }
 .tabs a:hover, .tabs a[aria-current] { color: var(--violet); background: var(--soft); }
@@ -82,7 +82,6 @@ progress::-moz-progress-bar { background: #466627; border-radius: 9px; }
 .start-cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
 .start-card {
   display: grid;
-  grid-template-columns: 1fr auto;
   align-content: start;
   align-items: center;
   gap: .45rem;
@@ -105,18 +104,16 @@ progress::-moz-progress-bar { background: #466627; border-radius: 9px; }
 .start-card-icon svg { width: 1.35rem; height: 1.35rem; }
 .start-card h2, .start-card p { grid-column: 1 / -1; }
 .start-card p { color: var(--muted); font-size: .9rem; }
-.start-card-arrow { grid-area: 1 / 2; align-self: start; color: var(--violet); font-size: 1.2rem; }
 @media (max-width: 700px) {
   .start-cards { grid-template-columns: 1fr; gap: .65rem; }
   .start-card {
-    grid-template-columns: auto 1fr auto;
+    grid-template-columns: auto 1fr;
     column-gap: .8rem;
     min-height: 0;
     padding: 1rem;
   }
   .start-card-icon { grid-area: 1 / 1 / span 2; margin: 0; }
   .start-card h2, .start-card p { grid-column: 2; }
-  .start-card-arrow { grid-area: 1 / 3 / span 2; align-self: center; }
 }
 .sheet-header { display: grid; gap: 6px; margin-bottom: 20px; }
 .sheet-header label { color: var(--muted); font-size: .875rem; font-weight: 680; }
@@ -206,7 +203,6 @@ select {
 }
 @media (max-width: 430px) {
   .masthead-inner { gap: 6px; min-height: 64px; }
-  .brand small { display: none; }
   .brand strong, .tabs a { font-size: .8125rem; }
   .tabs a { padding-inline: 6px; }
   .words { gap: 5px; }
@@ -396,7 +392,6 @@ select {
 
 /* Deutsch B1 · focused practice */
 :root{--paper:#fff;--white:#fff;--ink:#172738;--muted:#647487;--line:#e1e8ed;--violet:#275bce;--soft:#edf3ff;--lime:#edf4ff;--green:#2451ad;--red:#af4135}
-.brand small{display:none}
 .brand strong{font:650 19px/1.2 system-ui;letter-spacing:-.7px;white-space:nowrap}
 .header-controls{flex:1;justify-content:space-between}
 .tabs{margin:auto;gap:clamp(10px,2.2vw,32px)}
@@ -438,13 +433,13 @@ h1{font:550 clamp(2rem,4vw,2.75rem)/1.2 system-ui;letter-spacing:-.04em}
 .fokus summary{cursor:pointer;padding:9px 0;list-style:none}
 .fokus summary:after{content:'⌄';margin-left:8px}
 .fokus details[open] summary:after{content:'⌃'}
-.fokus details p,.fplan ol{text-align:left;white-space:pre-line;margin:12px 0;line-height:1.7}
+.fokus details p{text-align:left;white-space:pre-line;margin:12px 0;line-height:1.7}
 .fread{margin:54px auto 0;display:grid;grid-template-columns:1.25fr 1fr;gap:7%;max-width:1030px}
 .fread article{font:20px/1.68 Georgia,serif;white-space:pre-line}
 .fread h1,.fread h2{font:600 25px/1.35 system-ui;letter-spacing:-.025em;margin-bottom:22px}
 .fread aside{position:sticky;top:24px;align-self:start}
 .fread .foption{font-size:17px;width:100%;margin-bottom:12px;text-align:left;justify-content:start;padding:16px 19px}
-.ftalk{margin-top:38px;max-width:760px}
+.ftalk{margin-top:38px;max-width:1000px}
 .ftalk h1{font-size:clamp(23px,3vw,32px);max-width:720px;margin-bottom:24px}
 .speaking-parts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;max-width:760px;margin:0 auto}
 .speaking-parts a{display:grid;gap:4px;padding:12px 14px;border:1px solid var(--line);border-radius:12px;color:var(--ink);text-decoration:none}
@@ -509,13 +504,25 @@ h1{font:550 clamp(2rem,4vw,2.75rem)/1.2 system-ui;letter-spacing:-.04em}
 @media(prefers-reduced-motion:reduce){.ftalk .fwave i{animation:none!important}}
 
 /* Common surfaces for the course, exam sheets and review. */
-.start-page {max-width:980px;margin:auto;padding-top:clamp(48px,9vh,100px)}
-.start-header {justify-content:center;text-align:center;margin-bottom:44px}
-.start-header h1 {max-width:none;text-wrap:balance}
+.start-page {max-width:980px;margin:auto;padding-top:clamp(28px,5vh,56px)}
+.start-header {
+  justify-content: center;
+  padding: clamp(32px, 6vw, 58px) 20px;
+  border: 1px solid #dfe8fb;
+  border-radius: 28px;
+  background: linear-gradient(150deg, #eef4ff, #f8fbff 60%, #eef4ff);
+  text-align: center;
+}
+.start-header h1 {
+  max-width: none;
+  font-size: clamp(3rem, 8vw, 5rem);
+  font-weight: 720;
+  line-height: 1;
+  letter-spacing: -.06em;
+}
 .start-exam-link {
   color: #2056bd;
-  text-decoration: underline dashed;
-  text-decoration-thickness: 2px;
+  text-decoration-thickness: 1px;
   text-underline-offset: .15em;
 }
 .start-description {
@@ -564,7 +571,6 @@ h1{font:550 clamp(2rem,4vw,2.75rem)/1.2 system-ui;letter-spacing:-.04em}
 .start-card:hover {background:#f7faff}
 .start-card h2 {font-weight:550;font-size:23px}
 .start-card p {font-size:16px}
-.start-card-arrow {font-weight:400;font-size:23px}
 .intro {padding:42px 0 34px;align-items:center}
 .intro h1 {font-size:clamp(28px,3vw,36px);font-weight:550}
 .eyebrow,.sheet-header label {font-weight:500;color:var(--muted)}
@@ -626,8 +632,7 @@ progress::-moz-progress-bar {background:var(--violet)}
   .start-card {padding:20px}
   .intro {padding:26px 0}
   .start-header {margin-bottom:26px}
-  .start-header h1 {font-size:30px}
-  .start-page {padding-top:36px}
+  .start-page {padding-top:24px}
   .review-list .empty {margin-top:12px}
 }
 @media(max-width:700px){
@@ -687,9 +692,7 @@ progress::-moz-progress-bar {background:var(--violet)}
 .language-flags button {display:flex;align-items:center;justify-content:center;gap:12px;padding:12px 24px;font-size:18px;min-height:62px}
 .language-flags span {font-size:30px;line-height:1.1}
 .ftalk {margin-top:20px}
-.ftalk .fplan summary {color:var(--violet);font-weight:550;font-size:17px}
-.ftalk .fplan ol,.ftalk ul {text-align:left;padding-left:28px}
-.ftalk .fplan li {padding:5px 0}
+.ftalk ul {text-align:left;padding-left:28px}
 .ftalk .fplan li::marker {color:var(--violet)}
 .ftalk .voice-step-complete .voice-step-label {color:var(--muted)}
 .ftalk .voice-step-check {color:var(--violet)}
@@ -726,7 +729,7 @@ progress::-moz-progress-bar {background:var(--violet)}
 #profile-form>div {justify-content:flex-end}
 .ftalk h1 {margin-bottom:20px}
 .ftalk details {text-align:left;margin:0 auto;border-top:1px solid var(--line)}
-.ftalk details:last-child,.ftalk .fplan {border-bottom:1px solid var(--line)}
+.ftalk details:last-child {border-bottom:1px solid var(--line)}
 .ftalk details summary {display:flex;justify-content:space-between;align-items:center;gap:14px;padding:13px 0;color:var(--ink);font-weight:500;font-size:16px}
 .ftalk summary::-webkit-details-marker {display:none}
 .ftalk details summary:after,.ftalk details[open] summary:after {
@@ -735,10 +738,31 @@ progress::-moz-progress-bar {background:var(--violet)}
 }
 .ftalk details[open] summary:after {transform:rotate(180deg)}
 .ftalk details summary:hover:after {background-color:#dbe7ff}
-.ftalk .fplan ol {margin:0 0 15px;line-height:1.45}
-.ftalk .fplan li {padding:4px 0}
 .ftalk details .speaking-turns {margin:0 0 18px}
 .ftalk #voice-practice {margin:12px 0 20px}
+.conversation-workspace {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+  gap: clamp(8px, 3vw, 32px);
+  align-items: start;
+  margin-top: 20px;
+  scroll-margin-top: 12px;
+}
+.fplan {
+  position: sticky;
+  top: 12px;
+  max-height: calc(100dvh - 24px);
+  overflow: auto;
+  padding: clamp(8px, 2vw, 20px);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+.fplan h2 { color: var(--violet); font-size: clamp(.875rem, 2.2vw, 1.0625rem); font-weight: 600; }
+.fplan ol { margin: .55rem 0 0; padding-inline-start: 1.25em; line-height: 1.45; }
+.fplan li + li { margin-top: .5em; }
+.conversation-practice { min-width: 0; overflow-wrap: anywhere; }
 @media(min-width:941px) and (max-width:1080px){.tabs{gap:12px}.masthead-inner{gap:12px}.tabs a{font-size:13px}}
 @media(max-width:480px){
   .account-tools {gap:3px}
@@ -755,7 +779,13 @@ progress::-moz-progress-bar {background:var(--violet)}
 .voice-login button {gap:8px}
 .voice-login svg {width:19px;height:19px}
 .voice-control-status {display:grid;justify-items:center;gap:8px}
-#voice-practice [data-voice-turns] {max-width:650px;margin-inline:auto;scrollbar-gutter:stable}
+#voice-practice [data-voice-turns]:not(:empty) {
+  max-height: min(300px, calc(100dvh - 24px));
+  margin-inline: auto;
+  overflow-y: auto;
+  overscroll-behavior-y: contain;
+  scrollbar-gutter: stable;
+}
 #voice-practice [data-voice-retry][hidden] {display:none}
 #voice-practice[data-phase=voiceBackend] [role=status] {color:var(--red);max-width:510px;margin:auto}
 #voice-practice:is([data-phase=voiceThinking],[data-phase=voiceTranscribing],[data-phase=voiceSynthesizing]) [role=status] {color:var(--violet);font-weight:550}
@@ -776,7 +806,37 @@ progress::-moz-progress-bar {background:var(--violet)}
   .voice-control-status {grid-area:1/1;justify-items:start;text-align:start;font-size:14px}
   #voice-practice[data-phase=voiceBackend] .voice-control-status [role=status] {margin:0}
   #voice-practice [data-voice-retry] {padding:6px 12px}
-  #voice-practice [data-voice-turns] {max-height:none;overflow:visible;scrollbar-gutter:auto}
+  .conversation-workspace {
+    --conversation-pane-height: calc((100dvh - var(--voice-controls-height, 0px) - 36px) / 2);
+    grid-template-columns: minmax(0, 1fr);
+    gap: 12px;
+  }
+  .fplan {
+    position: static;
+    max-height: var(--conversation-pane-height);
+    padding: 12px;
+    font-size: .875rem;
+    overscroll-behavior-y: contain;
+  }
+  .conversation-workspace:has(#voice-practice) .fplan {
+    height: var(--conversation-pane-height);
+  }
+  #voice-practice [data-voice-turns]:not(:empty),
+  .voice-dialogue:has([data-voice-turns]:empty) {
+    height: var(--conversation-pane-height);
+    max-height: none;
+    padding: 8px;
+    border: 1px solid var(--line);
+    border-radius: 14px;
+  }
+  #voice-practice [data-voice-turns]:not(:empty) {align-content:start;margin-top:0}
+  .voice-dialogue:has([data-voice-turns]:empty) {
+    display: grid;
+    align-content: center;
+    overflow: auto;
+  }
+  #voice-practice .speaking-turn {margin-inline:0;padding:10px}
+  .conversation-workspace .speaking-guide-actions button {max-width:100%;padding-inline:8px;white-space:normal}
 }
 @keyframes thinking {0%,55%,100% {opacity:.3;transform:translateY(0)} 28% {opacity:1;transform:translateY(-7px)}}
 @media(prefers-reduced-motion:reduce){#voice-practice .fwave i{animation:none!important}}
