@@ -512,6 +512,18 @@ h1{font:550 clamp(2rem,4vw,2.75rem)/1.2 system-ui;letter-spacing:-.04em}
 .start-page {max-width:980px;margin:auto;padding-top:clamp(48px,9vh,100px)}
 .start-header {justify-content:center;text-align:center;margin-bottom:44px}
 .start-header h1 {max-width:none;text-wrap:balance}
+.start-exam-link {
+  color: #2056bd;
+  text-decoration: underline dashed;
+  text-decoration-thickness: 2px;
+  text-underline-offset: .15em;
+}
+.start-description {
+  max-width: 62ch;
+  margin: 14px auto 0;
+  color: var(--muted);
+  text-wrap: pretty;
+}
 .start-logo {
   display: block;
   width: clamp(72px, 11vw, 108px);

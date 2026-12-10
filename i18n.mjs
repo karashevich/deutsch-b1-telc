@@ -1,6 +1,7 @@
 const messages = {
   ru: {
-    startTitle: 'Подготовка к telc Deutsch B1',
+    startTitle: 'Подготовка к {telc} Deutsch B1',
+    startDescription: 'Этот сайт предназначен для подготовки к экзамену по немецкому языку на уровень B1 в формате telc.',
     login: 'Войти',
     googleLogin: 'Войти через Google',
     googleLoginHint: 'Войди через Google, чтобы сохранять прогресс профиля в этом браузере.',
@@ -194,7 +195,8 @@ const messages = {
     chosen: 'Твой ответ',
   },
   de: {
-    startTitle: 'Vorbereitung auf telc Deutsch B1',
+    startTitle: 'Vorbereitung auf {telc} Deutsch B1',
+    startDescription: 'Diese Website hilft dir, dich auf die Deutschprüfung auf dem Niveau B1 im telc-Format vorzubereiten.',
     login: 'Anmelden',
     googleLogin: 'Mit Google anmelden',
     googleLoginHint: 'Melde dich mit Google an, um deinen Profilfortschritt in diesem Browser zu speichern.',
@@ -388,7 +390,8 @@ const messages = {
     chosen: 'Deine Antwort',
   },
   en: {
-    startTitle: 'Prepare for telc Deutsch B1',
+    startTitle: 'Prepare for {telc} Deutsch B1',
+    startDescription: 'Use this site to prepare for the B1 German exam in the telc format.',
     login: 'Log in',
     googleLogin: 'Sign in with Google',
     googleLoginHint: 'Sign in with Google to save your profile progress in this browser.',
