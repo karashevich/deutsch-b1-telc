@@ -1,7 +1,7 @@
 import { choiceFiles, languageElementsFile, writingFile, speakingFiles } from './exercises.mjs';
 
 export const siteFiles = [
-  'index.html', 'styles.css', 'bretzel-b1.svg', 'app.mjs', 'i18n.mjs', 'progress.mjs', 'exercises.mjs', 'google-profile.mjs',
+  'index.html', 'styles.css', 'bretzel-b1.svg', 'app.mjs', 'i18n.mjs', 'onboarding.mjs', 'progress.mjs', 'exercises.mjs', 'google-profile.mjs',
   'firebase-config.mjs', 'voice/browser.mjs', 'voice/voices.mjs',
   ...Object.values(choiceFiles), languageElementsFile, writingFile, ...speakingFiles,
 ];

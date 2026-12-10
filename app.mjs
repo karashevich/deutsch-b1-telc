@@ -1,6 +1,7 @@
 import { STORAGE_KEY, emptyProgress, assignWord, recordAttempt, recordReview } from './progress.mjs';
 
 import { message, supportedLanguage } from './i18n.mjs';
+import { onboarding, voiceOnboarding } from './onboarding.mjs';
 import { choiceFiles, languageElementsFile, writingFile, speakingFiles, speakingExercisesFrom } from './exercises.mjs';
 import { mountVoicePractice } from './voice/browser.mjs';
 import { defaultPartnerVoice, partnerVoices } from './voice/voices.mjs';
@@ -9,11 +10,13 @@ const app = document.querySelector('#app');
 const languagePicker = document.querySelector('#language');
 const sessionKey = STORAGE_KEY + ':session';
 const languageKey = STORAGE_KEY + ':language';
+const welcomeLogoKey = STORAGE_KEY + ':welcome-logo';
 const account = document.querySelector('#account');
 const dialog = document.querySelector('#profile-dialog');
 const nameInput = document.querySelector('#profile-name');
 const settings = document.querySelector('#settings');
 const settingsDialog = document.querySelector('#settings-dialog');
+const showOnboarding = document.querySelector('#show-onboarding');
 const partnerVoicePicker = document.querySelector('#partner-voice');
 const partnerVoiceKey = STORAGE_KEY + ':partner-voice';
 const googleHosted = location.hostname === 'deutsch-b1-telc.sergeykarashevich.chatgpt.site';
@@ -113,6 +116,12 @@ function writtenNavigation(currentRoute) {
   </nav>`;
 }
 const speakingRoutes = new Map([['talk', 1], ['sprechen', 1], ['talk-2', 2], ['talk-3', 3]]);
+const speakingPartMinutes = [3, 6, 6];
+const speakingGuideSteps = [
+  { target: 'task', title: 'speakingGuideTask' },
+  { target: 'plan', title: 'speakingGuidePlan' },
+  { target: 'voice', title: 'speakingGuideVoice' },
+];
 const wordCount = text => text.trim().split(/\s+/).filter(Boolean).length;
 
 function localizePage() {
@@ -124,6 +133,7 @@ function localizePage() {
   document.querySelector('#partner-voice-label').textContent = t('partnerVoice');
   document.querySelector('#partner-voice-hint').textContent = t('partnerVoiceHint');
   document.querySelector('#settings-close').textContent = t('settingsDone');
+  showOnboarding.textContent = t('onboardingShow');
   account.querySelector('span').textContent = t(profile ? 'logout' : 'login');
   account.title = profile || t('profile');
   document.querySelector('#profile-title').textContent = profile ? t('profile') + ' · ' + profile : t('profile');
@@ -276,7 +286,7 @@ async function loadSpeaking(file, part) {
 
 const mic = '<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="9" y="2" width="6" height="13" rx="3"/><path d="M5 10v2a7 7 0 0 0 14 0v-2M12 19v3M9 22h6"/></svg>';
 
-function mountFocus(app, { section, list, part, progress, language, t, escape: esc, save }) {
+function mountFocus(app, { section, list, part, progress, language, t, escape: esc, save, updateOnboarding }) {
   const tr = (ru, de, en) => ({ ru, de, en })[language];
   const reading = section === 'lesen', speaking = section === 'sprechen';
   const key = speaking ? (part === 2 ? 'activeDiscussion' : 'activeSpeaking') : 'activeReading';
@@ -306,7 +316,7 @@ function mountFocus(app, { section, list, part, progress, language, t, escape: e
   const { signal } = controller;
   const next = tr('Дальше', 'Weiter', 'Continue');
   const finish = tr('Результат', 'Ergebnis', 'Results');
-  const full = tr('Полный вариант', 'Ganze Aufgabe', 'Full exercise');
+  const full = t('onboardingFullReading');
   const dots = [5,10,17,9,21,32,14,39,23,11,20,32,14,24,10,16,7,5]
     .map((h,i) => `<i style="--height:${h}px;animation-delay:-${i * .14}s"></i>`).join('');
   const button = (action, label, cls = 'flink') =>
@@ -320,12 +330,13 @@ function mountFocus(app, { section, list, part, progress, language, t, escape: e
     const ex = list[pos];
     const speakingNav = speaking ? `<nav class="speaking-parts" aria-label="${t('startSpeakingTitle')}">
       ${[1, 2, 3].map(number => `<a href="#talk${number === 1 ? '' : '-' + number}" ${number === part ? 'aria-current="page"' : ''}>
-        <small>${t('part')} ${number} · ${t('speakingMinutes', { number: number === 1 ? 3 : 6 })}</small>
+        <small>${t('part')} ${number} · ${t('speakingMinutes', { number: speakingPartMinutes[number - 1] })}</small>
         <span>${t('speakingPart' + number)}</span>
       </a>`).join('')}
     </nav>` : writtenNavigation('lesen');
     if (!ex) {
       app.innerHTML = `<section class="fokus">${speakingNav}<p class="load-error" role="alert">${t('loadError')}</p></section>`;
+      updateOnboarding();
       return;
     }
     const run = reading ? (state[ex.id] ??= { answers: [], index: 0 }) : null;
@@ -344,6 +355,7 @@ function mountFocus(app, { section, list, part, progress, language, t, escape: e
       </div>` : ''}
       ${speaking ? talk(ex) : run.index === ex.questions.length ? result(ex,run) : task(ex,run,ex.questions[run.index])}
     </section>`;
+    updateOnboarding();
     if (!speaking) return;
     if (!profile) {
       app.querySelector('[data-login]').onclick = () => account.click();
@@ -406,13 +418,16 @@ function mountFocus(app, { section, list, part, progress, language, t, escape: e
     const card = ex.cards?.[discussionRole];
     const plan = `<details class="fplan" open><summary>${t('speakingStructure')}</summary><ol lang="de">${ex.structure.map(s=>`<li data-voice-step><span class="voice-step-label">${esc(s)}</span><span class="voice-step-check" hidden> ✓</span><span class="voice-step-status" hidden>${t(part === 3 ? 'voiceStepCompleted' : 'voiceStepCovered')}</span></li>`).join('')}</ol></details>`;
     return `<div class="ftalk" data-speaking-exercise="${esc(ex.id)}">
+      <div class="speaking-guide-target" data-speaking-guide="task">
       <h1 lang="de">${esc(part === 3 ? ex.situation : ex.title)}</h1>
       ${part !== 3 ? `<p class="speaking-instructions" lang="de">${esc(ex.situation)}</p>` : ''}
       ${card ? `<figure class="sheet discussion-card" lang="de">
         <blockquote>„${esc(card.text)}“</blockquote>
         <figcaption>${esc(card.source)}</figcaption>
       </figure>` : ''}
-      ${plan}
+      </div>
+      <div class="speaking-guide-target" data-speaking-guide="plan">${plan}</div>
+      <div class="speaking-guide-target" data-speaking-guide="voice">
       ${!profile ? `<div class="voice-login">
         <p>${t('voiceLogin')}</p>
         <button class="primary" data-login aria-haspopup="dialog">${mic}${t(googleHosted ? 'googleLogin' : 'login')}</button>
@@ -431,6 +446,7 @@ function mountFocus(app, { section, list, part, progress, language, t, escape: e
         <label><input type="checkbox" id="voice-show-partner-text" ${progress.hidePartnerText?'':'checked'}> ${t('voiceShowPartnerText')}</label>
         <button class="flink" data-voice-reset>${t('voiceReset')}</button>
       </section>`}
+      </div>
       <details><summary>${t('speakingPhrases')}</summary><ul lang="de">${ex.phrases.map(s=>`<li>${esc(s)}</li>`).join('')}</ul></details>
       ${ex.dialogue ? `<details><summary>${t('speakingDialogue')}</summary><ol class="speaking-turns">${ex.dialogue.map(({speaker,text})=>
         `<li class="speaking-turn speaking-turn-${speaker.toLowerCase()}" lang="de">${speaker} · ${esc(text)}</li>`).join('')}</ol></details>` : ''}
@@ -456,7 +472,7 @@ function mountFocus(app, { section, list, part, progress, language, t, escape: e
     }
   },{signal});
   app.addEventListener('click',e=>{
-    const b=e.target.closest('button');
+    const b=e.target.closest('button[data-question], button[data-choice], button[data-do]');
     if(!b||b.disabled)return;
     const ex=list[pos],run=state[ex.id],action=b.dataset.do;
     if(b.dataset.question!==undefined){
@@ -509,6 +525,10 @@ start(languageElements.value ?? [], groups.slice(choiceRoutes.length).map(result
 function start(exercises, speakingExercises, writingExercises) {
   const sections = [...Object.keys(sectionNames), 'review'];
   let activeSection;
+  let onboardingPart;
+  const onboardingDismissed = new Map();
+  const speakingGuidePositions = new Map();
+  let welcomeLogoShown = false;
   const byId = new Map([...exercises, ...Object.values(choiceGroups).flat()].map((exercise) => [exercise.id, exercise]));
   const routeById = new Map(Object.entries(choiceGroups).flatMap(([route, list]) => list.map(({ id }) => [id, route])));
   const validMistakes = () => Object.entries(progress.mistakes).filter(([, mistake]) =>
@@ -528,6 +548,134 @@ function start(exercises, speakingExercises, writingExercises) {
   let reviewKey = null;
   let reviewResult = null;
 
+  function onboardingStorageKey() {
+    return `${STORAGE_KEY}:onboarding:${onboardingPart}`;
+  }
+
+  function setOnboardingDismissed(dismissed) {
+    onboardingDismissed.set(onboardingPart, dismissed);
+    try {
+      if (dismissed) localStorage.setItem(onboardingStorageKey(), '1');
+      else localStorage.removeItem(onboardingStorageKey());
+    } catch {
+      // The guide can still be closed and reopened in this tab.
+    }
+  }
+
+  function speakingGuideStep(position) {
+    const key = `${onboardingStorageKey()}:step`;
+    if (position === undefined) {
+      if (speakingGuidePositions.has(onboardingPart)) return speakingGuidePositions.get(onboardingPart);
+      try {
+        const saved = Number(sessionStorage.getItem(key));
+        if (Number.isInteger(saved) && saved >= 0 && saved <= speakingGuideSteps.length) return saved;
+      } catch {
+        // The walkthrough can still progress in this tab.
+      }
+      return 0;
+    }
+    speakingGuidePositions.set(onboardingPart, position);
+    try { sessionStorage.setItem(key, position); } catch { /* Use tab state. */ }
+    return position;
+  }
+
+  function updateSpeakingGuide({ scroll = false } = {}) {
+    app.querySelector('.speaking-guide-active')?.classList.remove('speaking-guide-active');
+    app.querySelector('.speaking-guide-prompt')?.remove();
+    app.querySelector('.speaking-guide-actions')?.remove();
+    const jump = app.querySelector('[data-speaking-guide-jump]');
+    if (!jump) return;
+
+    const position = speakingGuideStep();
+    const step = speakingGuideSteps[position];
+    jump.textContent = t(step ? 'speakingGuideJump' : 'speakingGuideRestart');
+    if (!step) return;
+    const target = app.querySelector(`[data-speaking-guide="${step.target}"]`);
+    const voice = step.target === 'voice';
+    const instruction = step.target === 'task' && speakingRoutes.get(onboardingPart) === 2 ? 'speakingGuideCard'
+      : voice ? (profile ? 'speakingGuideRecord' : 'speakingGuideLogin')
+      : '';
+    target.classList.add('speaking-guide-active');
+    target.insertAdjacentHTML('afterbegin', `<div class="speaking-guide-prompt">
+      <p class="speaking-guide-caption"><span aria-hidden="true">↓</span> ${t('speakingGuidePosition', { number: position + 1, total: speakingGuideSteps.length })}</p>
+      <h3 tabindex="-1">${t(step.title)}</h3>
+      ${instruction ? `<p>${t(instruction)}</p>` : ''}
+    </div>`);
+    target.insertAdjacentHTML('beforeend', `<div class="speaking-guide-actions">
+      <button type="button" class="secondary" data-speaking-guide-next>${t(voice ? 'speakingGuideDone' : 'speakingGuideRead')}</button>
+    </div>`);
+    if (!scroll) return;
+    const plan = target.querySelector('details');
+    if (plan) plan.open = true;
+    const heading = target.querySelector('.speaking-guide-prompt h3');
+    heading.focus({ preventScroll: true });
+    target.scrollIntoView({ block: 'start' });
+  }
+
+  function updateOnboarding() {
+    showOnboarding.hidden = !onboardingPart;
+    if (!onboardingPart || app.querySelector('#onboarding')) return;
+    if (!onboardingDismissed.has(onboardingPart)) {
+      let dismissed = false;
+      try { dismissed = localStorage.getItem(onboardingStorageKey()) === '1'; } catch { /* Use tab state. */ }
+      onboardingDismissed.set(onboardingPart, dismissed);
+    }
+    if (onboardingDismissed.get(onboardingPart)) return;
+
+    const written = writtenParts[onboardingPart];
+    const speakingPart = speakingRoutes.get(onboardingPart);
+    const listening = onboardingPart === 'hoeren';
+    const title = written ? `${partTitle(onboardingPart)} · ${t(written.title)}`
+      : speakingPart ? `${t('part')} ${speakingPart} · ${t('speakingPart' + speakingPart)}`
+      : t(sectionNames[onboardingPart]);
+    const time = written ? t('onboardingWrittenTime', {
+      time: t('approxMinutes', { number: written.minutes }), total: sectionTime('lesen'),
+    }) : speakingPart ? t('onboardingSpeakingTime', {
+      time: t('approxMinutes', { number: speakingPartMinutes[speakingPart - 1] }),
+    }) : sectionTime(onboardingPart);
+    const [strategy, ...steps] = onboarding[onboardingPart][language];
+    const hasSpeakingGuide = speakingPart && app.querySelector('[data-speaking-guide="task"]');
+    if (speakingPart) {
+      steps.push(...voiceOnboarding[language]);
+      steps.push(t('onboardingSampleDialogue', { speakingDialogue: t('speakingDialogue') }));
+    }
+    const localizeControls = (line) => escape(line.replace(/\{(\w+)\}/g, (_, key) => t(key)));
+    const checklist = `<ol>${steps.map(step => `<li>${localizeControls(step)}</li>`).join('')}</ol>`;
+    const markup = `<section class="onboarding" id="onboarding" aria-labelledby="onboarding-title">
+      <header class="onboarding-header">
+        <h2 id="onboarding-title" tabindex="-1">${escape(title)}</h2>
+        <button type="button" class="onboarding-dismiss" data-onboarding-dismiss aria-label="${escape(t('onboardingClose'))}" title="${escape(t('onboardingClose'))}">×</button>
+      </header>
+      <p class="onboarding-time">${escape(time)}</p>
+      <div class="onboarding-body">
+        <div><h3>${t('onboardingExam')}</h3><p>${localizeControls(strategy)}</p></div>
+        <div><h3>${t(listening ? 'onboardingListeningParts' : 'onboardingPractice')}</h3>
+          ${hasSpeakingGuide ? `<button type="button" class="secondary" data-speaking-guide-jump></button>
+          <details class="onboarding-details"><summary>${t('speakingGuideDetails')}</summary>${checklist}</details>` : checklist}
+          ${listening ? `<a href="https://www.telc.net/sprachpruefungen/deutsch/zertifikat-deutsch-telc-deutsch-b1/">${t('onboardingListeningSample')}</a>` : ''}
+        </div>
+      </div>
+    </section>`;
+    const nav = app.querySelector('.written-nav, .speaking-parts');
+    if (nav) nav.insertAdjacentHTML('afterend', markup);
+    else app.insertAdjacentHTML('afterbegin', markup);
+    if (hasSpeakingGuide) updateSpeakingGuide();
+  }
+
+  showOnboarding.addEventListener('click', () => {
+    if (!onboardingPart) return;
+    setOnboardingDismissed(false);
+    settingsDialog.close();
+    updateOnboarding();
+    if (app.querySelector('[data-speaking-guide-jump]')) {
+      speakingGuideStep(0);
+      updateSpeakingGuide();
+    }
+    const heading = document.querySelector('#onboarding-title');
+    heading.focus({ preventScroll: true });
+    heading.scrollIntoView({ block: 'nearest' });
+  });
+
   function openExercise(id) {
     current = byId.get(id);
     selected = null;
@@ -544,6 +692,8 @@ function start(exercises, speakingExercises, writingExercises) {
     const focus = part ? 'sprechen' : hash === 'read' ? 'lesen' : undefined;
     const writtenRoute = Object.hasOwn(writtenParts, hash) ? hash : undefined;
     activeSection = focus ?? (writtenRoute ? 'lesen' : sections.includes(hash) ? hash : 'start');
+    onboardingPart = part ? (part === 1 ? 'talk' : hash) : writtenRoute ?? (focus === 'lesen' ? 'lesen' : activeSection);
+    if (!Object.hasOwn(onboarding, onboardingPart)) onboardingPart = undefined;
     choiceRoute = Object.hasOwn(choiceGroups, hash) ? hash : undefined;
     choiceExercises = choiceGroups[choiceRoute] ?? [];
     currentChoice = choiceRoute
@@ -567,12 +717,14 @@ function start(exercises, speakingExercises, writingExercises) {
     if (focus) {
       disposeVoice = mountFocus(app, {
         section: focus, part, list: part ? speakingExercises[part - 1] : choiceGroups.lesen,
-        progress, language, t, escape, save: () => {
+        progress, language, t, escape, updateOnboarding, save: () => {
           save();
           document.querySelector('#review-count').textContent = pending().length;
         },
       });
-    } else if (activeSection === 'start') app.innerHTML = renderStart();
+      return;
+    }
+    if (activeSection === 'start') app.innerHTML = renderStart();
     else if (activeSection === 'review' && byId.size) app.innerHTML = renderReview();
     else if (currentChoice) app.innerHTML = writtenNavigation(choiceRoute) + renderChoiceExercise();
     else if (activeSection === 'hoeren') app.innerHTML = `<section class="intro"><div><h1>${t('listeningName')}</h1>
@@ -580,9 +732,20 @@ function start(exercises, speakingExercises, writingExercises) {
     else if (activeSection === 'schreiben' && writingExercises.length) app.innerHTML = renderWriting(writingAnswerOpen);
     else if (writtenRoute === 'practice' && current) app.innerHTML = writtenNavigation('practice') + renderExercise();
     else app.innerHTML = (writtenRoute ? writtenNavigation(writtenRoute) : '') + `<p class="load-error" role="alert">${t('loadError')}</p>`;
+    updateOnboarding();
   }
 
   function renderStart() {
+    let drawLogo = false;
+    if (!welcomeLogoShown) {
+      welcomeLogoShown = true;
+      try {
+        drawLogo = !localStorage.getItem(welcomeLogoKey);
+        if (drawLogo) localStorage.setItem(welcomeLogoKey, '1');
+      } catch {
+        drawLogo = true;
+      }
+    }
     const cards = [
       { section: 'lesen', title: 'readingBlock', icon: '<path d="M12 6v14m0-14c-3-3-7-3-10-2v14c3-1 7-1 10 2 3-3 7-3 10-2V4c-3-1-7-1-10 2Z"/>' },
       { section: 'hoeren', title: 'listeningName', icon: '<path d="M4 14v-2a8 8 0 0 1 16 0v2M4 14a2 2 0 0 1 2-2h1v7H6a2 2 0 0 1-2-2Zm16 0a2 2 0 0 0-2-2h-1v7h1a2 2 0 0 0 2-2Z"/>' },
@@ -593,6 +756,12 @@ function start(exercises, speakingExercises, writingExercises) {
       <section class="start-page" aria-labelledby="start-title">
         <div class="start-header">
           <div>
+            <svg class="start-logo${drawLogo ? ' start-logo-draw' : ''}" viewBox="0 0 72 60" aria-hidden="true"
+                fill="none" stroke="currentColor" stroke-width="8.1" stroke-linecap="round" stroke-linejoin="round">
+              <use class="start-logo-braid" href="./bretzel-b1.svg#pretzel-braid"/>
+              <use class="start-logo-trace" href="./bretzel-b1.svg#pretzel-rope"/>
+              <use class="start-logo-one" href="./bretzel-b1.svg#pretzel-one"/>
+            </svg>
             <h1 id="start-title">${t('startTitle')}</h1>
           </div>
         </div>
@@ -974,6 +1143,35 @@ function start(exercises, speakingExercises, writingExercises) {
     const button = event.target.closest('button');
     if (!button) return;
     const action = button.dataset;
+    if ('onboardingDismiss' in action) {
+      setOnboardingDismissed(true);
+      button.closest('#onboarding').remove();
+      updateSpeakingGuide();
+      const heading = app.querySelector('h1');
+      heading?.setAttribute('tabindex', '-1');
+      heading?.focus({ preventScroll: true });
+      return;
+    }
+    if ('speakingGuideJump' in action) {
+      if (speakingGuideStep() === speakingGuideSteps.length) speakingGuideStep(0);
+      updateSpeakingGuide({ scroll: true });
+      return;
+    }
+    if ('speakingGuideNext' in action) {
+      const position = speakingGuideStep() + 1;
+      speakingGuideStep(position);
+      updateSpeakingGuide({ scroll: true });
+      if (position === speakingGuideSteps.length) {
+        const voice = app.querySelector('[data-voice-record]:enabled, [data-login]');
+        if (voice) voice.focus();
+        else {
+          const voiceHint = app.querySelector('#voice-practice .fcaption');
+          voiceHint?.setAttribute('tabindex', '-1');
+          voiceHint?.focus();
+        }
+      }
+      return;
+    }
     const attempt = progress.exercises[current?.id] ?? {};
     if (action.lang) {
       changeLanguage(action.lang);
