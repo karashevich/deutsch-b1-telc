@@ -10,7 +10,6 @@ const app = document.querySelector('#app');
 const languagePicker = document.querySelector('#language');
 const sessionKey = STORAGE_KEY + ':session';
 const languageKey = STORAGE_KEY + ':language';
-const welcomeLogoKey = STORAGE_KEY + ':welcome-logo';
 const account = document.querySelector('#account');
 const dialog = document.querySelector('#profile-dialog');
 const nameInput = document.querySelector('#profile-name');
@@ -528,7 +527,6 @@ function start(exercises, speakingExercises, writingExercises) {
   let onboardingPart;
   const onboardingDismissed = new Map();
   const speakingGuidePositions = new Map();
-  let welcomeLogoShown = false;
   const byId = new Map([...exercises, ...Object.values(choiceGroups).flat()].map((exercise) => [exercise.id, exercise]));
   const routeById = new Map(Object.entries(choiceGroups).flatMap(([route, list]) => list.map(({ id }) => [id, route])));
   const validMistakes = () => Object.entries(progress.mistakes).filter(([, mistake]) =>
@@ -685,7 +683,7 @@ function start(exercises, speakingExercises, writingExercises) {
     else render();
   }
 
-  function render(writingAnswerOpen = false) {
+  function render(writingAnswerOpen = false, drawLogo = activeSection !== 'start') {
     const route = location.hash.slice(1);
     const hash = route === 'words' ? 'practice' : route || 'start';
     const part = speakingRoutes.get(hash);
@@ -724,7 +722,7 @@ function start(exercises, speakingExercises, writingExercises) {
       });
       return;
     }
-    if (activeSection === 'start') app.innerHTML = renderStart();
+    if (activeSection === 'start') app.innerHTML = renderStart(drawLogo);
     else if (activeSection === 'review' && byId.size) app.innerHTML = renderReview();
     else if (currentChoice) app.innerHTML = writtenNavigation(choiceRoute) + renderChoiceExercise();
     else if (activeSection === 'hoeren') app.innerHTML = `<section class="intro"><div><h1>${t('listeningName')}</h1>
@@ -735,17 +733,7 @@ function start(exercises, speakingExercises, writingExercises) {
     updateOnboarding();
   }
 
-  function renderStart() {
-    let drawLogo = false;
-    if (!welcomeLogoShown) {
-      welcomeLogoShown = true;
-      try {
-        drawLogo = !localStorage.getItem(welcomeLogoKey);
-        if (drawLogo) localStorage.setItem(welcomeLogoKey, '1');
-      } catch {
-        drawLogo = true;
-      }
-    }
+  function renderStart(drawLogo) {
     const cards = [
       { section: 'lesen', title: 'readingBlock', icon: '<path d="M12 6v14m0-14c-3-3-7-3-10-2v14c3-1 7-1 10 2 3-3 7-3 10-2V4c-3-1-7-1-10 2Z"/>' },
       { section: 'hoeren', title: 'listeningName', icon: '<path d="M4 14v-2a8 8 0 0 1 16 0v2M4 14a2 2 0 0 1 2-2h1v7H6a2 2 0 0 1-2-2Zm16 0a2 2 0 0 0-2-2h-1v7h1a2 2 0 0 0 2-2Z"/>' },
@@ -1260,6 +1248,9 @@ function start(exercises, speakingExercises, writingExercises) {
     }
   });
 
+  window.addEventListener('pageshow', event => {
+    if (event.persisted && activeSection === 'start') render(false, true);
+  });
   window.addEventListener('hashchange', () => {
     const previousSection = activeSection;
     reviewKey = null;
