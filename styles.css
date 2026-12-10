@@ -31,8 +31,8 @@ h1, h2, p { margin: 0; }
 .masthead-inner { min-height: 76px; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
 .brand { display: flex; align-items: center; gap: 8px; text-decoration: none; line-height: 1.25; }
 .brand strong { display: block; letter-spacing: -.025em; }
+.brand small { color: var(--muted); font-size: .8125rem; }
 .brand-mark { display: block; flex: none; }
-body:has(.start-page) .brand-mark { display: none; }
 .tabs { display: flex; gap: 6px; align-items: center; }
 .tabs a { padding: .5rem .85rem; text-decoration: none; border-radius: 8px; color: var(--muted); font-size: .875rem; font-weight: 650; }
 .tabs a:hover, .tabs a[aria-current] { color: var(--violet); background: var(--soft); }
@@ -82,6 +82,7 @@ progress::-moz-progress-bar { background: #466627; border-radius: 9px; }
 .start-cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
 .start-card {
   display: grid;
+  grid-template-columns: 1fr auto;
   align-content: start;
   align-items: center;
   gap: .45rem;
@@ -104,16 +105,18 @@ progress::-moz-progress-bar { background: #466627; border-radius: 9px; }
 .start-card-icon svg { width: 1.35rem; height: 1.35rem; }
 .start-card h2, .start-card p { grid-column: 1 / -1; }
 .start-card p { color: var(--muted); font-size: .9rem; }
+.start-card-arrow { grid-area: 1 / 2; align-self: start; color: var(--violet); font-size: 1.2rem; }
 @media (max-width: 700px) {
   .start-cards { grid-template-columns: 1fr; gap: .65rem; }
   .start-card {
-    grid-template-columns: auto 1fr;
+    grid-template-columns: auto 1fr auto;
     column-gap: .8rem;
     min-height: 0;
     padding: 1rem;
   }
   .start-card-icon { grid-area: 1 / 1 / span 2; margin: 0; }
   .start-card h2, .start-card p { grid-column: 2; }
+  .start-card-arrow { grid-area: 1 / 3 / span 2; align-self: center; }
 }
 .sheet-header { display: grid; gap: 6px; margin-bottom: 20px; }
 .sheet-header label { color: var(--muted); font-size: .875rem; font-weight: 680; }
@@ -203,6 +206,7 @@ select {
 }
 @media (max-width: 430px) {
   .masthead-inner { gap: 6px; min-height: 64px; }
+  .brand small { display: none; }
   .brand strong, .tabs a { font-size: .8125rem; }
   .tabs a { padding-inline: 6px; }
   .words { gap: 5px; }
@@ -392,6 +396,7 @@ select {
 
 /* Deutsch B1 · focused practice */
 :root{--paper:#fff;--white:#fff;--ink:#172738;--muted:#647487;--line:#e1e8ed;--violet:#275bce;--soft:#edf3ff;--lime:#edf4ff;--green:#2451ad;--red:#af4135}
+.brand small{display:none}
 .brand strong{font:650 19px/1.2 system-ui;letter-spacing:-.7px;white-space:nowrap}
 .header-controls{flex:1;justify-content:space-between}
 .tabs{margin:auto;gap:clamp(10px,2.2vw,32px)}
@@ -504,25 +509,13 @@ h1{font:550 clamp(2rem,4vw,2.75rem)/1.2 system-ui;letter-spacing:-.04em}
 @media(prefers-reduced-motion:reduce){.ftalk .fwave i{animation:none!important}}
 
 /* Common surfaces for the course, exam sheets and review. */
-.start-page {max-width:980px;margin:auto;padding-top:clamp(28px,5vh,56px)}
-.start-header {
-  justify-content: center;
-  padding: clamp(32px, 6vw, 58px) 20px;
-  border: 1px solid #dfe8fb;
-  border-radius: 28px;
-  background: linear-gradient(150deg, #eef4ff, #f8fbff 60%, #eef4ff);
-  text-align: center;
-}
-.start-header h1 {
-  max-width: none;
-  font-size: clamp(3rem, 8vw, 5rem);
-  font-weight: 720;
-  line-height: 1;
-  letter-spacing: -.06em;
-}
+.start-page {max-width:980px;margin:auto;padding-top:clamp(48px,9vh,100px)}
+.start-header {justify-content:center;text-align:center;margin-bottom:44px}
+.start-header h1 {max-width:none;text-wrap:balance}
 .start-exam-link {
   color: #2056bd;
-  text-decoration-thickness: 1px;
+  text-decoration: underline dashed;
+  text-decoration-thickness: 2px;
   text-underline-offset: .15em;
 }
 .start-description {
@@ -571,6 +564,7 @@ h1{font:550 clamp(2rem,4vw,2.75rem)/1.2 system-ui;letter-spacing:-.04em}
 .start-card:hover {background:#f7faff}
 .start-card h2 {font-weight:550;font-size:23px}
 .start-card p {font-size:16px}
+.start-card-arrow {font-weight:400;font-size:23px}
 .intro {padding:42px 0 34px;align-items:center}
 .intro h1 {font-size:clamp(28px,3vw,36px);font-weight:550}
 .eyebrow,.sheet-header label {font-weight:500;color:var(--muted)}
@@ -632,7 +626,8 @@ progress::-moz-progress-bar {background:var(--violet)}
   .start-card {padding:20px}
   .intro {padding:26px 0}
   .start-header {margin-bottom:26px}
-  .start-page {padding-top:24px}
+  .start-header h1 {font-size:30px}
+  .start-page {padding-top:36px}
   .review-list .empty {margin-top:12px}
 }
 @media(max-width:700px){
