@@ -752,6 +752,10 @@ function start(exercises, speakingExercises, writingExercises) {
       { section: 'schreiben', title: 'writingName', icon: '<rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7 8 6 8-6"/>' },
       { section: 'sprechen', title: 'startSpeakingTitle', icon: '<path d="M20 11.5a7.5 7.5 0 0 1-7.5 7.5H6l-3 2 1.4-5.3A7.5 7.5 0 1 1 20 11.5Z"/><path d="M8 11.5h8"/>' },
     ];
+    const examUrl = language === 'de'
+      ? 'https://www.telc.net/sprachpruefungen/deutsch/zertifikat-deutsch-telc-deutsch-b1/'
+      : 'https://www.telc.net/en/language-examinations/certificate-exams/german/certificate-german-telc-german-b1/';
+    const telc = `<a class="start-exam-link" href="${examUrl}">telc</a>`;
     return `
       <section class="start-page" aria-labelledby="start-title">
         <div class="start-header">
@@ -762,7 +766,8 @@ function start(exercises, speakingExercises, writingExercises) {
               <use class="start-logo-trace" href="./bretzel-b1.svg#pretzel-rope"/>
               <use class="start-logo-one" href="./bretzel-b1.svg#pretzel-one"/>
             </svg>
-            <h1 id="start-title">${t('startTitle')}</h1>
+            <h1 id="start-title">${t('startTitle', { telc })}</h1>
+            <p class="start-description">${t('startDescription')}</p>
           </div>
         </div>
         <div class="language-flags" role="group" aria-label="${t('startLanguage')}">
