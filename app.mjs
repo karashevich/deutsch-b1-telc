@@ -143,7 +143,6 @@ function localizePage() {
   document.querySelector('#profile-submit').textContent = t(profile ? 'logout' : googleHosted ? 'googleLogin' : 'login');
   languagePicker.setAttribute('aria-label', t('language'));
   document.querySelector('.brand').setAttribute('aria-label', t('brand'));
-  document.querySelector('#brand-caption').textContent = t('prep');
   document.querySelector('.tabs').setAttribute('aria-label', t('nav'));
   for (const [section, label] of Object.entries(sectionNames)) {
     const link = document.getElementById(section + '-link');
@@ -415,7 +414,6 @@ function mountFocus(app, { section, list, part, progress, language, t, escape: e
   }
   function talk(ex) {
     const card = ex.cards?.[discussionRole];
-    const plan = `<details class="fplan" open><summary>${t('speakingStructure')}</summary><ol lang="de">${ex.structure.map(s=>`<li data-voice-step><span class="voice-step-label">${esc(s)}</span><span class="voice-step-check" hidden> ✓</span><span class="voice-step-status" hidden>${t(part === 3 ? 'voiceStepCompleted' : 'voiceStepCovered')}</span></li>`).join('')}</ol></details>`;
     return `<div class="ftalk" data-speaking-exercise="${esc(ex.id)}">
       <div class="speaking-guide-target" data-speaking-guide="task">
       <h1 lang="de">${esc(part === 3 ? ex.situation : ex.title)}</h1>
@@ -425,7 +423,12 @@ function mountFocus(app, { section, list, part, progress, language, t, escape: e
         <figcaption>${esc(card.source)}</figcaption>
       </figure>` : ''}
       </div>
-      <div class="speaking-guide-target" data-speaking-guide="plan">${plan}</div>
+      <div class="conversation-workspace">
+      <aside class="fplan speaking-guide-target" data-speaking-guide="plan" aria-labelledby="speaking-plan-title" tabindex="0">
+        <h2 id="speaking-plan-title">${t('speakingStructure')}</h2>
+        <ol lang="de">${ex.structure.map(s=>`<li data-voice-step><span class="voice-step-label">${esc(s)}</span><span class="voice-step-check" hidden> ✓</span><span class="voice-step-status" hidden>${t(part === 3 ? 'voiceStepCompleted' : 'voiceStepCovered')}</span></li>`).join('')}</ol>
+      </aside>
+      <div class="conversation-practice">
       <div class="speaking-guide-target" data-speaking-guide="voice">
       ${!profile ? `<div class="voice-login">
         <p>${t('voiceLogin')}</p>
@@ -440,8 +443,10 @@ function mountFocus(app, { section, list, part, progress, language, t, escape: e
             <button class="primary" data-voice-retry hidden>${t('voiceRetry')}</button>
           </div>
         </div>
-        <ol class="speaking-turns" data-voice-turns aria-label="${t('voiceTranscript')}" aria-live="polite"></ol>
-        <p class="fcaption">${t('voiceHint')}</p>
+        <div class="voice-dialogue">
+          <ol class="speaking-turns" data-voice-turns aria-label="${t('voiceTranscript')}" aria-live="polite"></ol>
+          <p class="fcaption">${t('voiceHint')}</p>
+        </div>
         <label><input type="checkbox" id="voice-show-partner-text" ${progress.hidePartnerText?'':'checked'}> ${t('voiceShowPartnerText')}</label>
         <button class="flink" data-voice-reset>${t('voiceReset')}</button>
       </section>`}
@@ -449,6 +454,8 @@ function mountFocus(app, { section, list, part, progress, language, t, escape: e
       <details><summary>${t('speakingPhrases')}</summary><ul lang="de">${ex.phrases.map(s=>`<li>${esc(s)}</li>`).join('')}</ul></details>
       ${ex.dialogue ? `<details><summary>${t('speakingDialogue')}</summary><ol class="speaking-turns">${ex.dialogue.map(({speaker,text})=>
         `<li class="speaking-turn speaking-turn-${speaker.toLowerCase()}" lang="de">${speaker} · ${esc(text)}</li>`).join('')}</ol></details>` : ''}
+      </div>
+      </div>
     </div>`;
   }
   function select(index) {
@@ -603,8 +610,6 @@ function start(exercises, speakingExercises, writingExercises) {
       <button type="button" class="secondary" data-speaking-guide-next>${t(voice ? 'speakingGuideDone' : 'speakingGuideRead')}</button>
     </div>`);
     if (!scroll) return;
-    const plan = target.querySelector('details');
-    if (plan) plan.open = true;
     const heading = target.querySelector('.speaking-guide-prompt h3');
     heading.focus({ preventScroll: true });
     target.scrollIntoView({ block: 'start' });
@@ -743,7 +748,7 @@ function start(exercises, speakingExercises, writingExercises) {
     const examUrl = language === 'de'
       ? 'https://www.telc.net/sprachpruefungen/deutsch/zertifikat-deutsch-telc-deutsch-b1/'
       : 'https://www.telc.net/en/language-examinations/certificate-exams/german/certificate-german-telc-german-b1/';
-    const telc = `<a class="start-exam-link" href="${examUrl}">telc</a>`;
+    const exam = `<a class="start-exam-link" href="${examUrl}" lang="de">telc Deutsch B1</a>`;
     return `
       <section class="start-page" aria-labelledby="start-title">
         <div class="start-header">
@@ -754,8 +759,8 @@ function start(exercises, speakingExercises, writingExercises) {
               <use class="start-logo-trace" href="./bretzel-b1.svg#pretzel-rope"/>
               <use class="start-logo-one" href="./bretzel-b1.svg#pretzel-one"/>
             </svg>
-            <h1 id="start-title">${t('startTitle', { telc })}</h1>
-            <p class="start-description">${t('startDescription')}</p>
+            <h1 id="start-title" lang="en">B1 Exam</h1>
+            <p class="start-description">${t('startDescription', { exam })}</p>
           </div>
         </div>
         <div class="language-flags" role="group" aria-label="${t('startLanguage')}">
@@ -769,7 +774,6 @@ function start(exercises, speakingExercises, writingExercises) {
               </span>
               <h2>${t(title)}</h2>
               <p>${sectionTime(section)}</p>
-              <span class="start-card-arrow" aria-hidden="true">→</span>
             </a>`).join('')}
         </div>
       </section>`;
