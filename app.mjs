@@ -2,7 +2,8 @@ import { STORAGE_KEY, emptyProgress, assignWord, recordAttempt, recordReview } f
 
 import { message, supportedLanguage } from './i18n.mjs';
 import { onboarding, voiceOnboarding } from './onboarding.mjs';
-import { choiceFiles, languageElementsFile, writingFile, speakingFiles, speakingExercisesFrom } from './exercises.mjs';
+import { choiceFiles, languageElementsFile, writingFile, speakingFiles, speakingExercisesFrom, listeningExamFiles } from './exercises.mjs';
+import { getListeningRoute, mountListening } from './listening/browser.mjs';
 import { mountVoicePractice } from './voice/browser.mjs';
 import { defaultPartnerVoice, partnerVoices } from './voice/voices.mjs';
 
@@ -78,7 +79,7 @@ const t = (key, values) => message(language, key, values);
 // Storage keys still use the original exam numbers so existing attempts remain valid.
 const gapNumber = (number) => number - 30;
 
-const sectionNames = { lesen: 'readingBlock', hoeren: 'listeningName', schreiben: 'writingName', sprechen: 'startSpeakingTitle' };
+const sectionNames = { lesen: 'startReadingTitle', hoeren: 'listeningName', schreiben: 'writingName', sprechen: 'startSpeakingTitle' };
 const sectionTimes = {
   lesen: ['minutes', 90],
   hoeren: ['approxMinutes', 30],
@@ -90,11 +91,11 @@ const sectionTime = (section) => {
   return t(key, { number });
 };
 const writtenParts = {
-  'lesen-1': { group: 'startReadingTitle', part: 1, title: 'readingPart1', intro: 'matchHeadings', minutes: 15 },
-  lesen: { group: 'startReadingTitle', part: 2, title: 'readingPart2', intro: 'readingIntro', minutes: 30, selection: 'activeReading' },
-  'lesen-3': { group: 'startReadingTitle', part: 3, title: 'readingPart3', intro: 'matchAds', minutes: 25 },
-  'practice-1': { group: 'wordsName', part: 1, title: 'languagePart1', intro: 'chooseGrammar', minutes: 10 },
-  practice: { group: 'wordsName', part: 2, title: 'languagePart2', minutes: 10 },
+  'lesen-1': { group: 'startReadingTitle', part: 1, title: 'readingPart1', intro: 'matchHeadings' },
+  lesen: { group: 'startReadingTitle', part: 2, title: 'readingPart2', intro: 'readingIntro', selection: 'activeReading' },
+  'lesen-3': { group: 'startReadingTitle', part: 3, title: 'readingPart3', intro: 'matchAds' },
+  'practice-1': { group: 'wordsName', part: 1, title: 'languagePart1', intro: 'chooseGrammar' },
+  practice: { group: 'wordsName', part: 2, title: 'languagePart2' },
 };
 const partTitle = (route) => {
   const { group, part } = writtenParts[route];
@@ -103,19 +104,17 @@ const partTitle = (route) => {
 
 function writtenNavigation(currentRoute) {
   return `<nav class="written-nav" aria-label="${t('readingBlock')}">
-    <p>${t('sharedMinutes', { time: sectionTime('lesen') })} · ${t('suggestedTime')}</p>
     <div class="written-groups">
       ${['startReadingTitle', 'wordsName'].map(group => `<section>
         <h2>${t(group)}</h2>
         <ul>${Object.entries(writtenParts).filter(([, part]) => part.group === group)
           .map(([route, part]) => `<li><a href="#${route}" ${route === currentRoute ? 'aria-current="page"' : ''}>
-            ${t('part')} ${part.part} · ${t(part.title)}<small>${t('minutes', { number: part.minutes })}</small>
+            ${t('part')} ${part.part} · ${t(part.title)}
           </a></li>`).join('')}</ul></section>`).join('')}
     </div>
   </nav>`;
 }
 const speakingRoutes = new Map([['talk', 1], ['sprechen', 1], ['talk-2', 2], ['talk-3', 3]]);
-const speakingPartMinutes = [3, 6, 6];
 const speakingGuideSteps = [
   { target: 'task', title: 'speakingGuideTask' },
   { target: 'plan', title: 'speakingGuidePlan' },
@@ -146,9 +145,7 @@ function localizePage() {
   document.querySelector('#brand-caption').textContent = t('prep');
   document.querySelector('.tabs').setAttribute('aria-label', t('nav'));
   for (const [section, label] of Object.entries(sectionNames)) {
-    const link = document.getElementById(section + '-link');
-    link.querySelector('span').textContent = t(label);
-    link.querySelector('small').textContent = sectionTime(section);
+    document.getElementById(section + '-link').textContent = t(label);
   }
   document.querySelector('#review-label').textContent = t('review');
   document.querySelector('#storage-note').textContent = t(storageAvailable ? 'saved' : 'unsaved');
@@ -329,7 +326,7 @@ function mountFocus(app, { section, list, part, progress, language, t, escape: e
     const ex = list[pos];
     const speakingNav = speaking ? `<nav class="speaking-parts" aria-label="${t('startSpeakingTitle')}">
       ${[1, 2, 3].map(number => `<a href="#talk${number === 1 ? '' : '-' + number}" ${number === part ? 'aria-current="page"' : ''}>
-        <small>${t('part')} ${number} · ${t('speakingMinutes', { number: speakingPartMinutes[number - 1] })}</small>
+        <small>${t('part')} ${number}</small>
         <span>${t('speakingPart' + number)}</span>
       </a>`).join('')}
     </nav>` : writtenNavigation('lesen');
@@ -517,12 +514,18 @@ function mountFocus(app, { section, list, part, progress, language, t, escape: e
   return ()=>{controller.abort();cleanup()};
 }
 
-const [languageElements, writing, ...groups] = await Promise.allSettled([
+const [languageElements, writing, listening, ...groups] = await Promise.allSettled([
   loadExercises(languageElementsFile),
   loadExercises(writingFile),
+  Promise.allSettled(listeningExamFiles.map(async file => {
+    const response = await fetch(file);
+    if (!response.ok) throw new Error('Listening exam unavailable');
+    return response.json();
+  })),
   ...Object.values(choiceFiles).map(loadExercises),
   ...speakingFiles.map((file, index) => loadSpeaking(file, index + 1)),
 ]);
+const listeningExams = listening.value?.map(result => result.value) ?? [];
 const questionsOf = (exercise) => exercise?.questions ?? exercise?.gaps ?? [];
 
 const choiceRoutes = Object.keys(choiceFiles);
@@ -544,11 +547,13 @@ function start(exercises, speakingExercises, writingExercises) {
   let choiceRoute;
   let choiceExercises = [];
   let currentChoice;
+  let selectedGrammarGap = null;
 
   function choiceSelectionKey(route) {
     return writtenParts[route].selection ?? route;
   }
   let disposeVoice;
+  let disposeListening;
   let writingPosition = Math.max(0, writingExercises.findIndex(({ id }) => id === progress.activeWriting));
   let selected = null;
   let reviewKey = null;
@@ -632,11 +637,6 @@ function start(exercises, speakingExercises, writingExercises) {
     const title = written ? `${partTitle(onboardingPart)} · ${t(written.title)}`
       : speakingPart ? `${t('part')} ${speakingPart} · ${t('speakingPart' + speakingPart)}`
       : t(sectionNames[onboardingPart]);
-    const time = written ? t('onboardingWrittenTime', {
-      time: t('approxMinutes', { number: written.minutes }), total: sectionTime('lesen'),
-    }) : speakingPart ? t('onboardingSpeakingTime', {
-      time: t('approxMinutes', { number: speakingPartMinutes[speakingPart - 1] }),
-    }) : sectionTime(onboardingPart);
     const [strategy, ...steps] = onboarding[onboardingPart][language];
     const hasSpeakingGuide = speakingPart && app.querySelector('[data-speaking-guide="task"]');
     if (speakingPart) {
@@ -650,7 +650,6 @@ function start(exercises, speakingExercises, writingExercises) {
         <h2 id="onboarding-title" tabindex="-1">${escape(title)}</h2>
         <button type="button" class="onboarding-dismiss" data-onboarding-dismiss aria-label="${escape(t('onboardingClose'))}" title="${escape(t('onboardingClose'))}">×</button>
       </header>
-      <p class="onboarding-time">${escape(time)}</p>
       <div class="onboarding-body">
         <div><h3>${t('onboardingExam')}</h3><p>${localizeControls(strategy)}</p></div>
         <div><h3>${t(listening ? 'onboardingListeningParts' : 'onboardingPractice')}</h3>
@@ -694,8 +693,9 @@ function start(exercises, speakingExercises, writingExercises) {
     const hash = route === 'words' ? 'practice' : route || 'start';
     const part = speakingRoutes.get(hash);
     const focus = part ? 'sprechen' : hash === 'read' ? 'lesen' : undefined;
+    const listeningRoute = getListeningRoute(hash);
     const writtenRoute = Object.hasOwn(writtenParts, hash) ? hash : undefined;
-    activeSection = focus ?? (writtenRoute ? 'lesen' : sections.includes(hash) ? hash : 'start');
+    activeSection = focus ?? (listeningRoute ? 'hoeren' : writtenRoute ? 'lesen' : sections.includes(hash) ? hash : 'start');
     onboardingPart = part ? (part === 1 ? 'talk' : hash) : writtenRoute ?? (focus === 'lesen' ? 'lesen' : activeSection);
     if (!Object.hasOwn(onboarding, onboardingPart)) onboardingPart = undefined;
     choiceRoute = Object.hasOwn(choiceGroups, hash) ? hash : undefined;
@@ -713,6 +713,8 @@ function start(exercises, speakingExercises, writingExercises) {
     else home.removeAttribute('aria-current');
     disposeVoice?.();
     disposeVoice = undefined;
+    disposeListening?.();
+    disposeListening = undefined;
     document.querySelector('#review-count').textContent = pending().length;
     if (hash === 'practice' && current?.id !== progress.active && progress.active) {
       current = exercises.find(x => x.id === progress.active) ?? current;
@@ -731,8 +733,9 @@ function start(exercises, speakingExercises, writingExercises) {
     if (activeSection === 'start') app.innerHTML = renderStart(drawLogo);
     else if (activeSection === 'review' && byId.size) app.innerHTML = renderReview();
     else if (currentChoice) app.innerHTML = writtenNavigation(choiceRoute) + renderChoiceExercise();
-    else if (activeSection === 'hoeren') app.innerHTML = `<section class="intro"><div><h1>${t('listeningName')}</h1>
-      <p class="intro-copy">${sectionTime('hoeren')} · ${t('listeningUnavailable')}</p></div></section>`;
+    else if (listeningRoute) {
+      disposeListening = mountListening(app, { exams: listeningExams, ...listeningRoute, progress, save, language, t, escape });
+    }
     else if (activeSection === 'schreiben' && writingExercises.length) app.innerHTML = renderWriting(writingAnswerOpen);
     else if (writtenRoute === 'practice' && current) app.innerHTML = writtenNavigation('practice') + renderExercise();
     else app.innerHTML = (writtenRoute ? writtenNavigation(writtenRoute) : '') + `<p class="load-error" role="alert">${t('loadError')}</p>`;
@@ -741,10 +744,10 @@ function start(exercises, speakingExercises, writingExercises) {
 
   function renderStart(drawLogo) {
     const cards = [
-      { section: 'lesen', title: 'readingBlock', icon: '<path d="M12 6v14m0-14c-3-3-7-3-10-2v14c3-1 7-1 10 2 3-3 7-3 10-2V4c-3-1-7-1-10 2Z"/>' },
-      { section: 'hoeren', title: 'listeningName', icon: '<path d="M4 14v-2a8 8 0 0 1 16 0v2M4 14a2 2 0 0 1 2-2h1v7H6a2 2 0 0 1-2-2Zm16 0a2 2 0 0 0-2-2h-1v7h1a2 2 0 0 0 2-2Z"/>' },
-      { section: 'schreiben', title: 'writingName', icon: '<rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7 8 6 8-6"/>' },
-      { section: 'sprechen', title: 'startSpeakingTitle', icon: '<path d="M20 11.5a7.5 7.5 0 0 1-7.5 7.5H6l-3 2 1.4-5.3A7.5 7.5 0 1 1 20 11.5Z"/><path d="M8 11.5h8"/>' },
+      { section: 'lesen', details: ['examReading', 'examLanguageElements'], icon: '<path d="M12 6v14m0-14c-3-3-7-3-10-2v14c3-1 7-1 10 2 3-3 7-3 10-2V4c-3-1-7-1-10 2Z"/>' },
+      { section: 'hoeren', details: ['examListening'], icon: '<path d="M4 14v-2a8 8 0 0 1 16 0v2M4 14a2 2 0 0 1 2-2h1v7H6a2 2 0 0 1-2-2Zm16 0a2 2 0 0 0-2-2h-1v7h1a2 2 0 0 0 2-2Z"/>' },
+      { section: 'schreiben', details: ['examWriting'], icon: '<rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7 8 6 8-6"/>' },
+      { section: 'sprechen', details: ['examSpeaking'], icon: '<path d="M20 11.5a7.5 7.5 0 0 1-7.5 7.5H6l-3 2 1.4-5.3A7.5 7.5 0 1 1 20 11.5Z"/><path d="M8 11.5h8"/>' },
     ];
     const examUrl = language === 'de'
       ? 'https://www.telc.net/sprachpruefungen/deutsch/zertifikat-deutsch-telc-deutsch-b1/'
@@ -768,13 +771,16 @@ function start(exercises, speakingExercises, writingExercises) {
           ${Array.from(languagePicker.options,({value,text,dataset})=>`<button data-lang="${value}" lang="${value}" aria-pressed="${language===value}"><span aria-hidden="true">${dataset.flag}</span>${escape(text.replace(dataset.flag,'').trim())}</button>`).join('')}
         </div>
         <div class="start-cards">
-          ${cards.map(({ section, title, icon }) => `
+          ${cards.map(({ section, details, icon }) => `
             <a class="sheet start-card" href="#${({ lesen: 'lesen-1', sprechen: 'talk' })[section] ?? section}">
               <span class="start-card-icon" aria-hidden="true">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">${icon}</svg>
               </span>
-              <h2>${t(title)}</h2>
-              <p>${sectionTime(section)}</p>
+              <h2>${t(sectionNames[section])}</h2>
+              <div class="start-card-details">
+                <p class="start-card-time">${sectionTime(section)}</p>
+                ${details.map(key => `<p>${t(key)}</p>`).join('')}
+              </div>
               <span class="start-card-arrow" aria-hidden="true">→</span>
             </a>`).join('')}
         </div>
@@ -853,6 +859,8 @@ function start(exercises, speakingExercises, writingExercises) {
     const attempt = progress.exercises[id] ?? {};
     const answers = attempt.answers ?? {};
     const checked = attempt.result !== undefined;
+    const grammar = currentChoice.materialType === 'grammar';
+    const activeGap = grammar && !checked && questions.find(({ number }) => number === selectedGrammarGap);
     const total = questions.length;
     const position = choiceExercises.indexOf(currentChoice);
     const finished = choiceExercises.filter(({ id }) => progress.exercises[id]?.best !== undefined).length;
@@ -870,29 +878,57 @@ function start(exercises, speakingExercises, writingExercises) {
           <progress aria-label="${t('completed')}" value="${finished}" max="${choiceExercises.length}"></progress>
         </div>
       </section>
-      <div class="workspace reading-workspace">
+      <div class="workspace reading-workspace${grammar ? ' grammar grammar-choice' : ''}">
         <article class="sheet reading-article">
           <div class="sheet-header">
             <label for="reading-exercise">${t('exercise', { number: position + 1, total: choiceExercises.length })}</label>
             <select id="reading-exercise" lang="de">${choices}</select>
           </div>
           <h2 lang="de">${escape(title)}</h2>
-          ${exerciseMaterial(currentChoice, checked)}
+          ${grammar ? grammarText(currentChoice, answers, checked) : exerciseMaterial(currentChoice, checked)}
         </article>
-        <section class="bank reading-questions" aria-labelledby="questions-title">
-          <div class="bank-heading"><h2 id="questions-title" tabindex="-1">${t(checked ? 'result' : choiceRoute === 'practice-1' ? 'answerOptions' : 'readingQuestions')}</h2>
+        <section class="bank reading-questions" aria-labelledby="questions-title" ${grammar ? 'data-grammar-panel' : ''}>
+          <div class="bank-heading"><h2 id="questions-title" tabindex="-1">${activeGap ? t('grammarGapOptions', { number: activeGap.number }) : t(checked ? 'result' : grammar ? 'answerOptions' : 'readingQuestions')}</h2>
             <strong id="reading-count">${checked ? `${attempt.result} / ${total}` : t('answered', { number: Object.keys(answers).length, total })}</strong></div>
           ${checked ? `<p>${t(attempt.result === total ? 'readingPerfect' : 'added')}</p>` : ''}
-          ${questions.map((question) => readingQuestion(question, answers[question.number], checked, currentChoice)).join('')}
+          ${grammar && !checked ? grammarOptions(activeGap, answers)
+            : questions.map((question) => readingQuestion(question, answers[question.number], checked, currentChoice)).join('')}
           <div class="actions">
             ${checked ? `
               ${position < choiceExercises.length - 1 ? `<button class="primary" data-reading-next>${t('next')}</button>` : ''}
               <button class="secondary" data-reading-retry>${t('retry')}</button>
               ${pending().length ? `<a class="text-link" href="#review">${t('reviewErrors')}</a>` : ''}` :
-              `<button class="primary" data-reading-check ${Object.keys(answers).length === total ? '' : 'disabled'}>${t('check')}</button>`}
+              `<button class="primary" data-reading-check ${Object.keys(answers).length === total ? '' : 'disabled'}>${t('check')}</button>
+              ${activeGap && answers[activeGap.number] ? `<button class="secondary" data-grammar-clear>${t('clear')}</button>` : ''}
+              ${activeGap ? `<button class="secondary" data-grammar-close>${t('closeOptions')}</button>` : ''}`}
           </div>
         </section>
       </div>`;
+  }
+
+  function grammarOptions(gap, answers) {
+    if (!gap) return `<p>${t('pickGap')}</p>`;
+    return `<div class="words grammar-options" lang="de">${Object.entries(gap.options).map(([key, option]) =>
+      `<button type="button" class="word" data-grammar-option="${escape(key)}" aria-pressed="${answers[gap.number] === key}">
+        ${escape(key)}) ${escape(option)}
+      </button>`).join('')}</div>`;
+  }
+
+  function grammarText(exercise, answers, checked) {
+    return `<div class="letter" lang="de">${paragraphs(exercise.text, number => {
+      const gap = exercise.questions.find(question => question.number === number);
+      if (!gap) return `<mark class="choice-gap">(${number}) …</mark>`;
+      const chosen = answers[number];
+      const word = gap.options[checked ? gap.answer : chosen];
+      const correct = chosen === gap.answer;
+      const active = selectedGrammarGap === number;
+      const resultClass = !checked ? '' : correct ? ' correct' : ' incorrect';
+      const label = `${t('gap', { number })}${word ? `, ${word}` : ''}${checked ? `, ${t(correct ? 'right' : 'wrong')}` : ''}`;
+      return `<button type="button" class="gap${active ? ' active' : ''}${resultClass}"
+        data-grammar-gap="${number}" aria-label="${escape(label)}" ${checked ? 'disabled' : `aria-pressed="${active}"`}>
+        <span>${number}</span>${word ? escape(word) : ''}
+      </button>`;
+    })}</div>`;
   }
 
   function exerciseMaterial(exercise, checked = false) {
@@ -916,8 +952,12 @@ function start(exercises, speakingExercises, writingExercises) {
     const { number, prompt, answer } = question;
     const options = questionOptions(question, exercise);
     const matching = Boolean(exercise.material);
-    const feedback = checked ? `<p class="reading-evidence">${t(matching || exercise.materialType === 'grammar' ? 'answerClue' : 'readingEvidence')}
-      <q lang="de">${escape(question.evidence)}</q></p>` : '';
+    const explanation = question.explanations?.[language];
+    const feedback = !checked ? '' : explanation ? `<div class="reading-evidence">
+      <p><strong>${t('answerClue')}</strong> ${escape(explanation)}</p>
+      <p><q lang="de">${escape(question.evidence)}</q></p>
+    </div>` : `<p class="reading-evidence">${t(matching || exercise.materialType === 'grammar' ? 'answerClue' : 'readingEvidence')}
+      <q lang="de">${escape(question.evidence)}</q></p>`;
     if (matching) return `<div class="reading-question match-question">
       <label for="match-${number}" lang="de">${number}. ${escape(prompt)}</label>
       <select id="match-${number}" data-reading-answer="${number}" ${checked ? 'disabled' : ''}>
@@ -1110,32 +1150,50 @@ function start(exercises, speakingExercises, writingExercises) {
       render();
       app.querySelector('#writing-exercise').focus();
     } else if (target.dataset.readingAnswer) {
-      const { id, questions } = currentChoice;
-      const attempt = progress.exercises[id] ?? {};
-      const answers = { ...attempt.answers };
       const numberKey = target.dataset.readingAnswer;
-      if (target.value) answers[numberKey] = target.value;
-      else delete answers[numberKey];
-      progress.exercises[id] = { ...attempt, answers };
-      progress[choiceSelectionKey(choiceRoute)] = id;
-      save();
+      const answers = saveChoiceAnswer(numberKey, target.value);
       if (currentChoice.material) {
         render();
         app.querySelector(`#match-${numberKey}`).focus();
         return;
       }
       const number = Object.keys(answers).length;
-      app.querySelector('#reading-count').textContent = t('answered', { number, total: questions.length });
-      app.querySelector('[data-reading-check]').disabled = number !== questions.length;
+      const total = currentChoice.questions.length;
+      app.querySelector('#reading-count').textContent = t('answered', { number, total });
+      app.querySelector('[data-reading-check]').disabled = number !== total;
     }
   });
 
+  function saveChoiceAnswer(number, value) {
+    const { id } = currentChoice;
+    const attempt = progress.exercises[id] ?? {};
+    const answers = { ...attempt.answers };
+    if (value) answers[number] = value;
+    else delete answers[number];
+    progress.exercises[id] = { ...attempt, answers };
+    progress[choiceSelectionKey(choiceRoute)] = id;
+    save();
+    return answers;
+  }
+
   function openChoiceExercise(exercise) {
+    selectedGrammarGap = null;
     currentChoice = exercise;
     progress[choiceSelectionKey(choiceRoute)] = exercise.id;
     save();
     render();
     app.querySelector('#reading-exercise').focus();
+  }
+
+  function focusGrammarGap(complete = false) {
+    const gap = app.querySelector(`[data-grammar-gap="${selectedGrammarGap}"]`);
+    const panel = app.querySelector('[data-grammar-panel]');
+    const { top, bottom } = gap.getBoundingClientRect();
+    const visibleBottom = getComputedStyle(panel).position === 'fixed'
+      ? panel.getBoundingClientRect().top : window.innerHeight;
+    if (top < 12) window.scrollBy(0, top - 12);
+    else if (bottom > visibleBottom - 12) window.scrollBy(0, bottom - visibleBottom + 12);
+    panel.querySelector(complete ? '[data-reading-check]' : '[data-grammar-option]').focus({ preventScroll: true });
   }
 
   app.addEventListener('click', (event) => {
@@ -1180,17 +1238,40 @@ function start(exercises, speakingExercises, writingExercises) {
       picker.selectedIndex = (writingPosition + 1) % writingExercises.length;
       picker.dispatchEvent(new Event('change', { bubbles: true }));
       window.scrollTo(0, 0);
+    } else if (action.grammarGap) {
+      selectedGrammarGap = Number(action.grammarGap);
+      render();
+      focusGrammarGap();
+    } else if (action.grammarOption) {
+      const answers = saveChoiceAnswer(selectedGrammarGap, action.grammarOption);
+      const { questions } = currentChoice;
+      const next = questions.find(({ number }) => number > selectedGrammarGap && !answers[number])
+        ?? questions.find(({ number }) => !answers[number]);
+      if (next) selectedGrammarGap = next.number;
+      render();
+      focusGrammarGap(!next);
+    } else if ('grammarClear' in action) {
+      saveChoiceAnswer(selectedGrammarGap, null);
+      render();
+      focusGrammarGap();
+    } else if ('grammarClose' in action) {
+      const number = selectedGrammarGap;
+      selectedGrammarGap = null;
+      render();
+      app.querySelector(`[data-grammar-gap="${number}"]`).focus({ preventScroll: true });
     } else if ('readingCheck' in action) {
+      selectedGrammarGap = null;
       recordAttempt(progress, currentChoice, progress.exercises[currentChoice.id].answers);
       save();
       render();
       app.querySelector('#questions-title').focus();
     } else if ('readingRetry' in action) {
+      selectedGrammarGap = null;
       const { id } = currentChoice;
       progress.exercises[id] = { best: progress.exercises[id].best, answers: {} };
       save();
       render();
-      app.querySelector('[data-reading-answer]').focus();
+      app.querySelector('[data-grammar-gap], [data-reading-answer]').focus();
     } else if ('readingNext' in action) {
       openChoiceExercise(choiceExercises[choiceExercises.indexOf(currentChoice) + 1]);
     } else if (action.gap) {
@@ -1259,6 +1340,7 @@ function start(exercises, speakingExercises, writingExercises) {
   });
   window.addEventListener('hashchange', () => {
     const previousSection = activeSection;
+    selectedGrammarGap = null;
     reviewKey = null;
     reviewResult = null;
     render();
@@ -1267,6 +1349,8 @@ function start(exercises, speakingExercises, writingExercises) {
       const heading = app.querySelector('h1');
       heading?.setAttribute('tabindex', '-1');
       heading?.focus();
+    } else if (activeSection === 'hoeren') {
+      app.querySelector('#listening-part-heading')?.focus({ preventScroll: true });
     }
   });
   refresh = ({ profileChanged = false } = {}) => {
@@ -1274,6 +1358,7 @@ function start(exercises, speakingExercises, writingExercises) {
       current = exercises.find(({ id }) => id === progress.active) ?? exercises[0];
       writingPosition = Math.max(0, writingExercises.findIndex(({ id }) => id === progress.activeWriting));
       selected = null;
+      selectedGrammarGap = null;
       reviewKey = null;
       reviewResult = null;
     }

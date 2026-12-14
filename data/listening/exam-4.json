@@ -1,0 +1,344 @@
+{
+  "id": "exam-4",
+  "parts": [
+    {
+      "intro": "Wir wollten von fünf Personen wissen, worauf sie bei einem Wochenendausflug achten.",
+      "clips": [
+        {
+          "number": 41,
+          "lines": [
+            [
+              "Amelie",
+              "Wenn ich am Wochenende rausfahre, suche ich mir am liebsten einen Ort, den ich mit dem Zug erreichen kann. Dann können alle mitkommen, auch meine Schwester, die kein Auto hat. Wir nehmen etwas zu essen mit und müssen uns vor Ort um nichts mehr kümmern."
+            ]
+          ]
+        },
+        {
+          "number": 42,
+          "lines": [
+            [
+              "Markus",
+              "Ich entscheide meistens erst am Samstagmorgen, was ich mache. Wenn es schön ist, gehe ich wandern. Wenn es regnet, suche ich ein Museum. Früher habe ich schon am Montag alles geplant. Jetzt macht es mir mehr Spaß, auf das Wetter und meine Laune zu hören."
+            ]
+          ]
+        },
+        {
+          "number": 43,
+          "lines": [
+            [
+              "Amelie",
+              "Mit unseren beiden kleinen Kindern sind lange Fahrten anstrengend. Deshalb suchen wir Spielplätze und Parks in der Nähe. Es muss auch nicht jedes Mal ein neuer Ort sein. Unsere Kinder freuen sich, wenn sie einen Platz wiedererkennen und dort schon wissen, wo sie spielen können."
+            ]
+          ]
+        },
+        {
+          "number": 44,
+          "lines": [
+            [
+              "Markus",
+              "Bei Ausflügen habe ich früher immer einen Rucksack voller Essen mitgenommen. Jetzt gehe ich lieber irgendwo vor Ort essen. So entdecke ich manchmal ein kleines Restaurant, das ich sonst nie besucht hätte. Für mich gehört das inzwischen genauso zum Ausflug wie der Spaziergang."
+            ]
+          ]
+        },
+        {
+          "number": 45,
+          "lines": [
+            [
+              "Amelie",
+              "Ich fahre gern früh los, wenn sonst noch kaum jemand unterwegs ist. Meine Freunde nennen das verrückt, aber ich genieße die Ruhe. Gegen Mittag bin ich oft schon wieder zu Hause. Dann habe ich den Rest des Tages noch für andere Dinge."
+            ]
+          ]
+        }
+      ],
+      "questions": [
+        [
+          41,
+          "Die Sprecherin möchte Ausflugsziele gern mit dem Zug erreichen.",
+          true,
+          "So kann auch ihre Schwester ohne Auto mitkommen."
+        ],
+        [
+          42,
+          "Der Sprecher plant sein Ziel meistens schon am Anfang der Woche.",
+          false,
+          "Er entscheidet meist spontan am Samstagmorgen."
+        ],
+        [
+          43,
+          "Die Familie der Sprecherin besucht gern vertraute Ziele in der Nähe.",
+          true,
+          "Die Kinder mögen bekannte Plätze, und lange Fahrten sind anstrengend."
+        ],
+        [
+          44,
+          "Der Sprecher nimmt zu Ausflügen am liebsten sein eigenes Essen mit.",
+          false,
+          "Früher tat er das. Heute probiert er lieber Restaurants vor Ort aus."
+        ],
+        [
+          45,
+          "Die Sprecherin fährt früh los, weil sie dann mehr Ruhe hat.",
+          true,
+          "Sie genießt es, unterwegs zu sein, bevor viele andere losfahren."
+        ]
+      ]
+    },
+    {
+      "clips": [
+        {
+          "lines": [
+            [
+              "Amelie",
+              "Heute geht es bei uns um das Sommerkino im Rathausgarten. Herr Vogt, wie kam es zu der Idee?"
+            ],
+            [
+              "Markus",
+              "Eigentlich wollten wir letzten Sommer einen Film auf dem Marktplatz zeigen. Dort war es abends aber zu laut. Die Stadt hat uns dann den Rathausgarten angeboten. Da hört man den Verkehr kaum."
+            ],
+            [
+              "Amelie",
+              "An welchen Tagen zeigen Sie Filme?"
+            ],
+            [
+              "Markus",
+              "Jeden zweiten Freitag von Juni bis August. Das Gartentor öffnet um achtzehn Uhr dreißig. Der Film beginnt erst, wenn es dunkel genug ist, meistens gegen neun."
+            ],
+            [
+              "Amelie",
+              "Was passiert bei Regen?"
+            ],
+            [
+              "Markus",
+              "Dann ziehen wir in die Aula der Schule neben dem Rathaus um. Die Karten behalten ihre Gültigkeit. Bis sechzehn Uhr steht auf unserer Internetseite, wo die Vorstellung stattfindet."
+            ],
+            [
+              "Amelie",
+              "Muss man die Karten im Voraus kaufen?"
+            ],
+            [
+              "Markus",
+              "Nein. Ein Teil der Karten bleibt an der Abendkasse. Wer sich einen Platz sichern will, kann aber online buchen. Die Buchung kostet genauso viel wie der Kauf am Eingang."
+            ],
+            [
+              "Amelie",
+              "Kann man sich einen besonderen Sitzplatz aussuchen?"
+            ],
+            [
+              "Markus",
+              "Die Plätze sind frei wählbar. Für Menschen, die schlecht laufen können, halten wir ein paar Stühle in der ersten Reihe frei. Man kann uns dafür vorher anrufen."
+            ],
+            [
+              "Amelie",
+              "Planen Sie auch etwas für Familien mit Kindern?"
+            ],
+            [
+              "Markus",
+              "Ja. Einmal im Monat gibt es am Sonntag einen Kinderfilm am frühen Nachmittag. Den zeigen wir immer in der Schulaula, weil man den Garten tagsüber nicht abdunkeln kann."
+            ],
+            [
+              "Amelie",
+              "Darf man eigene Getränke mitbringen?"
+            ],
+            [
+              "Markus",
+              "Wasser in einer Flasche ist erlaubt. Andere Getränke gibt es am Stand im Garten. Das Essen dürfen die Gäste gerne selbst mitbringen. Nur einen Grill dürfen sie natürlich nicht aufstellen."
+            ],
+            [
+              "Amelie",
+              "Was ist mit Decken, wenn es kühl wird?"
+            ],
+            [
+              "Markus",
+              "Wir haben ein paar Decken zum Ausleihen. Im letzten Sommer waren sie schnell weg. Wer leicht friert, sollte deshalb eine eigene mitbringen."
+            ],
+            [
+              "Amelie",
+              "Wie kommt man am besten hin?"
+            ],
+            [
+              "Markus",
+              "Mit dem Bus. Die Haltestelle Rathaus ist direkt vor dem Eingang. Wer mit dem Fahrrad kommt, kann es kostenlos hinter der Schule abstellen. Am Rathaus selbst gibt es kaum Parkplätze für Autos."
+            ],
+            [
+              "Amelie",
+              "Und wer entscheidet, welche Filme laufen?"
+            ],
+            [
+              "Markus",
+              "Zwei Termine im August haben wir noch frei. Für diese Termine können die Besucher bis Ende Juni online über die Filme abstimmen. Die anderen Filme stehen schon fest."
+            ]
+          ],
+          "speakers": {
+            "Amelie": "Moderatorin",
+            "Markus": "Gast"
+          }
+        }
+      ],
+      "questions": [
+        [
+          46,
+          "Das Sommerkino findet wie ursprünglich geplant auf dem Marktplatz statt.",
+          false,
+          "Der Platz war zu laut. Das Kino ist im Rathausgarten."
+        ],
+        [
+          47,
+          "Die Besucher können ab halb sieben in den Garten.",
+          true,
+          "Das Gartentor öffnet um achtzehn Uhr dreißig."
+        ],
+        [
+          48,
+          "Bei Regen gilt die gekaufte Karte auch in der Schule.",
+          true,
+          "Die Vorstellung zieht in die Schulaula um und die Karte bleibt gültig."
+        ],
+        [
+          49,
+          "Online sind die Karten billiger als an der Abendkasse.",
+          false,
+          "Die Karten kosten auf beiden Wegen gleich viel."
+        ],
+        [
+          50,
+          "Für Personen mit Gehproblemen gibt es reservierte Plätze.",
+          true,
+          "Einige Stühle in der ersten Reihe werden für sie freigehalten."
+        ],
+        [
+          51,
+          "Die Kinderfilme werden am Nachmittag im Garten gezeigt.",
+          false,
+          "Sie finden am Nachmittag immer in der Schulaula statt."
+        ],
+        [
+          52,
+          "Die Gäste dürfen selbst etwas zu essen mitbringen.",
+          true,
+          "Eigenes Essen ist erlaubt, Grillen dagegen nicht."
+        ],
+        [
+          53,
+          "Jeder Besucher bekommt bei Bedarf sicher eine Decke.",
+          false,
+          "Es gibt nur wenige Decken. Eigene Decken werden empfohlen."
+        ],
+        [
+          54,
+          "Hinter der Schule können Fahrräder ohne Gebühr abgestellt werden.",
+          true,
+          "Dort gibt es kostenlose Fahrradstellplätze."
+        ],
+        [
+          55,
+          "Die Besucher stimmen über alle Filme des Sommers ab.",
+          false,
+          "Die Abstimmung betrifft nur zwei freie Termine im August."
+        ]
+      ]
+    },
+    {
+      "clips": [
+        {
+          "number": 56,
+          "context": "Im Einkaufszentrum hören Sie eine Durchsage.",
+          "lines": [
+            [
+              "Amelie",
+              "Am Samstag können Sie Ihre Fahrräder kostenlos vor dem Haupteingang prüfen lassen. Die Aktion beginnt um zehn Uhr. Bei schlechtem Wetter findet sie in der Tiefgarage statt. Reparaturen werden bei dieser Aktion nicht angeboten."
+            ]
+          ],
+          "effect": "loudspeaker"
+        },
+        {
+          "number": 57,
+          "context": "Sie stehen am Bahnhof und hören eine Durchsage.",
+          "lines": [
+            [
+              "Markus",
+              "Der Zug nach Bremen um vierzehn Uhr fünf fährt heute von Gleis acht. Reisende nach Oldenburg benutzen bitte wie gewohnt Gleis sechs. Der Lift zu Gleis acht ist außer Betrieb. Sie können die Rampe am Ende der Halle nehmen."
+            ]
+          ],
+          "effect": "station"
+        },
+        {
+          "number": 58,
+          "context": "Auf Ihrer Mailbox ist eine Nachricht vom Sportverein.",
+          "lines": [
+            [
+              "Amelie",
+              "Hier ist Paula vom Sportverein. Der Pilateskurs beginnt nächste Woche ausnahmsweise schon um achtzehn Uhr. Der Raum bleibt derselbe. Ab der Woche danach treffen wir uns wieder zur normalen Zeit um halb sieben."
+            ]
+          ],
+          "effect": "phone"
+        },
+        {
+          "number": 59,
+          "context": "Sie fragen im Café nach der Frühstückskarte.",
+          "lines": [
+            [
+              "Markus",
+              "Gibt es nach zwölf Uhr noch Frühstück?",
+              "polite curious question, gently rising intonation"
+            ],
+            [
+              "Amelie",
+              "Am Wochenende ja, bis vierzehn Uhr. Unter der Woche endet das Frühstück schon um elf Uhr.",
+              "friendly café server, relaxed and clear"
+            ],
+            [
+              "Markus",
+              "Gut, dann komme ich am Sonntag gegen eins vorbei.",
+              "pleasantly surprised, warm casual reply"
+            ]
+          ],
+          "effect": "cafe"
+        },
+        {
+          "number": 60,
+          "context": "Im Radio hören Sie einen Ausflugstipp.",
+          "lines": [
+            [
+              "Amelie",
+              "Morgen öffnet am Mühlensee der Bootsverleih. Wegen der Bauarbeiten erreicht man den Verleih nur zu Fuß über den Südweg. Wer mit dem Auto kommt, parkt am Sportplatz. Die ersten Boote werden ab zehn Uhr ausgegeben."
+            ]
+          ],
+          "effect": "radio",
+          "musicStart": 24.83
+        }
+      ],
+      "questions": [
+        [
+          56,
+          "Bei der Aktion am Samstag werden kaputte Fahrräder repariert.",
+          false,
+          "Die Fahrräder werden geprüft. Reparaturen sind nicht Teil der Aktion."
+        ],
+        [
+          57,
+          "Der Zug nach Bremen fährt heute von Gleis acht.",
+          true,
+          "Gleis acht ist für Bremen. Oldenburg bleibt auf Gleis sechs."
+        ],
+        [
+          58,
+          "Der Pilateskurs findet nächste Woche in einem anderen Raum statt.",
+          false,
+          "Nur die Uhrzeit ändert sich, der Raum bleibt gleich."
+        ],
+        [
+          59,
+          "Am Sonntag kann man um dreizehn Uhr noch im Café frühstücken.",
+          true,
+          "Am Wochenende gibt es bis vierzehn Uhr Frühstück."
+        ],
+        [
+          60,
+          "Die ersten Boote können ab zehn Uhr ausgeliehen werden.",
+          true,
+          "Laut Radiotipp werden die ersten Boote ab zehn Uhr ausgegeben."
+        ]
+      ]
+    }
+  ]
+}

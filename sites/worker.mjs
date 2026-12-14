@@ -1,3 +1,4 @@
+import { audioResponse } from '../listening/media.mjs';
 import { speakingFiles, speakingExercisesFrom } from '../exercises.mjs';
 import { firebaseConfig } from '../firebase-config.mjs';
 import { RequestError, voiceJson } from '../voice/request.mjs';
@@ -47,6 +48,14 @@ async function requireGoogleAccount(request) {
   }
 }
 
+function decodeAudio(body) {
+  if (typeof Uint8Array.fromBase64 === 'function') return Uint8Array.fromBase64(body);
+  const decoded = atob(body);
+  const bytes = new Uint8Array(decoded.length);
+  for (let index = 0; index < decoded.length; index++) bytes[index] = decoded.charCodeAt(index);
+  return bytes;
+}
+
 export default {
   async fetch(request, env) {
     const { pathname, origin } = new URL(request.url);
@@ -71,6 +80,10 @@ export default {
     if (!['GET', 'HEAD'].includes(request.method)) return voiceJson({ error: 'invalid' }, 405);
     const asset = assets.get(pathname === '/' ? '/index.html' : pathname);
     if (!asset) return voiceJson({ error: 'invalid' }, 404);
+    if (asset.contentType === 'audio/webm') {
+      const bytes = asset.bytes ??= decodeAudio(asset.body);
+      return audioResponse(bytes, request.method, request.headers.get('Range'));
+    }
     return new Response(request.method === 'HEAD' ? null : asset.body, {
       headers: { 'Content-Type': asset.contentType, 'Cache-Control': 'no-cache' },
     });

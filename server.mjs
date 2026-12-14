@@ -3,6 +3,7 @@ import { readFile } from 'node:fs/promises';
 import { createServer } from 'node:http';
 import { extname } from 'node:path';
 import { Readable } from 'node:stream';
+import { audioResponse } from './listening/media.mjs';
 import { siteFiles } from './site-files.mjs';
 import { speakingFiles, speakingExercisesFrom } from './exercises.mjs';
 import { RequestError, hasText, json, jsonBody } from './http.mjs';
@@ -80,6 +81,12 @@ const server = createServer(async (request, response) => {
     if (!siteFiles.includes(file) || !['GET', 'HEAD'].includes(request.method)) throw new RequestError(404, 'invalid');
 
     const bytes = await readFile(new URL(file, import.meta.url));
+    if (extname(file) === '.webm') {
+      const result = audioResponse(bytes, request.method, request.headers.range);
+      response.writeHead(result.status, Object.fromEntries(result.headers));
+      response.end(Buffer.from(await result.arrayBuffer()));
+      return;
+    }
     response.writeHead(200, { 'Content-Type': contentTypes[extname(file)], 'Content-Length': bytes.length });
     response.end(request.method === 'HEAD' ? undefined : bytes);
   } catch (error) {

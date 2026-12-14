@@ -1,0 +1,100 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ich bin für dich da · B1</title>
+<style>
+*{box-sizing:border-box}body{margin:0 auto;padding:20px;max-width:980px;background:#141325;color:#eeeefa;font:16px/1.5 system-ui}h1{font-size:clamp(28px,5vw,52px);margin:0;letter-spacing:-.04em}small,b,a{color:#8fedda}main{display:grid;grid-template-columns:44% 1fr;gap:22px;margin:20px 0}iframe,audio{width:100%;border:0;border-radius:14px}iframe{aspect-ratio:16/9;height:auto;min-height:200px}button,label{display:inline-block;background:#353353;color:white;font:inherit;padding:7px 12px;border:0;border-radius:12px;cursor:pointer;margin:3px}button:hover,label:hover{background:#564993}section{display:flex;flex-direction:column;justify-content:center;background:linear-gradient(135deg,#31264e,#201f39);border-radius:22px;padding:24px;min-height:280px}h2{font-size:clamp(25px,3.8vw,40px);line-height:1.16;margin:18px 0;color:#ffdf8d}#next,#prev{color:#c3bcd9;font-size:19px;min-height:2em}summary{cursor:pointer;color:#8fedda}article{font:20px/1.55 Georgia;max-width:650px}details{padding:14px 0;border-top:1px solid #494462}p{margin:10px 0}#note{font-size:14px} @media(max-width:700px){main{display:block}section{margin-top:12px;min-height:225px;padding:14px}body{padding:12px}}
+</style>
+<small>TELC B1　 /　 POP SESSION　 •　 01</small>
+<h1>Ich bin für dich da</h1>
+Backstreet Boys · I Want It That Way　/　Письмо Норе
+<p id="tracks"><button data-src="Ich-bin-fuer-dich-da.wav">С вокалом</button><button data-src="Stimme.wav">Только голос</button><button data-src="">YouTube · караоке</button></p>
+<style>#tracks button[aria-pressed=true]{color:#141325;background:#8fedda} [hidden]{display:none!important}</style>
+<main><div>
+<div id="video" hidden><div id="player"></div></div>
+<audio controls preload="auto"></audio>
+<div id="note">Anna · Синтезированный вокал и учебный аккомпанемент. Нажми ▶ или выбери куплет.</div>
+<a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=chMqZaOQbz4">Sing Again ↗</a> · <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=IjFeGYAT-5E">KaraFun ↗</a>
+<label>Свой MP3<input hidden type="file" accept="audio/*"></label>
+</div>
+<section><small id="part"></small><div lang="de"><div id="prev"></div><h2></h2><div id="next"></div></div></section></main>
+<div id="nav"></div>
+<p><button id="sync">Сейчас «Wie schön»</button><button id="early">−0,2 с</button><button id="late">+0,2 с</button> <output></output></p>
+<p>Для Sing Again учтена заставка около 7,5 с. Если текст расходится с музыкой, нажми «Сейчас Wie schön» на первой ноте основного вокала после вступления. Внешнее видео запускай в соседнем окне и нажми ту же кнопку в момент вступления. Тогда подсветка пойдёт по таймеру.</p>
+<details><summary>Всё караоке · время без заставки</summary><div id="full" lang="de"></div></details>
+<details open><summary>Письмо на экзамене · четыре ответа</summary>
+<article lang="de"><p>Betreff: Deine Feier am Samstag</p>Liebe Nora,
+<p>vielen Dank für deine Einladung! Wie schön, dass du feierst! Ich komme gerne, weil ich am Samstag frei habe.</p>
+<p>Ich fahre um vier mit der Bahn. Wenn sie pünktlich ist, bin ich schon um fünf bei dir. Sag mir, wann du mich brauchst, dann komme ich auch gerne früher.</p>
+<p>Ich backe für alle einen Apfelkuchen. Außerdem bringe ich Saft und Wasser mit. Sag mir bitte, was dir noch für die Feier fehlt.</p>
+<p>Wenn die Gäste nach Hause gehen, bleibe ich noch länger bei dir. Während du die Tische abräumst, spüle ich die Gläser.</p>
+<p>Schreib mir kurz, ob das für dich passt. Ich freue mich schon auf Samstag!</p>Liebe Grüße<br>Alex</article></details>
+<script>
+const $=s=>document.querySelector(s),a=$('audio'),rows=[]
+function group(name,times,lines){
+ const words=lines.split('|');if(words.length!==times.length)throw Error(name)
+ times.forEach((t,i)=>rows.push({t,name,line:words[i]}))
+ const btn=document.createElement('button');btn.textContent=name;btn.onclick=()=>seek(times[0]);$('#nav').append(btn)
+ $('#full').innerHTML+='<p><b>'+name+'</b><br>'+words.map((w,i)=>stamp(times[i])+'　'+w).join('<br>')+'</p>'
+}
+function stamp(t){return Math.floor(t/60)+':'+String(Math.floor(t%60)).padStart(2,'0')}
+const hook='Sag mir, wann|du mich brauchst, dann komm ich früher.|Sag mir, was|dir noch fehlt für deine Feier.|Sag mir, wie|ich dir am besten helfen kann.|Ich bin für dich da.'
+group('1 · Приглашение',[9.62,14.47,19.39,24.7],'Wie schön, du feierst!|Ich komme gerne.|Am Samstag hab ich frei.|Ich bin mit dabei.')
+group('2 · Время',[29.01,36.22,41.12,43.8],'Ich fahr um vier mit der Bahn.|Wenn sie pünktlich ist,|bin ich|um fünf schon bei dir.')
+group('Припев 1',[48.39,49.66,53.16,54.44,58.01,59.37,63.51],hook)
+group('3 · Что принесу',[67.72,72.64,77.14,82.51],'Ich back für alle|’nen Apfelkuchen.|Ich bring auch noch Saft mit|und Wasser für euch.')
+group('Припев 2',[87.05,88.48,91.23,93.26,96.75,98.09,102.32],hook)
+group('4 · Помощь',[107.16,111.67,116.55,121.36],'Und wenn die Gäste nach Hause gehen,|bleib ich noch länger bei dir.|Während du die Tische abräumst,|spül ich die Gläser für dich.')
+group('Переход',[126,130.87,135.63,139.5,141.9,143.7],'Wie schön, du feierst!|Ich komme gerne.|Ich bin,|ich bin,|ich bin|mit dabei!')
+group('Подъём',[145.98,150.75,155.62,161],'Wenn du willst, dann komm ich früher.|Ich freu mich auf deine Feier.|Sag mir, wie ich dir helfen kann.|Ich bin für dich da.')
+group('Припев 3',[164.65,165.91,168.87,170.71,174.36,175.68,179.89],hook)
+group('Финал',[184.07,185.5,189.2,190.53,193.61,195.01,199.28,203.7],hook+'|Ja, ich bin für dich da.')
+let yt,ready=false,offset=0,mode='file',start=0,old=-5
+function now(){return mode==='file'?a.currentTime:mode==='clock'?(performance.now()-start)/1000:ready?yt.getCurrentTime():0}
+function clock(t){start=performance.now()-t*1000;mode='clock';$('#note').textContent='Идёт независимый таймер. Для повторного старта нажми «Сейчас Wie schön».'}
+function seek(t){t=Math.max(0,t+offset-1.2);if(mode==='file'){a.currentTime=t;a.play()}else if(ready&&mode==='yt'){yt.seekTo(t,true);yt.playVideo()}else clock(t)}
+$('#sync').onclick=()=>{if(mode==='clock'||(mode==='yt'&&(!ready||yt.getPlayerState()!==1)))clock(9.62);offset=now()-9.62}
+$('#early').onclick=()=>offset-=.2;$('#late').onclick=()=>offset+=.2
+$('input').onchange=e=>{const f=e.target.files[0];if(!f)return;if(ready)yt.pauseVideo();$('#video').hidden=true;mark(null);mode='file';offset=0;a.hidden=false;a.src=URL.createObjectURL(f);$('#note').textContent='Файл воспроизводится локально.'}
+function fallback(){if(mode==='yt')$('#note').textContent='Открой Sing Again по ссылке и запусти таймер на первой фразе или выбери свой файл.'}
+function onYouTubeIframeAPIReady(){yt=new YT.Player('player',{videoId:'chMqZaOQbz4',playerVars:{playsinline:1},events:{onReady(){ready=true;if(mode==='yt')$('#note').textContent='Нажми ▶ в плеере. Подсветка следует за музыкой.'},onError(){ready=false;fallback()}}})}
+function loadVideo(){if(location.protocol==='file:'){fallback();return}let s=document.createElement('script');s.src='https://www.youtube.com/iframe_api';s.onerror=fallback;document.head.append(s);setTimeout(()=>{if(!ready)fallback()},6000)}
+const tracks=document.querySelectorAll('#tracks button')
+function mark(b){tracks.forEach(x=>x.setAttribute('aria-pressed',String(x===b)))}
+const cache=new Map()
+async function setTrack(src,pos,play){
+ const active=mode
+ if(location.protocol!=='file:'){
+  if(!cache.has(src))cache.set(src,fetch(src).then(r=>r.blob()).then(b=>URL.createObjectURL(b)))
+  const url=await cache.get(src)
+  if(mode!==active||!tracks[0].parentNode.querySelector('[aria-pressed=true][data-src="'+src+'"]'))return
+  a.src=url
+ }else a.src=src
+ a.currentTime=pos
+ if(play)a.play()
+}
+mark(tracks[0])
+setTrack(tracks[0].dataset.src,0,false)
+let loaded=false
+tracks.forEach(btn=>btn.onclick=()=>{
+ const src=btn.dataset.src,pos=Math.max(0,now()-offset),playing=mode==='file'&&!a.paused
+ a.pause();if(ready)yt.pauseVideo()
+ mark(btn);a.hidden=!src;$('#video').hidden=!!src
+ if(src){
+   mode='file';offset=0;setTrack(src,pos,playing)
+   $('#note').textContent=btn===tracks[0]?'Anna · Синтезированный вокал и учебный аккомпанемент.':'Anna · Синтезированный вокал без музыки.'
+
+ }else{
+   mode='yt';offset=7.5;$('#note').textContent='Нажми ▶ в плеере.'
+   if(!loaded){loadVideo();loaded=true}else if(!ready)fallback()
+ }
+})
+setInterval(()=>{
+let t=now()-offset,i=rows.findLastIndex(r=>r.t<=t)
+$('output').textContent=offset.toFixed(1)+' с'
+if(t>=208.86)i=rows.length
+if(i===old)return;old=i
+$('#part').textContent=rows[i]?.name??(i<0?'Вступление · Wie schön':'Liebe Grüße · Alex')
+$('#prev').textContent=rows[i-1]?.line??''
+$('h2').textContent=rows[i]?.line??(i<0?'Liebe Nora,':'Bis Samstag!')
+$('#next').textContent=rows[i+1]?.line??''
+},60)
+</script></html>

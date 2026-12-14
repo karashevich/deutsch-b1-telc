@@ -62,20 +62,20 @@ export const onboarding = {
   'practice-1': {
     ru: [
       'Заполни десять пропусков. Для каждого есть три варианта. Прочитай текст целиком, затем проверь, что подходит по грамматике и смыслу. Обращай внимание на падеж, форму глагола и порядок слов.',
-      'Выбери текст в списке. Номера пропусков в тексте соответствуют номерам вопросов.',
-      'Отметь один вариант у каждого номера. Чтобы изменить ответ до проверки, выбери другой вариант.',
+      'Выбери текст в списке. Нажми номер пропуска прямо в тексте, затем выбери слово.',
+      'Чтобы изменить ответ до проверки, снова нажми пропуск и выбери другой вариант.',
       'Заполни все пропуски, нажми «{check}» и прочитай пояснения.',
     ],
     de: [
       'Fülle zehn Lücken. Pro Lücke gibt es drei Optionen. Lies den ganzen Text und prüfe dann, was grammatisch und inhaltlich passt. Achte auf Kasus, Verbform und Wortstellung.',
-      'Wähle einen Text aus. Die Nummern der Lücken im Text entsprechen den Nummern der Fragen.',
-      'Markiere pro Nummer eine Option. Bis zur Auswertung kannst du deine Wahl ändern.',
+      'Wähle einen Text aus. Wähle die Nummer einer Lücke direkt im Text und dann ein Wort.',
+      'Wähle vor der Auswertung die Lücke erneut, um die Antwort zu ändern.',
       'Fülle alle Lücken, wähle „{check}“ und lies die Erklärungen.',
     ],
     en: [
       'Fill ten gaps. Each gap has three options. Read the whole text, then check what fits the grammar and meaning. Look at case, verb forms and word order.',
-      'Choose a text from the list. The gap numbers in the text match the question numbers.',
-      'Select one option per number. To change an answer before checking, select a different option.',
+      'Choose a text from the list. Select a numbered gap in the text, then pick a word.',
+      'To change an answer before checking, select the gap again and choose a different option.',
       'Fill every gap, select “{check}” and read the explanations.',
     ],
   },

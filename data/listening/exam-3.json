@@ -1,0 +1,341 @@
+{
+  "id": "exam-3",
+  "parts": [
+    {
+      "intro": "Heute fragen wir fünf Menschen, wie sie sich nach Feierabend erholen.",
+      "clips": [
+        {
+          "number": 41,
+          "lines": [
+            [
+              "Markus",
+              "Nach der Arbeit gehe ich gern eine Runde im Wald spazieren. Ich lasse meistens sogar das Handy daheim. Wenn ich später noch Nachrichten lesen muss, kann ich das zu Hause machen. Im Wald brauche ich vor allem Ruhe, damit ich an etwas anderes denke als an die Arbeit."
+            ]
+          ]
+        },
+        {
+          "number": 42,
+          "lines": [
+            [
+              "Amelie",
+              "Viele meiner Freunde entspannen am liebsten allein. Bei mir ist es anders. Am Mittwoch singe ich im Chor. Auch wenn ich vorher müde bin, komme ich nach dem Singen meistens mit mehr Energie nach Hause. Das liegt vor allem an den Menschen, mit denen ich dort zusammen bin."
+            ]
+          ]
+        },
+        {
+          "number": 43,
+          "lines": [
+            [
+              "Markus",
+              "Früher habe ich jeden Abend Serien geschaut. Dabei ist es oft spät geworden. Jetzt koche ich lieber etwas. Ich probiere am Wochenende ein neues Rezept aus und mache es dann noch einmal an einem Arbeitstag. Wenn ich koche, denke ich kaum noch ans Büro."
+            ]
+          ]
+        },
+        {
+          "number": 44,
+          "lines": [
+            [
+              "Amelie",
+              "Ich wollte immer abends zum Sport gehen, aber nach der Arbeit bin ich oft zu müde. Deshalb gehe ich jetzt morgens schwimmen, bevor ich meine Kinder zur Schule bringe. Am Abend sitze ich lieber mit einem Buch auf dem Sofa. So ist der Tag für mich ruhiger geworden."
+            ]
+          ]
+        },
+        {
+          "number": 45,
+          "lines": [
+            [
+              "Markus",
+              "Ein Bekannter hat mir geraten, nach der Arbeit jeden Tag etwas anderes zu planen. Das hat mich eher gestresst. Jetzt treffe ich meinen Bruder einfach jeden Donnerstag. Wir machen einen Spaziergang und reden darüber, was in der Woche passiert ist. Mehr muss ich gar nicht planen."
+            ]
+          ]
+        }
+      ],
+      "questions": [
+        [
+          41,
+          "Der Sprecher lässt beim Spaziergang sein Handy meistens zu Hause.",
+          true,
+          "Er möchte im Wald Ruhe und liest seine Nachrichten später."
+        ],
+        [
+          42,
+          "Die Sprecherin erholt sich am besten, wenn sie allein ist.",
+          false,
+          "Sie gewinnt beim Singen mit anderen neue Energie."
+        ],
+        [
+          43,
+          "Kochen hilft dem Sprecher dabei, nach Feierabend abzuschalten.",
+          true,
+          "Beim Kochen denkt er kaum noch ans Büro."
+        ],
+        [
+          44,
+          "Die Sprecherin geht meistens nach der Arbeit schwimmen.",
+          false,
+          "Sie schwimmt jetzt morgens vor dem Schulweg ihrer Kinder."
+        ],
+        [
+          45,
+          "Der Sprecher möchte nach Feierabend jeden Tag etwas anderes unternehmen.",
+          false,
+          "Das hat ihn gestresst. Er trifft seinen Bruder nun regelmäßig am Donnerstag."
+        ]
+      ]
+    },
+    {
+      "clips": [
+        {
+          "lines": [
+            [
+              "Amelie",
+              "Guten Morgen. In unserer Sendung geht es heute um den Gemeinschaftsgarten am Lindenweg. Herr Seidel, was war vorher an dieser Stelle?"
+            ],
+            [
+              "Markus",
+              "Ein alter Parkplatz. Vor zwei Jahren hat die Stadt den Platz für unseren Garten freigegeben. Die erste Ernte kam allerdings erst im letzten Sommer, weil wir vorher noch viel vorbereiten mussten."
+            ],
+            [
+              "Amelie",
+              "Wer darf denn mitmachen?"
+            ],
+            [
+              "Markus",
+              "Alle aus dem Viertel können vorbeikommen. Kinder unter zwölf Jahren brauchen allerdings einen Erwachsenen dabei. Für die Familien gibt es am Samstagvormittag eine gemeinsame Gartenstunde."
+            ],
+            [
+              "Amelie",
+              "Hat jedes Mitglied ein eigenes Beet?"
+            ],
+            [
+              "Markus",
+              "Nein, die meisten Beete pflegen wir gemeinsam. Ein kleines Beet ist für die Grundschule reserviert. Die Kinder dort konnten selbst entscheiden, was sie pflanzen."
+            ],
+            [
+              "Amelie",
+              "Was passiert mit den Tomaten und den anderen Sachen, die Sie ernten?"
+            ],
+            [
+              "Markus",
+              "Wer an dem Tag hilft, darf einen Teil mit nach Hause nehmen. Was danach übrig bleibt, bringen wir zum Nachbarschaftstreff. Dort wird damit mittags gekocht."
+            ],
+            [
+              "Amelie",
+              "Braucht man eigene Gartengeräte?"
+            ],
+            [
+              "Markus",
+              "Im Schuppen stehen Geräte, die jeder benutzen kann. Wenn man gern mit eigenen Handschuhen arbeitet, darf man sie natürlich mitbringen. Kaufen muss man für den ersten Besuch nichts."
+            ],
+            [
+              "Amelie",
+              "Kann man sich im Internet für einen Termin anmelden?"
+            ],
+            [
+              "Markus",
+              "Für normale Gartentage braucht man keine Anmeldung. Für unsere Kurse tragen sich die Leute aber vorher ein, weil wir maximal acht Personen im Kurs haben können."
+            ],
+            [
+              "Amelie",
+              "Was lernen sie beim nächsten Kurs?"
+            ],
+            [
+              "Markus",
+              "Es geht diesmal um Gemüse auf dem Balkon. Letztes Jahr hatten wir schon einen Kurs über Obstbäume. Viele haben danach gefragt, was man auf weniger Platz machen kann."
+            ],
+            [
+              "Amelie",
+              "Was machen Sie, wenn es lange nicht regnet?"
+            ],
+            [
+              "Markus",
+              "Wir sammeln Regenwasser in zwei großen Tonnen. Wenn das nicht reicht, dürfen wir den Wasserhahn vom Sportverein nebenan benutzen. Den haben uns die Nachbarn angeboten."
+            ],
+            [
+              "Amelie",
+              "Das klingt nach viel Arbeit im Sommer. Bleibt der Garten in den Ferien geöffnet?"
+            ],
+            [
+              "Markus",
+              "Ja, aber im August treffen wir uns erst abends. Tagsüber ist es oft zu heiß. Die samstägliche Gartenstunde beginnt dann vorübergehend schon um acht Uhr."
+            ],
+            [
+              "Amelie",
+              "Und können Besucher den Garten einfach anschauen?"
+            ],
+            [
+              "Markus",
+              "Am Tag der offenen Tür im September zeigen wir alles und bieten kurze Führungen an. Der Eintritt ist frei. Es gibt auch Kuchen, den die Mitglieder mitbringen."
+            ]
+          ],
+          "speakers": {
+            "Amelie": "Moderatorin",
+            "Markus": "Gast"
+          }
+        }
+      ],
+      "questions": [
+        [
+          46,
+          "Vor dem Garten gab es dort einen Parkplatz.",
+          true,
+          "Die Stadt stellte den früheren Parkplatz zur Verfügung."
+        ],
+        [
+          47,
+          "Kinder unter zwölf Jahren können allein teilnehmen.",
+          false,
+          "Ein Erwachsener muss sie begleiten."
+        ],
+        [
+          48,
+          "Die Grundschule hat ein eigenes kleines Beet.",
+          true,
+          "Ein Beet ist ausschließlich für die Grundschule reserviert."
+        ],
+        [
+          49,
+          "Alles, was die Gruppe erntet, geht an den Nachbarschaftstreff.",
+          false,
+          "Die Helfenden nehmen einen Teil mit. Nur der Rest geht an den Treff."
+        ],
+        [
+          50,
+          "Für die Arbeit im Garten kann man Geräte ausleihen.",
+          true,
+          "Im Schuppen gibt es Geräte, die jeder benutzen darf."
+        ],
+        [
+          51,
+          "Man muss sich für jeden normalen Gartentag anmelden.",
+          false,
+          "Eine Anmeldung ist nur für die Kurse nötig."
+        ],
+        [
+          52,
+          "Der nächste Kurs zeigt, wie man Gemüse auf dem Balkon anbaut.",
+          true,
+          "Es geht um Gemüse auf wenig Platz."
+        ],
+        [
+          53,
+          "Der Sportverein hilft bei Bedarf mit Wasser aus.",
+          true,
+          "Der Verein lässt die Gruppe seinen Wasserhahn benutzen."
+        ],
+        [
+          54,
+          "Der Gemeinschaftsgarten bleibt im August ganz geschlossen.",
+          false,
+          "Im August ändern sich die Zeiten, und der Garten bleibt offen."
+        ],
+        [
+          55,
+          "Für den Tag der offenen Tür muss man keinen Eintritt zahlen.",
+          true,
+          "Führungen und Besuch sind kostenlos."
+        ]
+      ]
+    },
+    {
+      "clips": [
+        {
+          "number": 56,
+          "context": "Eine Kollegin hat Ihnen auf die Mailbox gesprochen.",
+          "lines": [
+            [
+              "Amelie",
+              "Hallo, hier ist Jana. Wir wollten heute um halb sechs zusammen joggen. Ich muss länger im Laden bleiben. Treffen wir uns um sieben am Eingang zum Park? Warte bitte am Eingang beim Spielplatz. Der Eingang an der Brücke ist gesperrt."
+            ]
+          ],
+          "effect": "phone"
+        },
+        {
+          "number": 57,
+          "context": "Sie stehen am Bahnhof und hören eine Durchsage.",
+          "lines": [
+            [
+              "Markus",
+              "Der Regionalzug nach Goslar hält heute nicht in Oker. Reisende nach Oker steigen bitte in Bad Harzburg in den Ersatzbus um. Der Bus wartet am Ausgang auf der linken Seite. Ihre Fahrkarte gilt auch im Bus."
+            ]
+          ],
+          "effect": "station"
+        },
+        {
+          "number": 58,
+          "context": "Sie sitzen in einem Café und fragen nach Kuchen.",
+          "lines": [
+            [
+              "Amelie",
+              "Ist im Schokoladenkuchen Milch?"
+            ],
+            [
+              "Markus",
+              "Ja. Wenn Sie etwas ohne Milch suchen, kann ich Ihnen den Apfelkuchen anbieten. Auf Wunsch bringe ich Sahne separat."
+            ],
+            [
+              "Amelie",
+              "Dann nehme ich den Apfelkuchen, bitte ohne Sahne."
+            ]
+          ],
+          "effect": "cafe"
+        },
+        {
+          "number": 59,
+          "context": "Im Radio hören Sie einen Hinweis zum Stadtlauf.",
+          "lines": [
+            [
+              "Markus",
+              "Für den Stadtlauf am Sonntag können Sie sich noch bis Freitag im Internet anmelden. Am Sonntag selbst werden keine Anmeldungen angenommen. Wer schon angemeldet ist, holt seine Startnummer vor zehn Uhr in der Sporthalle ab."
+            ]
+          ],
+          "effect": "radio",
+          "musicStart": 16.55
+        },
+        {
+          "number": 60,
+          "context": "Im Schwimmbad hören Sie eine Durchsage.",
+          "lines": [
+            [
+              "Amelie",
+              "Wegen der Reinigung bleibt heute nur das kleine Becken ab sechzehn Uhr geschlossen. Das große Becken und der Außenbereich sind bis zum normalen Ende geöffnet. Der Schwimmkurs für Kinder findet heute im großen Becken statt."
+            ]
+          ],
+          "effect": "loudspeaker"
+        }
+      ],
+      "questions": [
+        [
+          56,
+          "Jana wartet um sieben am Eingang an der Brücke.",
+          false,
+          "Sie nennt den Eingang beim Spielplatz. Der an der Brücke ist gesperrt."
+        ],
+        [
+          57,
+          "Nach Oker muss man in Bad Harzburg in einen Bus umsteigen.",
+          true,
+          "Der Zug hält nicht in Oker und ein Ersatzbus fährt ab Bad Harzburg."
+        ],
+        [
+          58,
+          "Der Apfelkuchen wird immer mit Sahne serviert.",
+          false,
+          "Die Sahne kommt nur auf Wunsch separat dazu."
+        ],
+        [
+          59,
+          "Am Tag des Stadtlaufs ist keine Anmeldung mehr möglich.",
+          true,
+          "Anmelden geht nur online bis Freitag."
+        ],
+        [
+          60,
+          "Das große Becken schließt schon um sechzehn Uhr.",
+          false,
+          "Ab sechzehn Uhr schließt nur das kleine Becken früher."
+        ]
+      ]
+    }
+  ]
+}
