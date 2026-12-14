@@ -1137,6 +1137,8 @@ function start(exercises, speakingExercises, writingExercises) {
       app.querySelector('#exercise').focus();
     } else if (target.id === 'reading-exercise') {
       openChoiceExercise(byId.get(target.value));
+    } else if (target.id === 'listening-exercise') {
+      location.hash = target.value;
     } else if (target.id === 'voice-show-partner-text') {
       progress.hidePartnerText = !target.checked;
       app.querySelector('#voice-practice').toggleAttribute('data-hide-partner-text', progress.hidePartnerText);
@@ -1340,10 +1342,15 @@ function start(exercises, speakingExercises, writingExercises) {
   });
   window.addEventListener('hashchange', () => {
     const previousSection = activeSection;
+    const changingListeningVariant = document.activeElement?.id === 'listening-exercise';
     selectedGrammarGap = null;
     reviewKey = null;
     reviewResult = null;
     render();
+    if (changingListeningVariant && activeSection === 'hoeren') {
+      app.querySelector('#listening-exercise')?.focus({ preventScroll: true });
+      return;
+    }
     window.scrollTo(0, 0);
     if (previousSection === 'start' || activeSection === 'start') {
       const heading = app.querySelector('h1');

@@ -11,22 +11,27 @@ export const getListeningRoute = (hash) => routes.get(hash);
 
 export function mountListening(app, { exams, examIndex, index, progress, save, language, t, escape }) {
   const exam = exams[examIndex];
+  const picker = `<div class="sheet-header">
+    <label for="listening-exercise">${t('exercise', { number: examIndex + 1, total: listeningExamFiles.length })}</label>
+    <select id="listening-exercise">
+      ${listeningExamFiles.map((_, position) => `<option value="${routeFor(position, index)}"${position === examIndex ? ' selected' : ''}>
+        ${String(position + 1).padStart(2, '0')} · ${t('listeningVariant')}
+      </option>`).join('')}
+    </select>
+  </div>`;
   app.innerHTML = `
     <section class="intro"><div>
       <h1>${t('listeningName')}</h1>
       <p class="intro-copy">${t('listeningExam', { number: examIndex + 1 })}</p>
-    </div></section>
-    <nav class="written-nav listening-nav" aria-label="${t('listeningExams')}">
-      <div class="written-groups"><ul>
-        ${listeningExamFiles.map((_, position) => `<li><a href="#${routeFor(position)}"${position === examIndex ? ' aria-current="true"' : ''}>
-          ${t('listeningVariant', { number: position + 1 })}
-        </a></li>`).join('')}
-      </ul></div>
-    </nav>`;
+    </div></section>`;
 
   const part = exam?.parts?.[index];
   if (!part) {
-    app.insertAdjacentHTML('beforeend', `<p class="load-error" role="alert">${t('loadError')}</p>`);
+    app.insertAdjacentHTML('beforeend', `
+      <section class="sheet listening-sheet">
+        ${picker}
+        <p class="load-error" role="alert">${t('loadError')}</p>
+      </section>`);
     return;
   }
   const attempts = (progress.listening ??= {})[exam.id] ??= {};
@@ -47,6 +52,7 @@ export function mountListening(app, { exams, examIndex, index, progress, save, l
       </ul></div>
     </nav>
     <section class="sheet listening-sheet" aria-labelledby="listening-part-heading">
+      ${picker}
       <h2 id="listening-part-heading" tabindex="-1">${heading(index)} · ${t('listeningPart' + (index + 1))}</h2>
       <p>${t('listeningDirections' + (index + 1))}</p>
       <audio controls preload="metadata" aria-labelledby="listening-part-heading"
