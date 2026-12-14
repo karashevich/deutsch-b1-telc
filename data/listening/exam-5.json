@@ -1,0 +1,341 @@
+{
+  "id": "exam-5",
+  "parts": [
+    {
+      "intro": "Fünf Menschen erzählen, wie sie in ihrem Wohnviertel neue Leute kennengelernt haben.",
+      "clips": [
+        {
+          "number": 41,
+          "lines": [
+            [
+              "Amelie",
+              "Als ich hier eingezogen bin, kannte ich niemanden. Im Hausflur grüßten alle freundlich, aber jeder war schnell wieder in seiner Wohnung. Erst bei einem Hoffest bin ich mit zwei Nachbarinnen länger ins Gespräch gekommen. Jetzt trinken wir manchmal zusammen Kaffee."
+            ]
+          ]
+        },
+        {
+          "number": 42,
+          "lines": [
+            [
+              "Markus",
+              "Meine erste Bekanntschaft im Viertel habe ich tatsächlich meinem Hund zu verdanken. Wir gehen morgens immer denselben Weg. Ein anderer Hundebesitzer ist oft zur gleichen Zeit unterwegs. Nach ein paar Wochen sind wir einfach zusammen weitergelaufen, und inzwischen verabreden wir uns auch ohne Hunde."
+            ]
+          ]
+        },
+        {
+          "number": 43,
+          "lines": [
+            [
+              "Amelie",
+              "Ich habe mich für einen Zeichenkurs angemeldet. Zeichnen wollte ich sowieso lernen. Dass ich dort Leute aus der Umgebung treffe, war für mich der schönste Nebeneffekt. Seit dem Kurs treffen wir uns einmal im Monat im Park und zeichnen dort gemeinsam."
+            ]
+          ]
+        },
+        {
+          "number": 44,
+          "lines": [
+            [
+              "Markus",
+              "Viele in meiner Straße tauschen sich über eine App aus. Ich lese dort zwar mit, aber persönlich habe ich so niemanden getroffen. Meine Nachbarin von gegenüber kenne ich, weil sie mir einmal Werkzeug geliehen hat. Seitdem helfen wir uns immer mal wieder mit kleinen Dingen."
+            ]
+          ]
+        },
+        {
+          "number": 45,
+          "lines": [
+            [
+              "Amelie",
+              "Jeden Sonntag findet bei uns auf dem Platz ein Markt statt. Lange bin ich dort nur schnell einkaufen gegangen. Dann habe ich angefangen, am Stand mit den Blumen zu helfen. So kam ich mit vielen Leuten ins Gespräch, darunter auch Nachbarn aus meinem eigenen Haus."
+            ]
+          ]
+        }
+      ],
+      "questions": [
+        [
+          41,
+          "Beim Hoffest lernte die Sprecherin ihre Nachbarinnen besser kennen.",
+          true,
+          "Vorher grüßten sie sich nur. Beim Fest unterhielten sie sich länger."
+        ],
+        [
+          42,
+          "Der Sprecher lernte jemanden beim Spaziergang mit seinem Hund kennen.",
+          true,
+          "Er traf einen anderen Hundebesitzer immer wieder auf demselben Weg."
+        ],
+        [
+          43,
+          "Die Sprecherin wollte mit dem Zeichnen nach dem Kurs aufhören.",
+          false,
+          "Sie trifft sich weiterhin mit Leuten aus dem Kurs zum Zeichnen."
+        ],
+        [
+          44,
+          "Der Sprecher hat seine Nachbarin von gegenüber über eine App kennengelernt.",
+          false,
+          "Das Gespräch begann, als sie ihm Werkzeug lieh."
+        ],
+        [
+          45,
+          "Die Sprecherin lernte Leute kennen, als sie am Blumenstand mithalf.",
+          true,
+          "Beim Helfen kam sie mit vielen Menschen ins Gespräch."
+        ]
+      ]
+    },
+    {
+      "clips": [
+        {
+          "lines": [
+            [
+              "Amelie",
+              "Willkommen bei unserem Stadtmagazin. Herr Aydin, Sie leiten die Fahrradschule im Jugendzentrum. Wie hat das angefangen?"
+            ],
+            [
+              "Markus",
+              "Zuerst wollten wir nur einmal einen Übungstag anbieten. Es kamen aber so viele Leute, dass wir einen ganzen Kurs daraus gemacht haben. Seit letztem Herbst gibt es den Kurs regelmäßig."
+            ],
+            [
+              "Amelie",
+              "Lernen bei Ihnen hauptsächlich Kinder das Radfahren?"
+            ],
+            [
+              "Markus",
+              "Nein. Unser Kurs richtet sich an Erwachsene, die noch nie gefahren sind oder sich nach einer langen Pause unsicher fühlen. Für Kinder gibt es ein eigenes Angebot beim Sportverein."
+            ],
+            [
+              "Amelie",
+              "Wo finden die ersten Übungen statt?"
+            ],
+            [
+              "Markus",
+              "Auf dem Hof neben dem Jugendzentrum. Dort üben wir Anfahren und Bremsen. Erst ganz am Ende fahren wir, wenn alle einverstanden sind, gemeinsam eine kurze Runde auf ruhigen Straßen."
+            ],
+            [
+              "Amelie",
+              "Was ist, wenn jemand kein Fahrrad besitzt?"
+            ],
+            [
+              "Markus",
+              "Wir haben Räder in verschiedenen Größen da. Auch Helme kann man bei uns leihen. Wer ein eigenes Fahrrad hat, kann es natürlich mitbringen. Vor der ersten Stunde schauen wir dann, ob die Bremsen funktionieren."
+            ],
+            [
+              "Amelie",
+              "Wie viele Menschen sind in einer Gruppe?"
+            ],
+            [
+              "Markus",
+              "Höchstens sechs. Bei größeren Gruppen kann ich nicht gut erkennen, wer noch Hilfe braucht. Es gibt meistens zwei Personen, die den Kurs gemeinsam leiten."
+            ],
+            [
+              "Amelie",
+              "Muss man für den ganzen Kurs bezahlen?"
+            ],
+            [
+              "Markus",
+              "Der Kurs kostet nichts. Nur bei der Online-Anmeldung bitten wir darum, rechtzeitig abzusagen, wenn man nicht kommen kann. Dann können wir den Platz jemand anderem anbieten."
+            ],
+            [
+              "Amelie",
+              "Was machen Sie bei schlechtem Wetter?"
+            ],
+            [
+              "Markus",
+              "Bei leichtem Regen üben wir weiter. Bei starkem Regen bleiben wir im Jugendzentrum und sprechen über Verkehrsregeln. Den ausgefallenen Teil draußen holen wir in der folgenden Woche nach."
+            ],
+            [
+              "Amelie",
+              "Gibt es nach dem Kurs eine Prüfung?"
+            ],
+            [
+              "Markus",
+              "Eine Prüfung haben wir nicht. Wer möchte, fährt am letzten Termin die kleine Runde mit. Danach sagen wir jedem persönlich, was schon gut geht und was man noch üben kann."
+            ],
+            [
+              "Amelie",
+              "Viele Teilnehmer möchten danach bestimmt weiterfahren."
+            ],
+            [
+              "Markus",
+              "Dafür treffen wir uns am ersten Samstag im Monat zu einer gemeinsamen Fahrt. Ehemalige Teilnehmer können einfach dazukommen. Es fahren auch Leute mit, die ihr ganzes Leben Rad gefahren sind."
+            ],
+            [
+              "Amelie",
+              "Und wo kann man sich über den nächsten Kurs informieren?"
+            ],
+            [
+              "Markus",
+              "Auf der Seite des Jugendzentrums. Dort steht auch die Telefonnummer vom Büro. Wer Hilfe bei der Anmeldung braucht, kann dort vormittags anrufen."
+            ]
+          ],
+          "speakers": {
+            "Amelie": "Moderatorin",
+            "Markus": "Gast"
+          }
+        }
+      ],
+      "questions": [
+        [
+          46,
+          "Aus einem einzelnen Übungstag ist ein regelmäßiges Angebot entstanden.",
+          true,
+          "Wegen des großen Interesses wurde aus dem geplanten Übungstag ein Kurs."
+        ],
+        [
+          47,
+          "Der beschriebene Kurs ist für Kinder gedacht.",
+          false,
+          "Er richtet sich an Erwachsene. Kinder haben ein separates Angebot beim Sportverein."
+        ],
+        [
+          48,
+          "Die Gruppe übt von Anfang an im Straßenverkehr.",
+          false,
+          "Die ersten Übungen finden auf dem Hof statt."
+        ],
+        [
+          49,
+          "Für die Teilnahme ist ein eigenes Fahrrad nicht notwendig.",
+          true,
+          "Die Fahrradschule leiht Räder und Helme aus."
+        ],
+        [
+          50,
+          "In einer Gruppe lernen höchstens sechs Personen.",
+          true,
+          "Die kleine Gruppe erleichtert persönliche Hilfe."
+        ],
+        [
+          51,
+          "Man muss den Kurs vorab online bezahlen.",
+          false,
+          "Die Teilnahme ist kostenlos. Online meldet man sich nur an."
+        ],
+        [
+          52,
+          "Bei starkem Regen beschäftigt sich die Gruppe zunächst mit Verkehrsregeln.",
+          true,
+          "Sie bleibt im Jugendzentrum und holt den Praxisteil später nach."
+        ],
+        [
+          53,
+          "Zum Schluss gibt es eine Prüfung, die alle bestehen müssen.",
+          false,
+          "Es gibt eine freiwillige Fahrt und eine persönliche Rückmeldung."
+        ],
+        [
+          54,
+          "Nach dem Kurs können Teilnehmer bei monatlichen Fahrten mitfahren.",
+          true,
+          "Die Gruppe trifft sich jeden ersten Samstag im Monat."
+        ],
+        [
+          55,
+          "Bei Fragen zur Anmeldung kann man nur nachmittags anrufen.",
+          false,
+          "Das Büro hilft vormittags am Telefon."
+        ]
+      ]
+    },
+    {
+      "clips": [
+        {
+          "number": 56,
+          "context": "In einer Bäckerei möchten Sie für später bestellen.",
+          "lines": [
+            [
+              "Markus",
+              "Kann ich die belegten Brötchen um halb drei abholen?"
+            ],
+            [
+              "Amelie",
+              "Ja. Für die Bestellung brauchen wir nur Ihren Namen. Bezahlen können Sie später bei der Abholung."
+            ],
+            [
+              "Markus",
+              "Gut, dann schreiben Sie bitte Meier auf."
+            ]
+          ],
+          "effect": "cafe"
+        },
+        {
+          "number": 57,
+          "context": "Im Bürgerhaus hören Sie eine Durchsage.",
+          "lines": [
+            [
+              "Markus",
+              "Der Vortrag zur Geschichte unseres Viertels findet heute im kleinen Saal statt. Der große Saal wird noch renoviert. Der Vortrag beginnt wie angekündigt um neunzehn Uhr dreißig. Jacken können Sie an der Garderobe am Eingang abgeben."
+            ]
+          ],
+          "effect": "loudspeaker"
+        },
+        {
+          "number": 58,
+          "context": "Der Paketdienst hat Ihnen eine Nachricht hinterlassen.",
+          "lines": [
+            [
+              "Amelie",
+              "Guten Tag, hier ist Frau Prinz vom Paketdienst. Wir haben Sie heute nicht angetroffen. Ihr Paket liegt ab morgen im Schreibwarenladen am Rathausplatz. Es bleibt dort fünf Werktage. Bringen Sie bei der Abholung bitte einen Ausweis mit."
+            ]
+          ],
+          "effect": "phone"
+        },
+        {
+          "number": 59,
+          "context": "Sie stehen am Bahnhof und hören eine Durchsage.",
+          "lines": [
+            [
+              "Amelie",
+              "In den Regionalzug nach Alfeld können keine Fahrräder mehr mitgenommen werden. In der nächsten Verbindung um sechzehn Uhr zweiundvierzig sind noch Fahrradplätze frei. Reisende ohne Fahrrad können wie geplant in den Zug auf Gleis zwei einsteigen."
+            ]
+          ],
+          "effect": "station"
+        },
+        {
+          "number": 60,
+          "context": "Im Radio hören Sie einen Hinweis zur Wochenendveranstaltung.",
+          "lines": [
+            [
+              "Markus",
+              "Die Stadt lädt am Sonntag zum Tag der Vereine ein. Die Stände öffnen um elf Uhr auf dem Marktplatz. Das Kinderprogramm startet erst um zwölf Uhr auf der Bühne. Der Eintritt ist frei, und für die meisten Angebote braucht man keine Anmeldung."
+            ]
+          ],
+          "effect": "radio",
+          "musicStart": 33.1
+        }
+      ],
+      "questions": [
+        [
+          56,
+          "Der Kunde muss die Brötchen sofort bezahlen.",
+          false,
+          "Er kann bei der Abholung bezahlen."
+        ],
+        [
+          57,
+          "Der Vortrag beginnt wie geplant um halb acht abends.",
+          true,
+          "Nur der Saal wechselt, der Beginn bleibt um neunzehn Uhr dreißig."
+        ],
+        [
+          58,
+          "Das Paket kann noch heute im Schreibwarenladen abgeholt werden.",
+          false,
+          "Es liegt dort erst ab morgen bereit."
+        ],
+        [
+          59,
+          "In der nächsten Verbindung nach Alfeld sind noch Plätze für Fahrräder frei.",
+          true,
+          "Der Zug um sechzehn Uhr zweiundvierzig hat noch Fahrradplätze."
+        ],
+        [
+          60,
+          "Das Kinderprogramm beginnt um elf Uhr.",
+          false,
+          "Um elf öffnen die Stände. Das Kinderprogramm beginnt um zwölf."
+        ]
+      ]
+    }
+  ]
+}

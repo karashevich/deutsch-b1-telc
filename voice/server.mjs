@@ -113,11 +113,11 @@ ${completionRule} Falls kein Punkt erledigt ist, gib eine leere Liste aus.`;
   });
 }
 
-async function speech(request, { openRouter }) {
+async function speech(request, { openRouter, speechModel }) {
   const { text, voice = defaultPartnerVoice } = await readJson(request, 24_000);
   if (!hasText(text) || text.length > maxText || !partnerVoices.has(voice)) throw new RequestError(400, 'invalid');
   const result = await openRouter('audio/speech', {
-    model: 'fish-audio/s3-pro:free',
+    model: speechModel,
     voice: partnerVoices.get(voice),
     input: text,
     response_format: 'mp3',
@@ -136,7 +136,7 @@ const voiceEndpoints = new Map([
   ['/api/speaking/speech', speech],
 ]);
 
-export function createVoiceService({ apiKey, chatModel, speakingExercises }) {
+export function createVoiceService({ apiKey, chatModel, speakingExercises, speechModel = 'fish-audio/s3-pro:free' }) {
   const key = apiKey?.trim();
   return async (request, path) => {
     if (path === '/api/speaking/status' && request.method === 'GET') {
@@ -149,6 +149,7 @@ export function createVoiceService({ apiKey, chatModel, speakingExercises }) {
     return endpoint(request, {
       openRouter: (route, payload) => callOpenRouter(key, route, payload, request.signal),
       speakingExercises,
+      speechModel,
       chatModel: chatModel?.trim() || 'openrouter/free',
     });
   };

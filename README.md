@@ -30,9 +30,9 @@ telc Deutsch B1
 │   │       ├── Part 1 · Choose the correct grammar forms (10 gaps)         [Available]
 │   │       └── Part 2 · Fill gaps from a shared word bank (10 gaps)       [Available]
 │   ├── Listening (Hören) · about 30 min
-│   │   ├── Part 1 · Listen for the main idea (5 true/false items)          [Missing]
-│   │   ├── Part 2 · Listen for details (10 true/false items)               [Missing]
-│   │   └── Part 3 · Listen for specific information (5 true/false items)   [Missing]
+│   │   ├── Part 1 · Listen for the main idea (5 true/false items)          [1 exam]
+│   │   ├── Part 2 · Listen for details (10 true/false items)               [1 exam]
+│   │   └── Part 3 · Listen for specific information (5 true/false items)   [1 exam]
 │   └── Writing (Schreiben) · 30 min
 │       └── Reply to an email and address four points                     [Available]
 └── Oral exam · 20 min preparation + about 15 min speaking in pairs
@@ -111,3 +111,15 @@ Run `node --run check` to check the JavaScript syntax and `node --run build` to 
 For ChatGPT Sites, run `node --run build:sites` to build the Worker at `dist/server/index.js`. Configure `OPENROUTER_API_KEY` as a Sites runtime secret. The Worker verifies Firebase sign-in before it sends voice requests to OpenRouter.
 
 To export the committed source for Lovable, create an archive with `git archive --format=zip -o telc-b1-lovable.zip HEAD` and upload it through the code import flow. [Lovable code import](https://docs.lovable.dev/features/projects/import-project) · [Lovable GitHub integration](https://docs.lovable.dev/integrations/github)
+
+### Listening audio
+
+The five original German listening exams are in [data/listening](data/listening/). Each exam has three bundled recordings with prompts, reading pauses and repetitions. The station, telephone and café scenes use effects mixed into the audio. The player runs without a speech service or a login.
+
+To render updated audio, set `OPENROUTER_API_KEY` in the environment or local `.env` and run `python3 scripts/build-listening-audio.py exam-2` with the desired exam ID. The renderer uses the Amelie and Markus voices already configured for Speaking. It requires Node.js and FFmpeg with the Opus encoder `libopus`. Use `--part 3` to replace only the third recording. Set `OPENROUTER_LISTENING_MODEL` to select another compatible Fish Audio model when needed.
+
+The café background uses Stephan's field recording [Restaurant ambience](https://commons.wikimedia.org/wiki/File:Restaurant_ambience.ogg), released into the public domain. The local copy is mono Opus for mixing.
+
+Radio announcements use excerpts of [Bright Side Street by WSOS](https://wsos.app/music/bright-side-street), dedicated to the public domain under CC0. The music fades under the presenter.
+
+The renderer sends Fish Audio delivery directions as inline tags through OpenRouter. It sets defaults for interviews, café conversations, station and public-address announcements, voice messages, and radio hosts. Set a clip's `delivery` to a preset from the renderer, or add a third field such as `"friendly, slightly surprised"` to one spoken line for a custom direction. Directions are separate from the displayed German transcript.

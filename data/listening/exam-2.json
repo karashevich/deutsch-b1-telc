@@ -1,0 +1,341 @@
+{
+  "id": "exam-2",
+  "parts": [
+    {
+      "intro": "Wir haben fünf Menschen gefragt, wie sie morgens zur Arbeit kommen.",
+      "clips": [
+        {
+          "number": 41,
+          "lines": [
+            [
+              "Amelie",
+              "Bis vor einem Jahr bin ich jeden Tag mit dem Auto gefahren. Jetzt arbeite ich beim Bahnhof und nehme meistens den Zug. Die Fahrt dauert zwar ein paar Minuten länger, aber ich kann unterwegs lesen. Seitdem komme ich viel entspannter im Büro an."
+            ]
+          ]
+        },
+        {
+          "number": 42,
+          "lines": [
+            [
+              "Markus",
+              "Bei gutem Wetter fahre ich gern Rad. Im Winter nehme ich aber den Bus. Morgens ist es auf meiner Strecke noch dunkel, und auf dem Radweg liegt manchmal Eis. Dass der Bus etwas langsamer ist, stört mich in dieser Jahreszeit kaum."
+            ]
+          ]
+        },
+        {
+          "number": 43,
+          "lines": [
+            [
+              "Amelie",
+              "Ich wohne nur zwei Kilometer vom Büro entfernt. Früher dachte ich, zu Fuß verliere ich zu viel Zeit. Dann habe ich es ausprobiert und gemerkt, dass ich genauso schnell bin wie mit dem Bus, wenn ich die Wartezeit mitrechne. Jetzt gehe ich fast immer zu Fuß."
+            ]
+          ]
+        },
+        {
+          "number": 44,
+          "lines": [
+            [
+              "Markus",
+              "Zwei Kolleginnen wohnen ganz in meiner Nähe. Wir fahren gemeinsam zur Arbeit und wechseln uns ab. Manchmal muss ich deshalb etwas früher aus dem Haus. Das ist es mir wert. Wir teilen uns die Kosten und auf der Fahrt kann man sich schon ein bisschen unterhalten."
+            ]
+          ]
+        },
+        {
+          "number": 45,
+          "lines": [
+            [
+              "Amelie",
+              "Mein Betrieb liegt außerhalb der Stadt. Ich würde wirklich gern mit dem Bus fahren, aber der erste Bus kommt erst an, wenn meine Schicht schon angefangen hat. Sobald es eine frühere Verbindung gibt, probiere ich sie aus. Bis dahin brauche ich leider das Auto."
+            ]
+          ]
+        }
+      ],
+      "questions": [
+        [
+          41,
+          "Die Sprecherin findet ihren Arbeitsweg mit dem Zug entspannter.",
+          true,
+          "Im Zug kann sie lesen und kommt entspannter im Büro an."
+        ],
+        [
+          42,
+          "Der Sprecher fährt auch im Winter meistens mit dem Fahrrad.",
+          false,
+          "Im Winter nimmt er wegen Dunkelheit und Eis den Bus."
+        ],
+        [
+          43,
+          "Die Sprecherin ist zu Fuß ungefähr so schnell wie mit dem Bus.",
+          true,
+          "Wenn sie die Wartezeit mitrechnet, dauert beides gleich lang."
+        ],
+        [
+          44,
+          "Der Sprecher fährt mit Kolleginnen zur Arbeit, um unter anderem Kosten zu teilen.",
+          true,
+          "Sie wechseln sich ab und teilen sich die Kosten."
+        ],
+        [
+          45,
+          "Die Sprecherin fährt mit dem Auto, weil sie Busfahren grundsätzlich nicht mag.",
+          false,
+          "Die erste Verbindung ist zu spät für ihre Schicht. Sie würde lieber den Bus nehmen."
+        ]
+      ]
+    },
+    {
+      "clips": [
+        {
+          "lines": [
+            [
+              "Amelie",
+              "Willkommen bei Stadt am Samstag. Bei mir ist Thomas Brandt von der Stadtbibliothek. Herr Brandt, seit wann gibt es bei Ihnen einen Bücherbus?"
+            ],
+            [
+              "Markus",
+              "Der Bus fährt seit April. Geplant war eigentlich Februar, aber wir mussten länger auf die neuen Regale warten. Jetzt besuchen wir Gegenden, in denen man die Bibliothek nicht gut zu Fuß erreichen kann."
+            ],
+            [
+              "Amelie",
+              "Fahren Sie jeden Tag in dasselbe Viertel?"
+            ],
+            [
+              "Markus",
+              "Nein. Ein Viertel hat einen festen Termin pro Woche. Die Haltestellen stehen im Internet. Wenn eine Straße gesperrt ist, hängen wir dort einen Zettel mit der Ersatzhaltestelle auf."
+            ],
+            [
+              "Amelie",
+              "Kommen vor allem Kinder zu Ihnen?"
+            ],
+            [
+              "Markus",
+              "Morgens häufig, weil wir manchmal an Schulen halten. Am Nachmittag kommen aber auch viele Erwachsene. Für sie haben wir zum Beispiel Krimis und Reiseführer dabei. Im Bus gibt es also Bücher für jedes Alter."
+            ],
+            [
+              "Amelie",
+              "Was mache ich, wenn genau mein Buch fehlt?"
+            ],
+            [
+              "Markus",
+              "Sie können es online reservieren und bei Ihrem nächsten Termin im Bus abholen. Eine Kollegin packt die bestellten Bücher am Morgen ein. Sie müssen dafür nicht erst in die Stadt fahren."
+            ],
+            [
+              "Amelie",
+              "Brauche ich einen besonderen Ausweis?"
+            ],
+            [
+              "Markus",
+              "Der normale Bibliotheksausweis gilt auch bei uns. Wer noch keinen hat, kann sich gleich im Bus anmelden. Erwachsene bringen dafür bitte einen Ausweis mit."
+            ],
+            [
+              "Amelie",
+              "Die meisten fahren nach dem Ausleihen wahrscheinlich direkt wieder nach Hause?"
+            ],
+            [
+              "Markus",
+              "Normalerweise schon. Am Freitag bleiben wir aber länger am letzten Halt. Dort liest eine Kollegin jeden Freitag eine Geschichte für Kinder vor. Man muss dafür kein Buch ausleihen."
+            ],
+            [
+              "Amelie",
+              "Und wenn ich ein Buch nicht rechtzeitig zurückgeben kann?"
+            ],
+            [
+              "Markus",
+              "Verlängern geht online oder telefonisch, solange niemand auf das Buch wartet. Sie können es auch in der Stadtbibliothek zurückgeben. Sie müssen also nicht warten, bis der Bus wieder in Ihrem Viertel ist."
+            ],
+            [
+              "Amelie",
+              "Kann man im Bus auch einen Kaffee trinken und in Ruhe lesen?"
+            ],
+            [
+              "Markus",
+              "Für Sitzplätze und Tische ist der Bus zu klein. Aber neben manchen Haltestellen gibt es eine Bank oder ein Café. Da kann man natürlich gern noch ein bisschen bleiben."
+            ],
+            [
+              "Amelie",
+              "Gibt es Pläne für den Sommer?"
+            ],
+            [
+              "Markus",
+              "Im Juli testen wir einen zusätzlichen Halt am Freibad. Zuerst nur für vier Wochen. Danach fragen wir die Leute, ob sie den Halt auch im nächsten Sommer gern hätten."
+            ],
+            [
+              "Amelie",
+              "Und wer nur schnell schauen möchte, was es alles gibt?"
+            ],
+            [
+              "Markus",
+              "Der kann einfach einsteigen. Nur zum Ausleihen braucht man den Bibliotheksausweis. Uns ist wichtig, dass jeder den Bus erst einmal kennenlernen kann."
+            ]
+          ],
+          "speakers": {
+            "Amelie": "Moderatorin",
+            "Markus": "Gast"
+          }
+        }
+      ],
+      "questions": [
+        [
+          46,
+          "Der Bücherbus fährt schon seit Februar.",
+          false,
+          "Im Februar sollte es losgehen. Tatsächlich fährt der Bus seit April."
+        ],
+        [
+          47,
+          "Der Bücherbus kommt normalerweise einmal pro Woche in jedes Viertel der Route.",
+          true,
+          "Für jedes Viertel gibt es einen festen Termin pro Woche."
+        ],
+        [
+          48,
+          "Im Bücherbus gibt es nur Bücher für Kinder.",
+          false,
+          "Es gibt auch Bücher für Erwachsene, etwa Krimis und Reiseführer."
+        ],
+        [
+          49,
+          "Reservierte Bücher können am Bücherbus abgeholt werden.",
+          true,
+          "Eine Kollegin packt die reservierten Bücher ein, damit sie am Bus abgeholt werden können."
+        ],
+        [
+          50,
+          "Für den Bücherbus braucht man einen besonderen Bibliotheksausweis.",
+          false,
+          "Der normale Bibliotheksausweis gilt auch im Bus."
+        ],
+        [
+          51,
+          "Am Freitag gibt es einen Vorlesetermin für Kinder.",
+          true,
+          "Am letzten Halt liest eine Kollegin jeden Freitag vor."
+        ],
+        [
+          52,
+          "Man kann ein Buch aus dem Bus auch in der Stadtbibliothek zurückgeben.",
+          true,
+          "Die Rückgabe ist auch in der Stadt möglich."
+        ],
+        [
+          53,
+          "Im Bücherbus gibt es Tische und Sitzplätze zum Lesen.",
+          false,
+          "Dafür ist der Bus zu klein."
+        ],
+        [
+          54,
+          "Der Halt am Freibad wird zunächst für vier Wochen getestet.",
+          true,
+          "Der zusätzliche Halt ist im Juli zuerst vier Wochen lang geplant."
+        ],
+        [
+          55,
+          "Wer sich im Bus nur umschauen möchte, muss einen Ausweis zeigen.",
+          false,
+          "Jeder kann einsteigen. Der Ausweis wird erst zum Ausleihen gebraucht."
+        ]
+      ]
+    },
+    {
+      "clips": [
+        {
+          "number": 56,
+          "context": "Sie stehen am Bahnhof und hören eine Durchsage.",
+          "lines": [
+            [
+              "Markus",
+              "Der Zug nach Lüneburg um neun Uhr zwanzig verspätet sich heute um etwa fünfzehn Minuten. Er fährt weiter von Gleis drei. Reisende nach Uelzen können jetzt in den Regionalzug auf Gleis fünf einsteigen. Dieser Zug fährt pünktlich."
+            ]
+          ],
+          "effect": "station"
+        },
+        {
+          "number": 57,
+          "context": "Sie hören eine Nachricht auf Ihrer Mailbox.",
+          "lines": [
+            [
+              "Amelie",
+              "Hallo, hier ist Frau Lange aus dem Fahrradladen. Ihr Rad ist schon fertig. Sie können es heute bis achtzehn Uhr abholen. Morgen öffnen wir wegen einer Schulung erst um elf Uhr. Bringen Sie bitte den Abholschein mit."
+            ]
+          ],
+          "effect": "phone"
+        },
+        {
+          "number": 58,
+          "context": "Sie sitzen in einem Café und bestellen Frühstück.",
+          "lines": [
+            [
+              "Amelie",
+              "Kann ich zum kleinen Frühstück einen Tee bekommen?"
+            ],
+            [
+              "Markus",
+              "Ja, Kaffee oder Tee sind im Preis. Den frisch gepressten Saft gibt es für zwei Euro extra."
+            ],
+            [
+              "Amelie",
+              "Dann nehme ich das Frühstück mit einem Tee und ohne Saft."
+            ]
+          ],
+          "effect": "cafe"
+        },
+        {
+          "number": 59,
+          "context": "Im Museum hören Sie eine Durchsage.",
+          "lines": [
+            [
+              "Markus",
+              "Die Führung durch die neue Ausstellung beginnt in zehn Minuten. Treffpunkt ist neben der großen Treppe, nicht am Eingang. Ihre Eintrittskarte gilt auch für die Führung. Die nächste Führung findet erst morgen statt."
+            ]
+          ],
+          "effect": "loudspeaker"
+        },
+        {
+          "number": 60,
+          "context": "Im Radio hören Sie einen Veranstaltungstipp.",
+          "lines": [
+            [
+              "Amelie",
+              "Heute Abend gibt es im Stadtpark ein kostenloses Konzert. Bei Regen spielen die Musiker in der Turnhalle der Grundschule. Der Beginn bleibt in beiden Fällen um neunzehn Uhr. Eine Anmeldung ist nicht nötig."
+            ]
+          ],
+          "effect": "radio",
+          "musicStart": 8.28
+        }
+      ],
+      "questions": [
+        [
+          56,
+          "Der Zug nach Lüneburg fährt heute von Gleis fünf.",
+          false,
+          "Der Zug nach Lüneburg bleibt auf Gleis drei. Gleis fünf gilt für Uelzen."
+        ],
+        [
+          57,
+          "Das Fahrrad kann bereits heute abgeholt werden.",
+          true,
+          "Es ist fertig und der Laden ist heute bis achtzehn Uhr geöffnet."
+        ],
+        [
+          58,
+          "Beim kleinen Frühstück kostet der Tee nichts extra.",
+          true,
+          "Kaffee oder Tee sind im Preis. Nur der Saft kostet extra."
+        ],
+        [
+          59,
+          "Die Museumsführung startet am Eingang.",
+          false,
+          "Der Treffpunkt ist an der großen Treppe."
+        ],
+        [
+          60,
+          "Das Konzert beginnt auch bei Regen um neunzehn Uhr.",
+          true,
+          "Bei Regen ändert sich nur der Veranstaltungsort."
+        ]
+      ]
+    }
+  ]
+}

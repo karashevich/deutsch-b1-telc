@@ -18,11 +18,10 @@
       </a>
       <div class="header-controls">
       <nav class="tabs" aria-label="Разделы тренажёра">
-        <a href="#lesen-1" id="lesen-link"><span>Чтение и языковые элементы</span><small>90 мин</small></a>
-        <a href="#hoeren" id="hoeren-link"><span>Аудирование</span><small>≈ 30 мин</small></a>
-        <a href="#schreiben" id="schreiben-link"><span>Письмо</span><small>30 мин</small></a>
-        <a href="#talk" id="sprechen-link"><span>Разговор</span><small>≈ 15 мин</small></a>
-        <a href="#review" id="review-link"><span id="review-label">Повторение</span> <span id="review-count" class="count">0</span></a>
+        <a href="#lesen-1" id="lesen-link">Чтение</a>
+        <a href="#hoeren" id="hoeren-link">Аудирование</a>
+        <a href="#schreiben" id="schreiben-link">Письмо</a>
+        <a href="#talk" id="sprechen-link">Разговор</a>
       </nav>
       <div class="account-tools">
       <select id="language" class="language" aria-label="Язык">
@@ -63,7 +62,11 @@
   <main class="shell" id="app">
     <p role="status" data-status="loading">Загружаем задания…</p>
   </main>
-  <footer class="shell footer"><span>Deutsch B1</span><span id="storage-note">Прогресс сохраняется в этом браузере</span></footer>
+  <footer class="shell footer">
+    <span>Deutsch B1</span>
+    <a href="#review" id="review-link"><span id="review-label">Повторение</span> <span id="review-count" class="count">0</span></a>
+    <span id="storage-note">Прогресс сохраняется в этом браузере</span>
+  </footer>
   <noscript><p class="shell">Включите JavaScript, чтобы пользоваться тренажёром.</p></noscript>
   <script>
     if (location.protocol === 'file:') {

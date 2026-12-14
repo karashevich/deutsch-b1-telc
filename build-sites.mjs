@@ -10,13 +10,16 @@ const contentTypes = {
   '.svg': 'image/svg+xml',
   '.mjs': 'text/javascript; charset=utf-8',
   '.json': 'application/json; charset=utf-8',
+  '.webm': 'audio/webm',
 };
 const directory = new URL('./dist/server/', import.meta.url);
 const assetsFile = new URL('browser-assets.mjs', directory);
-const assets = await Promise.all(siteFiles.map(async file => [
-  '/' + file,
-  { body: await readFile(new URL(file, import.meta.url), 'utf8'), contentType: contentTypes[extname(file)] },
-]));
+const assets = await Promise.all(siteFiles.map(async file => {
+  const contentType = contentTypes[extname(file)];
+  const encoding = contentType === 'audio/webm' ? 'base64' : 'utf8';
+  const body = await readFile(new URL(file, import.meta.url), encoding);
+  return ['/' + file, { body, contentType }];
+}));
 
 await mkdir(directory, { recursive: true });
 await writeFile(assetsFile, 'export default new Map(' + JSON.stringify(assets) + ');\n');

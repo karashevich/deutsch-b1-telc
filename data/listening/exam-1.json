@@ -1,0 +1,345 @@
+{
+  "id": "exam-1",
+  "parts": [
+    {
+      "questions": [
+        [
+          41,
+          "Die Sprecherin findet es sinnvoll, selten gebrauchte Werkzeuge auszuleihen.",
+          true,
+          "Sie braucht eine Bohrmaschine selten und leiht sie beim Nachbarn aus."
+        ],
+        [
+          42,
+          "Der Sprecher benutzt für den täglichen Arbeitsweg lieber Leihräder.",
+          false,
+          "Er hat inzwischen ein eigenes Fahrrad, weil Leihräder morgens nicht immer verfügbar sind."
+        ],
+        [
+          43,
+          "Die Familie leiht Bücher aus, weil sie Abwechslung möchte und wenig Platz hat.",
+          true,
+          "Die Tochter möchte immer wieder neue Geschichten lesen. Für weitere Bücherregale fehlt Platz."
+        ],
+        [
+          44,
+          "Der Sprecher will beim Zelten weiterhin vor allem die Ausrüstung seiner Freunde nutzen.",
+          false,
+          "Mit seinem eigenen Zelt kann er spontan wegfahren und muss niemanden mehr fragen."
+        ],
+        [
+          45,
+          "Die Sprecherin würde für eine Feier wieder ein Kleid ausleihen.",
+          true,
+          "Sie war mit der Erfahrung zufrieden und möchte es beim nächsten Fest wieder so machen."
+        ]
+      ],
+      "intro": "Wir haben fünf Menschen gefragt, welche Dinge sie lieber ausleihen, statt sie zu kaufen.",
+      "clips": [
+        {
+          "number": 41,
+          "lines": [
+            [
+              "Amelie",
+              "Im Frühling wollte ich zu Hause ein Regal bauen. Eine Bohrmaschine kostet ganz schön viel, und ich brauche sie vielleicht einmal im Jahr. Mein Nachbar hat mir seine gegeben. Dafür helfe ich ihm am Wochenende beim Umzug. So haben wir beide etwas davon."
+            ]
+          ]
+        },
+        {
+          "number": 42,
+          "lines": [
+            [
+              "Markus",
+              "Ich fahre jeden Morgen mit dem Fahrrad ins Büro. Eine Zeit lang habe ich dafür Leihräder benutzt. Aber wenn morgens am Bahnhof kein Rad mehr steht, komme ich zu spät. Deshalb habe ich mir ein gebrauchtes Fahrrad gekauft. Damit bin ich viel unabhängiger."
+            ]
+          ]
+        },
+        {
+          "number": 43,
+          "lines": [
+            [
+              "Amelie",
+              "Für unsere Tochter holen wir fast jede Woche Bücher aus der Bibliothek. Zu Hause haben wir kaum Platz für neue Regale, und sie möchte sowieso ständig andere Geschichten lesen. Wenn ihr ein Buch besonders gut gefällt, kann sie es noch eine Woche behalten."
+            ]
+          ]
+        },
+        {
+          "number": 44,
+          "lines": [
+            [
+              "Markus",
+              "Beim Zelten bin ich früher immer mit der Ausrüstung von Freunden gefahren. Dieses Jahr war ich zum ersten Mal mit meinem eigenen Zelt unterwegs. Jetzt muss ich niemanden mehr fragen und kann auch mal spontan übers Wochenende wegfahren. Für mich hat sich der Kauf gelohnt."
+            ]
+          ]
+        },
+        {
+          "number": 45,
+          "lines": [
+            [
+              "Amelie",
+              "Für die Hochzeit meiner Schwester habe ich mir ein Kleid ausgeliehen. So konnte ich etwas Besonderes tragen, ohne viel Geld auszugeben. Ich war zuerst unsicher wegen der Größe, aber im Laden konnte ich drei verschiedene Kleider anprobieren. Das mache ich beim nächsten Fest wieder so."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "questions": [
+        [
+          46,
+          "Das Reparaturcafé war zuerst in einer Schule untergebracht.",
+          true,
+          "Die Gruppe begann in der Werkstatt einer Berufsschule."
+        ],
+        [
+          47,
+          "Das Reparaturcafé nimmt auch große Haushaltsgeräte wie Waschmaschinen an.",
+          false,
+          "Man soll nur Dinge mitbringen, die man selbst tragen kann."
+        ],
+        [
+          48,
+          "Im Reparaturcafé bekommt man auch Hilfe bei Problemen mit Kleidung.",
+          true,
+          "Zwei Kolleginnen helfen bei kaputter Kleidung, etwa bei einem Reißverschluss."
+        ],
+        [
+          49,
+          "Die Besucher lassen ihre Sachen dort und holen sie später wieder ab.",
+          false,
+          "Sie bleiben am Tisch und sehen bei der Reparatur zu oder helfen mit."
+        ],
+        [
+          50,
+          "Die Helferinnen und Helfer arbeiten im Café ohne Bezahlung.",
+          true,
+          "Herr Weber sagt, dass sie für ihre Arbeit im Café kein Geld bekommen."
+        ],
+        [
+          51,
+          "Wenn ein Ersatzteil nötig ist, ist es für die Besucher immer kostenlos.",
+          false,
+          "Die Hilfe ist kostenlos. Ersatzteile muss man selbst mitbringen oder gegebenenfalls kaufen."
+        ],
+        [
+          52,
+          "Für einen Besuch muss man vorher online einen Termin reservieren.",
+          true,
+          "Termine werden inzwischen über die Internetseite reserviert."
+        ],
+        [
+          53,
+          "Das Reparaturcafé öffnet normalerweise jeden Samstag.",
+          false,
+          "Regulär öffnet es nur am ersten Samstag im Monat."
+        ],
+        [
+          54,
+          "Das Radio war für die Besucherin eine Erinnerung an ihre Großmutter.",
+          true,
+          "Es hatte ihrer Großmutter gehört, und sie wollte es wieder so hören wie früher."
+        ],
+        [
+          55,
+          "Zum Fahrradkurs müssen alle Jugendlichen ein eigenes Fahrrad mitbringen.",
+          false,
+          "Die Jugendlichen dürfen ein Fahrrad mitbringen. Es gibt auch ein Übungsrad vor Ort."
+        ]
+      ],
+      "clips": [
+        {
+          "lines": [
+            [
+              "Amelie",
+              "Willkommen bei Stadt am Samstag. Heute spreche ich mit Jonas Weber. Er arbeitet im Reparaturcafé in Linden. Herr Weber, gibt es Ihr Reparaturcafé schon lange?"
+            ],
+            [
+              "Markus",
+              "Seit drei Jahren. Angefangen haben wir in der Werkstatt einer Berufsschule. Dort war es aber ziemlich eng. Seit dem letzten Herbst sind wir im Bürgerhaus, direkt neben der Stadtbibliothek."
+            ],
+            [
+              "Amelie",
+              "Was reparieren Sie denn dort? Kann ich zum Beispiel mit meiner Waschmaschine zu Ihnen kommen?"
+            ],
+            [
+              "Markus",
+              "Die wäre etwas zu groß. Bei uns geht es um Dinge, die man selbst tragen kann. Eine Lampe, ein Radio oder einen kaputten Toaster zum Beispiel. Und an einem anderen Tisch helfen zwei Kolleginnen bei kaputter Kleidung. Wenn an Ihrer Jacke der Reißverschluss klemmt, sind Sie also auch bei uns richtig."
+            ],
+            [
+              "Amelie",
+              "Und ich komme einfach vorbei, gebe meine Jacke ab und hole sie eine Stunde später wieder ab?"
+            ],
+            [
+              "Markus",
+              "So läuft es bei uns nicht. Sie bleiben am Tisch, und wir schauen uns das Problem gemeinsam an. Wenn Sie möchten, können Sie unter Anleitung selbst etwas ausprobieren. Viele sind überrascht, was sie mit ein bisschen Hilfe schaffen."
+            ],
+            [
+              "Amelie",
+              "Wer hilft denn im Café? Sind das alles Leute, die beruflich mit Technik zu tun haben?"
+            ],
+            [
+              "Markus",
+              "Nein, ganz unterschiedlich. Ein Kollege war Elektriker und ist jetzt in Rente. Eine Studentin kennt sich gut mit Fahrrädern aus. Ich selbst bin eigentlich Koch und habe das Reparieren von meinem Vater gelernt. Geld bekommen wir für die Arbeit im Café nicht."
+            ],
+            [
+              "Amelie",
+              "Muss ich für meinen Besuch bezahlen?"
+            ],
+            [
+              "Markus",
+              "Der Eintritt und unsere Hilfe sind kostenlos. Wenn ein Teil ersetzt werden muss, bringen Sie das neue Teil entweder selbst mit oder kaufen es bei uns, falls wir es da haben. Wer danach noch etwas für die Raumkosten geben möchte, kann das tun."
+            ],
+            [
+              "Amelie",
+              "Das klingt gut. Muss ich vorher anrufen oder kann ich einfach vorbeikommen?"
+            ],
+            [
+              "Markus",
+              "Früher konnte man einfach kommen. An manchen Tagen haben die Leute dann fast zwei Stunden gewartet. Jetzt reserviert man vorher auf unserer Internetseite einen Termin. Dabei schreibt man kurz, was kaputt ist. Dann wissen wir auch, an welchem Tisch wir Platz einplanen müssen."
+            ],
+            [
+              "Amelie",
+              "Und wann haben Sie geöffnet? Immer samstags?"
+            ],
+            [
+              "Markus",
+              "Nur am ersten Samstag im Monat, von zehn bis vierzehn Uhr. Wenn der Samstag auf einen Feiertag fällt, verschieben wir den Termin um eine Woche. Auf der Internetseite stehen immer die aktuellen Daten."
+            ],
+            [
+              "Amelie",
+              "Erinnern Sie sich an eine Reparatur, über die Sie sich besonders gefreut haben?"
+            ],
+            [
+              "Markus",
+              "Ja, letzte Woche hat eine Frau ein altes Radio mitgebracht. Das Radio hatte früher ihrer Großmutter gehört. Wir haben zuerst gedacht, dass wir ein neues Teil brauchen. Am Ende war aber nur ein Kontakt locker. Als plötzlich Musik aus dem Radio kam, musste die Frau lachen. Ihr ging es gar nicht darum, Geld zu sparen. Sie wollte das Radio wieder so hören wie damals bei ihrer Großmutter."
+            ],
+            [
+              "Amelie",
+              "Sie haben auch einen Kurs angekündigt. Worum geht es darin?"
+            ],
+            [
+              "Markus",
+              "Im Juni zeigen wir Jugendlichen ab vierzehn Jahren, wie sie einen platten Fahrradreifen selbst reparieren. Werkzeuge haben wir genug. Ein Fahrrad dürfen sie mitbringen, aber das ist keine Voraussetzung. Wir haben auch ein Übungsrad da."
+            ],
+            [
+              "Amelie",
+              "Vielen Dank für das Gespräch, Herr Weber. Den Link zum Reparaturcafé finden Sie auf der Seite unserer Sendung."
+            ],
+            [
+              "Markus",
+              "Sehr gerne. Bis bald in Linden!"
+            ]
+          ],
+          "speakers": {
+            "Amelie": "Moderatorin",
+            "Markus": "Jonas Weber"
+          }
+        }
+      ]
+    },
+    {
+      "questions": [
+        [
+          56,
+          "Der Regionalexpress nach Münster fährt heute von Gleis sieben ab.",
+          true,
+          "Die Ansage nennt Gleis sieben für den Zug nach Münster. Gleis vier gilt weiterhin für Osnabrück."
+        ],
+        [
+          57,
+          "Die Praxis bietet einen neuen Termin am Freitag an.",
+          false,
+          "Der neue Termin ist am selben Tag, also am Donnerstag, um Viertel nach elf."
+        ],
+        [
+          58,
+          "Beim Tagesgericht für neun Euro fünfzig ist ein kleiner Salat dabei.",
+          true,
+          "Der Preis umfasst das Reisgericht und den Salat. Für ein Getränk zahlt man extra."
+        ],
+        [
+          59,
+          "Besucher können den Flohmarkt schon um acht Uhr dreißig betreten.",
+          false,
+          "Um acht Uhr dreißig dürfen nur die Verkäufer aufbauen. Besucher kommen ab zehn Uhr hinein."
+        ],
+        [
+          60,
+          "Auch während des Schwimmkurses können Gäste die Rutsche benutzen.",
+          true,
+          "Der Kurs betrifft das kleine Becken. Das große Becken und die Rutsche bleiben offen."
+        ]
+      ],
+      "clips": [
+        {
+          "number": 56,
+          "context": "Sie stehen am Bahnhof und hören eine Durchsage.",
+          "effect": "station",
+          "lines": [
+            [
+              "Markus",
+              "Achtung auf Gleis vier. Der Regionalexpress nach Münster um siebzehn Uhr zwölf fährt heute von Gleis sieben. Bitte benutzen Sie den Aufzug am Ende der Halle oder die Treppe neben dem Kiosk. Der Zug nach Osnabrück bleibt auf Gleis vier."
+            ]
+          ]
+        },
+        {
+          "number": 57,
+          "context": "Sie hören eine Nachricht auf Ihrer Mailbox.",
+          "effect": "phone",
+          "lines": [
+            [
+              "Amelie",
+              "Hallo, hier ist Frau Krüger von der Zahnarztpraxis. Ihr Termin am Donnerstag um halb neun muss leider verschoben werden. Wir können Ihnen am selben Tag einen Termin um Viertel nach elf anbieten. Bitte geben Sie uns bis morgen Mittag Bescheid, ob Sie da Zeit haben."
+            ]
+          ]
+        },
+        {
+          "number": 58,
+          "context": "Sie sitzen in einem Café und bestellen etwas.",
+          "effect": "cafe",
+          "lines": [
+            [
+              "Amelie",
+              "Entschuldigung, gibt es die Gemüsesuppe noch?"
+            ],
+            [
+              "Markus",
+              "Die Suppe ist leider schon aus. Das Tagesgericht mit Reis haben wir noch. Dazu gibt es einen kleinen Salat. Beides zusammen kostet neun Euro fünfzig. Ein Getränk kommt extra dazu."
+            ],
+            [
+              "Amelie",
+              "Gut, dann nehme ich das Tagesgericht und ein Glas Leitungswasser, bitte."
+            ]
+          ],
+          "speakers": {
+            "Amelie": "Gast",
+            "Markus": "Kellner"
+          }
+        },
+        {
+          "number": 59,
+          "context": "Sie hören eine Durchsage im Kulturzentrum.",
+          "lines": [
+            [
+              "Amelie",
+              "Am Sonntag findet der Bücherflohmarkt im Kulturzentrum statt. Der Eintritt ist frei. Für Besucher öffnen wir um zehn Uhr. Wenn Sie selbst Bücher verkaufen, können Sie Ihren Tisch schon ab acht Uhr dreißig aufbauen. Bitte benutzen Sie dazu den Eingang am Parkplatz."
+            ]
+          ],
+          "effect": "loudspeaker"
+        },
+        {
+          "number": 60,
+          "context": "Im Radio hören Sie einen Hinweis zum Schwimmbad.",
+          "lines": [
+            [
+              "Markus",
+              "Hier ein Hinweis zum Hallenbad. Wegen eines Schwimmkurses bleibt das kleine Becken heute von fünfzehn bis siebzehn Uhr geschlossen. Das große Becken und die Rutsche bleiben geöffnet. Der Abendkurs für Erwachsene findet im großen Becken statt."
+            ]
+          ],
+          "effect": "radio",
+          "musicStart": 0
+        }
+      ]
+    }
+  ]
+}

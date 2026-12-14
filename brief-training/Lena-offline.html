@@ -1,0 +1,63 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; media-src blob:; connect-src 'none'; form-action 'none'; base-uri 'none'"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Schreib mir, wie ich helfen kann! · B1</title>
+<style>
+*{box-sizing:border-box}body{margin:0 auto;padding:20px;max-width:980px;background:#141325;color:#eeeefa;font:16px/1.5 system-ui}h1{font-size:clamp(28px,5vw,52px);margin:0;letter-spacing:-.04em}small,b,a{color:#8fedda}main{display:grid;grid-template-columns:44% 1fr;gap:22px;margin:20px 0}iframe,audio{width:100%;border:0;border-radius:14px}iframe{aspect-ratio:16/9;height:auto;min-height:200px}button,label{display:inline-block;background:#353353;color:white;font:inherit;padding:7px 12px;border:0;border-radius:12px;cursor:pointer;margin:3px}button:hover,label:hover{background:#564993}section{display:flex;flex-direction:column;justify-content:center;background:linear-gradient(135deg,#31264e,#201f39);border-radius:22px;padding:24px;min-height:280px}h2{font-size:clamp(25px,3.8vw,40px);line-height:1.16;margin:18px 0;color:#ffdf8d}#next,#prev{color:#c3bcd9;font-size:19px;min-height:2em}summary{cursor:pointer;color:#8fedda}article{font:20px/1.55 Georgia;max-width:650px}details{padding:14px 0;border-top:1px solid #494462}p{margin:10px 0}#note{font-size:14px} @media(max-width:700px){main{display:block}section{margin-top:12px;min-height:225px;padding:14px}body{padding:12px}}
+</style>
+<small>TELC B1　 /　 POP SESSION　 •　 02</small>
+<h1>Schreib mir, wie ich helfen kann!</h1>
+Britney Spears · …Baby One More Time　/　Письмо Лене
+<style>[hidden]{display:none!important} #full p{break-inside:avoid} #full b{display:block;color:#8fedda} #full span{display:inline-block;color:#aaa9c9;font:14px monospace;width:54px} @media print{body{color:black;background:white;font-size:12pt}main,#nav,button,output,#help,summary,small{display:none}#full{columns:2}#full b,#full span{color:#444}h1{font-size:20pt}}</style>
+<main><div><audio controls hidden></audio><div id="note">Без загрузки в сеть. Выбери аудиофайл или запусти таймер под музыку из соседнего окна.</div>
+<button id="pause">Запустить таймер</button>
+<label>Своя минусовка<input hidden type="file" accept="audio/*"></label>
+</div><section><small id="part"></small><div lang="de"><div id="prev"></div><h2></h2><div id="next"></div></div></section></main>
+<div id="nav"></div>
+<p><button id="sync">Сейчас «Ach»</button><button id="early">−0,2 с</button><button id="late">+0,2 с</button> <output></output></p>
+<p id="help">Если музыка играет отдельно, нажми «Сейчас Ach» на первой вокальной ноте. Кнопки ± сдвигают текст. Для своего файла время отсчитывается от начала музыки без заставки.</p>
+<button onclick="window.print()">Печать текста</button>
+<div id="full" lang="de"></div><p lang="de">Liebe Grüße<br>Alex</p>
+<details><summary>Как перенести в письмо B1</summary>
+<p>①–③ приезд, спутница и угощение · ④ поездка · ⑤–⑥ праздники и предпочтения · ⑦–⑨ увлечения, время и деньги · ⑩–⑫ сочувствие, опыт и совет.</p>
+<p>В письме пиши полные формы. <i>Ich bring → Ich bringe, gehn → gehen, zieh ich → ziehe ich, hab → habe, nehm → nehme, zahl → zahle, freu → freue, Wiedersehn → Wiedersehen, vergehn → vergehen.</i> После обращения <i>Liebe Lena,</i> начни со строчной буквы. Выбери только нужные четыре пункта и добавь к каждому подробность.</p></details>
+<script>
+const $=s=>document.querySelector(s),a=$('audio'),rows=[]
+function group(name,times,lines){
+ const words=lines.split('|');if(words.length!==times.length)throw Error(name)
+ times.forEach((t,i)=>rows.push({t,name,line:words[i]}))
+ const btn=document.createElement('button');btn.textContent=name;btn.onclick=()=>seek(times[0]);$('#nav').append(btn)
+ $('#full').innerHTML+='<p><b>'+name+'</b>'+words.map((w,i)=>'<span>'+stamp(times[i])+'</span>'+w).join('<br>')+'</p>'
+}
+function stamp(t){return Math.floor(t/60)+':'+String(Math.floor(t%60)).padStart(2,'0')}
+
+group('Intro',[1.05,6.04],'Ach, liebe Lena!|Danke, dass du schreibst!')
+group('1 · Einladung',[11.28,13.89,18.33,21.82,24.42,28.94],'Ach, liebe Lena,|ich bin Samstag mit dabei.|Ich hab den ganzen Tag frei!|Wenn alles klappt, dann|bin ich gegen fünf bei dir.|Darf meine Freundin auch mit?')
+group('1 · Mitbringen',[31.7,36.1,38.39,41.1],'Ich bring dir Musik und Kuchen.|Sag mir, Lena,|soll ich noch was kaufen?|Und sag mir …')
+const hook='Wie wird das Wetter denn bei dir?|Der Reiseführer liegt schon hier.|Wenn wir wandern gehn, was zieh ich an?|Ruf mich kurz an!|Schreib mir, wie ich helfen kann!'
+group('Refrain 1',[42.67,47.62,52.93,56.5,60.12],hook)
+group('2 · Feste',[63.01,65.62,70.59,73.51,76.12,80.23],'Bei uns zu Hause|feiern wir Geburtstag gern|mit Freunden aus nah und fern.|Wir feiern Ostern,|doch ich mag Weihnachten mehr,|weil dann die Kinder singen.')
+group('2 · Hobbys',[83.67,87.92,90.15,92.9],'In der Freizeit fahr ich gern Rad.|Und ich sammle|Briefmarken aus aller Welt.|Stell dir vor …')
+group('Refrain 2',[94.32,99.32,104.58,108.16,111.89],'Obwohl ich viel zu tun hab, bleibt|für meine Hobbys immer Zeit.|Drei Stunden pro Woche nehm ich mir.|Ich zahl dafür|zwanzig Euro monatlich.')
+group('Bridge · Streit',[114.7,120.03,125.26,127.87,135.27,137.88],'Ach, liebe Lena! (Oh …)|Ich kann dich gut verstehn.|Ach, liebe Lena,|euer Streit tut mir so leid.|Mein Kater klaute|uns den Fisch zur Abendzeit.')
+const advice='An deiner Stelle würde ich|mit ihm reden, ganz in Ruhe.|Sag ihm offen, was dich stört.|Es ist wichtig, dass er dir zuhört.|Ruf mich kurz an!|Schreib mir, wie ich helfen kann!'
+group('Bridge · Rat',[143.79,148.26,152.63,156.68,160.37,163.38],advice)
+group('Refrain 3',[166.36,171.53,176.83,180.44,184.34],hook)
+group('Finale',[185.57,190.1,194.05,197.79,201.45,204.78],'Ich freu mich auf das Wiedersehn.|Die Tage werden schnell vergehn.|Bald schon bin ich ja bei dir.|Wenn du vorher noch was wissen willst,|ruf mich kurz an!|Schreib mir, wie ich helfen kann!')
+let old=-5,offset=0,base=0,start=null
+const now=()=>a.src?a.currentTime:base+(start===null?0:(performance.now()-start)/1000)
+function clock(t,run=true){base=t;start=run?performance.now():null;$('#pause').textContent=run?'Пауза':'Запустить таймер'}
+$('#pause').onclick=()=>clock(now(),start===null)
+function seek(t){const pos=Math.max(0,t+offset-1.2);if(a.src){a.currentTime=pos;a.play()}else clock(pos)}
+$('#sync').onclick=()=>{if(!a.src)clock(1.05);offset=now()-1.05}
+$('#early').onclick=()=>offset-=.2;$('#late').onclick=()=>offset+=.2
+$('input').onchange=e=>{const f=e.target.files[0];if(!f)return;if(a.src)URL.revokeObjectURL(a.src);$('#pause').hidden=true;offset=0;a.hidden=false;a.src=URL.createObjectURL(f);$('#note').textContent='Локальный файл · '+f.name}
+setInterval(()=>{
+let t=now()-offset,i=rows.findLastIndex(r=>r.t<=t)
+$('output').textContent=offset.toFixed(1)+' с'
+if(t>=208.1)i=rows.length
+if(i===old)return;old=i
+$('#part').textContent=rows[i]?.name??(i<0?'Вступление · Ach':'Liebe Grüße · Alex')
+$('#prev').textContent=rows[i-1]?.line??''
+$('h2').textContent=rows[i]?.line??(i<0?'Liebe Lena,':'Liebe Grüße, Alex!')
+$('#next').textContent=rows[i+1]?.line??''
+},60)
+</script></html>
