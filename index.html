@@ -46,6 +46,10 @@
       <label for="partner-voice" id="partner-voice-label">Голос собеседника</label>
       <select id="partner-voice" aria-describedby="partner-voice-hint" autofocus></select>
       <p id="partner-voice-hint"></p>
+      <label for="microphone" id="microphone-label"></label>
+      <select id="microphone" aria-describedby="microphone-hint"></select>
+      <p id="microphone-hint" role="status"></p>
+      <button type="button" class="primary" id="microphone-access" hidden></button>
       <button type="button" class="secondary" id="show-onboarding" hidden></button>
       <button type="submit" class="primary" id="settings-close">Готово</button>
     </form>
@@ -63,7 +67,7 @@
     <p role="status" data-status="loading">Загружаем задания…</p>
   </main>
   <footer class="shell footer">
-    <span>Deutsch B1 · v25</span>
+    <span>Deutsch B1 · v26</span>
     <a href="#review" id="review-link"><span id="review-label">Повторение</span> <span id="review-count" class="count">0</span></a>
     <span id="storage-note">Прогресс сохраняется в этом браузере</span>
   </footer>

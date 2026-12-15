@@ -4,7 +4,7 @@ import { message, supportedLanguage } from './i18n.mjs';
 import { onboarding, voiceOnboarding } from './onboarding.mjs';
 import { choiceFiles, languageElementsFile, writingFile, speakingFiles, speakingExercisesFrom, listeningExamFiles } from './exercises.mjs';
 import { getListeningRoute, mountListening } from './listening/browser.mjs';
-import { mountVoicePractice } from './voice/browser.mjs';
+import { createMicrophones, mountVoicePractice } from './voice/browser.mjs';
 import { defaultPartnerVoice, partnerVoices } from './voice/voices.mjs';
 
 const app = document.querySelector('#app');
@@ -76,6 +76,34 @@ let language = supportedLanguage(preferredLanguage) ? preferredLanguage : suppor
 let refresh = () => {};
 const t = (key, values) => message(language, key, values);
 
+const microphones = createMicrophones(STORAGE_KEY + ':microphone');
+const microphoneAccess = document.querySelector('#microphone-access');
+const microphoneHint = document.querySelector('#microphone-hint');
+const microphonePicker = document.querySelector('#microphone');
+const renderMicrophones = microphones.bind(microphonePicker, t, count => {
+  const supported = Boolean(navigator.mediaDevices?.getUserMedia);
+  microphoneAccess.hidden = !supported || count > 0;
+  microphonePicker.disabled = !count;
+  microphoneHint.textContent = t(supported ? 'voiceInputHint' : 'voiceUnsupported');
+});
+
+microphoneAccess.addEventListener('click', async () => {
+  microphoneAccess.disabled = true;
+  try {
+    const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
+    try {
+      await microphones.refresh();
+    } finally {
+      stream.getTracks().forEach(track => track.stop());
+    }
+    if (!microphonePicker.disabled) microphonePicker.focus();
+  } catch {
+    microphoneHint.textContent = t('voiceMicError');
+  } finally {
+    microphoneAccess.disabled = false;
+  }
+});
+
 // Storage keys still use the original exam numbers so existing attempts remain valid.
 const gapNumber = (number) => number - 30;
 
@@ -125,6 +153,9 @@ const wordCount = text => text.trim().split(/\s+/).filter(Boolean).length;
 function localizePage() {
   document.documentElement.lang = language;
   languagePicker.value = language;
+  document.querySelector('#microphone-label').textContent = t('voiceInput');
+  microphoneAccess.textContent = t('voiceAccess');
+  renderMicrophones();
   settings.title = t('settings');
   settings.setAttribute('aria-label', settings.title);
   document.querySelector('#settings-title').textContent = settings.title;
@@ -165,7 +196,10 @@ function changeLanguage(value) {
 
 for (const voice of partnerVoices.keys()) partnerVoicePicker.add(new Option(voice, voice));
 partnerVoicePicker.value = partnerVoice;
-settings.addEventListener('click', () => settingsDialog.showModal());
+settings.addEventListener('click', () => {
+  settingsDialog.showModal();
+  void microphones.refresh();
+});
 partnerVoicePicker.addEventListener('change', () => {
   partnerVoice = partnerVoicePicker.value;
   try {
@@ -418,7 +452,7 @@ function mountFocus(app, { section, list, part, progress, language, t, escape: e
       const getToken = googleHosted ? () => googleUser.getIdToken() : () => token;
       const voiceText = (key, values) => t(googleHosted && key === 'voiceSetup' ? 'voiceHostedUnavailable' : key, values);
       stopVoice = mountVoicePractice(panel, { exerciseId: ex.id, role: part === 2 ? discussionRole : undefined },
-        app.querySelectorAll('[data-voice-step]'), voiceText, draw, getToken, signOut, () => partnerVoice);
+        app.querySelectorAll('[data-voice-step]'), voiceText, draw, getToken, signOut, () => partnerVoice, microphones);
     }
   }
   function result(ex, run) {

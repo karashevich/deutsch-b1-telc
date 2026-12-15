@@ -72,7 +72,62 @@ export async function toWav(recording) {
   return { wav: new Blob([wav], { type: 'audio/wav' }) };
 }
 
-export function mountVoicePractice(panel, exercise, steps, t, reset, getToken, signOut, getPartnerVoice = () => undefined) {
+export function createMicrophones(key, media = navigator.mediaDevices) {
+  const events = new EventTarget();
+  let selected = '';
+  let devices = [];
+  let generation = 0;
+  try { selected = localStorage.getItem(key) || ''; } catch { /* Session only. */ }
+
+  function select(id) {
+    selected = id;
+    try { localStorage.setItem(key, id); } catch { /* Session only. */ }
+    events.dispatchEvent(new Event('change'));
+  }
+
+  async function refresh() {
+    const current = ++generation;
+    try {
+      const list = await media.enumerateDevices();
+      if (current !== generation) return;
+      devices = list.filter(d => d.kind === 'audioinput' && d.label && d.deviceId);
+      events.dispatchEvent(new Event('change'));
+    } catch {
+      // The browser default remains available without device enumeration.
+    }
+  }
+
+  function bind(picker, t, onUpdate, signal) {
+    function render() {
+      picker.replaceChildren(new Option(t('voiceDefaultInput'), ''));
+      for (const device of devices) picker.add(new Option(device.label, device.deviceId));
+      picker.value = devices.some(d => d.deviceId === selected) ? selected : '';
+      onUpdate(devices.length);
+    }
+    events.addEventListener('change', render, { signal });
+    picker.addEventListener('change', () => select(picker.value), { signal });
+    render();
+    return render;
+  }
+
+  async function open(audio) {
+    const id = selected;
+    if (id) {
+      try {
+        return await media.getUserMedia({ audio: { ...audio, deviceId: { exact: id } } });
+      } catch (error) {
+        if (!['NotFoundError', 'OverconstrainedError'].includes(error.name)) throw error;
+        if (selected === id) select('');
+      }
+    }
+    return media.getUserMedia({ audio });
+  }
+
+  media?.addEventListener?.('devicechange', refresh);
+  return { bind, refresh, open };
+}
+
+export function mountVoicePractice(panel, exercise, steps, t, reset, getToken, signOut, getPartnerVoice, microphones) {
   const lifetime = new AbortController();
   const { signal } = lifetime;
   const recordButton = panel.querySelector('[data-voice-record]');
@@ -110,20 +165,7 @@ export function mountVoicePractice(panel, exercise, steps, t, reset, getToken, s
     inputPicker.hidden = !problem || input.options.length < 3;
   }
 
-  async function refreshInputs() {
-    try {
-      const devices = await navigator.mediaDevices.enumerateDevices();
-      if (signal.aborted) return;
-      const inputs = devices.filter(device => device.kind === 'audioinput' && device.label && device.deviceId);
-      const selected = input.value;
-      input.replaceChildren(new Option(t('voiceDefaultInput'), ''));
-      for (const device of inputs) input.add(new Option(device.label, device.deviceId));
-      if (inputs.some(device => device.deviceId === selected)) input.value = selected;
-      showInputPicker(inputProblem);
-    } catch {
-      // Device enumeration is optional. The browser can still provide its default input.
-    }
-  }
+  microphones.bind(input, t, () => showInputPicker(inputProblem), signal);
 
   function update(key, { ready = false, capturing = false, failedStep } = {}) {
     if (signal.aborted) return;
@@ -245,8 +287,7 @@ export function mountVoicePractice(panel, exercise, steps, t, reset, getToken, s
         }
       });
       turn.append(player);
-      void refreshInputs();
-      navigator.mediaDevices.addEventListener?.('devicechange', refreshInputs, { signal });
+      void microphones.refresh();
       update('voiceReady', { ready: true });
       turns.scrollTop = turns.scrollHeight;
       // Keep native controls available if the browser blocks autoplay.
@@ -373,15 +414,13 @@ export function mountVoicePractice(panel, exercise, steps, t, reset, getToken, s
     }
     let recordingBlob;
     try {
-      const stream = await navigator.mediaDevices.getUserMedia({
-        audio: { ...(input.value && { deviceId: { exact: input.value } }), channelCount: 1, echoCancellation: true, noiseSuppression: true },
-      });
+      const stream = await microphones.open({ channelCount: 1, echoCancellation: true, noiseSuppression: true });
       if (signal.aborted) {
         stream.getTracks().forEach((track) => track.stop());
         return;
       }
       microphone = stream;
-      void refreshInputs();
+      void microphones.refresh();
       recorder = new MediaRecorder(stream);
       const chunks = [];
       recorder.addEventListener('dataavailable', ({ data }) => {
@@ -399,7 +438,7 @@ export function mountVoicePractice(panel, exercise, steps, t, reset, getToken, s
       recordingBlob = await finished;
     } catch {
       switchingInput = false;
-      void refreshInputs();
+      void microphones.refresh();
       update('voiceMicError', { ready: true });
       return;
     } finally {
@@ -441,8 +480,7 @@ export function mountVoicePractice(panel, exercise, steps, t, reset, getToken, s
         update('voiceUnsupported');
         return;
       }
-      void refreshInputs();
-      navigator.mediaDevices.addEventListener?.('devicechange', refreshInputs, { signal });
+      void microphones.refresh();
       update('voiceReady', { ready: true });
     } catch (error) {
       if (error.message !== 'voiceLogin') update('voiceConnectUnavailable', { failedStep: connect });
