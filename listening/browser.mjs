@@ -79,7 +79,7 @@ export function mountListening(app, { exams, examIndex, index, progress, save, l
           </label>`).join('')}
         </div>
         ${attempt.checked ? `<p class="listening-feedback ${chosen === String(answer) ? 'correct' : 'incorrect'}">
-          <strong lang="de">${labels[answer]}.</strong> <span lang="de">${escape(explanation)}</span>${translation(explanation)}
+          <strong lang="de">${labels[answer]}.</strong> <span lang="de">${escape(explanation)}</span>${translation(labels[answer] + '. ' + explanation)}
         </p>` : ''}
       </fieldset>`;
     }).join('');
