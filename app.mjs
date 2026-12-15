@@ -282,6 +282,64 @@ async function loadSpeaking(file, part) {
 
 const mic = '<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="9" y="2" width="6" height="13" rx="3"/><path d="M5 10v2a7 7 0 0 0 14 0v-2M12 19v3M9 22h6"/></svg>';
 
+function translation(text, hidden = false) {
+  if (language === 'de') return '';
+  const label = language === 'ru' ? 'Перевести' : 'Translate';
+  const params = new URLSearchParams({ sl: 'de', tl: language, text, op: 'translate' });
+  return `<span class="translation" lang="${language}" ${hidden ? 'hidden' : ''}>
+    <button type="button" class="flink" data-translate="${escape(text)}" aria-expanded="false">${label}</button>
+    <span role="status" hidden></span>
+    <a hidden target="_blank" rel="noopener noreferrer" href="https://translate.google.com/?${escape(params)}">Google Translate ↗</a>
+  </span>`;
+}
+
+async function translateText(text, targetLanguage) {
+  const options = { sourceLanguage: 'de', targetLanguage };
+  if (globalThis.Translator) {
+    try {
+      if (await Translator.availability(options) === 'available') {
+        const translator = await Translator.create(options);
+        try { return await translator.translate(text); }
+        finally { translator.destroy(); }
+      }
+    } catch { /* Try the configured service if the browser model fails. */ }
+  }
+  const auth = googleHosted ? await googleUser?.getIdToken() : token;
+  if (!auth) throw new Error('login');
+  const response = await fetch('./api/speaking/translate', {
+    method: 'POST', signal: AbortSignal.timeout(25000),
+    headers: { 'Content-Type': 'application/json', Authorization: 'Bearer ' + auth },
+    body: JSON.stringify({ text, language: targetLanguage }),
+  });
+  if (!response.ok) throw new Error('translation');
+  return (await response.json()).text;
+}
+
+async function toggleTranslation(button) {
+  const output = button.nextElementSibling;
+  const fallback = output.nextElementSibling;
+  const ru = language === 'ru';
+  const opening = output.hidden;
+  output.hidden = !opening;
+  fallback.hidden = true;
+  button.setAttribute('aria-expanded', String(opening));
+  button.textContent = opening ? (ru ? 'Скрыть перевод' : 'Hide translation') : (ru ? 'Перевести' : 'Translate');
+  if (!opening || output.dataset.ready) return;
+  output.textContent = '…';
+  button.disabled = true;
+  try {
+    output.textContent = await translateText(button.dataset.translate, language);
+    output.dataset.ready = 'true';
+  } catch (error) {
+    output.textContent = error.message === 'login'
+      ? (ru ? 'Войдите для перевода на странице или откройте' : 'Sign in for inline translation or open')
+      : (ru ? 'Не удалось перевести. Открыть в' : 'Translation unavailable. Open in');
+    fallback.hidden = false;
+  } finally {
+    button.disabled = false;
+  }
+}
+
 function mountFocus(app, { section, list, part, progress, language, t, escape: esc, save, updateOnboarding }) {
   const tr = (ru, de, en) => ({ ru, de, en })[language];
   const reading = section === 'lesen', speaking = section === 'sprechen';
@@ -420,11 +478,13 @@ function mountFocus(app, { section, list, part, progress, language, t, escape: e
         <blockquote>„${esc(card.text)}“</blockquote>
         <figcaption>${esc(card.source)}</figcaption>
       </figure>` : ''}
+            ${translation([ex.title, ex.situation, card?.text, card?.source].filter(Boolean).join('\n\n'))}
       </div>
       <div class="conversation-workspace">
       <aside class="fplan speaking-guide-target" data-speaking-guide="plan" aria-labelledby="speaking-plan-title" tabindex="0">
         <h2 id="speaking-plan-title">${t('speakingStructure')}</h2>
         <ol lang="de">${ex.structure.map(s=>`<li data-voice-step><span class="voice-step-label">${esc(s)}</span><span class="voice-step-check" hidden> ✓</span><span class="voice-step-status" hidden>${t(part === 3 ? 'voiceStepCompleted' : 'voiceStepCovered')}</span></li>`).join('')}</ol>
+            ${translation(ex.structure.join('\n'))}
       </aside>
       <div class="conversation-practice">
       <div class="speaking-guide-target" data-speaking-guide="voice">
@@ -437,6 +497,10 @@ function mountFocus(app, { section, list, part, progress, language, t, escape: e
           <button class="fmic" data-voice-record aria-label="${t('voiceRecord')}" disabled>${mic}</button>
           <div class="voice-control-status">
             <p role="status"></p>
+            <label class="voice-input-picker" hidden>
+              ${t('voiceInput')}
+              <select data-voice-input></select>
+            </label>
             <div class="voice-meter" data-voice-meter hidden><span class="voice-meter-track"><span class="voice-meter-fill"></span></span></div>
             <button class="primary" data-voice-retry hidden>${t('voiceRetry')}</button>
           </div>
@@ -449,9 +513,9 @@ function mountFocus(app, { section, list, part, progress, language, t, escape: e
         <button class="flink" data-voice-reset>${t('voiceReset')}</button>
       </section>`}
       </div>
-      <details><summary>${t('speakingPhrases')}</summary><ul lang="de">${ex.phrases.map(s=>`<li>${esc(s)}</li>`).join('')}</ul></details>
+      <details><summary>${t('speakingPhrases')}</summary><ul lang="de">${ex.phrases.map(s=>`<li>${esc(s)}</li>`).join('')}</ul>${translation(ex.phrases.join('\n'))}</details>
       ${ex.dialogue ? `<details><summary>${t('speakingDialogue')}</summary><ol class="speaking-turns">${ex.dialogue.map(({speaker,text})=>
-        `<li class="speaking-turn speaking-turn-${speaker.toLowerCase()}" lang="de">${speaker} · ${esc(text)}</li>`).join('')}</ol></details>` : ''}
+        `<li class="speaking-turn speaking-turn-${speaker.toLowerCase()}" lang="de">${speaker} · ${esc(text)}</li>`).join('')}</ol>${translation(ex.dialogue.map(({ speaker, text }) => speaker + ' · ' + text).join('\n'))}</details>` : ''}
       </div>
       </div>
     </div>`;
@@ -734,7 +798,7 @@ function start(exercises, speakingExercises, writingExercises) {
     else if (activeSection === 'review' && byId.size) app.innerHTML = renderReview();
     else if (currentChoice) app.innerHTML = writtenNavigation(choiceRoute) + renderChoiceExercise();
     else if (listeningRoute) {
-      disposeListening = mountListening(app, { exams: listeningExams, ...listeningRoute, progress, save, language, t, escape });
+      disposeListening = mountListening(app, { exams: listeningExams, ...listeningRoute, translation, progress, save, language, t, escape });
     }
     else if (activeSection === 'schreiben' && writingExercises.length) app.innerHTML = renderWriting(writingAnswerOpen);
     else if (writtenRoute === 'practice' && current) app.innerHTML = writtenNavigation('practice') + renderExercise();
@@ -759,7 +823,6 @@ function start(exercises, speakingExercises, writingExercises) {
           <div>
             <svg class="start-logo${drawLogo ? ' start-logo-draw' : ''}" viewBox="0 0 72 60" aria-hidden="true"
                 fill="none" stroke="currentColor" stroke-width="8.1" stroke-linecap="round" stroke-linejoin="round">
-              <use class="start-logo-braid" href="./bretzel-b1.svg#pretzel-braid"/>
               <use class="start-logo-trace" href="./bretzel-b1.svg#pretzel-rope"/>
               <use class="start-logo-one" href="./bretzel-b1.svg#pretzel-one"/>
             </svg>
@@ -803,10 +866,12 @@ function start(exercises, speakingExercises, writingExercises) {
           <article lang="de">
             <h1>${escape(title)}</h1>
             ${paragraphs(incoming)}
+            ${translation([title, incoming].join('\n\n'))}
           </article>
           <div class="reply">
             <h2>${t('writingPoints')}</h2>
             <ol class="writing-list" lang="de">${points.map(({ question }) => `<li>${escape(question)}</li>`).join('')}</ol>
+            ${translation(points.map(point => point.question).join('\n'))}
             <div class="draft-label"><label for="draft">${t('yourReply')}</label><span>${t('wordCount')} · <output id="draft-count">${wordCount(draft)}</output></span></div>
             <textarea id="draft" lang="de" rows="7" placeholder="Betreff: …">${escape(draft)}</textarea>
             <details class="tips"><summary>${t('writingTips')}</summary>
@@ -826,6 +891,7 @@ function start(exercises, speakingExercises, writingExercises) {
                 ${points.map((point) => `<li>${markedWritingAnswer(point)}</li>`).join('')}
               </ol>
               ${paragraphs(closing)}
+            ${translation(['Betreff: ' + subject, greeting, opening, ...points.map(point => point.answer), closing].join('\n\n'))}
             </div>
           </section>
           <section aria-labelledby="writing-analysis-title">
@@ -1201,6 +1267,7 @@ function start(exercises, speakingExercises, writingExercises) {
   app.addEventListener('click', (event) => {
     const button = event.target.closest('button');
     if (!button) return;
+    if (button.hasAttribute('data-translate')) return toggleTranslation(button);
     const action = button.dataset;
     if ('onboardingDismiss' in action) {
       setOnboardingDismissed(true);

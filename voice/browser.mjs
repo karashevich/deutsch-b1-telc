@@ -1,7 +1,19 @@
 const maxRecordingSeconds = 45;
 const sampleRate = 16000;
+const signalThreshold = 0.003;
+const windowFrames = sampleRate / 50;
 
-async function toWav(recording) {
+// Ignore sound annotations even if the recognizer wraps them in speaker tags.
+export function speechText(text) {
+  if (typeof text !== 'string') return '';
+  const clean = text.replace(/<\|?\s*speaker\s*:\s*\d+\s*\|?>/gi, ' ')
+    .replace(/[\[(<*][^\])>*\n]{1,80}[\])>*]/g, ' ').replace(/\s+/g, ' ').trim();
+  const words = clean.toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
+  if (!words || /^(?:(?:(?:background |ambient |white |static )?noise|silence|inaudible|unintelligible|no speech|breathing|rauschen|hintergrundgeräusche?|geräusche?|unverständlich|шум|тишина|неразборчиво)(?: |$))+$/.test(words)) return '';
+  return clean;
+}
+
+export async function toWav(recording) {
   const decoder = new OfflineAudioContext(1, 1, sampleRate);
   const buffer = await decoder.decodeAudioData(await recording.arrayBuffer());
   const frames = Math.min(buffer.length, maxRecordingSeconds * sampleRate);
@@ -23,13 +35,41 @@ async function toWav(recording) {
   tag(36, 'data');
   wav.setUint32(40, frames * 2, true);
   const channels = Array.from({ length: buffer.numberOfChannels }, (_, index) => buffer.getChannelData(index));
+  let sum = 0;
+  let energy = 0;
+  // Measure variation across audible 20 ms frames, excluding leading/trailing silence.
+  const levels = [];
+  let crossings = 0;
+  let previous = 0;
+  let voicedFrames = 0;
   for (let index = 0; index < frames; index++) {
     let mixed = 0;
     for (const channel of channels) mixed += channel[index];
     const sample = Math.max(-1, Math.min(1, mixed / channels.length));
     wav.setInt16(44 + index * 2, sample * (sample < 0 ? 32768 : 32767), true);
+    if ((sample >= 0) !== (previous >= 0)) crossings++;
+    previous = sample;
+    sum += sample;
+    energy += sample * sample;
+    if ((index + 1) % windowFrames === 0) {
+      const mean = sum / windowFrames;
+      const power = energy / windowFrames - mean * mean;
+      if (power >= signalThreshold ** 2) {
+        levels.push(power);
+        // Broadband hiss crosses zero far more often than voiced syllables.
+        if (crossings < windowFrames * 0.3) voicedFrames++;
+      }
+      crossings = 0;
+      sum = 0;
+      energy = 0;
+    }
   }
-  return new Blob([wav], { type: 'audio/wav' });
+  if (!levels.length) return { error: 'voiceNoSignal' };
+  levels.sort((a, b) => a - b);
+  const low = levels[Math.floor(levels.length * 0.1)];
+  const high = levels[Math.floor(levels.length * 0.9)];
+  if (voicedFrames < 3 || high < low * 1.6) return { error: 'voiceEmpty' };
+  return { wav: new Blob([wav], { type: 'audio/wav' }) };
 }
 
 export function mountVoicePractice(panel, exercise, steps, t, reset, getToken, signOut, getPartnerVoice = () => undefined) {
@@ -42,25 +82,54 @@ export function mountVoicePractice(panel, exercise, steps, t, reset, getToken, s
   const meter = panel.querySelector('[data-voice-meter]');
   const turns = panel.querySelector('[data-voice-turns]');
   const controls = panel.querySelector('.voice-controls');
+  const input = panel.querySelector('[data-voice-input]');
+  const inputPicker = panel.querySelector('.voice-input-picker');
   const page = document.documentElement;
   const dock = new ResizeObserver(() => {
     page.style.setProperty('--voice-controls-height', controls.offsetHeight + 'px');
   });
   dock.observe(controls);
   const history = [];
+  let dialogueVoice;
   let microphone;
   let recorder;
   let timer;
   let retry;
+  let switchingInput = false;
   let recording = false;
   let canRecord = false;
   let meterContext;
   let meterFrame;
   const audioUrls = [];
 
+  let inputProblem = false;
+
+  function showInputPicker(problem) {
+    inputProblem = problem;
+    // The first option is the browser default, followed by the available inputs.
+    inputPicker.hidden = !problem || input.options.length < 3;
+  }
+
+  async function refreshInputs() {
+    try {
+      const devices = await navigator.mediaDevices.enumerateDevices();
+      if (signal.aborted) return;
+      const inputs = devices.filter(device => device.kind === 'audioinput' && device.label && device.deviceId);
+      const selected = input.value;
+      input.replaceChildren(new Option(t('voiceDefaultInput'), ''));
+      for (const device of inputs) input.add(new Option(device.label, device.deviceId));
+      if (inputs.some(device => device.deviceId === selected)) input.value = selected;
+      showInputPicker(inputProblem);
+    } catch {
+      // Device enumeration is optional. The browser can still provide its default input.
+    }
+  }
+
   function update(key, { ready = false, capturing = false, failedStep } = {}) {
     if (signal.aborted) return;
     canRecord = ready;
+    input.disabled = !ready;
+    showInputPicker(key === 'voiceNoSignal' || key === 'voiceEmpty' || key === 'voiceMicError');
     recording = capturing;
     panel.dataset.phase = key;
     retry = failedStep;
@@ -85,7 +154,7 @@ export function mountVoicePractice(panel, exercise, steps, t, reset, getToken, s
       try {
         headers.Authorization = 'Bearer ' + await getToken();
         const response = await fetch(`./api/speaking/${step}`, {
-          ...options, signal: AbortSignal.any([signal, AbortSignal.timeout(step === 'status' ? 6000 : 21000)]),
+          ...options, signal: AbortSignal.any([signal, AbortSignal.timeout(step === 'status' ? 6000 : 27000)]),
         });
         if (response.status === 401) {
           if (!signal.aborted) await signOut();
@@ -94,6 +163,7 @@ export function mountVoicePractice(panel, exercise, steps, t, reset, getToken, s
         if (!response.ok) {
           const { error } = await response.json().catch(() => ({}));
           if (response.status === 429) throw new Error('voiceRate');
+          if (error === 'credits') throw new Error('voiceCredits');
           if (error === 'key') throw new Error('voiceKey');
           if (error === 'unconfigured') throw new Error('voiceSetup');
           if (response.status >= 400 && response.status < 500 && ![408,429].includes(response.status)) {
@@ -113,7 +183,7 @@ export function mountVoicePractice(panel, exercise, steps, t, reset, getToken, s
         return data;
       } catch (error) {
         signal.throwIfAborted();
-        if (['voiceKey','voiceLogin','voiceSetup','voiceUnavailable','voiceRate'].includes(error.message)) throw error;
+        if (['voiceKey','voiceLogin','voiceSetup','voiceUnavailable','voiceRate','voiceCredits'].includes(error.message)) throw error;
         if (number === limit) throw new Error('voiceBackend');
         await new Promise(resolve => {
           const id = setTimeout(done, number * 1000);
@@ -152,7 +222,7 @@ export function mountVoicePractice(panel, exercise, steps, t, reset, getToken, s
   async function loadSpeech(text, turn) {
     update('voiceSynthesizing');
     try {
-      const blob = await request('speech', { text, voice: getPartnerVoice() });
+      const blob = await request('speech', { text, voice: dialogueVoice });
       if (signal.aborted) return;
       const player = document.createElement('audio');
       player.controls = true;
@@ -175,6 +245,8 @@ export function mountVoicePractice(panel, exercise, steps, t, reset, getToken, s
         }
       });
       turn.append(player);
+      void refreshInputs();
+      navigator.mediaDevices.addEventListener?.('devicechange', refreshInputs, { signal });
       update('voiceReady', { ready: true });
       turns.scrollTop = turns.scrollHeight;
       // Keep native controls available if the browser blocks autoplay.
@@ -188,13 +260,14 @@ export function mountVoicePractice(panel, exercise, steps, t, reset, getToken, s
   }
 
   function apiError(error) {
-    return ['voiceKey', 'voiceSetup', 'voiceBackend', 'voiceLogin', 'voiceRate'].includes(error.message) ? error.message : 'voiceUnavailable';
+    return ['voiceKey', 'voiceSetup', 'voiceBackend', 'voiceLogin', 'voiceRate', 'voiceCredits'].includes(error.message) ? error.message : 'voiceUnavailable';
   }
 
   async function getReply() {
     update('voiceThinking');
     try {
-      const { text, completed = [] } = await request('reply', { ...exercise, history: history.slice(-11) });
+      dialogueVoice ??= getPartnerVoice();
+      const { text, completed = [] } = await request('reply', { ...exercise, voice: dialogueVoice, history: history.slice(-11) });
       if (signal.aborted) return;
       const turn = addTurn('assistant', text);
       for (const number of completed) {
@@ -213,7 +286,8 @@ export function mountVoicePractice(panel, exercise, steps, t, reset, getToken, s
   async function transcribe(wav) {
     update('voiceTranscribing');
     try {
-      const { text } = await request('transcribe', wav);
+      const result = await request('transcribe', wav);
+      const text = speechText(result.text);
       if (signal.aborted) return;
       if (!text) {
         update('voiceEmpty', { ready: true });
@@ -242,7 +316,7 @@ export function mountVoicePractice(panel, exercise, steps, t, reset, getToken, s
     if (recorder?.state !== 'recording') return;
     recorder.stop();
     releaseMicrophone();
-    update('voiceTranscribing');
+    update(switchingInput ? 'voiceMicRequest' : 'voiceTranscribing');
   }
 
   function monitorMicrophone(stream) {
@@ -256,12 +330,25 @@ export function mountVoicePractice(panel, exercise, steps, t, reset, getToken, s
       analyser.connect(muted).connect(meterContext.destination);
       const samples = new Float32Array(analyser.fftSize);
       let level = 0;
+      const started = performance.now();
+      let heardSound = false;
+      let quiet = false;
       function draw() {
         analyser.getFloatTimeDomainData(samples);
         let energy = 0;
         for (const sample of samples) energy += sample * sample;
         const rms = Math.sqrt(energy / samples.length);
-        const target = Math.min(1, rms * 6);
+        const now = performance.now();
+        if (rms >= signalThreshold) heardSound = true;
+        // A pause after speech must not invite discarding an existing answer.
+        const isQuiet = !heardSound && now - started > 1800;
+        if (quiet !== isQuiet) {
+          quiet = isQuiet;
+          input.disabled = !quiet;
+          showInputPicker(quiet);
+          status.textContent = t(quiet ? 'voiceNoSignal' : 'voiceRecording');
+        }
+        const target = Math.max(0, Math.min(1, (20 * Math.log10(rms) + 52) / 37));
         level += (target - level) * (target > level ? 0.6 : 0.18);
         meter.style.setProperty('--voice-level', level.toFixed(3));
         meterFrame = requestAnimationFrame(draw);
@@ -287,13 +374,14 @@ export function mountVoicePractice(panel, exercise, steps, t, reset, getToken, s
     let recordingBlob;
     try {
       const stream = await navigator.mediaDevices.getUserMedia({
-        audio: { channelCount: 1, echoCancellation: true, noiseSuppression: true },
+        audio: { ...(input.value && { deviceId: { exact: input.value } }), channelCount: 1, echoCancellation: true, noiseSuppression: true },
       });
       if (signal.aborted) {
         stream.getTracks().forEach((track) => track.stop());
         return;
       }
       microphone = stream;
+      void refreshInputs();
       recorder = new MediaRecorder(stream);
       const chunks = [];
       recorder.addEventListener('dataavailable', ({ data }) => {
@@ -307,8 +395,11 @@ export function mountVoicePractice(panel, exercise, steps, t, reset, getToken, s
       timer = setTimeout(stopRecording, maxRecordingSeconds * 1000);
       update('voiceRecording', { capturing: true });
       monitorMicrophone(stream);
+      if (meterContext?.state === 'suspended') meterContext.resume().catch(() => {});
       recordingBlob = await finished;
     } catch {
+      switchingInput = false;
+      void refreshInputs();
       update('voiceMicError', { ready: true });
       return;
     } finally {
@@ -316,14 +407,23 @@ export function mountVoicePractice(panel, exercise, steps, t, reset, getToken, s
       recorder = undefined;
     }
     if (signal.aborted) return;
+    if (switchingInput) {
+      switchingInput = false;
+      return recordTurn();
+    }
     update('voiceTranscribing');
     try {
       if (!recordingBlob.size) {
-        update('voiceEmpty', { ready: true });
+        update('voiceNoSignal', { ready: true });
         return;
       }
-      const wav = await toWav(recordingBlob);
-      if (!signal.aborted) await transcribe(wav);
+      const { wav, error } = await toWav(recordingBlob);
+      if (signal.aborted) return;
+      if (error) {
+        update(error, { ready: true });
+        return;
+      }
+      await transcribe(wav);
     } catch {
       update('voiceRecordingError', { ready: true });
     }
@@ -341,12 +441,19 @@ export function mountVoicePractice(panel, exercise, steps, t, reset, getToken, s
         update('voiceUnsupported');
         return;
       }
+      void refreshInputs();
+      navigator.mediaDevices.addEventListener?.('devicechange', refreshInputs, { signal });
       update('voiceReady', { ready: true });
     } catch (error) {
       if (error.message !== 'voiceLogin') update('voiceConnectUnavailable', { failedStep: connect });
     }
   }
 
+  input.addEventListener('change', () => {
+    if (!recording || input.disabled || recorder?.state !== 'recording') return;
+    switchingInput = true;
+    stopRecording();
+  });
   recordButton.addEventListener('click', () => {
     if (recording) stopRecording();
     else if (canRecord) void recordTurn();

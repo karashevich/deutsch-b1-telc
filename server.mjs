@@ -24,6 +24,7 @@ const exerciseGroups = await Promise.all(speakingFiles.map(async (file, index) =
 const voice = createVoiceService({
   apiKey: process.env.OPENROUTER_API_KEY,
   chatModel: process.env.OPENROUTER_CHAT_MODEL,
+  allowPaid: process.env.OPENROUTER_ALLOW_PAID === 'true',
   speakingExercises: new Map(exerciseGroups.flat().map(exercise => [exercise.id, exercise])),
 });
 
