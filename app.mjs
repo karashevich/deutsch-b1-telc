@@ -316,14 +316,14 @@ async function loadSpeaking(file, part) {
 
 const mic = '<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="9" y="2" width="6" height="13" rx="3"/><path d="M5 10v2a7 7 0 0 0 14 0v-2M12 19v3M9 22h6"/></svg>';
 
-function translation(text, hidden = false) {
+function translation(text, hidden = false, prepared) {
   if (language === 'de') return '';
   const label = language === 'ru' ? 'Перевести' : 'Translate';
-  const params = new URLSearchParams({ sl: 'de', tl: language, text, op: 'translate' });
+  const params = !prepared && new URLSearchParams({ sl: 'de', tl: language, text, op: 'translate' });
   return `<span class="translation" lang="${language}" ${hidden ? 'hidden' : ''}>
     <button type="button" class="flink" data-translate="${escape(text)}" aria-expanded="false">${label}</button>
-    <span role="status" hidden></span>
-    <a hidden target="_blank" rel="noopener noreferrer" href="https://translate.google.com/?${escape(params)}">Google Translate ↗</a>
+    <span role="status" hidden${prepared ? ' data-ready="true"' : ''}>${escape(prepared ?? '')}</span>
+    ${prepared ? '' : `<a hidden target="_blank" rel="noopener noreferrer" href="https://translate.google.com/?${escape(params)}">Google Translate ↗</a>`}
   </span>`;
 }
 
@@ -355,11 +355,12 @@ async function toggleTranslation(button) {
   const ru = language === 'ru';
   const opening = output.hidden;
   output.hidden = !opening;
-  fallback.hidden = true;
+  if (fallback) fallback.hidden = true;
   button.setAttribute('aria-expanded', String(opening));
   button.textContent = opening ? (ru ? 'Скрыть перевод' : 'Hide translation') : (ru ? 'Перевести' : 'Translate');
   if (!opening || output.dataset.ready) return;
-  output.textContent = '…';
+  output.setAttribute('aria-busy', 'true');
+  output.textContent = ru ? 'Модель переводит текст…' : 'The model is translating…';
   button.disabled = true;
   try {
     output.textContent = await translateText(button.dataset.translate, language);
@@ -370,6 +371,7 @@ async function toggleTranslation(button) {
       : (ru ? 'Не удалось перевести. Открыть в' : 'Translation unavailable. Open in');
     fallback.hidden = false;
   } finally {
+    output.removeAttribute('aria-busy');
     button.disabled = false;
   }
 }

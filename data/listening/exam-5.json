@@ -81,7 +81,74 @@
           true,
           "Beim Helfen kam sie mit vielen Menschen ins Gespräch."
         ]
-      ]
+      ],
+      "review": {
+        "41": {
+          "quote": "Erst bei einem Hoffest bin ich mit zwei Nachbarinnen länger ins Gespräch gekommen.",
+          "ru": {
+            "statement": "На празднике во дворе говорящая лучше узнала соседок.",
+            "quote": "Только на празднике во дворе мне удалось подольше поговорить с двумя соседками.",
+            "explanation": "Прежде они только здоровались. На празднике поговорили подольше."
+          },
+          "en": {
+            "statement": "The speaker got to know her neighbours better at the courtyard party.",
+            "quote": "It was only at a courtyard party that I had a longer conversation with two neighbours.",
+            "explanation": "They used to just say hello. At the party they had a longer chat."
+          }
+        },
+        "42": {
+          "quote": "Wir gehen morgens immer denselben Weg. Ein anderer Hundebesitzer ist oft zur gleichen Zeit unterwegs. Nach ein paar Wochen sind wir einfach zusammen weitergelaufen, und inzwischen verabreden wir uns auch ohne Hunde.",
+          "ru": {
+            "statement": "Говорящий познакомился с кем-то на прогулке с собакой.",
+            "quote": "По утрам мы всегда ходим одним маршрутом. Другой хозяин собаки часто гуляет в это же время. Через несколько недель мы просто пошли дальше вместе, а теперь встречаемся и без собак.",
+            "explanation": "Он регулярно встречал другого хозяина собаки на том же маршруте."
+          },
+          "en": {
+            "statement": "The speaker met someone while walking his dog.",
+            "quote": "We always take the same route in the morning. Another dog owner is often out at the same time. After a few weeks we just walked on together, and now we meet without the dogs too.",
+            "explanation": "He kept meeting another dog owner on the same route."
+          }
+        },
+        "43": {
+          "quote": "Seit dem Kurs treffen wir uns einmal im Monat im Park und zeichnen dort gemeinsam.",
+          "ru": {
+            "statement": "Говорящая хотела бросить рисование после курса.",
+            "quote": "После курса мы раз в месяц встречаемся в парке и вместе рисуем.",
+            "explanation": "Она продолжает встречаться с участниками курса для рисования."
+          },
+          "en": {
+            "statement": "The speaker wanted to stop drawing after the course.",
+            "quote": "Since the course we’ve been meeting in the park once a month to draw together.",
+            "explanation": "She still meets classmates to draw."
+          }
+        },
+        "44": {
+          "quote": "Ich lese dort zwar mit, aber persönlich habe ich so niemanden getroffen. Meine Nachbarin von gegenüber kenne ich, weil sie mir einmal Werkzeug geliehen hat.",
+          "ru": {
+            "statement": "Говорящий познакомился с соседкой напротив через приложение.",
+            "quote": "Я там читаю сообщения, но лично так ни с кем не встретился. С соседкой напротив я знаком потому, что она однажды одолжила мне инструменты.",
+            "explanation": "Они разговорились, когда она одолжила ему инструмент."
+          },
+          "en": {
+            "statement": "The speaker met his neighbour across the street through an app.",
+            "quote": "I read the messages there, but I haven’t met anyone in person that way. I know my neighbour across the street because she once lent me some tools.",
+            "explanation": "They started talking when she lent him tools."
+          }
+        },
+        "45": {
+          "quote": "Dann habe ich angefangen, am Stand mit den Blumen zu helfen. So kam ich mit vielen Leuten ins Gespräch, darunter auch Nachbarn aus meinem eigenen Haus.",
+          "ru": {
+            "statement": "Говорящая познакомилась с людьми, когда помогала у цветочного прилавка.",
+            "quote": "Потом я стала помогать у прилавка с цветами. Так я разговорилась со многими людьми, в том числе с соседями из моего дома.",
+            "explanation": "Помогая у прилавка, она разговорилась со многими людьми."
+          },
+          "en": {
+            "statement": "The speaker met people while helping at the flower stall.",
+            "quote": "Then I started helping at the flower stall. That got me talking to lots of people, including neighbours from my own building.",
+            "explanation": "She spoke to many people while helping at the stall."
+          }
+        }
+      }
     },
     {
       "clips": [
@@ -235,7 +302,139 @@
           false,
           "Das Büro hilft vormittags am Telefon."
         ]
-      ]
+      ],
+      "review": {
+        "46": {
+          "quote": "Zuerst wollten wir nur einmal einen Übungstag anbieten. Es kamen aber so viele Leute, dass wir einen ganzen Kurs daraus gemacht haben. Seit letztem Herbst gibt es den Kurs regelmäßig.",
+          "ru": {
+            "statement": "Из разового занятия вырос регулярный курс.",
+            "quote": "Сначала мы хотели провести всего один день практики. Но пришло столько людей, что мы сделали целый курс. С прошлой осени он проходит регулярно.",
+            "explanation": "Из-за большого интереса разовое занятие превратилось в курс."
+          },
+          "en": {
+            "statement": "A single practice day developed into a regular programme.",
+            "quote": "At first we only wanted to offer one practice day. But so many people came that we turned it into a whole course. It’s been running regularly since last autumn.",
+            "explanation": "High demand turned a single practice day into a course."
+          }
+        },
+        "47": {
+          "quote": "Unser Kurs richtet sich an Erwachsene, die noch nie gefahren sind oder sich nach einer langen Pause unsicher fühlen.",
+          "ru": {
+            "statement": "Описанный курс предназначен для детей.",
+            "quote": "Наш курс рассчитан на взрослых, которые никогда не ездили на велосипеде или чувствуют себя неуверенно после долгого перерыва.",
+            "explanation": "Курс для взрослых. Для детей есть отдельные занятия в спортклубе."
+          },
+          "en": {
+            "statement": "The course described is intended for children.",
+            "quote": "Our course is for adults who have never cycled or feel unsure after a long break.",
+            "explanation": "It’s for adults. The sports club offers separate classes for children."
+          }
+        },
+        "48": {
+          "quote": "Erst ganz am Ende fahren wir, wenn alle einverstanden sind, gemeinsam eine kurze Runde auf ruhigen Straßen.",
+          "ru": {
+            "statement": "Группа с самого начала тренируется в условиях уличного движения.",
+            "quote": "Только в самом конце, если все согласны, мы вместе немного проезжаем по тихим улицам.",
+            "explanation": "Первые тренировки проходят во дворе."
+          },
+          "en": {
+            "statement": "The group practises in traffic from the start.",
+            "quote": "Only at the very end, if everyone agrees, do we take a short ride together on quiet streets.",
+            "explanation": "The first sessions are in the courtyard."
+          }
+        },
+        "49": {
+          "quote": "Wir haben Räder in verschiedenen Größen da. Auch Helme kann man bei uns leihen.",
+          "ru": {
+            "statement": "Для участия собственный велосипед не нужен.",
+            "quote": "У нас есть велосипеды разных размеров. Шлемы у нас тоже можно взять.",
+            "explanation": "Велошкола выдаёт велосипеды и шлемы."
+          },
+          "en": {
+            "statement": "You don’t need your own bike to take part.",
+            "quote": "We have bikes in different sizes. You can borrow helmets from us too.",
+            "explanation": "The cycling school lends bikes and helmets."
+          }
+        },
+        "50": {
+          "quote": "Wie viele Menschen sind in einer Gruppe? Höchstens sechs.",
+          "ru": {
+            "statement": "В одной группе занимается не более шести человек.",
+            "quote": "Сколько человек в одной группе? Не больше шести.",
+            "explanation": "В маленькой группе легче помочь каждому."
+          },
+          "en": {
+            "statement": "At most six people learn in one group.",
+            "quote": "How many people are in a group? Six at most.",
+            "explanation": "A small group makes individual help easier."
+          }
+        },
+        "51": {
+          "quote": "Der Kurs kostet nichts.",
+          "ru": {
+            "statement": "Курс нужно заранее оплатить онлайн.",
+            "quote": "Курс бесплатный.",
+            "explanation": "Участие бесплатное. Онлайн только записываются."
+          },
+          "en": {
+            "statement": "You must pay for the course online in advance.",
+            "quote": "The course costs nothing.",
+            "explanation": "Participation is free. Only registration is online."
+          }
+        },
+        "52": {
+          "quote": "Bei starkem Regen bleiben wir im Jugendzentrum und sprechen über Verkehrsregeln.",
+          "ru": {
+            "statement": "При сильном дожде группа сначала изучает правила дорожного движения.",
+            "quote": "При сильном дожде мы остаёмся в молодёжном центре и обсуждаем правила дорожного движения.",
+            "explanation": "Группа остаётся в молодёжном центре, практику проведут позже."
+          },
+          "en": {
+            "statement": "In heavy rain the group first studies traffic rules.",
+            "quote": "In heavy rain we stay at the youth centre and talk about traffic rules.",
+            "explanation": "They stay at the youth centre and make up the practical session later."
+          }
+        },
+        "53": {
+          "quote": "Eine Prüfung haben wir nicht.",
+          "ru": {
+            "statement": "В конце есть экзамен, который все должны сдать.",
+            "quote": "У нас нет экзамена.",
+            "explanation": "Есть добровольная поездка и индивидуальная обратная связь."
+          },
+          "en": {
+            "statement": "There’s a final exam that everyone must pass.",
+            "quote": "We don’t have an exam.",
+            "explanation": "There’s an optional ride and individual feedback."
+          }
+        },
+        "54": {
+          "quote": "Dafür treffen wir uns am ersten Samstag im Monat zu einer gemeinsamen Fahrt. Ehemalige Teilnehmer können einfach dazukommen.",
+          "ru": {
+            "statement": "После курса участники могут присоединяться к ежемесячным велопрогулкам.",
+            "quote": "Для этого мы собираемся в первую субботу месяца на совместную поездку. Бывшие участники могут просто присоединиться.",
+            "explanation": "Группа собирается в первую субботу каждого месяца."
+          },
+          "en": {
+            "statement": "After the course participants can join monthly rides.",
+            "quote": "We meet on the first Saturday of the month for a group ride. Former participants can just join in.",
+            "explanation": "The group meets on the first Saturday of every month."
+          }
+        },
+        "55": {
+          "quote": "Wer Hilfe bei der Anmeldung braucht, kann dort vormittags anrufen.",
+          "ru": {
+            "statement": "По вопросам регистрации можно звонить только во второй половине дня.",
+            "quote": "Кому нужна помощь с регистрацией, может позвонить туда в первой половине дня.",
+            "explanation": "В офисе помогают по телефону в первой половине дня."
+          },
+          "en": {
+            "statement": "You can only call in the afternoon with registration questions.",
+            "quote": "Anyone needing help with registration can call there in the morning.",
+            "explanation": "The office offers phone support in the morning."
+          }
+        }
+      }
     },
     {
       "clips": [
@@ -335,7 +534,74 @@
           false,
           "Um elf öffnen die Stände. Das Kinderprogramm beginnt um zwölf."
         ]
-      ]
+      ],
+      "review": {
+        "56": {
+          "quote": "Bezahlen können Sie später bei der Abholung.",
+          "ru": {
+            "statement": "Покупатель должен сразу заплатить за булочки.",
+            "quote": "Заплатить можно позже, когда будете забирать заказ.",
+            "explanation": "Заплатить можно при получении."
+          },
+          "en": {
+            "statement": "The customer must pay for the rolls immediately.",
+            "quote": "You can pay later when you pick up your order.",
+            "explanation": "He can pay on collection."
+          }
+        },
+        "57": {
+          "quote": "Der Vortrag beginnt wie angekündigt um neunzehn Uhr dreißig.",
+          "ru": {
+            "statement": "Лекция начнётся по плану в половине восьмого вечера.",
+            "quote": "Лекция начнётся, как и объявлено, в 19:30.",
+            "explanation": "Меняется только зал. Начало по-прежнему в 19:30."
+          },
+          "en": {
+            "statement": "The talk starts at half past seven in the evening as planned.",
+            "quote": "The talk starts at 7:30 pm as announced.",
+            "explanation": "Only the room changes. The start time is still 7:30 pm."
+          }
+        },
+        "58": {
+          "quote": "Ihr Paket liegt ab morgen im Schreibwarenladen am Rathausplatz.",
+          "ru": {
+            "statement": "Посылку можно забрать в магазине канцтоваров уже сегодня.",
+            "quote": "С завтрашнего дня ваша посылка будет в магазине канцтоваров на Ратушной площади.",
+            "explanation": "Посылку можно будет забрать только с завтрашнего дня."
+          },
+          "en": {
+            "statement": "The parcel can be picked up at the stationery shop today.",
+            "quote": "Your parcel will be at the stationery shop on Rathausplatz from tomorrow.",
+            "explanation": "It’s only available from tomorrow."
+          }
+        },
+        "59": {
+          "quote": "In der nächsten Verbindung um sechzehn Uhr zweiundvierzig sind noch Fahrradplätze frei.",
+          "ru": {
+            "statement": "На следующем рейсе до Альфельда ещё есть места для велосипедов.",
+            "quote": "На следующем рейсе в 16:42 ещё есть свободные места для велосипедов.",
+            "explanation": "В поезде в 16:42 есть места для велосипедов."
+          },
+          "en": {
+            "statement": "There are still bike spaces on the next service to Alfeld.",
+            "quote": "There are still bike spaces on the next service at 16:42.",
+            "explanation": "The 16:42 train has bike spaces."
+          }
+        },
+        "60": {
+          "quote": "Die Stände öffnen um elf Uhr auf dem Marktplatz. Das Kinderprogramm startet erst um zwölf Uhr auf der Bühne.",
+          "ru": {
+            "statement": "Детская программа начинается в одиннадцать.",
+            "quote": "Стенды открываются в одиннадцать на рыночной площади. Детская программа на сцене начинается только в двенадцать.",
+            "explanation": "В одиннадцать открываются стенды. Детская программа начинается в двенадцать."
+          },
+          "en": {
+            "statement": "The children’s programme starts at eleven.",
+            "quote": "The stalls open at eleven in the market square. The children’s programme on stage doesn’t start until twelve.",
+            "explanation": "The stalls open at eleven. The children’s programme begins at twelve."
+          }
+        }
+      }
     }
   ]
 }

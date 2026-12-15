@@ -81,7 +81,74 @@
           true,
           "Sie genießt es, unterwegs zu sein, bevor viele andere losfahren."
         ]
-      ]
+      ],
+      "review": {
+        "41": {
+          "quote": "Wenn ich am Wochenende rausfahre, suche ich mir am liebsten einen Ort, den ich mit dem Zug erreichen kann.",
+          "ru": {
+            "statement": "Говорящая хочет добираться до мест отдыха на поезде.",
+            "quote": "Когда я куда-нибудь выбираюсь на выходных, предпочитаю места, до которых можно доехать на поезде.",
+            "explanation": "Так и её сестра без машины может поехать."
+          },
+          "en": {
+            "statement": "The speaker wants to reach her day trip destinations by train.",
+            "quote": "When I go out at the weekend, I prefer to pick somewhere I can reach by train.",
+            "explanation": "That way her sister can join without a car."
+          }
+        },
+        "42": {
+          "quote": "Ich entscheide meistens erst am Samstagmorgen, was ich mache.",
+          "ru": {
+            "statement": "Говорящий обычно выбирает место поездки ещё в начале недели.",
+            "quote": "Обычно я решаю, что делать, только в субботу утром.",
+            "explanation": "Обычно он решает спонтанно в субботу утром."
+          },
+          "en": {
+            "statement": "The speaker usually chooses his destination at the start of the week.",
+            "quote": "I usually only decide what to do on Saturday morning.",
+            "explanation": "He usually decides on the spur of the moment on Saturday morning."
+          }
+        },
+        "43": {
+          "quote": "Deshalb suchen wir Spielplätze und Parks in der Nähe. … Unsere Kinder freuen sich, wenn sie einen Platz wiedererkennen und dort schon wissen, wo sie spielen können.",
+          "ru": {
+            "statement": "Семья говорящей любит посещать знакомые места поблизости.",
+            "quote": "Поэтому мы ищем площадки и парки поблизости. … Дети радуются, когда узнают место и уже знают, где играть.",
+            "explanation": "Детям нравятся знакомые места, а долгие поездки утомляют."
+          },
+          "en": {
+            "statement": "The speaker’s family likes visiting familiar places nearby.",
+            "quote": "So we look for playgrounds and parks nearby. … Our children are happy when they recognise a place and already know where to play.",
+            "explanation": "The children like familiar places and long trips are tiring."
+          }
+        },
+        "44": {
+          "quote": "Bei Ausflügen habe ich früher immer einen Rucksack voller Essen mitgenommen. Jetzt gehe ich lieber irgendwo vor Ort essen.",
+          "ru": {
+            "statement": "В поездки говорящий предпочитает брать свою еду.",
+            "quote": "Раньше я всегда брал в поездки полный рюкзак еды. Сейчас предпочитаю поесть где-нибудь на месте.",
+            "explanation": "Так он делал раньше. Теперь предпочитает местные рестораны."
+          },
+          "en": {
+            "statement": "The speaker prefers to take his own food on trips.",
+            "quote": "I used to take a backpack full of food on trips. Now I prefer to eat somewhere at my destination.",
+            "explanation": "He used to do that. Now he prefers local restaurants."
+          }
+        },
+        "45": {
+          "quote": "Ich fahre gern früh los, wenn sonst noch kaum jemand unterwegs ist. Meine Freunde nennen das verrückt, aber ich genieße die Ruhe.",
+          "ru": {
+            "statement": "Говорящая выезжает рано, потому что так спокойнее.",
+            "quote": "Люблю выезжать рано, пока в пути почти никого нет. Друзья считают это безумием, а я наслаждаюсь тишиной.",
+            "explanation": "Ей нравится выезжать до того, как на дорогах станет людно."
+          },
+          "en": {
+            "statement": "The speaker leaves early because it’s more peaceful then.",
+            "quote": "I like setting off early when hardly anyone else is out. My friends call it crazy, but I enjoy the peace and quiet.",
+            "explanation": "She enjoys setting off before many others do."
+          }
+        }
+      }
     },
     {
       "clips": [
@@ -235,7 +302,139 @@
           false,
           "Die Abstimmung betrifft nur zwei freie Termine im August."
         ]
-      ]
+      ],
+      "review": {
+        "46": {
+          "quote": "Eigentlich wollten wir letzten Sommer einen Film auf dem Marktplatz zeigen. Dort war es abends aber zu laut. Die Stadt hat uns dann den Rathausgarten angeboten.",
+          "ru": {
+            "statement": "Летний кинотеатр работает на рыночной площади, как изначально планировалось.",
+            "quote": "Вообще-то прошлым летом мы хотели показать фильм на рыночной площади. Но вечером там было слишком шумно. Тогда город предложил нам сад у ратуши.",
+            "explanation": "На площади было слишком шумно. Кинотеатр в саду у ратуши."
+          },
+          "en": {
+            "statement": "The summer cinema is in the market square as originally planned.",
+            "quote": "We originally wanted to show a film in the market square last summer. But it was too noisy there in the evenings. The city then offered us the town hall garden.",
+            "explanation": "The square was too noisy. The cinema is in the town hall garden."
+          }
+        },
+        "47": {
+          "quote": "Das Gartentor öffnet um achtzehn Uhr dreißig.",
+          "ru": {
+            "statement": "Посетители могут войти в сад с половины седьмого вечера.",
+            "quote": "Ворота сада открываются в 18:30.",
+            "explanation": "Ворота сада открываются в 18:30."
+          },
+          "en": {
+            "statement": "Visitors can enter the garden from half past six.",
+            "quote": "The garden gate opens at 6:30 pm.",
+            "explanation": "The gate opens at 6:30 pm."
+          }
+        },
+        "48": {
+          "quote": "Dann ziehen wir in die Aula der Schule neben dem Rathaus um. Die Karten behalten ihre Gültigkeit.",
+          "ru": {
+            "statement": "При дожде купленный билет действует и в школе.",
+            "quote": "Тогда мы переходим в актовый зал школы рядом с ратушей. Билеты остаются действительными.",
+            "explanation": "Показ переносят в школьный зал, билет остаётся действительным."
+          },
+          "en": {
+            "statement": "If it rains, tickets are also valid at the school.",
+            "quote": "Then we move to the hall of the school next to the town hall. Tickets remain valid.",
+            "explanation": "The screening moves to the school hall and tickets remain valid."
+          }
+        },
+        "49": {
+          "quote": "Die Buchung kostet genauso viel wie der Kauf am Eingang.",
+          "ru": {
+            "statement": "Онлайн билеты дешевле, чем в вечерней кассе.",
+            "quote": "Бронирование стоит столько же, сколько покупка у входа.",
+            "explanation": "В обоих случаях цена одинаковая."
+          },
+          "en": {
+            "statement": "Tickets are cheaper online than at the evening box office.",
+            "quote": "Booking costs the same as buying at the entrance.",
+            "explanation": "Tickets cost the same either way."
+          }
+        },
+        "50": {
+          "quote": "Für Menschen, die schlecht laufen können, halten wir ein paar Stühle in der ersten Reihe frei.",
+          "ru": {
+            "statement": "Для людей, которым трудно ходить, зарезервированы места.",
+            "quote": "Для людей, которым трудно ходить, мы оставляем несколько стульев в первом ряду.",
+            "explanation": "Для них оставляют несколько стульев в первом ряду."
+          },
+          "en": {
+            "statement": "Seats are reserved for people who have difficulty walking.",
+            "quote": "We keep a few front-row chairs free for people who have difficulty walking.",
+            "explanation": "Several front-row chairs are kept for them."
+          }
+        },
+        "51": {
+          "quote": "Einmal im Monat gibt es am Sonntag einen Kinderfilm am frühen Nachmittag. Den zeigen wir immer in der Schulaula, weil man den Garten tagsüber nicht abdunkeln kann.",
+          "ru": {
+            "statement": "Детские фильмы показывают днём в саду.",
+            "quote": "Раз в месяц в воскресенье после обеда идёт детский фильм. Его мы всегда показываем в актовом зале школы, потому что днём сад невозможно затемнить.",
+            "explanation": "Дневные показы всегда проходят в школьном зале."
+          },
+          "en": {
+            "statement": "Children’s films are shown in the garden in the afternoon.",
+            "quote": "Once a month we show a children’s film early on Sunday afternoon. We always show it in the school hall because we can’t darken the garden during the day.",
+            "explanation": "Afternoon screenings are always in the school hall."
+          }
+        },
+        "52": {
+          "quote": "Das Essen dürfen die Gäste gerne selbst mitbringen.",
+          "ru": {
+            "statement": "Гостям разрешено приносить свою еду.",
+            "quote": "Гости вполне могут принести еду с собой.",
+            "explanation": "Свою еду можно, гриль запрещён."
+          },
+          "en": {
+            "statement": "Guests may bring their own food.",
+            "quote": "Guests are welcome to bring their own food.",
+            "explanation": "Bringing food is allowed but barbecuing is not."
+          }
+        },
+        "53": {
+          "quote": "Wir haben ein paar Decken zum Ausleihen. Im letzten Sommer waren sie schnell weg.",
+          "ru": {
+            "statement": "При необходимости каждому посетителю гарантирован плед.",
+            "quote": "У нас можно взять несколько пледов. Прошлым летом их быстро разобрали.",
+            "explanation": "Пледов мало. Рекомендуют брать свой."
+          },
+          "en": {
+            "statement": "Every visitor is guaranteed a blanket if needed.",
+            "quote": "We have a few blankets to lend. Last summer they went quickly.",
+            "explanation": "There are few blankets. Bringing your own is recommended."
+          }
+        },
+        "54": {
+          "quote": "Wer mit dem Fahrrad kommt, kann es kostenlos hinter der Schule abstellen.",
+          "ru": {
+            "statement": "За школой можно бесплатно оставить велосипед.",
+            "quote": "Кто приезжает на велосипеде, может бесплатно оставить его за школой.",
+            "explanation": "Там есть бесплатная велопарковка."
+          },
+          "en": {
+            "statement": "Bikes can be parked behind the school free of charge.",
+            "quote": "Anyone coming by bike can park it behind the school for free.",
+            "explanation": "Free bike parking is available there."
+          }
+        },
+        "55": {
+          "quote": "Zwei Termine im August haben wir noch frei. Für diese Termine können die Besucher bis Ende Juni online über die Filme abstimmen. Die anderen Filme stehen schon fest.",
+          "ru": {
+            "statement": "Посетители голосуют за все фильмы летнего сезона.",
+            "quote": "В августе у нас ещё две свободные даты. До конца июня зрители могут голосовать онлайн за фильмы на эти даты. Остальные фильмы уже выбраны.",
+            "explanation": "Голосуют только за фильмы на две свободные даты в августе."
+          },
+          "en": {
+            "statement": "Visitors vote on all the summer films.",
+            "quote": "We still have two dates free in August. Visitors can vote online for films for those dates until the end of June. The other films have already been chosen.",
+            "explanation": "Voting only covers two open dates in August."
+          }
+        }
+      }
     },
     {
       "clips": [
@@ -338,7 +537,74 @@
           true,
           "Laut Radiotipp werden die ersten Boote ab zehn Uhr ausgegeben."
         ]
-      ]
+      ],
+      "review": {
+        "56": {
+          "quote": "Reparaturen werden bei dieser Aktion nicht angeboten.",
+          "ru": {
+            "statement": "На субботней акции будут чинить сломанные велосипеды.",
+            "quote": "Во время этой акции ремонт не проводится.",
+            "explanation": "Велосипеды проверяют. Ремонт в акцию не входит."
+          },
+          "en": {
+            "statement": "Broken bikes will be repaired at Saturday’s event.",
+            "quote": "Repairs are not offered at this event.",
+            "explanation": "Bikes are checked. Repairs are not part of the event."
+          }
+        },
+        "57": {
+          "quote": "Der Zug nach Bremen um vierzehn Uhr fünf fährt heute von Gleis acht.",
+          "ru": {
+            "statement": "Поезд в Бремен сегодня отправляется с восьмого пути.",
+            "quote": "Поезд в Бремен в 14:05 сегодня отправляется с восьмого пути.",
+            "explanation": "Восьмой путь — в Бремен. В Ольденбург по-прежнему с шестого."
+          },
+          "en": {
+            "statement": "The train to Bremen leaves from platform eight today.",
+            "quote": "The 14:05 train to Bremen leaves from platform eight today.",
+            "explanation": "Platform eight is for Bremen. Oldenburg stays on six."
+          }
+        },
+        "58": {
+          "quote": "Der Pilateskurs beginnt nächste Woche ausnahmsweise schon um achtzehn Uhr. Der Raum bleibt derselbe.",
+          "ru": {
+            "statement": "На следующей неделе пилатес пройдёт в другом зале.",
+            "quote": "На следующей неделе пилатес в виде исключения начнётся уже в 18 часов. Зал остаётся прежним.",
+            "explanation": "Меняется только время, зал тот же."
+          },
+          "en": {
+            "statement": "Next week’s Pilates class will be in a different room.",
+            "quote": "Exceptionally, Pilates starts as early as 6 pm next week. The room stays the same.",
+            "explanation": "Only the time changes. The room is the same."
+          }
+        },
+        "59": {
+          "quote": "Gibt es nach zwölf Uhr noch Frühstück? Am Wochenende ja, bis vierzehn Uhr.",
+          "ru": {
+            "statement": "В воскресенье в 13 часов в кафе ещё можно позавтракать.",
+            "quote": "После двенадцати ещё подают завтрак? Да, по выходным до двух часов дня.",
+            "explanation": "По выходным завтрак подают до 14 часов."
+          },
+          "en": {
+            "statement": "You can still have breakfast at the café at 1 pm on Sunday.",
+            "quote": "Is breakfast still available after twelve? At weekends yes, until 2 pm.",
+            "explanation": "Weekend breakfast runs until 2 pm."
+          }
+        },
+        "60": {
+          "quote": "Die ersten Boote werden ab zehn Uhr ausgegeben.",
+          "ru": {
+            "statement": "Первые лодки можно взять напрокат с десяти часов.",
+            "quote": "Первые лодки выдают с десяти часов.",
+            "explanation": "По радио сообщили, что первые лодки выдают с десяти."
+          },
+          "en": {
+            "statement": "The first boats can be rented from ten o’clock.",
+            "quote": "The first boats will be handed out from ten o’clock.",
+            "explanation": "The radio announcement says the first boats are available from ten."
+          }
+        }
+      }
     }
   ]
 }

@@ -81,7 +81,74 @@
           false,
           "Die erste Verbindung ist zu spät für ihre Schicht. Sie würde lieber den Bus nehmen."
         ]
-      ]
+      ],
+      "review": {
+        "41": {
+          "quote": "Jetzt arbeite ich beim Bahnhof und nehme meistens den Zug. … Seitdem komme ich viel entspannter im Büro an.",
+          "ru": {
+            "statement": "Говорящая считает поездку на работу на поезде более спокойной.",
+            "quote": "Сейчас я работаю у вокзала и обычно езжу на поезде. … С тех пор я приезжаю в офис гораздо спокойнее.",
+            "explanation": "В поезде она может читать и приезжает на работу спокойнее."
+          },
+          "en": {
+            "statement": "The speaker finds commuting by train more relaxing.",
+            "quote": "I now work near the station and usually take the train. … Since then I’ve been arriving at the office much more relaxed.",
+            "explanation": "She can read on the train and arrives at work more relaxed."
+          }
+        },
+        "42": {
+          "quote": "Im Winter nehme ich aber den Bus.",
+          "ru": {
+            "statement": "Даже зимой говорящий обычно ездит на велосипеде.",
+            "quote": "Но зимой я езжу на автобусе.",
+            "explanation": "Зимой из-за темноты и льда он ездит на автобусе."
+          },
+          "en": {
+            "statement": "The speaker usually cycles even in winter.",
+            "quote": "In winter, though, I take the bus.",
+            "explanation": "In winter he takes the bus because of darkness and ice."
+          }
+        },
+        "43": {
+          "quote": "Dann habe ich es ausprobiert und gemerkt, dass ich genauso schnell bin wie mit dem Bus, wenn ich die Wartezeit mitrechne.",
+          "ru": {
+            "statement": "Пешком говорящая добирается примерно так же быстро, как на автобусе.",
+            "quote": "Потом я попробовала и поняла, что добираюсь так же быстро, как на автобусе, если учесть время ожидания.",
+            "explanation": "С учётом ожидания оба способа занимают одинаковое время."
+          },
+          "en": {
+            "statement": "Walking takes the speaker about as long as taking the bus.",
+            "quote": "Then I tried it and realised I was just as fast as the bus if I counted the waiting time.",
+            "explanation": "Including waiting time, both take equally long."
+          }
+        },
+        "44": {
+          "quote": "Wir fahren gemeinsam zur Arbeit und wechseln uns ab. … Wir teilen uns die Kosten und auf der Fahrt kann man sich schon ein bisschen unterhalten.",
+          "ru": {
+            "statement": "Говорящий ездит на работу с коллегами в том числе ради разделения расходов.",
+            "quote": "Мы ездим на работу вместе, по очереди за рулём. … Мы делим расходы, да и в пути можно немного поболтать.",
+            "explanation": "Они по очереди водят машину и делят расходы."
+          },
+          "en": {
+            "statement": "The speaker commutes with colleagues partly to share costs.",
+            "quote": "We travel to work together and take turns driving. … We split the costs and can have a little chat on the way.",
+            "explanation": "They take turns driving and share costs."
+          }
+        },
+        "45": {
+          "quote": "Ich würde wirklich gern mit dem Bus fahren, aber der erste Bus kommt erst an, wenn meine Schicht schon angefangen hat.",
+          "ru": {
+            "statement": "Говорящая ездит на машине, потому что в принципе не любит автобусы.",
+            "quote": "Я бы очень хотела ездить на автобусе, но первый автобус приезжает, когда моя смена уже началась.",
+            "explanation": "Первый рейс слишком поздний для её смены. Она предпочла бы автобус."
+          },
+          "en": {
+            "statement": "The speaker drives because she dislikes bus travel in general.",
+            "quote": "I’d really like to take the bus, but the first bus arrives after my shift has already started.",
+            "explanation": "The first bus is too late for her shift. She’d prefer the bus."
+          }
+        }
+      }
     },
     {
       "clips": [
@@ -235,7 +302,139 @@
           false,
           "Jeder kann einsteigen. Der Ausweis wird erst zum Ausleihen gebraucht."
         ]
-      ]
+      ],
+      "review": {
+        "46": {
+          "quote": "Der Bus fährt seit April. Geplant war eigentlich Februar, aber wir mussten länger auf die neuen Regale warten.",
+          "ru": {
+            "statement": "Библиобус ходит уже с февраля.",
+            "quote": "Автобус ходит с апреля. Вообще-то планировали с февраля, но пришлось дольше ждать новые полки.",
+            "explanation": "В феврале только планировали начать. Автобус ходит с апреля."
+          },
+          "en": {
+            "statement": "The mobile library has been running since February.",
+            "quote": "The bus has been running since April. We’d planned on February but had to wait longer for the new shelves.",
+            "explanation": "February was the plan. The bus actually started in April."
+          }
+        },
+        "47": {
+          "quote": "Ein Viertel hat einen festen Termin pro Woche.",
+          "ru": {
+            "statement": "Обычно библиобус приезжает в каждый район маршрута раз в неделю.",
+            "quote": "У каждого района есть фиксированное время раз в неделю.",
+            "explanation": "У каждого района свой постоянный день и время раз в неделю."
+          },
+          "en": {
+            "statement": "The mobile library usually visits each district on its route once a week.",
+            "quote": "Each district has one fixed time slot per week.",
+            "explanation": "Each district has a fixed weekly slot."
+          }
+        },
+        "48": {
+          "quote": "Im Bus gibt es also Bücher für jedes Alter.",
+          "ru": {
+            "statement": "В библиобусе есть только детские книги.",
+            "quote": "Так что в автобусе есть книги для любого возраста.",
+            "explanation": "Есть и книги для взрослых, например детективы и путеводители."
+          },
+          "en": {
+            "statement": "The mobile library only has children’s books.",
+            "quote": "So there are books for all ages on the bus.",
+            "explanation": "There are also books for adults, including mysteries and travel guides."
+          }
+        },
+        "49": {
+          "quote": "Sie können es online reservieren und bei Ihrem nächsten Termin im Bus abholen.",
+          "ru": {
+            "statement": "Зарезервированные книги можно забрать в библиобусе.",
+            "quote": "Вы можете заказать книгу онлайн и забрать в автобусе в следующий его приезд.",
+            "explanation": "Сотрудница берёт заказанные книги, чтобы их можно было забрать в автобусе."
+          },
+          "en": {
+            "statement": "Reserved books can be collected from the mobile library.",
+            "quote": "You can reserve it online and pick it up on the bus at your next stop date.",
+            "explanation": "A colleague packs reserved books for collection on the bus."
+          }
+        },
+        "50": {
+          "quote": "Der normale Bibliotheksausweis gilt auch bei uns.",
+          "ru": {
+            "statement": "Для библиобуса нужен специальный читательский билет.",
+            "quote": "Обычный читательский билет действует и у нас.",
+            "explanation": "В автобусе действует обычный читательский билет."
+          },
+          "en": {
+            "statement": "You need a special library card for the mobile library.",
+            "quote": "We accept the regular library card too.",
+            "explanation": "The regular library card works on the bus too."
+          }
+        },
+        "51": {
+          "quote": "Dort liest eine Kollegin jeden Freitag eine Geschichte für Kinder vor.",
+          "ru": {
+            "statement": "В пятницу для детей проводят чтение вслух.",
+            "quote": "Там моя коллега каждую пятницу читает детям рассказ вслух.",
+            "explanation": "Каждую пятницу на последней остановке сотрудница читает вслух."
+          },
+          "en": {
+            "statement": "There is a children’s story time on Friday.",
+            "quote": "A colleague reads a story aloud to children there every Friday.",
+            "explanation": "A colleague reads aloud at the last stop every Friday."
+          }
+        },
+        "52": {
+          "quote": "Sie können es auch in der Stadtbibliothek zurückgeben.",
+          "ru": {
+            "statement": "Книгу из библиобуса можно вернуть и в городскую библиотеку.",
+            "quote": "Вы можете вернуть её и в городской библиотеке.",
+            "explanation": "Вернуть книгу можно и в городе."
+          },
+          "en": {
+            "statement": "A book from the bus can also be returned to the city library.",
+            "quote": "You can also return it at the city library.",
+            "explanation": "Books can also be returned in town."
+          }
+        },
+        "53": {
+          "quote": "Für Sitzplätze und Tische ist der Bus zu klein.",
+          "ru": {
+            "statement": "В библиобусе есть столы и места для чтения.",
+            "quote": "Автобус слишком мал для сидений и столов.",
+            "explanation": "Для этого автобус слишком мал."
+          },
+          "en": {
+            "statement": "The mobile library has tables and seats for reading.",
+            "quote": "The bus is too small for seats and tables.",
+            "explanation": "The bus is too small for that."
+          }
+        },
+        "54": {
+          "quote": "Im Juli testen wir einen zusätzlichen Halt am Freibad. Zuerst nur für vier Wochen.",
+          "ru": {
+            "statement": "Остановку у открытого бассейна сначала опробуют в течение четырёх недель.",
+            "quote": "В июле мы опробуем дополнительную остановку у открытого бассейна. Сначала всего на четыре недели.",
+            "explanation": "В июле дополнительную остановку сначала планируют на четыре недели."
+          },
+          "en": {
+            "statement": "The stop at the outdoor pool will initially be tested for four weeks.",
+            "quote": "In July we’ll try an extra stop at the outdoor pool. Just for four weeks at first.",
+            "explanation": "The extra stop is initially planned for four weeks in July."
+          }
+        },
+        "55": {
+          "quote": "Der kann einfach einsteigen. Nur zum Ausleihen braucht man den Bibliotheksausweis.",
+          "ru": {
+            "statement": "Чтобы просто осмотреться в автобусе, нужно показать документ.",
+            "quote": "Можно просто войти. Читательский билет нужен только для выдачи книг.",
+            "explanation": "Войти может каждый. Билет нужен только для выдачи книг."
+          },
+          "en": {
+            "statement": "You must show ID just to look around the bus.",
+            "quote": "You can just get on. You only need a library card to borrow books.",
+            "explanation": "Anyone can board. A card is only needed to borrow books."
+          }
+        }
+      }
     },
     {
       "clips": [
@@ -335,7 +534,74 @@
           true,
           "Bei Regen ändert sich nur der Veranstaltungsort."
         ]
-      ]
+      ],
+      "review": {
+        "56": {
+          "quote": "Der Zug nach Lüneburg um neun Uhr zwanzig verspätet sich heute um etwa fünfzehn Minuten. Er fährt weiter von Gleis drei.",
+          "ru": {
+            "statement": "Поезд в Люнебург сегодня отправляется с пятого пути.",
+            "quote": "Поезд в Люнебург в 9:20 сегодня задерживается примерно на 15 минут. Он по-прежнему отправляется с третьего пути.",
+            "explanation": "До Люнебурга поезд идёт с третьего пути. Пятый — до Ильцена."
+          },
+          "en": {
+            "statement": "The train to Lüneburg leaves from platform five today.",
+            "quote": "The 9:20 train to Lüneburg is about fifteen minutes late today. It will still leave from platform three.",
+            "explanation": "The Lüneburg train stays on platform three. Five is for Uelzen."
+          }
+        },
+        "57": {
+          "quote": "Ihr Rad ist schon fertig. Sie können es heute bis achtzehn Uhr abholen.",
+          "ru": {
+            "statement": "Велосипед можно забрать уже сегодня.",
+            "quote": "Ваш велосипед уже готов. Можете забрать его сегодня до 18 часов.",
+            "explanation": "Велосипед готов, магазин сегодня открыт до 18 часов."
+          },
+          "en": {
+            "statement": "The bike can be picked up today.",
+            "quote": "Your bike is ready. You can pick it up today until 6 pm.",
+            "explanation": "The bike is ready and the shop is open until 6 pm today."
+          }
+        },
+        "58": {
+          "quote": "Ja, Kaffee oder Tee sind im Preis.",
+          "ru": {
+            "statement": "За чай к малому завтраку доплачивать не нужно.",
+            "quote": "Да, кофе или чай входят в стоимость.",
+            "explanation": "Кофе или чай входят в стоимость. Доплата только за сок."
+          },
+          "en": {
+            "statement": "Tea costs no extra with the small breakfast.",
+            "quote": "Yes, coffee or tea is included in the price.",
+            "explanation": "Coffee or tea is included. Only juice costs extra."
+          }
+        },
+        "59": {
+          "quote": "Treffpunkt ist neben der großen Treppe, nicht am Eingang.",
+          "ru": {
+            "statement": "Экскурсия по музею начинается у входа.",
+            "quote": "Место встречи у большой лестницы, не у входа.",
+            "explanation": "Встречаются у большой лестницы."
+          },
+          "en": {
+            "statement": "The museum tour starts at the entrance.",
+            "quote": "The meeting point is by the main staircase, not at the entrance.",
+            "explanation": "They meet by the main staircase."
+          }
+        },
+        "60": {
+          "quote": "Bei Regen spielen die Musiker in der Turnhalle der Grundschule. Der Beginn bleibt in beiden Fällen um neunzehn Uhr.",
+          "ru": {
+            "statement": "Даже в дождь концерт начнётся в 19 часов.",
+            "quote": "В случае дождя музыканты выступят в спортзале начальной школы. В обоих случаях начало в 19 часов.",
+            "explanation": "Из-за дождя меняется только место проведения."
+          },
+          "en": {
+            "statement": "The concert starts at 7 pm even if it rains.",
+            "quote": "If it rains, the musicians will play in the primary school gym. Either way, the start time remains 7 pm.",
+            "explanation": "Rain only changes the venue."
+          }
+        }
+      }
     }
   ]
 }
