@@ -67,20 +67,32 @@ export function mountListening(app, { exams, examIndex, index, progress, save, l
   const audio = app.querySelector('audio');
   audio.addEventListener('error', () => { app.querySelector('[data-audio-error]').hidden = false; }, options);
 
+  const reviewLabels = {
+    ru: ['Почему', 'Как сказано в записи', 'Верно', 'Неверно'],
+    en: ['Why', 'In the recording', 'True', 'False'],
+    de: ['Warum', 'Im Hörtext', 'Richtig', 'Falsch'],
+  }[language];
+
   function drawQuestions() {
     form.innerHTML = part.questions.map(([number, statement, answer, explanation]) => {
       const chosen = attempt.answers[number];
+      const review = part.review[number];
+      const local = review[language];
+      const reason = local && reviewLabels[answer ? 2 : 3] + '. ' + local.explanation;
       return `<fieldset class="listening-question">
-        <legend lang="de"><b>${number}.</b> ${escape(statement)}${translation(statement, !chosen)}</legend>
+        <legend lang="de"><b>${number}.</b> ${escape(statement)}${translation(statement, !chosen, local?.statement)}</legend>
         <div class="listening-options">
           ${Object.entries(labels).map(([value, label]) => `<label>
             <input type="radio" name="${number}" value="${value}" required${chosen === value ? ' checked' : ''}${attempt.checked ? ' disabled' : ''}>
             <span lang="de">${label}</span>
           </label>`).join('')}
         </div>
-        ${attempt.checked ? `<p class="listening-feedback ${chosen === String(answer) ? 'correct' : 'incorrect'}">
-          <strong lang="de">${labels[answer]}.</strong> <span lang="de">${escape(explanation)}</span>${translation(labels[answer] + '. ' + explanation)}
-        </p>` : ''}
+        <div class="listening-feedback ${chosen === String(answer) ? 'correct' : 'incorrect'}" ${chosen ? '' : 'hidden'}>
+          <b>${reviewLabels[0]}</b>
+          <p><strong lang="de">${labels[answer]}.</strong> <span lang="de">${escape(explanation)}</span>${translation(explanation, false, reason)}</p>
+          <b>${reviewLabels[1]}</b>
+          <blockquote lang="de">„${escape(review.quote)}“${translation(review.quote, false, local?.quote)}</blockquote>
+        </div>
       </fieldset>`;
     }).join('');
 
@@ -121,7 +133,12 @@ export function mountListening(app, { exams, examIndex, index, progress, save, l
 
   form.addEventListener('change', ({ target }) => {
     attempt.answers[target.name] = target.value;
-    target.closest('fieldset').querySelector('.translation')?.removeAttribute('hidden');
+    const field = target.closest('fieldset');
+    field.querySelector('legend .translation')?.removeAttribute('hidden');
+    const feedback = field.querySelector('.listening-feedback');
+    const answer = part.questions.find(([number]) => String(number) === target.name)[2];
+    feedback.className = 'listening-feedback ' + (target.value === String(answer) ? 'correct' : 'incorrect');
+    feedback.hidden = false;
     save();
   }, options);
   form.addEventListener('submit', (event) => {

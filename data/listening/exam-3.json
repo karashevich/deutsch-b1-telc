@@ -81,7 +81,74 @@
           false,
           "Das hat ihn gestresst. Er trifft seinen Bruder nun regelmäßig am Donnerstag."
         ]
-      ]
+      ],
+      "review": {
+        "41": {
+          "quote": "Ich lasse meistens sogar das Handy daheim.",
+          "ru": {
+            "statement": "На прогулке говорящий обычно оставляет телефон дома.",
+            "quote": "Обычно я даже телефон оставляю дома.",
+            "explanation": "Он хочет тишины в лесу и читает сообщения позже."
+          },
+          "en": {
+            "statement": "The speaker usually leaves his phone at home when he goes for a walk.",
+            "quote": "I usually even leave my phone at home.",
+            "explanation": "He wants peace in the woods and reads messages later."
+          }
+        },
+        "42": {
+          "quote": "Viele meiner Freunde entspannen am liebsten allein. Bei mir ist es anders.",
+          "ru": {
+            "statement": "Говорящая лучше всего отдыхает в одиночестве.",
+            "quote": "Многие мои друзья предпочитают отдыхать в одиночестве. У меня иначе.",
+            "explanation": "Пение с другими людьми придаёт ей сил."
+          },
+          "en": {
+            "statement": "The speaker relaxes best on her own.",
+            "quote": "Many of my friends prefer to relax alone. It’s different for me.",
+            "explanation": "Singing with others gives her energy."
+          }
+        },
+        "43": {
+          "quote": "Wenn ich koche, denke ich kaum noch ans Büro.",
+          "ru": {
+            "statement": "Готовка помогает говорящему отвлечься после работы.",
+            "quote": "Когда я готовлю, я почти не думаю об офисе.",
+            "explanation": "За готовкой он почти не думает об офисе."
+          },
+          "en": {
+            "statement": "Cooking helps the speaker switch off after work.",
+            "quote": "When I cook, I hardly think about the office.",
+            "explanation": "He barely thinks about work while cooking."
+          }
+        },
+        "44": {
+          "quote": "Deshalb gehe ich jetzt morgens schwimmen, bevor ich meine Kinder zur Schule bringe.",
+          "ru": {
+            "statement": "Говорящая обычно ходит плавать после работы.",
+            "quote": "Поэтому сейчас я плаваю по утрам, прежде чем отвести детей в школу.",
+            "explanation": "Теперь она плавает утром, прежде чем отвести детей в школу."
+          },
+          "en": {
+            "statement": "The speaker usually goes swimming after work.",
+            "quote": "So now I go swimming in the morning before taking my children to school.",
+            "explanation": "She now swims before taking her children to school."
+          }
+        },
+        "45": {
+          "quote": "Ein Bekannter hat mir geraten, nach der Arbeit jeden Tag etwas anderes zu planen. Das hat mich eher gestresst.",
+          "ru": {
+            "statement": "Говорящий хочет каждый день после работы заниматься чем-то новым.",
+            "quote": "Знакомый посоветовал мне каждый день планировать что-то новое после работы. Меня это скорее напрягало.",
+            "explanation": "Это вызывало стресс. Теперь он встречается с братом по четвергам."
+          },
+          "en": {
+            "statement": "The speaker wants to do something different every day after work.",
+            "quote": "An acquaintance advised me to plan something different each day after work. That just stressed me out.",
+            "explanation": "That stressed him out. He now meets his brother every Thursday."
+          }
+        }
+      }
     },
     {
       "clips": [
@@ -235,7 +302,139 @@
           true,
           "Führungen und Besuch sind kostenlos."
         ]
-      ]
+      ],
+      "review": {
+        "46": {
+          "quote": "Ein alter Parkplatz. Vor zwei Jahren hat die Stadt den Platz für unseren Garten freigegeben.",
+          "ru": {
+            "statement": "Раньше на месте сада была парковка.",
+            "quote": "Старая парковка. Два года назад город выделил эту площадку под наш сад.",
+            "explanation": "Город выделил бывшую парковку."
+          },
+          "en": {
+            "statement": "There used to be a car park where the garden is.",
+            "quote": "An old car park. Two years ago the city made the site available for our garden.",
+            "explanation": "The city provided the former car park."
+          }
+        },
+        "47": {
+          "quote": "Kinder unter zwölf Jahren brauchen allerdings einen Erwachsenen dabei.",
+          "ru": {
+            "statement": "Дети до двенадцати лет могут участвовать без сопровождения.",
+            "quote": "Однако детям до двенадцати лет нужен сопровождающий взрослый.",
+            "explanation": "Их должен сопровождать взрослый."
+          },
+          "en": {
+            "statement": "Children under twelve can participate on their own.",
+            "quote": "Children under twelve do need an adult with them, though.",
+            "explanation": "An adult must accompany them."
+          }
+        },
+        "48": {
+          "quote": "Ein kleines Beet ist für die Grundschule reserviert.",
+          "ru": {
+            "statement": "У начальной школы есть своя маленькая грядка.",
+            "quote": "Одна небольшая грядка отведена начальной школе.",
+            "explanation": "Одна грядка выделена только начальной школе."
+          },
+          "en": {
+            "statement": "The primary school has its own small garden bed.",
+            "quote": "One small bed is reserved for the primary school.",
+            "explanation": "One bed is reserved exclusively for the primary school."
+          }
+        },
+        "49": {
+          "quote": "Wer an dem Tag hilft, darf einen Teil mit nach Hause nehmen. Was danach übrig bleibt, bringen wir zum Nachbarschaftstreff.",
+          "ru": {
+            "statement": "Весь урожай группы передают в районный центр.",
+            "quote": "Кто помогает в этот день, может забрать часть домой. Остатки мы относим в районный центр.",
+            "explanation": "Помощники забирают часть урожая, в центр идёт только остаток."
+          },
+          "en": {
+            "statement": "Everything the group harvests goes to the neighbourhood centre.",
+            "quote": "Anyone helping that day can take some home. We bring what’s left to the neighbourhood centre.",
+            "explanation": "Helpers take some home. Only the rest goes to the centre."
+          }
+        },
+        "50": {
+          "quote": "Im Schuppen stehen Geräte, die jeder benutzen kann.",
+          "ru": {
+            "statement": "Для работы в саду можно взять инструменты напрокат.",
+            "quote": "В сарае стоят инструменты, которыми может пользоваться каждый.",
+            "explanation": "В сарае есть инструменты для всех."
+          },
+          "en": {
+            "statement": "You can borrow tools to work in the garden.",
+            "quote": "There are tools in the shed that anyone can use.",
+            "explanation": "Everyone may use the tools in the shed."
+          }
+        },
+        "51": {
+          "quote": "Für normale Gartentage braucht man keine Anmeldung.",
+          "ru": {
+            "statement": "На каждый обычный день работы в саду нужно записываться.",
+            "quote": "В обычные дни работы в саду запись не нужна.",
+            "explanation": "Запись нужна только на курсы."
+          },
+          "en": {
+            "statement": "You have to register for every regular gardening day.",
+            "quote": "No registration is needed for regular gardening days.",
+            "explanation": "Only classes require registration."
+          }
+        },
+        "52": {
+          "quote": "Es geht diesmal um Gemüse auf dem Balkon.",
+          "ru": {
+            "statement": "На следующем занятии покажут, как выращивать овощи на балконе.",
+            "quote": "На этот раз речь об овощах на балконе.",
+            "explanation": "Речь о выращивании овощей на маленькой площади."
+          },
+          "en": {
+            "statement": "The next class will show how to grow vegetables on a balcony.",
+            "quote": "This time it’s about vegetables on the balcony.",
+            "explanation": "It’s about growing vegetables in a small space."
+          }
+        },
+        "53": {
+          "quote": "Wenn das nicht reicht, dürfen wir den Wasserhahn vom Sportverein nebenan benutzen.",
+          "ru": {
+            "statement": "При необходимости спортклуб помогает с водой.",
+            "quote": "Если этого не хватает, мы можем пользоваться краном соседнего спортклуба.",
+            "explanation": "Клуб разрешает пользоваться своим краном."
+          },
+          "en": {
+            "statement": "The sports club helps with water when needed.",
+            "quote": "If that’s not enough, we can use the tap at the sports club next door.",
+            "explanation": "The club lets the group use its tap."
+          }
+        },
+        "54": {
+          "quote": "Ja, aber im August treffen wir uns erst abends. Tagsüber ist es oft zu heiß.",
+          "ru": {
+            "statement": "В августе общественный сад полностью закрыт.",
+            "quote": "Да, но в августе мы собираемся только по вечерам. Днём часто слишком жарко.",
+            "explanation": "В августе меняются часы работы, сад остаётся открытым."
+          },
+          "en": {
+            "statement": "The community garden is completely closed in August.",
+            "quote": "Yes, but in August we only meet in the evening. It’s often too hot during the day.",
+            "explanation": "Hours change in August but the garden remains open."
+          }
+        },
+        "55": {
+          "quote": "Der Eintritt ist frei.",
+          "ru": {
+            "statement": "В день открытых дверей за вход платить не нужно.",
+            "quote": "Вход свободный.",
+            "explanation": "Экскурсии и посещение бесплатны."
+          },
+          "en": {
+            "statement": "There is no admission charge on the open day.",
+            "quote": "Admission is free.",
+            "explanation": "Tours and admission are free."
+          }
+        }
+      }
     },
     {
       "clips": [
@@ -335,7 +534,74 @@
           false,
           "Ab sechzehn Uhr schließt nur das kleine Becken früher."
         ]
-      ]
+      ],
+      "review": {
+        "56": {
+          "quote": "Warte bitte am Eingang beim Spielplatz. Der Eingang an der Brücke ist gesperrt.",
+          "ru": {
+            "statement": "Яна ждёт в семь у входа возле моста.",
+            "quote": "Подожди, пожалуйста, у входа возле детской площадки. Вход у моста закрыт.",
+            "explanation": "Она называет вход у площадки. Вход у моста закрыт."
+          },
+          "en": {
+            "statement": "Jana is waiting at seven at the entrance by the bridge.",
+            "quote": "Please wait at the entrance by the playground. The entrance by the bridge is closed.",
+            "explanation": "She names the playground entrance. The bridge entrance is closed."
+          }
+        },
+        "57": {
+          "quote": "Reisende nach Oker steigen bitte in Bad Harzburg in den Ersatzbus um.",
+          "ru": {
+            "statement": "Чтобы доехать до Окера, в Бад-Гарцбурге нужно пересесть на автобус.",
+            "quote": "Пассажиров до Окера просим в Бад-Гарцбурге пересесть на автобус, заменяющий поезд.",
+            "explanation": "Поезд не останавливается в Окере, из Бад-Гарцбурга идёт автобус."
+          },
+          "en": {
+            "statement": "To get to Oker you have to change to a bus in Bad Harzburg.",
+            "quote": "Passengers for Oker, please change to the replacement bus in Bad Harzburg.",
+            "explanation": "The train skips Oker and a replacement bus leaves from Bad Harzburg."
+          }
+        },
+        "58": {
+          "quote": "Auf Wunsch bringe ich Sahne separat.",
+          "ru": {
+            "statement": "Яблочный пирог всегда подают со сливками.",
+            "quote": "По желанию принесу сливки отдельно.",
+            "explanation": "Сливки подают отдельно только по просьбе."
+          },
+          "en": {
+            "statement": "Apple cake is always served with cream.",
+            "quote": "I can bring cream separately on request.",
+            "explanation": "Cream is served separately only on request."
+          }
+        },
+        "59": {
+          "quote": "Für den Stadtlauf am Sonntag können Sie sich noch bis Freitag im Internet anmelden. Am Sonntag selbst werden keine Anmeldungen angenommen.",
+          "ru": {
+            "statement": "В день городского забега зарегистрироваться уже нельзя.",
+            "quote": "На воскресный городской забег ещё можно записаться онлайн до пятницы. В само воскресенье заявки не принимаются.",
+            "explanation": "Записаться можно только онлайн до пятницы."
+          },
+          "en": {
+            "statement": "You can no longer register on the day of the city run.",
+            "quote": "You can still register online until Friday for Sunday’s city run. No registrations will be accepted on Sunday itself.",
+            "explanation": "Registration is online only until Friday."
+          }
+        },
+        "60": {
+          "quote": "Wegen der Reinigung bleibt heute nur das kleine Becken ab sechzehn Uhr geschlossen. Das große Becken und der Außenbereich sind bis zum normalen Ende geöffnet.",
+          "ru": {
+            "statement": "Большой бассейн закрывается уже в 16 часов.",
+            "quote": "Сегодня из-за уборки с 16 часов закрыт только малый бассейн. Большой бассейн и открытая площадка работают до обычного времени закрытия.",
+            "explanation": "В 16 часов раньше обычного закрывается только малый бассейн."
+          },
+          "en": {
+            "statement": "The large pool closes as early as 4 pm.",
+            "quote": "Only the small pool will close at 4 pm today for cleaning. The large pool and outdoor area stay open until the usual closing time.",
+            "explanation": "Only the small pool closes early at 4 pm."
+          }
+        }
+      }
     }
   ]
 }

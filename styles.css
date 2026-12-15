@@ -935,3 +935,28 @@ progress::-moz-progress-bar {background:var(--violet)}
 .listening-question legend { width: 100%; }
 .listening-question .translation:not([hidden]) { display: inline; }
 .listening-question .translation .flink { margin-inline-start: .35rem; }
+
+.listening-feedback > b { font-size: .88rem; color: var(--violet); }
+.listening-feedback p { margin: .25rem 0 .6rem; }
+.listening-feedback blockquote {
+  margin: .35rem 0 0;
+  padding: .5rem .85rem;
+  border-inline-start: 3px solid var(--violet);
+  background: var(--soft);
+}
+.translation [aria-busy="true"]::before {
+  content: "";
+  display: inline-block;
+  vertical-align: -.1em;
+  width: .9em;
+  height: .9em;
+  margin-inline-end: .5em;
+  border: 2px solid var(--violet);
+  border-right-color: transparent;
+  border-radius: 50%;
+  animation: translating .8s linear infinite;
+}
+@keyframes translating { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) {
+  .translation [aria-busy="true"]::before { animation: none; }
+}

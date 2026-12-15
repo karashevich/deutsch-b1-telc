@@ -81,7 +81,74 @@
             ]
           ]
         }
-      ]
+      ],
+      "review": {
+        "41": {
+          "quote": "Eine Bohrmaschine kostet ganz schön viel, und ich brauche sie vielleicht einmal im Jahr. Mein Nachbar hat mir seine gegeben.",
+          "ru": {
+            "statement": "Говорящая считает, что редко нужные инструменты стоит брать взаймы.",
+            "quote": "Дрель стоит довольно дорого, а нужна она мне, может, раз в год. Сосед дал мне свою.",
+            "explanation": "Дрель ей нужна редко, и она берёт её у соседа."
+          },
+          "en": {
+            "statement": "The speaker thinks it makes sense to borrow tools you rarely use.",
+            "quote": "A drill costs quite a bit, and I might need it once a year. My neighbour lent me his.",
+            "explanation": "She rarely needs a drill and borrows one from her neighbour."
+          }
+        },
+        "42": {
+          "quote": "Aber wenn morgens am Bahnhof kein Rad mehr steht, komme ich zu spät. Deshalb habe ich mir ein gebrauchtes Fahrrad gekauft.",
+          "ru": {
+            "statement": "Для ежедневных поездок на работу говорящий предпочитает прокатные велосипеды.",
+            "quote": "Но если утром на вокзале не остаётся велосипедов, я опаздываю. Поэтому я купил подержанный велосипед.",
+            "explanation": "Теперь у него свой велосипед, потому что утром прокатные бывают не всегда."
+          },
+          "en": {
+            "statement": "The speaker prefers rental bikes for his daily commute.",
+            "quote": "But if there are no bikes left at the station in the morning, I’m late. So I bought a second-hand bike.",
+            "explanation": "He now owns a bike because rental bikes aren’t always available in the morning."
+          }
+        },
+        "43": {
+          "quote": "Zu Hause haben wir kaum Platz für neue Regale, und sie möchte sowieso ständig andere Geschichten lesen.",
+          "ru": {
+            "statement": "Семья берёт книги в библиотеке, потому что хочется разнообразия, а места мало.",
+            "quote": "Дома почти нет места для новых полок, а ей всё равно постоянно хочется читать разные истории.",
+            "explanation": "Дочери постоянно хочется новых историй, а места для новых полок нет."
+          },
+          "en": {
+            "statement": "The family borrows books because they want variety and have little space.",
+            "quote": "We hardly have room for new shelves at home, and she always wants to read different stories anyway.",
+            "explanation": "Their daughter always wants new stories and there’s no room for more shelves."
+          }
+        },
+        "44": {
+          "quote": "Dieses Jahr war ich zum ersten Mal mit meinem eigenen Zelt unterwegs. Jetzt muss ich niemanden mehr fragen und kann auch mal spontan übers Wochenende wegfahren.",
+          "ru": {
+            "statement": "В походах говорящий по-прежнему хочет пользоваться в основном снаряжением друзей.",
+            "quote": "В этом году я впервые поехал со своей палаткой. Теперь можно никого не спрашивать и спонтанно уехать на выходные.",
+            "explanation": "Со своей палаткой он может сорваться в поездку, никого не спрашивая."
+          },
+          "en": {
+            "statement": "The speaker wants to keep using mostly his friends’ camping gear.",
+            "quote": "This year I took my own tent for the first time. Now I don’t have to ask anyone and can go away for the weekend on a whim.",
+            "explanation": "His own tent lets him go away spontaneously without asking anyone."
+          }
+        },
+        "45": {
+          "quote": "Für die Hochzeit meiner Schwester habe ich mir ein Kleid ausgeliehen. … Das mache ich beim nächsten Fest wieder so.",
+          "ru": {
+            "statement": "Говорящая снова взяла бы платье напрокат для праздника.",
+            "quote": "На свадьбу сестры я взяла платье напрокат. … На следующий праздник сделаю так же.",
+            "explanation": "Ей понравилось, и на следующий праздник она хочет сделать так же."
+          },
+          "en": {
+            "statement": "The speaker would rent a dress again for a celebration.",
+            "quote": "I rented a dress for my sister’s wedding. … I’ll do the same for the next party.",
+            "explanation": "She liked the experience and wants to do the same next time."
+          }
+        }
+      }
     },
     {
       "questions": [
@@ -235,7 +302,139 @@
             "Markus": "Jonas Weber"
           }
         }
-      ]
+      ],
+      "review": {
+        "46": {
+          "quote": "Angefangen haben wir in der Werkstatt einer Berufsschule.",
+          "ru": {
+            "statement": "Сначала ремонтное кафе располагалось в школе.",
+            "quote": "Мы начинали в мастерской профессионального училища.",
+            "explanation": "Группа начинала в мастерской профучилища."
+          },
+          "en": {
+            "statement": "The repair café was originally in a school.",
+            "quote": "We started in a vocational school workshop.",
+            "explanation": "The group started in a vocational school workshop."
+          }
+        },
+        "47": {
+          "quote": "Die wäre etwas zu groß. Bei uns geht es um Dinge, die man selbst tragen kann.",
+          "ru": {
+            "statement": "Кафе принимает и крупную бытовую технику, например стиральные машины.",
+            "quote": "Она была бы великовата. Мы занимаемся вещами, которые можно принести самому.",
+            "explanation": "Приносить следует только то, что можешь унести сам."
+          },
+          "en": {
+            "statement": "The café also takes large appliances such as washing machines.",
+            "quote": "That would be a bit too big. We deal with things you can carry yourself.",
+            "explanation": "You should only bring things you can carry yourself."
+          }
+        },
+        "48": {
+          "quote": "Und an einem anderen Tisch helfen zwei Kolleginnen bei kaputter Kleidung.",
+          "ru": {
+            "statement": "В ремонтном кафе помогают и с ремонтом одежды.",
+            "quote": "А за другим столом две коллеги помогают чинить одежду.",
+            "explanation": "Две сотрудницы помогают чинить одежду, например молнии."
+          },
+          "en": {
+            "statement": "The repair café also helps with clothing repairs.",
+            "quote": "At another table two colleagues help mend damaged clothes.",
+            "explanation": "Two colleagues help mend clothes, including zips."
+          }
+        },
+        "49": {
+          "quote": "Sie bleiben am Tisch, und wir schauen uns das Problem gemeinsam an.",
+          "ru": {
+            "statement": "Посетители оставляют вещи и забирают их позже.",
+            "quote": "Вы остаётесь за столом, и мы вместе разбираемся в проблеме.",
+            "explanation": "Посетители остаются за столом, наблюдают за ремонтом или помогают."
+          },
+          "en": {
+            "statement": "Visitors leave their things and pick them up later.",
+            "quote": "You stay at the table and we look at the problem together.",
+            "explanation": "They stay at the table to watch or help with repairs."
+          }
+        },
+        "50": {
+          "quote": "Geld bekommen wir für die Arbeit im Café nicht.",
+          "ru": {
+            "statement": "Помощники работают в кафе бесплатно.",
+            "quote": "Денег за работу в кафе мы не получаем.",
+            "explanation": "Господин Вебер говорит, что за работу в кафе им не платят."
+          },
+          "en": {
+            "statement": "The helpers work at the café without pay.",
+            "quote": "We don’t get paid for our work at the café.",
+            "explanation": "Mr Weber says they aren’t paid for their café work."
+          }
+        },
+        "51": {
+          "quote": "Wenn ein Teil ersetzt werden muss, bringen Sie das neue Teil entweder selbst mit oder kaufen es bei uns, falls wir es da haben.",
+          "ru": {
+            "statement": "Необходимые запчасти всегда бесплатны для посетителей.",
+            "quote": "Если деталь нужно заменить, вы либо приносите новую сами, либо покупаете у нас, если она есть.",
+            "explanation": "Помощь бесплатна. Запчасти нужно принести или купить."
+          },
+          "en": {
+            "statement": "Replacement parts are always free for visitors.",
+            "quote": "If a part needs replacing, you either bring the new one yourself or buy it from us if we have it.",
+            "explanation": "Help is free. You must bring or buy spare parts."
+          }
+        },
+        "52": {
+          "quote": "Jetzt reserviert man vorher auf unserer Internetseite einen Termin.",
+          "ru": {
+            "statement": "Перед посещением нужно записаться онлайн.",
+            "quote": "Теперь нужно заранее записаться на нашем сайте.",
+            "explanation": "Теперь записываются через сайт."
+          },
+          "en": {
+            "statement": "Visitors must book online in advance.",
+            "quote": "Now you book an appointment in advance on our website.",
+            "explanation": "Appointments are now booked through the website."
+          }
+        },
+        "53": {
+          "quote": "Nur am ersten Samstag im Monat, von zehn bis vierzehn Uhr.",
+          "ru": {
+            "statement": "Обычно ремонтное кафе открыто каждую субботу.",
+            "quote": "Только в первую субботу месяца, с десяти до двух.",
+            "explanation": "Обычно кафе открыто лишь в первую субботу месяца."
+          },
+          "en": {
+            "statement": "The repair café normally opens every Saturday.",
+            "quote": "Only on the first Saturday of the month, from ten to two.",
+            "explanation": "It normally opens only on the first Saturday of the month."
+          }
+        },
+        "54": {
+          "quote": "Sie wollte das Radio wieder so hören wie damals bei ihrer Großmutter.",
+          "ru": {
+            "statement": "Радиоприёмник напоминал посетительнице о бабушке.",
+            "quote": "Ей хотелось снова услышать радио, как тогда у бабушки.",
+            "explanation": "Радио принадлежало её бабушке, и ей хотелось услышать его как прежде."
+          },
+          "en": {
+            "statement": "The radio reminded the visitor of her grandmother.",
+            "quote": "She wanted to hear the radio again just as she used to at her grandmother’s.",
+            "explanation": "It belonged to her grandmother and she wanted to hear it as she used to."
+          }
+        },
+        "55": {
+          "quote": "Ein Fahrrad dürfen sie mitbringen, aber das ist keine Voraussetzung. Wir haben auch ein Übungsrad da.",
+          "ru": {
+            "statement": "Все подростки должны принести на курс свой велосипед.",
+            "quote": "Велосипед можно принести, но это необязательно. У нас есть и учебный велосипед.",
+            "explanation": "Можно принести свой велосипед. На месте есть учебный."
+          },
+          "en": {
+            "statement": "All teenagers must bring their own bike to the course.",
+            "quote": "They can bring a bike, but it’s not required. We also have a practice bike here.",
+            "explanation": "They may bring their own bike. A practice bike is available."
+          }
+        }
+      }
     },
     {
       "questions": [
@@ -339,7 +538,74 @@
           "effect": "radio",
           "musicStart": 0
         }
-      ]
+      ],
+      "review": {
+        "56": {
+          "quote": "Der Regionalexpress nach Münster um siebzehn Uhr zwölf fährt heute von Gleis sieben.",
+          "ru": {
+            "statement": "Региональный экспресс в Мюнстер сегодня отправляется с седьмого пути.",
+            "quote": "Региональный экспресс в Мюнстер в 17:12 сегодня отправляется с седьмого пути.",
+            "explanation": "В Мюнстер поезд идёт с седьмого пути, с четвёртого — в Оснабрюк."
+          },
+          "en": {
+            "statement": "The regional express to Münster leaves from platform seven today.",
+            "quote": "The 17:12 regional express to Münster leaves from platform seven today.",
+            "explanation": "The announcement says platform seven for Münster and four for Osnabrück."
+          }
+        },
+        "57": {
+          "quote": "Ihr Termin am Donnerstag um halb neun muss leider verschoben werden. Wir können Ihnen am selben Tag einen Termin um Viertel nach elf anbieten.",
+          "ru": {
+            "statement": "Клиника предлагает новую запись на пятницу.",
+            "quote": "К сожалению, ваш приём в четверг в 8:30 нужно перенести. Можем предложить вам приём в тот же день в 11:15.",
+            "explanation": "Новый приём в тот же день, в четверг в 11:15."
+          },
+          "en": {
+            "statement": "The practice offers a new appointment on Friday.",
+            "quote": "Unfortunately, your Thursday appointment at 8:30 has to be moved. We can offer you 11:15 that same day.",
+            "explanation": "The new appointment is the same day, Thursday at 11:15."
+          }
+        },
+        "58": {
+          "quote": "Das Tagesgericht mit Reis haben wir noch. Dazu gibt es einen kleinen Salat. Beides zusammen kostet neun Euro fünfzig.",
+          "ru": {
+            "statement": "В блюдо дня за 9,50 евро входит небольшой салат.",
+            "quote": "Блюдо дня с рисом ещё есть. К нему подаётся небольшой салат. Всё вместе стоит 9,50 евро.",
+            "explanation": "В цену входят рисовое блюдо и салат. Напиток оплачивается отдельно."
+          },
+          "en": {
+            "statement": "The €9.50 dish of the day includes a small salad.",
+            "quote": "We still have the dish of the day with rice. It comes with a small salad. Together they cost €9.50.",
+            "explanation": "The price includes the rice dish and salad. Drinks cost extra."
+          }
+        },
+        "59": {
+          "quote": "Für Besucher öffnen wir um zehn Uhr. Wenn Sie selbst Bücher verkaufen, können Sie Ihren Tisch schon ab acht Uhr dreißig aufbauen.",
+          "ru": {
+            "statement": "Посетители могут войти на блошиный рынок уже в 8:30.",
+            "quote": "Для посетителей мы открываемся в десять. Если вы продаёте книги, можете поставить стол уже с 8:30.",
+            "explanation": "В 8:30 только продавцы могут расставлять столы. Вход для посетителей с десяти."
+          },
+          "en": {
+            "statement": "Visitors can enter the flea market as early as 8:30.",
+            "quote": "We open to visitors at ten. If you’re selling books, you can set up your table from 8:30.",
+            "explanation": "Only sellers can set up at 8:30. Visitors enter from ten."
+          }
+        },
+        "60": {
+          "quote": "Wegen eines Schwimmkurses bleibt das kleine Becken heute von fünfzehn bis siebzehn Uhr geschlossen. Das große Becken und die Rutsche bleiben geöffnet.",
+          "ru": {
+            "statement": "Во время занятия по плаванию гости тоже могут пользоваться горкой.",
+            "quote": "Из-за занятия по плаванию малый бассейн сегодня закрыт с 15 до 17 часов. Большой бассейн и горка остаются открытыми.",
+            "explanation": "Занятие проходит в малом бассейне. Большой и горка открыты."
+          },
+          "en": {
+            "statement": "Guests can use the slide even during the swimming lesson.",
+            "quote": "The small pool is closed from 3 to 5 pm today for a swimming lesson. The large pool and slide remain open.",
+            "explanation": "The lesson affects the small pool. The large pool and slide stay open."
+          }
+        }
+      }
     }
   ]
 }
