@@ -693,7 +693,8 @@ progress::-moz-progress-bar {background:var(--violet)}
 .settings-form {gap:10px}
 .settings-form h2 {margin-bottom:8px}
 .settings-form label {font-weight:550}
-.settings-form select {width:100%;min-height:44px}
+#microphone-access[hidden] {display:none}
+.settings-form select {min-width:0;width:100%;text-overflow:ellipsis;min-height:44px}
 .settings-form button {justify-self:end;margin-top:8px}
 .settings-form #show-onboarding {justify-self:stretch}
 #profile-form #profile-error {color:var(--red)}
