@@ -9,7 +9,7 @@ const routes = new Map(listeningExamFiles.flatMap((_, examIndex) =>
 
 export const getListeningRoute = (hash) => routes.get(hash);
 
-export function mountListening(app, { exams, examIndex, index, progress, save, language, t, escape }) {
+export function mountListening(app, { exams, examIndex, index, progress, save, language, t, escape, translation }) {
   const exam = exams[examIndex];
   const picker = `<div class="sheet-header">
     <label for="listening-exercise">${t('exercise', { number: examIndex + 1, total: listeningExamFiles.length })}</label>
@@ -36,7 +36,7 @@ export function mountListening(app, { exams, examIndex, index, progress, save, l
   }
   const attempts = (progress.listening ??= {})[exam.id] ??= {};
   const attempt = attempts[index] ??= { answers: {}, checked: false };
-  const labels = { true: 'listeningTrue', false: 'listeningFalse' };
+  const labels = { true: 'Richtig', false: 'Falsch' };
   const heading = (position) => t('part') + ' ' + (position + 1);
   const numberFormat = new Intl.NumberFormat(language);
   const correctCount = (section, entry) => section.questions.filter(
@@ -71,15 +71,15 @@ export function mountListening(app, { exams, examIndex, index, progress, save, l
     form.innerHTML = part.questions.map(([number, statement, answer, explanation]) => {
       const chosen = attempt.answers[number];
       return `<fieldset class="listening-question">
-        <legend lang="de"><b>${number}.</b> ${escape(statement)}</legend>
+        <legend lang="de"><b>${number}.</b> ${escape(statement)}${translation(statement, !chosen)}</legend>
         <div class="listening-options">
           ${Object.entries(labels).map(([value, label]) => `<label>
             <input type="radio" name="${number}" value="${value}" required${chosen === value ? ' checked' : ''}${attempt.checked ? ' disabled' : ''}>
-            <span>${t(label)}</span>
+            <span lang="de">${label}</span>
           </label>`).join('')}
         </div>
         ${attempt.checked ? `<p class="listening-feedback ${chosen === String(answer) ? 'correct' : 'incorrect'}">
-          <strong>${t(labels[answer])}.</strong> <span lang="de">${escape(explanation)}</span>
+          <strong lang="de">${labels[answer]}.</strong> <span lang="de">${escape(explanation)}</span>${translation(explanation)}
         </p>` : ''}
       </fieldset>`;
     }).join('');
@@ -121,6 +121,7 @@ export function mountListening(app, { exams, examIndex, index, progress, save, l
 
   form.addEventListener('change', ({ target }) => {
     attempt.answers[target.name] = target.value;
+    target.closest('fieldset').querySelector('.translation')?.removeAttribute('hidden');
     save();
   }, options);
   form.addEventListener('submit', (event) => {

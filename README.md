@@ -85,7 +85,11 @@ The server reads the key from `.env` and uses it for all three stages. Git ignor
 | --- | --- |
 | Transcribe your German speech | [`fish-audio/transcribe-2-pro:free`](https://openrouter.ai/fish-audio/transcribe-2-pro:free) |
 | Write the partner's reply | [`openrouter/free`](https://openrouter.ai/openrouter/free), which selects an available free text model |
-| Speak the reply in the Amelie voice | [`fish-audio/s3-pro:free`](https://openrouter.ai/fish-audio/s3-pro:free) |
+| Speak the reply in the selected voice (Amelie or Markus) | [`fish-audio/s3-pro:free`](https://openrouter.ai/fish-audio/s3-pro:free) |
+
+Set `OPENROUTER_ALLOW_PAID=true` in the local `.env` or in the Sites Worker runtime configuration to enable automatic paid fallback. Restart the local server after changing `.env`. Speaking tries the free models first. If a free model is unavailable, times out, or hits a usage limit, only that stage is retried using the corresponding paid model. OpenRouter charges the configured key for paid requests.
+
+The paid fallback uses [Fish Audio Transcribe 1 Pro](https://openrouter.ai/fish-audio/transcribe-1-pro) for transcription, [GPT-4.1 Mini](https://openrouter.ai/openai/gpt-4.1-mini) for the partner's reply, and [Fish Audio S2.1 Pro](https://openrouter.ai/fish-audio/s2.1-pro) for speech. A custom model set with `OPENROUTER_CHAT_MODEL` still takes precedence.
 
 Set `OPENROUTER_CHAT_MODEL` in `.env` if you want to use a specific text model. The selected model's rates apply. Audio and conversation turns go to OpenRouter for processing. The trainer keeps them for the current conversation. If a stage fails, **Try again** retries that stage using the current turn. Keep the exercise open to reuse your recording.
 
