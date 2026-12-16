@@ -471,10 +471,6 @@ h1{font:550 clamp(2rem,4vw,2.75rem)/1.2 system-ui;letter-spacing:-.04em}
 .ftalk .speaking-turns:not(:empty){max-height:300px;overflow:auto;text-align:left}
 .ftalk .voice-meter{margin:auto}
 @media(max-width:940px){
-  .masthead-inner{flex-wrap:wrap;padding-top:6px;gap:0}
-  .header-controls{display:contents}
-  .tabs{order:3;flex:1 0 100%;flex-wrap:wrap;gap:0 4px}
-  .tabs a{flex:1 0 auto;padding:6px 0;font-size:clamp(.75rem,4.4vw,.875rem)}
   .ftop{grid-template-columns:minmax(0,1fr) auto;gap:12px}
   .fmeter{grid-row:2;grid-column:1/-1}
 }
@@ -740,7 +736,6 @@ progress::-moz-progress-bar {background:var(--violet)}
   .account-tools {gap:3px}
   .account-tools .language {padding-left:0;padding-right:21px;background-position:calc(100% - 10px) center,calc(100% - 5px) center;font-size:13px}
   #account {font-size:13px;padding:8px}
-  #account svg {display:none}
   #settings {width:36px;height:36px}
   .brand strong {font-size:16px}
 }
@@ -959,4 +954,63 @@ progress::-moz-progress-bar {background:var(--violet)}
 @keyframes translating { to { transform: rotate(360deg); } }
 @media (prefers-reduced-motion: reduce) {
   .translation [aria-busy="true"]::before { animation: none; }
+}
+
+.tabs[hidden] { display:none; }
+.mode-switch {
+  width:auto; flex:none; margin-block:10px; padding-block:8px;
+  color:#174ba9; background-color:#edf3ff; border-color:#d6e4ff;
+  font-size:14px; font-weight:600; border-radius:11px; cursor:pointer;
+}
+.settings-form #account { justify-self:stretch; justify-content:center; margin:0 0 6px; }
+#sections-menu:not([hidden]) {
+  display:grid; place-items:center; width:36px; height:36px; padding:0;
+  color:var(--violet); background:white; border:1px solid var(--line); border-radius:12px;
+}
+.tabs[popover]:not(:popover-open) { display:none; }
+.tabs[popover]:popover-open {
+  display:grid; inset:58px 12px auto auto; margin:0; width:min(270px,90vw);
+  background:var(--white); border:1px solid var(--line); border-radius:14px;
+  padding:8px; box-shadow:0 8px 26px #20183020;
+}
+.tabs[popover] a { justify-items:start; padding:10px 16px; }
+.tabs[popover] a[aria-current] { background:var(--soft); border-radius:8px; border-color:transparent; }
+@media(max-width:1000px) {
+  .masthead-inner { gap:10px; }
+  .tabs { gap:12px; }
+  .account-tools { gap:4px; }
+  .masthead .account-tools .language { width:32px; padding:0; background:none; }
+  .brand strong { font-size:16px; }
+}
+@media(max-width:800px) {
+  .header-controls { justify-content:flex-end; gap:6px; }
+  .account-tools { margin-left:0; }
+}
+@media(max-width:440px) {
+  .brand > span { display:none; }
+  .masthead-inner { gap:6px; }
+}
+.cases { max-width:790px; margin:32px auto 60px; line-height:1.6; }
+.cases header { display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:16px; }
+.cases h1 { font-size:clamp(2rem,5vw,3rem); line-height:1.15; letter-spacing:-.04em; }
+.cases small { color:var(--muted); font-size:.92rem; }
+.cases article { margin:18px 0; background:var(--white); border:1px solid var(--line); border-radius:20px; padding:clamp(15px,4vw,30px); }
+.cases h2 { font-size:1.3rem; line-height:1.35; }
+.cases h2 span,.cases b { color:#174ba9; }
+.cases h3 { font-size:1rem; margin:22px 0 8px; }
+.cases p,.cases [data-quiz] h2 { margin:14px 0; }
+.cases article p:last-child { margin-bottom:0; }
+.case-pair { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr)); gap:10px; }
+.case-example,.case-pair div { margin-top:12px; background:#edf3ff; border-radius:12px; padding:16px; }
+.case-scroll { overflow-x:auto; }
+.cases table { width:100%; border-collapse:collapse; text-align:left; font-size:clamp(.82rem,2vw,1rem); }
+.cases :is(th,td) { padding:8px clamp(4px,1vw,12px); border-bottom:1px solid var(--line); }
+.cases thead { background:#edf3ff; color:#174ba9; }
+.cases :is(button,select) { border:1px solid #afc5ed; color:#174ba9; border-radius:10px; background:white; padding:9px 16px; margin:4px 2px; font-weight:600; }
+.cases button:is(:enabled:hover,[aria-pressed=true],[data-next],[data-new]),.cases [data-lesson]>button { color:white; background:#205ac7; }
+.cases [data-quiz] { margin-top:24px; }
+.cases button.right { color:var(--green); background:var(--lime); border-color:var(--green); }
+.cases button.wrong { color:var(--red); background:var(--rose); border-color:var(--red); }
+@media(max-width:540px){
+  .cases { margin-top:20px; }
 }
