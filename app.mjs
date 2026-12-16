@@ -1,3 +1,4 @@
+import { mountTheory } from './theory.mjs';
 import { STORAGE_KEY, emptyProgress, assignWord, recordAttempt, recordReview } from './progress.mjs';
 
 import { message, supportedLanguage } from './i18n.mjs';
@@ -14,6 +15,23 @@ const languageKey = STORAGE_KEY + ':language';
 const account = document.querySelector('#account');
 const dialog = document.querySelector('#profile-dialog');
 const nameInput = document.querySelector('#profile-name');
+const modePicker = document.querySelector('.mode-switch');
+const tabs = document.querySelector('.tabs');
+const sectionsMenu = document.querySelector('#sections-menu');
+const compactHeader = matchMedia('(max-width: 800px)');
+function layoutHeader() {
+  tabs.toggleAttribute('popover', compactHeader.matches);
+  sectionsMenu.hidden = !compactHeader.matches || tabs.hidden;
+}
+compactHeader.addEventListener('change', layoutHeader);
+layoutHeader();
+tabs.addEventListener('click', () => {
+  if (tabs.matches(':popover-open')) tabs.hidePopover();
+});
+let examRoute = 'start';
+modePicker.addEventListener('change', () => {
+  location.hash = modePicker.value === 'theory' ? 'theory' : examRoute;
+});
 const settings = document.querySelector('#settings');
 const settingsDialog = document.querySelector('#settings-dialog');
 const showOnboarding = document.querySelector('#show-onboarding');
@@ -175,6 +193,10 @@ function localizePage() {
   document.querySelector('.brand').setAttribute('aria-label', t('brand'));
   document.querySelector('#brand-caption').textContent = t('prep');
   document.querySelector('.tabs').setAttribute('aria-label', t('nav'));
+  sectionsMenu.setAttribute('aria-label', t('nav'));
+  modePicker.setAttribute('aria-label', {ru:'Режим', de:'Modus', en:'Mode'}[language]);
+  modePicker.options[0].textContent = {ru:'Экзамен', de:'Prüfung', en:'Exam'}[language];
+  modePicker.options[1].textContent = {ru:'Теория', de:'Theorie', en:'Theory'}[language];
   for (const [section, label] of Object.entries(sectionNames)) {
     document.getElementById(section + '-link').textContent = t(label);
   }
@@ -211,6 +233,7 @@ partnerVoicePicker.addEventListener('change', () => {
 });
 
 account.addEventListener('click', () => {
+  if (settingsDialog.open) settingsDialog.close();
   const error = document.querySelector('#profile-error');
   error.hidden = !googleAuthFailed;
   if (googleAuthFailed) error.textContent = t('googleLoginUnavailable');
@@ -633,7 +656,7 @@ const choiceGroups = Object.fromEntries(choiceRoutes.map((route, index) => [rout
 start(languageElements.value ?? [], groups.slice(choiceRoutes.length).map(result => result.value ?? []), writing.value ?? []);
 
 function start(exercises, speakingExercises, writingExercises) {
-  const sections = [...Object.keys(sectionNames), 'review'];
+  const sections = [...Object.keys(sectionNames), 'review', 'theory'];
   let activeSection;
   let onboardingPart;
   const onboardingDismissed = new Map();
@@ -804,10 +827,16 @@ function start(exercises, speakingExercises, writingExercises) {
       ? choiceExercises.find(({ id }) => id === progress[choiceSelectionKey(choiceRoute)]) ?? choiceExercises[0]
       : undefined;
     for (const section of sections) {
+      if (section === 'theory') continue;
       const link = document.getElementById(`${section}-link`);
       if (section === activeSection) link.setAttribute('aria-current', 'page');
       else link.removeAttribute('aria-current');
     }
+    const theoryMode = activeSection === 'theory';
+    tabs.hidden = theoryMode;
+    layoutHeader();
+    modePicker.value = theoryMode ? 'theory' : 'exam';
+    if (!theoryMode) examRoute = route || 'start';
     const home = document.querySelector('.brand');
     if (activeSection === 'start') home.setAttribute('aria-current', 'page');
     else home.removeAttribute('aria-current');
@@ -831,6 +860,7 @@ function start(exercises, speakingExercises, writingExercises) {
       return;
     }
     if (activeSection === 'start') app.innerHTML = renderStart(drawLogo);
+    else if (activeSection === 'theory') mountTheory(app, language);
     else if (activeSection === 'review' && byId.size) app.innerHTML = renderReview();
     else if (currentChoice) app.innerHTML = writtenNavigation(choiceRoute) + renderChoiceExercise();
     else if (listeningRoute) {

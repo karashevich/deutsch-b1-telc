@@ -14,10 +14,17 @@
     <div class="shell masthead-inner">
       <a class="brand" href="#start" aria-label="Deutsch B1, стартовая страница">
         <img class="brand-mark" src="./bretzel-b1.svg" width="28" height="23" alt="">
-        <span><strong>Deutsch</strong><small id="brand-caption">Подготовка к telc</small></span>
+        <span><strong>Deutsch B1</strong><small id="brand-caption">Подготовка к telc</small></span>
       </a>
+      <select class="mode-switch" aria-label="Режим">
+        <option value="exam">Экзамен</option>
+        <option value="theory">Теория</option>
+      </select>
       <div class="header-controls">
-      <nav class="tabs" aria-label="Разделы тренажёра">
+      <button type="button" id="sections-menu" popovertarget="sections" aria-label="Разделы тренажёра">
+        <svg aria-hidden="true" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 5h14M3 10h14M3 15h14"/></svg>
+      </button>
+      <nav id="sections" class="tabs" aria-label="Разделы тренажёра">
         <a href="#lesen-1" id="lesen-link">Чтение</a>
         <a href="#hoeren" id="hoeren-link">Аудирование</a>
         <a href="#schreiben" id="schreiben-link">Письмо</a>
@@ -32,10 +39,6 @@
       <button id="settings" type="button" aria-haspopup="dialog" aria-label="Настройки" title="Настройки">
         <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 3h4l.6 2.4 2 .9L19 5.2l2 3.5-1.7 1.8v3l1.7 1.8-2 3.5-2.4-1.1-2 .9L14 21h-4l-.6-2.4-2-.9L5 18.8l-2-3.5 1.7-1.8v-3L3 8.7l2-3.5 2.4 1.1 2-.9L10 3Z"/><circle cx="12" cy="12" r="3"/></svg>
       </button>
-      <button id="account" type="button" aria-haspopup="dialog">
-        <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 21v-2a6 6 0 0 1 6-6h4a6 6 0 0 1 6 6v2"/></svg>
-        <span></span>
-      </button>
       </div>
       </div>
     </div>
@@ -43,6 +46,10 @@
   <dialog id="settings-dialog" aria-labelledby="settings-title">
     <form method="dialog" class="settings-form">
       <h2 id="settings-title">Настройки</h2>
+      <button id="account" type="button" aria-haspopup="dialog">
+        <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 21v-2a6 6 0 0 1 6-6h4a6 6 0 0 1 6 6v2"/></svg>
+        <span></span>
+      </button>
       <label for="partner-voice" id="partner-voice-label">Голос собеседника</label>
       <select id="partner-voice" aria-describedby="partner-voice-hint" autofocus></select>
       <p id="partner-voice-hint"></p>
@@ -67,7 +74,7 @@
     <p role="status" data-status="loading">Загружаем задания…</p>
   </main>
   <footer class="shell footer">
-    <span>Deutsch B1 · v28</span>
+    <span>Deutsch B1 · v29</span>
     <a href="#review" id="review-link"><span id="review-label">Повторение</span> <span id="review-count" class="count">0</span></a>
     <span id="storage-note">Прогресс сохраняется в этом браузере</span>
   </footer>
