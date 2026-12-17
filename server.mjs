@@ -65,7 +65,7 @@ const server = createServer(async (request, response) => {
       sessions.set(token, Date.now() + sessionLifetime);
       return json(response, { token });
     }
-    if (path.startsWith('/api/speaking/')) {
+    if (path.startsWith('/api/speaking/') || path === '/api/writing/review') {
       requireSession(request);
       if (request.headers.origin && request.headers.origin !== `http://${host}`) throw new RequestError(403, 'invalid');
       const body = request.method === 'POST' ? Readable.toWeb(request) : undefined;

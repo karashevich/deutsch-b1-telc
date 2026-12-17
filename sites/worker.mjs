@@ -59,7 +59,7 @@ function decodeAudio(body) {
 export default {
   async fetch(request, env) {
     const { pathname, origin } = new URL(request.url);
-    if (pathname.startsWith('/api/speaking/')) {
+    if (pathname.startsWith('/api/speaking/') || pathname === '/api/writing/review') {
       try {
         const requestOrigin = request.headers.get('Origin');
         if (requestOrigin && requestOrigin !== origin) throw new RequestError(403, 'invalid');

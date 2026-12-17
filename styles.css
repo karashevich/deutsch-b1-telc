@@ -1014,3 +1014,17 @@ progress::-moz-progress-bar {background:var(--violet)}
 @media(max-width:540px){
   .cases { margin-top:20px; }
 }
+
+#letter-feedback:not(:empty) {
+  margin-top: 20px;
+  padding: clamp(14px, 3vw, 26px);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+#letter-feedback section {border-top: 1px solid var(--line); margin-top: 1em}
+#letter-feedback p {margin: .7em 0}
+#letter-feedback p[lang] {white-space: pre-wrap}
+#letter-feedback mark {background: #ffe8e5; color: #89251e; text-decoration: underline wavy #c33730; text-underline-offset: 3px}
+#letter-feedback .revision {background: #e8f7ef; color: #16543a; padding: 10px 14px; border-radius: 8px}
