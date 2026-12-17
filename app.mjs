@@ -677,6 +677,7 @@ function start(exercises, speakingExercises, writingExercises) {
   }
   let disposeVoice;
   let disposeListening;
+  let pendingReview;
   let writingPosition = Math.max(0, writingExercises.findIndex(({ id }) => id === progress.activeWriting));
   let selected = null;
   let reviewKey = null;
@@ -812,6 +813,7 @@ function start(exercises, speakingExercises, writingExercises) {
   }
 
   function render(writingAnswerOpen = false, drawLogo = activeSection !== 'start') {
+    pendingReview?.abort();
     const route = location.hash.slice(1);
     const hash = route === 'words' ? 'practice' : route || 'start';
     const part = speakingRoutes.get(hash);
@@ -916,6 +918,66 @@ function start(exercises, speakingExercises, writingExercises) {
       </section>`;
   }
 
+  function renderFeedback(result, task) {
+    const labels = ['Aufgabenbewältigung', 'Kommunikative Gestaltung', 'Formale Richtigkeit'];
+    return `<h2>${t('reviewEstimate')} · ${result.total} / 45</h2>
+      ${result.criteria.map(({ grade, score, reason }, i) => `
+        <p><strong lang="de">${labels[i]} · ${grade} · ${score}/15</strong><br>${escape(reason)}</p>`).join('')}
+      <h3>${t('writingPoints')}</h3>
+      <ol class="writing-list">${result.points.map(({met,note}, i) => `
+        <li><b>${met ? '✓' : '✗'} ${escape(task.points[i].question)}</b><br>${escape(note)}</li>`).join('')}</ol>
+      <h3>${t('reviewDetails')}</h3>
+      ${result.paragraphs.map(({original, corrected, errors, incomplete, advice}) => {
+        let cursor = 0;
+        let marked = '';
+        for (const {start, end} of errors) {
+          marked += escape(original.slice(cursor, start)) + '<mark>' + escape(original.slice(start, end)) + '</mark>';
+          cursor = end;
+        }
+        return `<section><p lang="de">${marked}${escape(original.slice(cursor))}</p>
+          ${errors.map(({start,end,fix,why}) => `<p><b lang="de">${escape(original.slice(start,end))} → ${escape(fix || '∅')}</b> · ${escape(why)}</p>`).join('')}
+          ${corrected !== original ? `<p class="revision" lang="de">→ ${escape(corrected)}</p>` : ''}
+          <p>${escape(advice)}</p>
+          ${incomplete ? `<p class="writing-note">${t('reviewPartial')}</p>` : ''}</section>`;
+      }).join('')}`;
+  }
+
+
+  async function checkLetter(button) {
+    const task = writingExercises[writingPosition];
+    const draft = app.querySelector('#draft').value;
+    const output = app.querySelector('#letter-feedback');
+    if (!draft.trim() || button.disabled) return;
+    if (draft.length > 3000) {
+      output.textContent = t('reviewLimit');
+      return;
+    }
+    const controller = new AbortController();
+    pendingReview = controller;
+    button.disabled = true;
+    output.textContent = t('reviewPending');
+    try {
+      const auth = googleHosted ? await googleUser?.getIdToken() : token;
+      if (!auth) throw new Error('login');
+      const response = await fetch('./api/writing/review', {
+        method: 'POST', signal: controller.signal,
+        headers: { 'Content-Type': 'application/json', Authorization: 'Bearer ' + auth },
+        body: JSON.stringify({ id: task.id, draft, language }),
+      });
+      const result = await response.json();
+      if (!response.ok) throw new Error(response.status === 401 ? 'login' : result.error);
+      if (!controller.signal.aborted) output.innerHTML = renderFeedback(result, task);
+    } catch (error) {
+      if (!controller.signal.aborted) {
+        const keys = new Map([['login','reviewLogin'], ['rate','voiceRate'], ['credits','voiceCredits'],
+          ['key','voiceKey'], ['unconfigured','reviewConfig']]);
+        output.textContent = t(keys.get(error.message) ?? 'reviewFailed');
+      }
+    } finally {
+      if (!controller.signal.aborted) button.disabled = false;
+    }
+  }
+
   function renderWriting(answerOpen) {
     const { title, incoming, subject, greeting, opening, closing, structure, points, phrases } = writingExercises[writingPosition];
     const choices = writingExercises.map((exercise, index) =>
@@ -940,11 +1002,14 @@ function start(exercises, speakingExercises, writingExercises) {
             ${translation(points.map(point => point.question).join('\n'))}
             <div class="draft-label"><label for="draft">${t('yourReply')}</label><span>${t('wordCount')} · <output id="draft-count">${wordCount(draft)}</output></span></div>
             <textarea id="draft" lang="de" rows="7" placeholder="Betreff: …">${escape(draft)}</textarea>
+            <p class="writing-note">${t('reviewPrivacy')}</p>
+            <button type="button" class="primary" id="check-letter" ${draft.trim() ? '' : 'disabled'}>${t('reviewLetter')}</button>
             <details class="tips"><summary>${t('writingTips')}</summary>
               <p>${t('writingFormat')}</p><p>${t('writingParagraphGuide')}</p>
             </details>
           </div>
         </div>
+        <div id="letter-feedback" role="status"></div>
         <details class="writing-answer" id="writing-answer" ${answerOpen ? 'open' : ''}>
           <summary>${t('writingReveal')}</summary>
           <section aria-labelledby="writing-model-title">
@@ -1255,6 +1320,9 @@ function start(exercises, speakingExercises, writingExercises) {
 
   app.addEventListener('input', ({ target }) => {
     if (target.id !== 'draft') return;
+    pendingReview?.abort();
+    app.querySelector('#check-letter').disabled = !target.value.trim();
+    app.querySelector('#letter-feedback').replaceChildren();
     const id = writingExercises[writingPosition].id;
     progress.drafts ??= {};
     progress.drafts[id] = target.value;
@@ -1333,6 +1401,7 @@ function start(exercises, speakingExercises, writingExercises) {
   app.addEventListener('click', (event) => {
     const button = event.target.closest('button');
     if (!button) return;
+    if (button.id === 'check-letter') return checkLetter(button);
     if (button.hasAttribute('data-translate')) return toggleTranslation(button);
     const action = button.dataset;
     if ('onboardingDismiss' in action) {

@@ -1,3 +1,4 @@
+import { reviewWriting } from './writing.mjs';
 import { RequestError, hasText, readRequestBody, readJson, voiceJson } from './request.mjs';
 import { defaultPartnerVoice, partnerVoices } from './voices.mjs';
 
@@ -139,16 +140,16 @@ const fallbackModels = new Map([
   ['fish-audio/s3-pro:free', 'fish-audio/s2.1-pro'],
 ]);
 
-async function requestModel(key, route, payload, signal, allowPaid) {
+async function requestModel(key, route, payload, signal, allowPaid, timeout) {
   const fallback = allowPaid && fallbackModels.get(payload.model);
-  if (!fallback) return callOpenRouter(key, route, payload, signal);
+  if (!fallback) return callOpenRouter(key, route, payload, signal, timeout);
   try {
-    return await callOpenRouter(key, route, payload, signal, 8_000);
+    return await callOpenRouter(key, route, payload, signal, timeout ?? 8_000);
   } catch (error) {
     signal.throwIfAborted();
     if (error.name !== 'TimeoutError' &&
         !['rate', 'credits', 'modelUnavailable'].includes(error.message)) throw error;
-    return callOpenRouter(key, route, { ...payload, model: fallback }, signal, 12_000);
+    return callOpenRouter(key, route, { ...payload, model: fallback }, signal, timeout ?? 12_000);
   }
 }
 
@@ -173,6 +174,7 @@ async function translate(request, { openRouter, chatModel }) {
 }
 
 const voiceEndpoints = new Map([
+  ['/api/writing/review', reviewWriting],
   ['/api/speaking/translate', translate],
   ['/api/speaking/transcribe', transcribe],
   ['/api/speaking/reply', reply],
@@ -190,8 +192,9 @@ export function createVoiceService({ apiKey, chatModel, speakingExercises, speec
     if (request.method !== 'POST') throw new RequestError(405, 'invalid');
     if (!key) throw new RequestError(503, 'unconfigured');
     return endpoint(request, {
-      openRouter: (route, payload) => requestModel(key, route, payload, request.signal, allowPaid),
+      openRouter: (route, payload) => requestModel(key, route, payload, request.signal, allowPaid, endpoint === reviewWriting ? 60000 : undefined),
       speakingExercises,
+      allowPaid,
       transcriptionModel: 'fish-audio/transcribe-2-pro:free',
       speechModel,
       chatModel: chatModel?.trim() || 'openrouter/free',
