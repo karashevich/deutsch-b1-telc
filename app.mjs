@@ -920,28 +920,82 @@ function start(exercises, speakingExercises, writingExercises) {
 
   function renderFeedback(result, task) {
     const labels = ['Aufgabenbewältigung', 'Kommunikative Gestaltung', 'Formale Richtigkeit'];
-    return `<h2>${t('reviewEstimate')} · ${result.total} / 45</h2>
-      ${result.criteria.map(({ grade, score, reason }, i) => `
-        <p><strong lang="de">${labels[i]} · ${grade} · ${score}/15</strong><br>${escape(reason)}</p>`).join('')}
+    return `<h2 class="score-heading">${t('reviewEstimate')} <span><b data-total>${result.total}</b> / 45</span></h2>
+      <div class="score-grid">${result.criteria.map(({ grade, score, reason }, i) => `
+        <div><strong lang="de">${labels[i]}</strong>
+          <div class="score-line">${grade} · ${score}/15
+            <span><i style="width:${score / 15 * 100}%"></i></span>
+          </div>${escape(reason)}</div>`).join('')}</div>
       <h3>${t('writingPoints')}</h3>
       <ol class="writing-list">${result.points.map(({met,note}, i) => `
         <li><b>${met ? '✓' : '✗'} ${escape(task.points[i].question)}</b><br>${escape(note)}</li>`).join('')}</ol>
       <h3>${t('reviewDetails')}</h3>
-      ${result.paragraphs.map(({original, corrected, errors, incomplete, advice}) => {
+      ${result.paragraphs.map(({original, corrected, errors, advice}) => {
         let cursor = 0;
         let marked = '';
         for (const {start, end} of errors) {
           marked += escape(original.slice(cursor, start)) + '<mark>' + escape(original.slice(start, end)) + '</mark>';
           cursor = end;
         }
-        return `<section><p lang="de">${marked}${escape(original.slice(cursor))}</p>
-          ${errors.map(({start,end,fix,why}) => `<p><b lang="de">${escape(original.slice(start,end))} → ${escape(fix || '∅')}</b> · ${escape(why)}</p>`).join('')}
-          ${corrected !== original ? `<p class="revision" lang="de">→ ${escape(corrected)}</p>` : ''}
-          <p>${escape(advice)}</p>
-          ${incomplete ? `<p class="writing-note">${t('reviewPartial')}</p>` : ''}</section>`;
+        return `<section>
+          <small>${t('reviewOriginal')}</small>
+          <p class="excerpt" lang="de">${marked}${escape(original.slice(cursor))}</p>
+          ${corrected !== original ? `<div class="revision"><small>${t('reviewRevision')}</small>
+            <p class="excerpt" lang="de">${escape(corrected)}</p></div>` : ''}
+          <div class="coach"><small>${t('reviewCoach')}</small>
+            ${errors.map(({start,end,fix,why}) => `<div class="correction">
+              <span lang="de"><del>${escape(original.slice(start,end))}</del> → <ins>${escape(fix || '∅')}</ins></span>
+              <div>${escape(why)}</div></div>`).join('')}
+            <p>${escape(advice)}</p>
+          </div></section>`;
       }).join('')}`;
   }
 
+  let estimatedSeconds = 30;
+
+  function reviewProgress(output, signal) {
+    const stages = ['reviewSend', 'reviewPending', 'reviewResult'];
+    output.innerHTML = `<div class="review-progress">
+      <ol>${stages.map(key => `<li>${t(key)}</li>`).join('')}</ol>
+      <div class="activity"></div><div aria-live="off" class="elapsed"></div></div>`;
+    const steps = output.querySelectorAll('li');
+    const clock = output.querySelector('.elapsed');
+    const started = performance.now();
+    function tick() {
+      const elapsed = Math.floor((performance.now() - started) / 1000);
+      const left = estimatedSeconds - elapsed;
+      clock.textContent = t('reviewElapsed', { elapsed }) + ' · ' +
+        (left > 0 ? t('reviewLeft', { left }) : t('reviewLong'));
+    }
+    tick();
+    const timer = setInterval(tick, 1000);
+    const stop = () => clearInterval(timer);
+    signal.addEventListener('abort', stop, { once: true });
+    function stage(index) {
+      steps.forEach((step, i) => {
+        step.classList.toggle('done', i < index);
+        if (i === index) step.setAttribute('aria-current', 'step');
+        else step.removeAttribute('aria-current');
+      });
+    }
+    stage(0);
+    return { stage, stop, started };
+  }
+
+  function showFeedback(output, task, result, started) {
+    estimatedSeconds = Math.max(1, Math.ceil((performance.now() - started) / 1000));
+    output.innerHTML = renderFeedback(result, task);
+    if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    const total = output.querySelector('[data-total]');
+    const start = performance.now();
+    function count(now) {
+      if (!total.isConnected) return;
+      const fraction = Math.min(1, Math.max(0, (now - start) / 1100));
+      total.textContent = Math.round(result.total * fraction);
+      if (fraction < 1) requestAnimationFrame(count);
+    }
+    count(start);
+  }
 
   async function checkLetter(button) {
     const task = writingExercises[writingPosition];
@@ -955,18 +1009,23 @@ function start(exercises, speakingExercises, writingExercises) {
     const controller = new AbortController();
     pendingReview = controller;
     button.disabled = true;
-    output.textContent = t('reviewPending');
+    const progressView = reviewProgress(output, controller.signal);
+    if (output.getBoundingClientRect().bottom > innerHeight)
+      output.scrollIntoView({ block: 'nearest' });
     try {
       const auth = googleHosted ? await googleUser?.getIdToken() : token;
       if (!auth) throw new Error('login');
-      const response = await fetch('./api/writing/review', {
+      const request = fetch('./api/writing/review', {
         method: 'POST', signal: controller.signal,
         headers: { 'Content-Type': 'application/json', Authorization: 'Bearer ' + auth },
         body: JSON.stringify({ id: task.id, draft, language }),
       });
+      progressView.stage(1);
+      const response = await request;
+      progressView.stage(2);
       const result = await response.json();
       if (!response.ok) throw new Error(response.status === 401 ? 'login' : result.error);
-      if (!controller.signal.aborted) output.innerHTML = renderFeedback(result, task);
+      if (!controller.signal.aborted) showFeedback(output, task, result, progressView.started);
     } catch (error) {
       if (!controller.signal.aborted) {
         const keys = new Map([['login','reviewLogin'], ['rate','voiceRate'], ['credits','voiceCredits'],
@@ -974,6 +1033,7 @@ function start(exercises, speakingExercises, writingExercises) {
         output.textContent = t(keys.get(error.message) ?? 'reviewFailed');
       }
     } finally {
+      progressView.stop();
       if (!controller.signal.aborted) button.disabled = false;
     }
   }

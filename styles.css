@@ -915,7 +915,7 @@ progress::-moz-progress-bar {background:var(--violet)}
 .listening-transcript h3, .listening-transcript p { margin-top: .7rem; }
 
 .translation:not([hidden]) { display: block; text-align: right; }
-.translation .flink { padding: .35rem .5rem; }
+.translation .flink { padding: .35rem .5rem; font: normal 500 14px/1.4 system-ui, sans-serif; letter-spacing: normal; }
 .translation [role="status"]:not([hidden]) {
   display: block;
   margin: .35rem 0;
@@ -1023,8 +1023,42 @@ progress::-moz-progress-bar {background:var(--violet)}
   line-height: 1.6;
   overflow-wrap: anywhere;
 }
-#letter-feedback section {border-top: 1px solid var(--line); margin-top: 1em}
-#letter-feedback p {margin: .7em 0}
-#letter-feedback p[lang] {white-space: pre-wrap}
+#letter-feedback {max-width: 1030px; margin-inline: auto}
+#letter-feedback h3 {margin: 1.5em 0 .6em; font-size: 1.2rem}
+#letter-feedback section {border-top: 1px solid var(--line); padding-block: 1.2rem .4rem}
+#letter-feedback small {display: block; font-size: .875rem; font-weight: 650; color: #536779}
+#letter-feedback .excerpt {font: 1.2rem/1.65 Georgia, serif; white-space: pre-wrap; margin: .25rem 0 0}
 #letter-feedback mark {background: #ffe8e5; color: #89251e; text-decoration: underline wavy #c33730; text-underline-offset: 3px}
-#letter-feedback .revision {background: #e8f7ef; color: #16543a; padding: 10px 14px; border-radius: 8px}
+#letter-feedback .revision, .coach {padding: 12px 16px; border-radius: 12px; margin-top: 12px}
+#letter-feedback .revision {background: #e8f7ef; color: #16543a}
+#letter-feedback .revision small {color: #16543a}
+.coach {background: #f1f5ff; border-left: 3px solid #86a7ef; font: 1rem/1.55 system-ui, sans-serif}
+#letter-feedback .coach small {color: #214eaa}
+.coach p, .correction {margin: .45rem 0 0}
+.correction span {font: 1.125rem/1.65 Georgia, serif}
+.correction del {color: #962e2b}
+.correction ins {color: #16603d; text-decoration: none; font-weight: bold}
+.correction + p {border-top: 1px solid #d5e0fc; padding-top: .6rem}
+.score-heading, .score-line {display: flex; align-items: center; gap: .75rem; color: var(--violet)}
+.score-heading {justify-content: space-between; flex-wrap: wrap}
+.score-heading span {white-space: nowrap; font-size: 1.5rem; font-variant-numeric: tabular-nums}
+.score-grid {display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,245px),1fr)); gap: 12px; margin-top: 1rem}
+.score-grid > div {background: #f6f8fc; border-radius: 12px; padding: 1rem}
+.score-line {margin: .5rem 0; font-weight: 600}
+.score-line span, .activity {display: block; flex: 1; background: #dce6fa; height: 6px; border-radius: 6px; overflow: hidden}
+.score-line i, .activity::before {display: block; height: 100%; background: var(--violet); border-radius: inherit}
+.score-line i {transform-origin: left; animation: score-fill .65s ease-out backwards}
+.score-grid > :nth-child(2) i {animation-delay: .22s}
+.score-grid > :nth-child(3) i {animation-delay: .44s}
+.review-progress ol {display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; list-style: none; margin: 0; padding: 0; color: var(--muted)}
+.review-progress li[aria-current] {font-weight: 650; color: var(--violet)}
+.review-progress .done {color: #16603d}
+.review-progress .done::before {content: '✓ '}
+.activity {margin: .9rem 0}
+.activity::before {content: ''; width: 32%; animation: checking 1.6s ease-in-out infinite alternate}
+.elapsed {font-size: .925rem; font-variant-numeric: tabular-nums}
+@keyframes checking {to {transform: translateX(212%)}}
+@keyframes score-fill {from {transform: scaleX(0)}}
+@media (prefers-reduced-motion: reduce) {
+  .activity::before, .score-line i {animation: none}
+}
