@@ -63,7 +63,12 @@ export default {
       try {
         const requestOrigin = request.headers.get('Origin');
         if (requestOrigin && requestOrigin !== origin) throw new RequestError(403, 'invalid');
-        await requireGoogleAccount(request);
+        try {
+          await requireGoogleAccount(request);
+        } catch (error) {
+          if (error instanceof RequestError && error.status === 401) throw error;
+          throw new RequestError(502, 'authCheckFailed');
+        }
         const voice = createVoiceService({
           apiKey: env.OPENROUTER_API_KEY,
           chatModel: env.OPENROUTER_CHAT_MODEL,

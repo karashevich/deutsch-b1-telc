@@ -140,16 +140,16 @@ const fallbackModels = new Map([
   ['fish-audio/s3-pro:free', 'fish-audio/s2.1-pro'],
 ]);
 
-async function requestModel(key, route, payload, signal, allowPaid, timeout) {
+async function requestModel(key, route, payload, signal, allowPaid) {
   const fallback = allowPaid && fallbackModels.get(payload.model);
-  if (!fallback) return callOpenRouter(key, route, payload, signal, timeout);
+  if (!fallback) return callOpenRouter(key, route, payload, signal);
   try {
-    return await callOpenRouter(key, route, payload, signal, timeout ?? 8_000);
+    return await callOpenRouter(key, route, payload, signal, 8_000);
   } catch (error) {
     signal.throwIfAborted();
     if (error.name !== 'TimeoutError' &&
         !['rate', 'credits', 'modelUnavailable'].includes(error.message)) throw error;
-    return callOpenRouter(key, route, { ...payload, model: fallback }, signal, timeout ?? 12_000);
+    return callOpenRouter(key, route, { ...payload, model: fallback }, signal, 12_000);
   }
 }
 
@@ -191,13 +191,22 @@ export function createVoiceService({ apiKey, chatModel, speakingExercises, speec
     if (!endpoint) throw new RequestError(404, 'invalid');
     if (request.method !== 'POST') throw new RequestError(405, 'invalid');
     if (!key) throw new RequestError(503, 'unconfigured');
+    const model = chatModel?.trim() || 'openrouter/free';
+    if (endpoint === reviewWriting) {
+      // Retry the whole operation, including the response body and schema validation.
+      return reviewWriting(request, {
+        chatModel: model,
+        fallbackModel: allowPaid ? fallbackModels.get(model) : undefined,
+        openRouter: (route, payload, timeout) => callOpenRouter(key, route, payload, request.signal, timeout),
+      });
+    }
     return endpoint(request, {
-      openRouter: (route, payload) => requestModel(key, route, payload, request.signal, allowPaid, endpoint === reviewWriting ? 60000 : undefined),
+      openRouter: (route, payload) => requestModel(key, route, payload, request.signal, allowPaid),
       speakingExercises,
       allowPaid,
       transcriptionModel: 'fish-audio/transcribe-2-pro:free',
       speechModel,
-      chatModel: chatModel?.trim() || 'openrouter/free',
+      chatModel: model,
     });
   };
 }
