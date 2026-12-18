@@ -386,14 +386,22 @@ function modelChecks() {
   </details>`;
 }
 
+function reviewStats(result) {
+  return result.attempts ? t('reviewStats', { count: result.attempts, seconds: Math.ceil(result.elapsedMs / 1000) }) : '';
+}
+
 function modelError(error) {
   const keys = new Map([['login','reviewLogin'], ['rate','voiceRate'], ['credits','voiceCredits'],
-    ['key','voiceKey'], ['unconfigured','reviewConfig'], ['review','reviewFailed']]);
+    ['key','voiceKey'], ['unconfigured','reviewConfig'], ['review','reviewIncomplete'],
+    ['timeout','modelTimeout'], ['modelUnavailable','modelUnavailable'], ['authCheckFailed','authCheckFailed'],
+    ['network','modelNetwork'], ['invalid','reviewLimit']]);
   if (error.message === 'login' && profile) {
     return {ru:'Сессия истекла. Выйди и войди снова в настройках.',de:'Sitzung abgelaufen. In den Einstellungen abmelden und erneut anmelden.',en:'Session expired. Sign out and sign back in through settings.'}[language];
   }
-  return keys.has(error.message) ? t(keys.get(error.message)) :
-    ({ru:'Модель не ответила. Попробуй ещё раз.', de:'Keine Antwort vom Modell. Versuche es erneut.', en:'No response from the model. Try again.'})[language];
+  const code = error.name === 'TimeoutError' ? 'timeout' : error instanceof TypeError ? 'network' : error.message;
+  const message = t(keys.get(code) ?? 'modelProvider');
+  return [message, reviewStats(error), error.status && 'HTTP ' + error.status].filter(Boolean).join(' · ');
+
 }
 
 async function translateText(text, targetLanguage) {
@@ -977,6 +985,7 @@ function start(exercises, speakingExercises, writingExercises) {
   function renderFeedback(result, task) {
     const labels = ['Aufgabenbewältigung', 'Kommunikative Gestaltung', 'Formale Richtigkeit'];
     return `<h2 class="score-heading">${t('reviewEstimate')} <span><b data-total>${result.total}</b> / 45</span></h2>
+      <small>${escape(reviewStats(result))}</small>
       <div class="score-grid">${result.criteria.map(({ grade, score, reason }, i) => `
         <div><strong lang="de">${labels[i]}</strong>
           <div class="score-line">${grade} · ${score}/15
@@ -985,7 +994,7 @@ function start(exercises, speakingExercises, writingExercises) {
       <h3>${t('writingPoints')}</h3>
       <ol class="writing-list">${result.points.map(({met,note}, i) => `
         <li><b>${met ? '✓' : '✗'} ${escape(task.points[i].question)}</b><br>${escape(note)}</li>`).join('')}</ol>
-      <h3>${t('reviewDetails')}</h3>
+      <h3>${t(result.paragraphs.length ? 'reviewDetails' : 'scoreOnlyNote')}</h3>
       ${result.paragraphs.map(({original, corrected, errors, advice}) => {
         let cursor = 0;
         let marked = '';
@@ -1019,6 +1028,10 @@ function start(exercises, speakingExercises, writingExercises) {
     const started = performance.now();
     function tick() {
       const elapsed = Math.floor((performance.now() - started) / 1000);
+      if (elapsed >= 15) {
+        clock.textContent = t('reviewElapsed', { elapsed }) + ' · ' + t('reviewWaiting');
+        return;
+      }
       const left = estimatedSeconds - elapsed;
       clock.textContent = t('reviewElapsed', { elapsed }) + ' · ' +
         (left > 0 ? t('reviewLeft', { left }) : t('reviewLong'));
@@ -1053,19 +1066,22 @@ function start(exercises, speakingExercises, writingExercises) {
     count(start);
   }
 
-  async function requestReview(task, draft, signal, progressView) {
+  async function requestReview(task, draft, signal, progressView, scoreOnly = false) {
     const auth = googleHosted ? await googleUser?.getIdToken() : token;
     if (!auth) throw new Error('login');
     const request = fetch('./api/writing/review', {
-      method: 'POST', signal,
+      method: 'POST', signal: AbortSignal.any([signal, AbortSignal.timeout(70000)]),
       headers: { 'Content-Type': 'application/json', Authorization: 'Bearer ' + auth },
-      body: JSON.stringify({ id: task.id, draft, language }),
+      body: JSON.stringify({ id: task.id, draft, language, scoreOnly }),
     });
     progressView?.stage(1);
     const response = await request;
     progressView?.stage(2);
-    const result = await response.json();
-    if (!response.ok) throw new Error(response.status === 401 ? 'login' : result.error);
+    const result = await response.json().catch(() => null);
+    if (!response.ok || !Array.isArray(result?.criteria)) {
+      const code = response.status === 401 ? 'login' : result?.error ?? (response.status === 504 ? 'timeout' : 'provider');
+      throw Object.assign(new Error(code), { status: response.status, attempts: result?.attempts, elapsedMs: result?.elapsedMs });
+    }
     return result;
   }
 
@@ -1084,7 +1100,7 @@ function start(exercises, speakingExercises, writingExercises) {
         status.textContent = t('reviewPending');
         const sample = 'Hallo Paula, ich komme im Mai für drei Tage. Ich möchte mit dem Schiff fahren, weil ich das Wasser liebe. Die Matratze ist ideal. Du könntest in einem Verein Leute kennenlernen. Liebe Grüße, Alex';
         const result = await requestReview({ id:'exam-01-letter' }, sample, AbortSignal.timeout(125000));
-        status.textContent = '✓ ' + t('reviewEstimate') + ' · ' + result.total + ' / 45';
+        status.textContent = '✓ ' + t('reviewEstimate') + ' · ' + result.total + ' / 45 · ' + reviewStats(result);
       }
     } catch (error) {
       status.textContent = modelError(error);
@@ -1092,6 +1108,10 @@ function start(exercises, speakingExercises, writingExercises) {
       button.disabled = false;
     }
   });
+
+  function disableReviewButtons(disabled) {
+    for (const button of app.querySelectorAll('#check-letter, #score-letter')) button.disabled = disabled;
+  }
 
   async function checkLetter(button) {
     const task = writingExercises[writingPosition];
@@ -1104,20 +1124,22 @@ function start(exercises, speakingExercises, writingExercises) {
     }
     const controller = new AbortController();
     pendingReview = controller;
-    button.disabled = true;
+    disableReviewButtons(true);
+    const scoreOnly = button.id === 'score-letter';
     const progressView = reviewProgress(output, controller.signal);
     if (output.getBoundingClientRect().bottom > innerHeight)
       output.scrollIntoView({ block: 'nearest' });
     try {
-      const result = await requestReview(task, draft, controller.signal, progressView);
+      const result = await requestReview(task, draft, controller.signal, progressView, scoreOnly);
       if (!controller.signal.aborted) showFeedback(output, task, result, progressView.started);
     } catch (error) {
       if (!controller.signal.aborted) {
         output.textContent = modelError(error);
+        if (!scoreOnly && error.attempts) output.textContent += ' · ' + t('quickHint');
       }
     } finally {
       progressView.stop();
-      if (!controller.signal.aborted) button.disabled = false;
+      if (!controller.signal.aborted) disableReviewButtons(false);
     }
   }
 
@@ -1148,6 +1170,7 @@ function start(exercises, speakingExercises, writingExercises) {
             <textarea id="draft" lang="de" rows="7" placeholder="Betreff: …">${escape(draft)}</textarea>
             <p class="writing-note">${t('reviewPrivacy')}</p>
             <button type="button" class="primary" id="check-letter" ${draft.trim() ? '' : 'disabled'}>${t('reviewLetter')}</button>
+            <button type="button" class="secondary" id="score-letter" ${draft.trim() ? '' : 'disabled'}>${t('scoreOnly')}</button>
             <details class="tips"><summary>${t('writingTips')}</summary>
               <p>${t('writingFormat')}</p><p>${t('writingParagraphGuide')}</p>
             </details>
@@ -1469,7 +1492,7 @@ function start(exercises, speakingExercises, writingExercises) {
   app.addEventListener('input', ({ target }) => {
     if (target.id !== 'draft') return;
     pendingReview?.abort();
-    app.querySelector('#check-letter').disabled = !target.value.trim();
+    disableReviewButtons(!target.value.trim());
     app.querySelector('#letter-feedback').replaceChildren();
     const id = writingExercises[writingPosition].id;
     progress.drafts ??= {};
@@ -1549,7 +1572,7 @@ function start(exercises, speakingExercises, writingExercises) {
   app.addEventListener('click', (event) => {
     const button = event.target.closest('button');
     if (!button) return;
-    if (button.id === 'check-letter') return checkLetter(button);
+    if (button.id === 'check-letter' || button.id === 'score-letter') return checkLetter(button);
     if (button.hasAttribute('data-translate')) return toggleTranslation(button);
     const action = button.dataset;
     if ('onboardingDismiss' in action) {

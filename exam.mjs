@@ -121,23 +121,26 @@ export function mountExam(app, { listening, language, escape, t, storageKey, sig
       }).join('')}
       ${line('Schreiben', (writingScore ?? '—') + ' / 45')}</section>
       ${run.draft.trim() ? `<section class="sheet"><h2>${t('reviewOriginal')}</h2><p class="exam-text">${escape(run.draft)}</p>
-      ${run.review ? `<div id="letter-feedback">${renderFeedback(run.review,letter)}</div>` :
-        `<p role="status"></p>${button('review',t('reviewLetter'),'primary')}
+      ${run.review ? `<div id="letter-feedback">${renderFeedback(run.review,letter)}</div>` : ''}
+      ${run.review?.paragraphs.length ? '' : `<p role="status"></p>${button('review',t('reviewLetter'),'primary')}
+        ${run.review ? '' : button('score',t('scoreOnly')) + `
         <label>${tr('Оценка вручную','Manuelle Bewertung','Manual score')}
-        <select data-manual><option value="">—</option>${Array.from({length:16},(_,i) => `<option ${run.manual === i*3 ? 'selected':''}>${i*3}</option>`).join('')}</select> / 45</label>`}</section>` : ''}
+        <select data-manual><option value="">—</option>${Array.from({length:16},(_,i) => `<option ${run.manual === i*3 ? 'selected':''}>${i*3}</option>`).join('')}</select> / 45</label>`}`}</section>` : ''}
       ${button('reset',reset)}`;
   }
 
-  async function review() {
+  async function review(scoreOnly = false) {
     const current = run;
     const status = app.querySelector('[role=status]');
     const retry = app.querySelector('[data-exam=review]');
     retry.disabled = true;
     const manual = app.querySelector('[data-manual]');
-    manual.disabled = true;
+    const quick = app.querySelector('[data-exam=score]');
+    if (manual) manual.disabled = true;
+    if (quick) quick.disabled = true;
     status.textContent = t('reviewPending');
     try {
-      const result = await requestReview(letter,current.draft,signal);
+      const result = await requestReview(letter,current.draft,signal,undefined,scoreOnly);
       if (signal.aborted || current !== run) return;
       run.review = result;
       save();
@@ -145,7 +148,8 @@ export function mountExam(app, { listening, language, escape, t, storageKey, sig
     } catch (error) {
       status.textContent = modelError(error);
       retry.disabled = false;
-      manual.disabled = false;
+      if (manual) manual.disabled = false;
+      if (quick) quick.disabled = false;
     }
   }
 
@@ -237,7 +241,7 @@ export function mountExam(app, { listening, language, escape, t, storageKey, sig
     if (!action || tick()) return;
     if (action === 'login') return openProfile();
     if (action === 'audio') return play();
-    if (action === 'review') return review();
+    if (action === 'review' || action === 'score') return review(action === 'score');
     if (action === 'start') {
       run = { stage:0, page:0, end:Date.now()+durations[0]*60000, answers:{}, draft:'', track:0, offset:0 };
     } else if (action === 'reset') {

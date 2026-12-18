@@ -70,3 +70,66 @@ test('exam writing review receives the four prompts for Paula', async () => {
   }});
   assert.equal((await result.json()).total, 45);
 });
+
+function reviewRequest(scoreOnly = false) {
+  return new Request('https://example.test/api/writing/review', {
+    method: 'POST', headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ id: 'schreiben-01', draft: line, language: 'ru', scoreOnly }),
+  });
+}
+
+test('a timeout while reading the body retries the entire review with the allowed fallback', async () => {
+  const calls = [];
+  const result = await reviewWriting(reviewRequest(), {
+    chatModel: 'openrouter/free', fallbackModel: 'backup',
+    openRouter: async (_, payload, timeout) => {
+      calls.push([payload.model, timeout]);
+      if (calls.length === 1) return { json: async () => { throw new DOMException('timeout', 'TimeoutError'); } };
+      return Response.json({ choices: [{ message: { content: JSON.stringify(sample()) } }] });
+    },
+  });
+  assert.deepEqual(calls, [['openrouter/free', 15000], ['backup', 40000]]);
+  const data = await result.json();
+  assert.equal(data.attempts, 2);
+  assert.equal(data.total, 45);
+});
+
+test('two timeouts produce a safe diagnostic, without enabling paid models', async () => {
+  const result = await reviewWriting(reviewRequest(), {
+    chatModel: 'openrouter/free',
+    openRouter: async (_, payload) => {
+      assert.equal(payload.model, 'openrouter/free');
+      throw new DOMException('private upstream text', 'TimeoutError');
+    },
+  });
+  assert.equal(result.status, 504);
+  const { elapsedMs, ...body } = await result.json();
+  assert.ok(elapsedMs >= 0);
+  assert.deepEqual(body, { error: 'timeout', attempts: 2 });
+});
+
+test('score-only validates all criteria without requesting paragraph corrections', async () => {
+  const result = await reviewWriting(reviewRequest(true), {
+    chatModel: 'test',
+    openRouter: async (_, payload) => {
+      assert.ok(!payload.response_format.json_schema.schema.properties.paragraphs);
+      const data = sample(3);
+      delete data.paragraphs;
+      return Response.json({ choices: [{ message: { content: JSON.stringify(data) } }] });
+    },
+  });
+  const data = await result.json();
+  assert.equal(data.total, 39);
+  assert.deepEqual(data.paragraphs, []);
+  assert.equal(data.criteria.length, 3);
+});
+
+test('invalid model output uses the fallback without disclosing the upstream body', async () => {
+  const result = await reviewWriting(reviewRequest(), {
+    chatModel: 'openrouter/free', fallbackModel: 'backup',
+    openRouter: async (_, payload) => Response.json({
+      choices: [{ message: { content: payload.model === 'backup' ? JSON.stringify(sample()) : 'invalid' } }],
+    }),
+  });
+  assert.equal((await result.json()).attempts, 2);
+});
