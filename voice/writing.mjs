@@ -1,3 +1,4 @@
+import { letter } from '../exam-data.mjs';
 import tasks from '../data/writing/writing.json' with { type: 'json' };
 import { RequestError, hasText, readJson, voiceJson } from './request.mjs';
 
@@ -74,7 +75,7 @@ export function scoreReview(data, lines) {
 
 export async function reviewWriting(request, { openRouter, chatModel, allowPaid }) {
   const { id, draft, language } = await readJson(request, 18000);
-  const task = tasks.exercises.find(item => item.id === id);
+  const task = id === letter.id ? letter : tasks.exercises.find(item => item.id === id);
   if (!task || !hasText(draft) || draft.length > 3000 || !['ru','de','en'].includes(language))
     throw new RequestError(400, 'invalid');
   const paragraphs = draft.split(/\r?\n/).filter(hasText);
