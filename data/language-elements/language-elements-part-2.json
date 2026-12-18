@@ -2878,6 +2878,1156 @@
           }
         }
       ]
+    },
+    {
+      "id": "teil-2-26",
+      "title": "Eine Fundsache im Kino",
+      "prompt": "Das Kino Lichtblick bewahrt Fundsachen vier Wochen lang auf. Bitte beschreiben Sie verlorene Gegenstände möglichst genau.",
+      "text": "Guten Tag,\n\ngestern Abend war ich bei Ihnen im Kino. Erst zu Hause habe ich [[31]], dass mein Portemonnaie fehlt. Ich saß in der letzten [[32]], direkt neben der Tür. Vielleicht ist es mir beim Aufstehen aus der Tasche [[33]].\n\nEs [[34]] sich um ein braunes Portemonnaie mit einem Stern. Darin waren [[35]] etwas Kleingeld auch zwei Karten, [[36]] mein Ausweis. Hat jemand das Portemonnaie an der Kasse [[37]]?\n\nBitte geben Sie mir kurz [[38]], [[39]] Sie etwas hören. Ich bin telefonisch jederzeit [[40]].\n\nVielen Dank\nTom Berger",
+      "wordBank": [
+        "sobald",
+        "abgegeben",
+        "ausgang",
+        "bemerkt",
+        "bevor",
+        "dauert",
+        "erreichbar",
+        "reihe",
+        "aus",
+        "handelt",
+        "gefallen",
+        "bescheid",
+        "über",
+        "darunter",
+        "außer"
+      ],
+      "gaps": [
+        {
+          "number": 31,
+          "answer": "bemerkt",
+          "explanationRu": "«habe ich bemerkt» означает «я заметил».",
+          "translations": {
+            "de": "Mir fiel der Verlust erst zu Hause auf. „habe ich bemerkt“",
+            "en": "“habe ich bemerkt” means “I noticed”."
+          }
+        },
+        {
+          "number": 32,
+          "answer": "Reihe",
+          "explanationRu": "«in der letzten Reihe» означает «в последнем ряду».",
+          "translations": {
+            "de": "Die Sitze stehen in Reihen. „in der letzten Reihe“",
+            "en": "“in der letzten Reihe” means “in the last row”."
+          }
+        },
+        {
+          "number": 33,
+          "answer": "gefallen",
+          "explanationRu": "«aus der Tasche gefallen» означает «выпало из кармана».",
+          "translations": {
+            "de": "Das Portemonnaie ist nach unten gerutscht. „aus der Tasche gefallen“",
+            "en": "“aus der Tasche gefallen” means “fell out of my pocket”."
+          }
+        },
+        {
+          "number": 34,
+          "answer": "handelt",
+          "explanationRu": "«es handelt sich um» означает «речь идёт о».",
+          "translations": {
+            "de": "So beginnt eine genaue Beschreibung. „es handelt sich um“",
+            "en": "“es handelt sich um” means “it is a matter of”."
+          }
+        },
+        {
+          "number": 35,
+          "answer": "außer",
+          "explanationRu": "«außer etwas Kleingeld» означает «кроме мелочи».",
+          "translations": {
+            "de": "Zum Kleingeld kamen noch die Karten. „außer etwas Kleingeld“",
+            "en": "“außer etwas Kleingeld” means “apart from some change”."
+          }
+        },
+        {
+          "number": 36,
+          "answer": "darunter",
+          "explanationRu": "«darunter mein Ausweis» означает «в их числе моё удостоверение».",
+          "translations": {
+            "de": "Der Ausweis war eine der beiden Karten. „darunter mein Ausweis“",
+            "en": "“darunter mein Ausweis” means “including my ID”."
+          }
+        },
+        {
+          "number": 37,
+          "answer": "abgegeben",
+          "explanationRu": "«an der Kasse abgegeben» означает «сдал в кассу».",
+          "translations": {
+            "de": "Ein Finder übergibt die Sache dem Personal. „an der Kasse abgegeben“",
+            "en": "“an der Kasse abgegeben” means “handed in at the counter”."
+          }
+        },
+        {
+          "number": 38,
+          "answer": "Bescheid",
+          "explanationRu": "«Bescheid geben» означает «сообщить».",
+          "translations": {
+            "de": "Der Absender bittet um eine Nachricht. „Bescheid geben“",
+            "en": "“Bescheid geben” means “let someone know”."
+          }
+        },
+        {
+          "number": 39,
+          "answer": "sobald",
+          "explanationRu": "«sobald Sie etwas hören» означает «как только что-нибудь узнаете».",
+          "translations": {
+            "de": "Die Nachricht soll gleich nach dem Fund kommen. „sobald Sie etwas hören“",
+            "en": "“sobald Sie etwas hören” means “as soon as you hear anything”."
+          }
+        },
+        {
+          "number": 40,
+          "answer": "erreichbar",
+          "explanationRu": "«telefonisch erreichbar» означает «на связи по телефону».",
+          "translations": {
+            "de": "Man kann mich jederzeit anrufen. „telefonisch erreichbar“",
+            "en": "“telefonisch erreichbar” means “available by phone”."
+          }
+        }
+      ]
+    },
+    {
+      "id": "teil-2-27",
+      "title": "Ein Probetag im Tierheim",
+      "prompt": "Das Tierheim West sucht Helfer für die Wochenenden. Vor dem ersten Einsatz gibt es einen Probetag.",
+      "text": "Liebes Team,\n\ndurch eine Freundin bin ich auf Ihre Anzeige [[31]] geworden. Ich würde Sie gern bei der Arbeit mit den Tieren [[32]]. Mit Katzen habe ich viel [[33]], denn ich kümmere mich schon [[34]] fünf Jahren um zwei Kater.\n\nAm liebsten würde ich beim Füttern helfen. Gehört es auch zu meinen [[35]], die Käfige zu reinigen? Ich wüsste gern, [[36]] ich dafür eigene Handschuhe brauche.\n\nAm kommenden Samstag hätte ich den ganzen Tag [[37]]. Kann ich dann am Probetag [[38]]? Ich wäre Ihnen sehr dankbar [[39]] eine kurze Antwort bis spätestens Donnerstag, [[40]] ich meine Fahrt planen kann.\n\nHerzliche Grüße\nMira Stern",
+      "wordBank": [
+        "ob",
+        "dahin",
+        "teilnehmen",
+        "trotz",
+        "aufgaben",
+        "damit",
+        "erfahrung",
+        "meldung",
+        "zeit",
+        "aufmerksam",
+        "unterstützen",
+        "seit",
+        "für",
+        "geschrieben",
+        "gegen"
+      ],
+      "gaps": [
+        {
+          "number": 31,
+          "answer": "aufmerksam",
+          "explanationRu": "«auf etwas aufmerksam werden» означает «обратить на что-либо внимание».",
+          "translations": {
+            "de": "Die Freundin hat mir von der Anzeige erzählt. „auf etwas aufmerksam werden“",
+            "en": "“auf etwas aufmerksam werden” means “become aware of something”."
+          }
+        },
+        {
+          "number": 32,
+          "answer": "unterstützen",
+          "explanationRu": "«jemanden unterstützen» означает «помогать кому-либо».",
+          "translations": {
+            "de": "Ich möchte dem Team helfen. „jemanden unterstützen“",
+            "en": "“jemanden unterstützen” means “support someone”."
+          }
+        },
+        {
+          "number": 33,
+          "answer": "Erfahrung",
+          "explanationRu": "«viel Erfahrung haben» означает «иметь большой опыт».",
+          "translations": {
+            "de": "Ich kenne mich mit Katzen gut aus. „viel Erfahrung haben“",
+            "en": "“viel Erfahrung haben” means “have plenty of experience”."
+          }
+        },
+        {
+          "number": 34,
+          "answer": "seit",
+          "explanationRu": "«seit fünf Jahren» означает «уже пять лет».",
+          "translations": {
+            "de": "Die Betreuung begann vor fünf Jahren und dauert noch an. „seit fünf Jahren“",
+            "en": "“seit fünf Jahren” means “for five years”."
+          }
+        },
+        {
+          "number": 35,
+          "answer": "Aufgaben",
+          "explanationRu": "«zu meinen Aufgaben gehören» означает «входить в мои обязанности».",
+          "translations": {
+            "de": "Es geht um Arbeiten, die ich übernehmen soll. „zu meinen Aufgaben gehören“",
+            "en": "“zu meinen Aufgaben gehören” means “be one of my duties”."
+          }
+        },
+        {
+          "number": 36,
+          "answer": "ob",
+          "explanationRu": "«ob ich Handschuhe brauche» означает «нужны ли мне перчатки».",
+          "translations": {
+            "de": "Die Frage lässt sich mit Ja oder Nein beantworten. „ob ich Handschuhe brauche“",
+            "en": "“ob ich Handschuhe brauche” means “whether I need gloves”."
+          }
+        },
+        {
+          "number": 37,
+          "answer": "Zeit",
+          "explanationRu": "«Zeit haben» означает «располагать временем».",
+          "translations": {
+            "de": "Am Samstag habe ich keine anderen Termine. „Zeit haben“",
+            "en": "“Zeit haben” means “have time”."
+          }
+        },
+        {
+          "number": 38,
+          "answer": "teilnehmen",
+          "explanationRu": "«an etwas teilnehmen» означает «принимать участие».",
+          "translations": {
+            "de": "Das Verb steht hier mit an und Dativ. „an etwas teilnehmen“",
+            "en": "“an etwas teilnehmen” means “take part in something”."
+          }
+        },
+        {
+          "number": 39,
+          "answer": "für",
+          "explanationRu": "«dankbar für eine Antwort» означает «благодарен за ответ».",
+          "translations": {
+            "de": "Die Präposition nennt den Grund für den Dank. „dankbar für eine Antwort“",
+            "en": "“dankbar für eine Antwort” means “grateful for a reply”."
+          }
+        },
+        {
+          "number": 40,
+          "answer": "damit",
+          "explanationRu": "«damit ich planen kann» означает «чтобы я мог спланировать».",
+          "translations": {
+            "de": "Der letzte Satz nennt das Ziel. „damit ich planen kann“",
+            "en": "“damit ich planen kann” means “so that I can plan”."
+          }
+        }
+      ]
+    },
+    {
+      "id": "teil-2-28",
+      "title": "Ein Tisch für die Familienfeier",
+      "prompt": "Das Restaurant Zum Markt bietet für Gruppen ab zwölf Personen ein Menü zum Festpreis an.",
+      "text": "Sehr geehrte Frau Böhm,\n\nmein Vater wird im Mai sechzig. Aus diesem [[31]] möchten wir am 15. Mai einen Tisch für vierzehn Personen [[32]]. Haben Sie an diesem Abend noch genügend [[33]]?\n\nZwei Gäste essen kein Fleisch. Wäre es [[34]], für sie ein vegetarisches Gericht anzubieten? Bitte teilen Sie mir auch [[35]], welche Getränke im Preis [[36]] sind.\n\nWir würden gern einen Kuchen [[37]]. Berechnen Sie [[38]] eine zusätzliche Gebühr? Und bis [[39]] brauchen Sie die genaue [[40]] der Gäste?\n\nMit freundlichen Grüßen\nNils Koch",
+      "wordBank": [
+        "möglich",
+        "wegen",
+        "erhalten",
+        "dafür",
+        "bei",
+        "mit",
+        "anlass",
+        "reservieren",
+        "platz",
+        "darauf",
+        "mitbringen",
+        "anzahl",
+        "absage",
+        "wann",
+        "enthalten"
+      ],
+      "gaps": [
+        {
+          "number": 31,
+          "answer": "Anlass",
+          "explanationRu": "«aus diesem Anlass» означает «по этому случаю».",
+          "translations": {
+            "de": "Der Geburtstag ist der Grund für die Feier. „aus diesem Anlass“",
+            "en": "“aus diesem Anlass” means “on this occasion”."
+          }
+        },
+        {
+          "number": 32,
+          "answer": "reservieren",
+          "explanationRu": "«einen Tisch reservieren» означает «забронировать стол».",
+          "translations": {
+            "de": "Das Restaurant soll uns den Tisch frei halten. „einen Tisch reservieren“",
+            "en": "“einen Tisch reservieren” means “book a table”."
+          }
+        },
+        {
+          "number": 33,
+          "answer": "Platz",
+          "explanationRu": "«genügend Platz» означает «достаточно места».",
+          "translations": {
+            "de": "Alle Gäste sollen zusammen sitzen können. „genügend Platz“",
+            "en": "“genügend Platz” means “enough space”."
+          }
+        },
+        {
+          "number": 34,
+          "answer": "möglich",
+          "explanationRu": "«wäre es möglich» означает «можно ли было бы».",
+          "translations": {
+            "de": "So fragt man höflich nach einer Möglichkeit. „wäre es möglich“",
+            "en": "“wäre es möglich” means “would it be possible”."
+          }
+        },
+        {
+          "number": 35,
+          "answer": "mit",
+          "explanationRu": "«jemandem etwas mitteilen» означает «сообщить кому-либо что-либо».",
+          "translations": {
+            "de": "Bei mitteilen steht mit hier getrennt vom Verb. „jemandem etwas mitteilen“",
+            "en": "“jemandem etwas mitteilen” means “inform someone of something”."
+          }
+        },
+        {
+          "number": 36,
+          "answer": "enthalten",
+          "explanationRu": "«im Preis enthalten» означает «включены в стоимость».",
+          "translations": {
+            "de": "Diese Getränke kosten nichts extra. „im Preis enthalten“",
+            "en": "“im Preis enthalten” means “included in the price”."
+          }
+        },
+        {
+          "number": 37,
+          "answer": "mitbringen",
+          "explanationRu": "«einen Kuchen mitbringen» означает «принести торт с собой».",
+          "translations": {
+            "de": "Wir wollen den Kuchen von zu Hause ins Restaurant nehmen. „einen Kuchen mitbringen“",
+            "en": "“einen Kuchen mitbringen” means “bring a cake along”."
+          }
+        },
+        {
+          "number": 38,
+          "answer": "dafür",
+          "explanationRu": "«dafür eine Gebühr berechnen» означает «взимать за это плату».",
+          "translations": {
+            "de": "Das Wort verweist auf den eigenen Kuchen. „dafür eine Gebühr berechnen“",
+            "en": "“dafür eine Gebühr berechnen” means “charge a fee for that”."
+          }
+        },
+        {
+          "number": 39,
+          "answer": "wann",
+          "explanationRu": "«bis wann» означает «до какого срока».",
+          "translations": {
+            "de": "Gefragt ist der letzte mögliche Termin. „bis wann“",
+            "en": "“bis wann” means “by when”."
+          }
+        },
+        {
+          "number": 40,
+          "answer": "Anzahl",
+          "explanationRu": "«die genaue Anzahl der Gäste» означает «точное число гостей».",
+          "translations": {
+            "de": "Das Restaurant muss wissen, wie viele Personen kommen. „die genaue Anzahl der Gäste“",
+            "en": "“die genaue Anzahl der Gäste” means “the exact number of guests”."
+          }
+        }
+      ]
+    },
+    {
+      "id": "teil-2-29",
+      "title": "Ein Monat ohne Zeitung",
+      "prompt": "Der Stadtanzeiger bietet seinen Abonnenten eine Lieferpause für die Urlaubszeit an.",
+      "text": "Sehr geehrte Damen und Herren,\n\nich lese Ihre Zeitung schon seit vielen Jahren. Da ich den ganzen Juli im Ausland [[31]], möchte ich die Lieferung für diesen Zeitraum [[32]]. Meine Kundennummer finden Sie oben im [[33]].\n\nIn Ihrer Anzeige steht, [[34]] man die Zeitung während der Pause spenden kann. Ich würde von diesem Angebot gern [[35]] machen. Könnten Sie die Zeitung in dieser Zeit an das Seniorenheim in meiner Straße [[36]]?\n\nBitte informieren Sie mich [[37]], ob dabei zusätzliche Kosten [[38]]. [[39]] dem ersten August möchte ich die Zeitung wieder wie [[40]] zu Hause lesen.\n\nMit freundlichen Grüßen\nEva Lang",
+      "wordBank": [
+        "dass",
+        "bekommen",
+        "unterbrechen",
+        "entstehen",
+        "betreff",
+        "ab",
+        "verbringe",
+        "gebrauch",
+        "darüber",
+        "dagegen",
+        "ohne",
+        "schicken",
+        "trotz",
+        "gewohnt",
+        "einstieg"
+      ],
+      "gaps": [
+        {
+          "number": 31,
+          "answer": "verbringe",
+          "explanationRu": "«einen Monat im Ausland verbringen» означает «провести месяц за границей».",
+          "translations": {
+            "de": "Das Verb beschreibt, wo man eine Zeit lang bleibt. „einen Monat im Ausland verbringen“",
+            "en": "“einen Monat im Ausland verbringen” means “spend a month abroad”."
+          }
+        },
+        {
+          "number": 32,
+          "answer": "unterbrechen",
+          "explanationRu": "«die Lieferung unterbrechen» означает «приостановить доставку».",
+          "translations": {
+            "de": "Nach der Pause soll es weitergehen. „die Lieferung unterbrechen“",
+            "en": "“die Lieferung unterbrechen” means “pause delivery”."
+          }
+        },
+        {
+          "number": 33,
+          "answer": "Betreff",
+          "explanationRu": "«im Betreff» означает «в теме письма».",
+          "translations": {
+            "de": "Diese Zeile steht über dem Text der E-Mail. „im Betreff“",
+            "en": "“im Betreff” means “in the subject line”."
+          }
+        },
+        {
+          "number": 34,
+          "answer": "dass",
+          "explanationRu": "«in der Anzeige steht, dass» означает «в объявлении сказано, что».",
+          "translations": {
+            "de": "Der Nebensatz gibt den Inhalt der Anzeige wieder. „in der Anzeige steht, dass“",
+            "en": "“in der Anzeige steht, dass” means “the notice says that”."
+          }
+        },
+        {
+          "number": 35,
+          "answer": "Gebrauch",
+          "explanationRu": "«von etwas Gebrauch machen» означает «воспользоваться чем-либо».",
+          "translations": {
+            "de": "Die feste Wendung bedeutet nutzen. „von etwas Gebrauch machen“",
+            "en": "“von etwas Gebrauch machen” means “make use of something”."
+          }
+        },
+        {
+          "number": 36,
+          "answer": "schicken",
+          "explanationRu": "«an das Seniorenheim schicken» означает «отправлять в дом престарелых».",
+          "translations": {
+            "de": "Das Heim soll die Zeitung erhalten. „an das Seniorenheim schicken“",
+            "en": "“an das Seniorenheim schicken” means “send to the retirement home”."
+          }
+        },
+        {
+          "number": 37,
+          "answer": "darüber",
+          "explanationRu": "«jemanden darüber informieren» означает «сообщить кому-либо об этом».",
+          "translations": {
+            "de": "Das Wort verweist auf die folgende Frage. „jemanden darüber informieren“",
+            "en": "“jemanden darüber informieren” means “inform someone about it”."
+          }
+        },
+        {
+          "number": 38,
+          "answer": "entstehen",
+          "explanationRu": "«Kosten entstehen» означает «возникают расходы».",
+          "translations": {
+            "de": "Gefragt ist, ob ich mehr bezahlen muss. „Kosten entstehen“",
+            "en": "“Kosten entstehen” means “costs arise”."
+          }
+        },
+        {
+          "number": 39,
+          "answer": "Ab",
+          "explanationRu": "«ab dem ersten August» означает «с первого августа».",
+          "translations": {
+            "de": "Dieses Datum markiert den neuen Beginn. „ab dem ersten August“",
+            "en": "“ab dem ersten August” means “from the first of August”."
+          }
+        },
+        {
+          "number": 40,
+          "answer": "gewohnt",
+          "explanationRu": "«wie gewohnt» означает «как обычно».",
+          "translations": {
+            "de": "Die Lieferung soll wieder so laufen wie vor der Reise. „wie gewohnt“",
+            "en": "“wie gewohnt” means “as usual”."
+          }
+        }
+      ]
+    },
+    {
+      "id": "teil-2-30",
+      "title": "Training für den Stadtlauf",
+      "prompt": "Der Sportverein Nord bereitet Anfänger auf den Stadtlauf vor. Das Training beginnt am 3. März im Park.",
+      "text": "Hallo zusammen,\n\ndieses Jahr möchte ich zum ersten [[31]] beim Stadtlauf mitmachen. Leider bin ich noch nicht besonders [[32]]. Nach zwei Kilometern geht mir schon die [[33]] aus. Ist euer Training auch für Leute wie mich [[34]]?\n\nIch habe gelesen, dass ihr euch zweimal [[35]] Woche trefft. Leider kann ich nur mittwochs kommen. Reicht das [[36]], um im Juni fünf Kilometer zu schaffen?\n\nWo genau im Park ist der [[37]]? Muss ich mich schon vorher [[38]], oder kann ich einfach vorbeikommen? Ich freue mich [[39]] das gemeinsame Training und hoffe, [[40]] von euch zu hören.\n\nSportliche Grüße\nFinn",
+      "wordBank": [
+        "pro",
+        "bis",
+        "auf",
+        "aus",
+        "gekündigt",
+        "fit",
+        "anmelden",
+        "mal",
+        "davon",
+        "statt",
+        "durch",
+        "luft",
+        "treffpunkt",
+        "geeignet",
+        "bald"
+      ],
+      "gaps": [
+        {
+          "number": 31,
+          "answer": "Mal",
+          "explanationRu": "«zum ersten Mal» означает «впервые».",
+          "translations": {
+            "de": "Ich bin bisher noch nie mitgelaufen. „zum ersten Mal“",
+            "en": "“zum ersten Mal” means “for the first time”."
+          }
+        },
+        {
+          "number": 32,
+          "answer": "fit",
+          "explanationRu": "«nicht besonders fit» означает «не в лучшей форме».",
+          "translations": {
+            "de": "Mir fehlt noch die nötige Ausdauer. „nicht besonders fit“",
+            "en": "“nicht besonders fit” means “not especially fit”."
+          }
+        },
+        {
+          "number": 33,
+          "answer": "Luft",
+          "explanationRu": "«mir geht die Luft aus» означает «я начинаю задыхаться».",
+          "translations": {
+            "de": "Beim Laufen muss ich dann schwer atmen. „mir geht die Luft aus“",
+            "en": "“mir geht die Luft aus” means “I run out of breath”."
+          }
+        },
+        {
+          "number": 34,
+          "answer": "geeignet",
+          "explanationRu": "«für Anfänger geeignet» означает «подходит для начинающих».",
+          "translations": {
+            "de": "Passt das Training zu meinem Können. „für Anfänger geeignet“",
+            "en": "“für Anfänger geeignet” means “suitable for beginners”."
+          }
+        },
+        {
+          "number": 35,
+          "answer": "pro",
+          "explanationRu": "«zweimal pro Woche» означает «дважды в неделю».",
+          "translations": {
+            "de": "Die Woche ist hier die Zeiteinheit. „zweimal pro Woche“",
+            "en": "“zweimal pro Woche” means “twice a week”."
+          }
+        },
+        {
+          "number": 36,
+          "answer": "aus",
+          "explanationRu": "«reicht das aus» означает «этого достаточно».",
+          "translations": {
+            "de": "Ausreichen bedeutet genug sein. „reicht das aus“",
+            "en": "“reicht das aus” means “is that enough”."
+          }
+        },
+        {
+          "number": 37,
+          "answer": "Treffpunkt",
+          "explanationRu": "«der Treffpunkt» означает «место встречи».",
+          "translations": {
+            "de": "Hier kommt die Gruppe vor dem Start zusammen. „der Treffpunkt“",
+            "en": "“der Treffpunkt” means “the meeting point”."
+          }
+        },
+        {
+          "number": 38,
+          "answer": "anmelden",
+          "explanationRu": "«sich vorher anmelden» означает «записаться заранее».",
+          "translations": {
+            "de": "Der Verein erfährt so, wer kommen möchte. „sich vorher anmelden“",
+            "en": "“sich vorher anmelden” means “register in advance”."
+          }
+        },
+        {
+          "number": 39,
+          "answer": "auf",
+          "explanationRu": "«sich auf etwas freuen» означает «с радостью ожидать чего-либо».",
+          "translations": {
+            "de": "Das Training liegt noch in der Zukunft. „sich auf etwas freuen“",
+            "en": "“sich auf etwas freuen” means “look forward to something”."
+          }
+        },
+        {
+          "number": 40,
+          "answer": "bald",
+          "explanationRu": "«bald von euch zu hören» означает «скоро получить от вас весточку».",
+          "translations": {
+            "de": "Ich wünsche mir eine schnelle Antwort. „bald von euch zu hören“",
+            "en": "“bald von euch zu hören” means “to hear from you soon”."
+          }
+        }
+      ]
+    },
+    {
+      "id": "teil-2-31",
+      "title": "Eine beschädigte Reisetasche",
+      "prompt": "Das Busunternehmen Fernblick bittet Reisende, Schäden am Gepäck innerhalb von drei Tagen schriftlich zu melden.",
+      "text": "Sehr geehrte Damen und Herren,\n\nam Sonntag bin ich mit Ihrem Bus von Bonn nach Bremen [[31]]. Als ich nach der [[32]] meine Tasche aus dem Bus nahm, stellte ich [[33]], dass ein Griff abgerissen war.\n\nDer Fahrer hat den Schaden sofort [[34]] und mir geraten, mich direkt an Sie zu [[35]]. Zwei Fotos finden Sie im [[36]]. Den Kaufbeleg habe ich leider nicht mehr, [[37]] die Tasche ein Geschenk war.\n\nWer kommt für die Reparatur [[38]]? Brauchen Sie noch weitere [[39]]? Bitte antworten Sie mir möglichst schnell, denn ich bin beruflich auf die Tasche [[40]].\n\nMit freundlichen Grüßen\nJan Roth",
+      "wordBank": [
+        "ankunft",
+        "auf",
+        "bei",
+        "umsteigen",
+        "weil",
+        "auskunft",
+        "davor",
+        "wenden",
+        "anhang",
+        "unterlagen",
+        "fest",
+        "angewiesen",
+        "jedoch",
+        "gefahren",
+        "notiert"
+      ],
+      "gaps": [
+        {
+          "number": 31,
+          "answer": "gefahren",
+          "explanationRu": "«mit dem Bus gefahren» означает «ехал на автобусе».",
+          "translations": {
+            "de": "Die Reise fand in einem Bus statt. „mit dem Bus gefahren“",
+            "en": "“mit dem Bus gefahren” means “travelled by bus”."
+          }
+        },
+        {
+          "number": 32,
+          "answer": "Ankunft",
+          "explanationRu": "«nach der Ankunft» означает «после прибытия».",
+          "translations": {
+            "de": "Die Fahrt war in Bremen zu Ende. „nach der Ankunft“",
+            "en": "“nach der Ankunft” means “after arrival”."
+          }
+        },
+        {
+          "number": 33,
+          "answer": "fest",
+          "explanationRu": "«ich stellte fest» означает «я обнаружил».",
+          "translations": {
+            "de": "Feststellen bedeutet hier bemerken. „ich stellte fest“",
+            "en": "“ich stellte fest” means “I noticed”."
+          }
+        },
+        {
+          "number": 34,
+          "answer": "notiert",
+          "explanationRu": "«den Schaden notiert» означает «записал сведения о повреждении».",
+          "translations": {
+            "de": "Der Fahrer hat den Schaden aufgeschrieben. „den Schaden notiert“",
+            "en": "“den Schaden notiert” means “recorded the damage”."
+          }
+        },
+        {
+          "number": 35,
+          "answer": "wenden",
+          "explanationRu": "«sich an jemanden wenden» означает «обратиться к кому-либо».",
+          "translations": {
+            "de": "Ich soll mit dem Unternehmen Kontakt aufnehmen. „sich an jemanden wenden“",
+            "en": "“sich an jemanden wenden” means “contact someone”."
+          }
+        },
+        {
+          "number": 36,
+          "answer": "Anhang",
+          "explanationRu": "«im Anhang» означает «во вложении».",
+          "translations": {
+            "de": "Die Fotos sind der E-Mail beigefügt. „im Anhang“",
+            "en": "“im Anhang” means “in the attachment”."
+          }
+        },
+        {
+          "number": 37,
+          "answer": "weil",
+          "explanationRu": "«weil die Tasche ein Geschenk war» означает «потому что сумка была подарком».",
+          "translations": {
+            "de": "Das Geschenk erklärt den fehlenden Beleg. „weil die Tasche ein Geschenk war“",
+            "en": "“weil die Tasche ein Geschenk war” means “because the bag was a gift”."
+          }
+        },
+        {
+          "number": 38,
+          "answer": "auf",
+          "explanationRu": "«für Kosten aufkommen» означает «покрыть расходы».",
+          "translations": {
+            "de": "Aufkommen bedeutet hier bezahlen. „für Kosten aufkommen“",
+            "en": "“für Kosten aufkommen” means “cover the costs”."
+          }
+        },
+        {
+          "number": 39,
+          "answer": "Unterlagen",
+          "explanationRu": "«weitere Unterlagen» означает «дополнительные документы».",
+          "translations": {
+            "de": "Gemeint sind Papiere wie Belege oder Nachweise. „weitere Unterlagen“",
+            "en": "“weitere Unterlagen” means “additional documents”."
+          }
+        },
+        {
+          "number": 40,
+          "answer": "angewiesen",
+          "explanationRu": "«auf etwas angewiesen sein» означает «зависеть от чего-либо».",
+          "translations": {
+            "de": "Ich brauche die Tasche für meine Arbeit. „auf etwas angewiesen sein“",
+            "en": "“auf etwas angewiesen sein” means “depend on something”."
+          }
+        }
+      ]
+    },
+    {
+      "id": "teil-2-32",
+      "title": "Vorlesen in der Grundschule",
+      "prompt": "Die Lessingschule sucht Erwachsene, die einmal wöchentlich einer kleinen Gruppe etwas vorlesen.",
+      "text": "Sehr geehrte Frau Beck,\n\nim Stadtblatt habe ich Ihren Aufruf [[31]]. Da mir die Arbeit mit Kindern viel [[32]] macht, möchte ich mich gern als Vorleserin [[33]].\n\nJeden Donnerstag steht mir der ganze Vormittag zur [[34]]. Wie lange [[35]] eine Vorlesestunde normalerweise? Mich interessiert auch, in welchem [[36]] die Kinder sind. Davon hängt es ab, welche Geschichten ich [[37]].\n\nIch könnte sowohl auf Deutsch [[38]] auch auf Türkisch vorlesen. Besteht [[39]] an einem solchen Angebot? Über eine Einladung zu einem persönlichen Gespräch würde ich mich sehr [[40]].\n\nHerzliche Grüße\nElif Kaya",
+      "wordBank": [
+        "dauert",
+        "trotz",
+        "verfügung",
+        "abfahrt",
+        "alter",
+        "verpasst",
+        "als",
+        "bewerben",
+        "freuen",
+        "gegen",
+        "darauf",
+        "gelesen",
+        "bedarf",
+        "freude",
+        "auswähle"
+      ],
+      "gaps": [
+        {
+          "number": 31,
+          "answer": "gelesen",
+          "explanationRu": "«einen Aufruf gelesen» означает «прочитала призыв».",
+          "translations": {
+            "de": "Der Aufruf stand in der Zeitung. „einen Aufruf gelesen“",
+            "en": "“einen Aufruf gelesen” means “read an appeal”."
+          }
+        },
+        {
+          "number": 32,
+          "answer": "Freude",
+          "explanationRu": "«Freude machen» означает «доставлять удовольствие».",
+          "translations": {
+            "de": "Ich arbeite gern mit Kindern. „Freude machen“",
+            "en": "“Freude machen” means “bring joy”."
+          }
+        },
+        {
+          "number": 33,
+          "answer": "bewerben",
+          "explanationRu": "«sich als Vorleserin bewerben» означает «подать заявку на роль чтеца».",
+          "translations": {
+            "de": "Ich möchte diese Aufgabe übernehmen. „sich als Vorleserin bewerben“",
+            "en": "“sich als Vorleserin bewerben” means “apply to be a reader”."
+          }
+        },
+        {
+          "number": 34,
+          "answer": "Verfügung",
+          "explanationRu": "«zur Verfügung stehen» означает «быть в распоряжении».",
+          "translations": {
+            "de": "Ich kann den Vormittag frei nutzen. „zur Verfügung stehen“",
+            "en": "“zur Verfügung stehen” means “be available”."
+          }
+        },
+        {
+          "number": 35,
+          "answer": "dauert",
+          "explanationRu": "«wie lange dauert eine Vorlesestunde» означает «сколько длится занятие».",
+          "translations": {
+            "de": "Es geht um die Länge des Treffens. „wie lange dauert eine Vorlesestunde“",
+            "en": "“wie lange dauert eine Vorlesestunde” means “how long does a session last”."
+          }
+        },
+        {
+          "number": 36,
+          "answer": "Alter",
+          "explanationRu": "«in welchem Alter» означает «в каком возрасте».",
+          "translations": {
+            "de": "Ich möchte wissen, wie alt die Kinder sind. „in welchem Alter“",
+            "en": "“in welchem Alter” means “what age”."
+          }
+        },
+        {
+          "number": 37,
+          "answer": "auswähle",
+          "explanationRu": "«Geschichten auswählen» означает «выбирать рассказы».",
+          "translations": {
+            "de": "Ich suche passende Texte für die Gruppe aus. „Geschichten auswählen“",
+            "en": "“Geschichten auswählen” means “choose stories”."
+          }
+        },
+        {
+          "number": 38,
+          "answer": "als",
+          "explanationRu": "«sowohl … als auch» означает «как … так и».",
+          "translations": {
+            "de": "Die Verbindung nennt zwei gleichwertige Möglichkeiten. „sowohl … als auch“",
+            "en": "“sowohl … als auch” means “both … and”."
+          }
+        },
+        {
+          "number": 39,
+          "answer": "Bedarf",
+          "explanationRu": "«Bedarf an etwas» означает «потребность в чём-либо».",
+          "translations": {
+            "de": "Ich frage, ob die Schule das Angebot braucht. „Bedarf an etwas“",
+            "en": "“Bedarf an etwas” means “need for something”."
+          }
+        },
+        {
+          "number": 40,
+          "answer": "freuen",
+          "explanationRu": "«sich über eine Einladung freuen» означает «обрадоваться приглашению».",
+          "translations": {
+            "de": "Die Einladung wäre für mich eine gute Nachricht. „sich über eine Einladung freuen“",
+            "en": "“sich über eine Einladung freuen” means “be pleased to receive an invitation”."
+          }
+        }
+      ]
+    },
+    {
+      "id": "teil-2-33",
+      "title": "Ein Lastenrad für den Umzug",
+      "prompt": "Die Stadt verleiht Lastenräder kostenlos für maximal zwei Tage. Die Räder müssen online gebucht werden.",
+      "text": "Guten Tag,\n\nam Freitag ziehe ich in eine andere Straße und würde gern eines Ihrer Lastenräder [[31]]. Auf Ihrer Seite habe ich bereits ein Konto [[32]]. Leider erscheint jedes Mal eine Fehlermeldung, [[33]] ich auf „Buchen“ klicke.\n\nGibt es eine andere [[34]], ein Rad zu reservieren? Ich möchte vor allem Bücher transportieren. Wie viel [[35]] darf ich höchstens auf das Rad laden? Muss ich bei der Abholung eine Kaution [[36]]?\n\nAm Samstag brauche ich das Rad nur noch bis zwölf Uhr. Kann ich es direkt [[37]] zurückgeben, selbst [[38]] geschlossener Station? Wo soll ich in diesem [[39]] den Schlüssel [[40]]?\n\nViele Grüße\nLars Wolf",
+      "wordBank": [
+        "bei",
+        "quittung",
+        "durch",
+        "möglichkeit",
+        "erstellt",
+        "einwerfen",
+        "daran",
+        "fall",
+        "geliefert",
+        "ausleihen",
+        "hinterlegen",
+        "seit",
+        "wenn",
+        "gewicht",
+        "danach"
+      ],
+      "gaps": [
+        {
+          "number": 31,
+          "answer": "ausleihen",
+          "explanationRu": "«ein Rad ausleihen» означает «взять велосипед напрокат».",
+          "translations": {
+            "de": "Ich möchte das Rad nur für kurze Zeit nutzen. „ein Rad ausleihen“",
+            "en": "“ein Rad ausleihen” means “borrow a bike”."
+          }
+        },
+        {
+          "number": 32,
+          "answer": "erstellt",
+          "explanationRu": "«ein Konto erstellt» означает «создал учётную запись».",
+          "translations": {
+            "de": "Jetzt habe ich einen Zugang zur Webseite. „ein Konto erstellt“",
+            "en": "“ein Konto erstellt” means “created an account”."
+          }
+        },
+        {
+          "number": 33,
+          "answer": "wenn",
+          "explanationRu": "«jedes Mal, wenn» означает «каждый раз, когда».",
+          "translations": {
+            "de": "Das Problem wiederholt sich bei jedem Versuch. „jedes Mal, wenn“",
+            "en": "“jedes Mal, wenn” means “every time that”."
+          }
+        },
+        {
+          "number": 34,
+          "answer": "Möglichkeit",
+          "explanationRu": "«eine andere Möglichkeit» означает «другой способ».",
+          "translations": {
+            "de": "Ich suche einen zweiten Weg zur Buchung. „eine andere Möglichkeit“",
+            "en": "“eine andere Möglichkeit” means “another way”."
+          }
+        },
+        {
+          "number": 35,
+          "answer": "Gewicht",
+          "explanationRu": "«wie viel Gewicht» означает «какой вес».",
+          "translations": {
+            "de": "Die Antwort wird in Kilogramm angegeben. „wie viel Gewicht“",
+            "en": "“wie viel Gewicht” means “how much weight”."
+          }
+        },
+        {
+          "number": 36,
+          "answer": "hinterlegen",
+          "explanationRu": "«eine Kaution hinterlegen» означает «оставить залог».",
+          "translations": {
+            "de": "Das Geld dient als Sicherheit. „eine Kaution hinterlegen“",
+            "en": "“eine Kaution hinterlegen” means “leave a deposit”."
+          }
+        },
+        {
+          "number": 37,
+          "answer": "danach",
+          "explanationRu": "«direkt danach» означает «сразу после этого».",
+          "translations": {
+            "de": "Gemeint ist die Zeit kurz nach zwölf. „direkt danach“",
+            "en": "“direkt danach” means “immediately afterwards”."
+          }
+        },
+        {
+          "number": 38,
+          "answer": "bei",
+          "explanationRu": "«bei geschlossener Station» означает «при закрытом пункте».",
+          "translations": {
+            "de": "Bei beschreibt hier die Umstände und verlangt den Dativ. „bei geschlossener Station“",
+            "en": "“bei geschlossener Station” means “when the station is closed”."
+          }
+        },
+        {
+          "number": 39,
+          "answer": "Fall",
+          "explanationRu": "«in diesem Fall» означает «в этом случае».",
+          "translations": {
+            "de": "Das bezieht sich auf die geschlossene Station. „in diesem Fall“",
+            "en": "“in diesem Fall” means “in that case”."
+          }
+        },
+        {
+          "number": 40,
+          "answer": "einwerfen",
+          "explanationRu": "«den Schlüssel einwerfen» означает «опустить ключ в ящик».",
+          "translations": {
+            "de": "Der Schlüssel kommt durch einen Schlitz in einen Kasten. „den Schlüssel einwerfen“",
+            "en": "“den Schlüssel einwerfen” means “drop the key into a box”."
+          }
+        }
+      ]
+    },
+    {
+      "id": "teil-2-34",
+      "title": "Vom Büro ins Homeoffice",
+      "prompt": "Die Personalabteilung bietet ab September zwei Tage Homeoffice pro Woche an. Interessierte sollen sich schriftlich melden.",
+      "text": "Liebe Frau Schmid,\n\nvielen Dank für Ihre Nachricht zum Thema Homeoffice. Ich möchte gern ab September jeweils montags und freitags von zu Hause [[31]] arbeiten. So könnte ich jeden Monat viel Zeit und Geld [[32]], denn mein Arbeitsweg ist ziemlich lang.\n\nMit meinem Team habe ich bereits [[33]], wie wir in Kontakt [[34]]. Ich werde wie bisher an allen Besprechungen [[35]] und bin auch telefonisch zu [[36]].\n\nEinen Laptop habe ich schon. Was mir noch [[37]], ist ein zweiter Bildschirm. Stellt die Firma solche Geräte kostenlos zur [[38]]? Bitte sagen Sie mir auch, wo ich den [[39]] einreichen muss und welche Frist ich dabei [[40]] muss.\n\nViele Grüße\nLea Sommer",
+      "wordBank": [
+        "besprochen",
+        "absage",
+        "beachten",
+        "gegen",
+        "antrag",
+        "bleiben",
+        "teilnehmen",
+        "danach",
+        "bekommen",
+        "aus",
+        "erreichen",
+        "sparen",
+        "während",
+        "verfügung",
+        "fehlt"
+      ],
+      "gaps": [
+        {
+          "number": 31,
+          "answer": "aus",
+          "explanationRu": "«von zu Hause aus» означает «из дома».",
+          "translations": {
+            "de": "Die Wendung nennt den Ort, von dem aus ich arbeite. „von zu Hause aus“",
+            "en": "“von zu Hause aus” means “from home”."
+          }
+        },
+        {
+          "number": 32,
+          "answer": "sparen",
+          "explanationRu": "«Zeit und Geld sparen» означает «экономить время и деньги».",
+          "translations": {
+            "de": "Der lange Arbeitsweg würde wegfallen. „Zeit und Geld sparen“",
+            "en": "“Zeit und Geld sparen” means “save time and money”."
+          }
+        },
+        {
+          "number": 33,
+          "answer": "besprochen",
+          "explanationRu": "«mit dem Team besprochen» означает «обсудила с командой».",
+          "translations": {
+            "de": "Wir haben gemeinsam darüber gesprochen. „mit dem Team besprochen“",
+            "en": "“mit dem Team besprochen” means “discussed with the team”."
+          }
+        },
+        {
+          "number": 34,
+          "answer": "bleiben",
+          "explanationRu": "«in Kontakt bleiben» означает «оставаться на связи».",
+          "translations": {
+            "de": "Wir möchten weiter miteinander kommunizieren. „in Kontakt bleiben“",
+            "en": "“in Kontakt bleiben” means “stay in touch”."
+          }
+        },
+        {
+          "number": 35,
+          "answer": "teilnehmen",
+          "explanationRu": "«an Besprechungen teilnehmen» означает «участвовать в совещаниях».",
+          "translations": {
+            "de": "Ich werde bei den Treffen dabei sein. „an Besprechungen teilnehmen“",
+            "en": "“an Besprechungen teilnehmen” means “attend meetings”."
+          }
+        },
+        {
+          "number": 36,
+          "answer": "erreichen",
+          "explanationRu": "«telefonisch zu erreichen sein» означает «быть доступной по телефону».",
+          "translations": {
+            "de": "Meine Kollegen können mich anrufen. „telefonisch zu erreichen sein“",
+            "en": "“telefonisch zu erreichen sein” means “be reachable by phone”."
+          }
+        },
+        {
+          "number": 37,
+          "answer": "fehlt",
+          "explanationRu": "«was mir noch fehlt» означает «чего мне ещё не хватает».",
+          "translations": {
+            "de": "Dieses Gerät habe ich noch nicht. „was mir noch fehlt“",
+            "en": "“was mir noch fehlt” means “what I still lack”."
+          }
+        },
+        {
+          "number": 38,
+          "answer": "Verfügung",
+          "explanationRu": "«zur Verfügung stellen» означает «предоставить».",
+          "translations": {
+            "de": "Die Firma könnte mir ein Gerät geben. „zur Verfügung stellen“",
+            "en": "“zur Verfügung stellen” means “provide”."
+          }
+        },
+        {
+          "number": 39,
+          "answer": "Antrag",
+          "explanationRu": "«einen Antrag einreichen» означает «подать заявление».",
+          "translations": {
+            "de": "Das ist die schriftliche Bitte um Homeoffice. „einen Antrag einreichen“",
+            "en": "“einen Antrag einreichen” means “submit an application”."
+          }
+        },
+        {
+          "number": 40,
+          "answer": "beachten",
+          "explanationRu": "«eine Frist beachten» означает «учитывать срок».",
+          "translations": {
+            "de": "Ich muss den letzten Termin kennen und einhalten. „eine Frist beachten“",
+            "en": "“eine Frist beachten” means “observe a deadline”."
+          }
+        }
+      ]
+    },
+    {
+      "id": "teil-2-35",
+      "title": "Ein Wochenende auf dem Bauernhof",
+      "prompt": "Auf dem Sonnenhof können Familien im Stall helfen und im Heu übernachten. Für Schulklassen gibt es besondere Angebote.",
+      "text": "Liebe Familie Kern,\n\nunsere Kinder träumen schon lange [[31]], einmal im Heu zu schlafen. Auf der Suche [[32]] einem passenden Ort haben wir Ihre Webseite [[33]]. Ist am letzten Wochenende im Juni noch ein Zimmer [[34]], falls die Kinder doch lieber in einem Bett schlafen möchten?\n\nUnsere Tochter ist erst vier Jahre [[35]]. Darf sie schon beim Füttern der Tiere [[36]]? Unser Sohn würde gern wissen, [[37]] oft die Ponys am Tag nach draußen dürfen.\n\nWir reisen mit der Bahn [[38]]. Holen Sie Gäste vom Bahnhof ab oder müssen wir ein Taxi [[39]]? Vielen Dank im [[40]] für Ihre Hilfe!\n\nHerzliche Grüße\nFamilie Kurz",
+      "wordBank": [
+        "frei",
+        "alt",
+        "davon",
+        "wie",
+        "trotzdem",
+        "helfen",
+        "bestellen",
+        "entdeckt",
+        "rechnung",
+        "unter",
+        "davor",
+        "voraus",
+        "an",
+        "besichtigt",
+        "nach"
+      ],
+      "gaps": [
+        {
+          "number": 31,
+          "answer": "davon",
+          "explanationRu": "«davon träumen» означает «мечтать о чём-либо».",
+          "translations": {
+            "de": "Davon verweist auf den Wunsch im folgenden Satz. „davon träumen“",
+            "en": "“davon träumen” means “dream of something”."
+          }
+        },
+        {
+          "number": 32,
+          "answer": "nach",
+          "explanationRu": "«auf der Suche nach» означает «в поисках».",
+          "translations": {
+            "de": "Das Gesuchte steht nach dieser Präposition im Dativ. „auf der Suche nach“",
+            "en": "“auf der Suche nach” means “in search of”."
+          }
+        },
+        {
+          "number": 33,
+          "answer": "entdeckt",
+          "explanationRu": "«eine Webseite entdeckt» означает «нашли сайт».",
+          "translations": {
+            "de": "Wir sind beim Suchen auf Ihre Seite gestoßen. „eine Webseite entdeckt“",
+            "en": "“eine Webseite entdeckt” means “discovered a website”."
+          }
+        },
+        {
+          "number": 34,
+          "answer": "frei",
+          "explanationRu": "«ein Zimmer ist frei» означает «номер свободен».",
+          "translations": {
+            "de": "Das Zimmer ist noch nicht gebucht. „ein Zimmer ist frei“",
+            "en": "“ein Zimmer ist frei” means “a room is available”."
+          }
+        },
+        {
+          "number": 35,
+          "answer": "alt",
+          "explanationRu": "«vier Jahre alt» означает «четырёх лет».",
+          "translations": {
+            "de": "So gibt man das Alter an. „vier Jahre alt“",
+            "en": "“vier Jahre alt” means “four years old”."
+          }
+        },
+        {
+          "number": 36,
+          "answer": "helfen",
+          "explanationRu": "«beim Füttern helfen» означает «помогать кормить животных».",
+          "translations": {
+            "de": "Sie möchte im Stall mitarbeiten. „beim Füttern helfen“",
+            "en": "“beim Füttern helfen” means “help feed the animals”."
+          }
+        },
+        {
+          "number": 37,
+          "answer": "wie",
+          "explanationRu": "«wie oft» означает «как часто».",
+          "translations": {
+            "de": "Gefragt ist die Häufigkeit. „wie oft“",
+            "en": "“wie oft” means “how often”."
+          }
+        },
+        {
+          "number": 38,
+          "answer": "an",
+          "explanationRu": "«mit der Bahn anreisen» означает «приехать на поезде».",
+          "translations": {
+            "de": "Bei anreisen steht an im Hauptsatz am Ende. „mit der Bahn anreisen“",
+            "en": "“mit der Bahn anreisen” means “arrive by train”."
+          }
+        },
+        {
+          "number": 39,
+          "answer": "bestellen",
+          "explanationRu": "«ein Taxi bestellen» означает «заказать такси».",
+          "translations": {
+            "de": "Wir würden ein Taxi zum Bahnhof rufen. „ein Taxi bestellen“",
+            "en": "“ein Taxi bestellen” means “book a taxi”."
+          }
+        },
+        {
+          "number": 40,
+          "answer": "Voraus",
+          "explanationRu": "«vielen Dank im Voraus» означает «заранее спасибо».",
+          "translations": {
+            "de": "Wir bedanken uns schon vor der Antwort. „vielen Dank im Voraus“",
+            "en": "“vielen Dank im Voraus” means “many thanks in advance”."
+          }
+        }
+      ]
     }
   ]
 }

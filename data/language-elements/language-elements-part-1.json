@@ -1682,6 +1682,1686 @@
           }
         }
       ]
+    },
+    {
+      "id": "sprachbausteine-teil-1-11",
+      "title": "Mein erster Tag in der Bäckerei",
+      "materialType": "grammar",
+      "text": "Liebe Sofie,\n\n[[21]] ich gestern um fünf aufstand, war es noch dunkel. Trotzdem [[22]] ich pünktlich in der Bäckerei angekommen. Mein Chef hat [[23]] zuerst die Küche gezeigt. Dann durfte ich mit [[24]] Kollegin den Teig vorbereiten.\n\nDie Brötchen, [[25]] wir zusammen gebacken haben, waren schon vor neun ausverkauft. Ich hätte nie gedacht, [[26]] wir so viele Kunden haben! Zum Glück habe ich schnell [[27]], die Kasse zu bedienen.\n\nJetzt muss ich [[28]] nur noch daran gewöhnen, so früh [[29]]. Komm doch morgen vorbei, [[30]] unser Brot zu probieren!\n\nLiebe Grüße\nNora",
+      "questions": [
+        {
+          "number": 21,
+          "prompt": "…",
+          "options": {
+            "a": "Wenn",
+            "b": "Wann",
+            "c": "Als"
+          },
+          "answer": "c",
+          "evidence": "Als ich gestern um fünf aufstand",
+          "explanations": {
+            "ru": "Als вводит однократное событие в прошлом – „Als ich gestern um fünf aufstand“.",
+            "de": "Als bezeichnet ein einmaliges Ereignis in der Vergangenheit – „Als ich gestern um fünf aufstand“.",
+            "en": "Als introduces a single event in the past – „Als ich gestern um fünf aufstand“."
+          }
+        },
+        {
+          "number": 22,
+          "prompt": "…",
+          "options": {
+            "a": "bin",
+            "b": "werde",
+            "c": "habe"
+          },
+          "answer": "a",
+          "evidence": "bin ich pünktlich angekommen",
+          "explanations": {
+            "ru": "Для перемещения из одного места в другое в Perfekt нужен sein – „bin ich pünktlich angekommen“.",
+            "de": "Bei diesem Ortswechsel bildet man das Perfekt mit sein – „bin ich pünktlich angekommen“.",
+            "en": "This change of location takes sein in the perfect tense – „bin ich pünktlich angekommen“."
+          }
+        },
+        {
+          "number": 23,
+          "prompt": "…",
+          "options": {
+            "a": "ich",
+            "b": "mir",
+            "c": "mich"
+          },
+          "answer": "b",
+          "evidence": "mir die Küche gezeigt",
+          "explanations": {
+            "ru": "Здесь нужен дательный падеж – „mir die Küche gezeigt“.",
+            "de": "Hier steht der Dativ – „mir die Küche gezeigt“.",
+            "en": "This phrase requires the dative – „mir die Küche gezeigt“."
+          }
+        },
+        {
+          "number": 24,
+          "prompt": "…",
+          "options": {
+            "a": "eine",
+            "b": "einen",
+            "c": "einer"
+          },
+          "answer": "c",
+          "evidence": "mit einer Kollegin",
+          "explanations": {
+            "ru": "Здесь нужен дательный падеж – „mit einer Kollegin“.",
+            "de": "Hier steht der Dativ – „mit einer Kollegin“.",
+            "en": "This phrase requires the dative – „mit einer Kollegin“."
+          }
+        },
+        {
+          "number": 25,
+          "prompt": "…",
+          "options": {
+            "a": "die",
+            "b": "denen",
+            "c": "der"
+          },
+          "answer": "a",
+          "evidence": "die Brötchen, die wir gebacken haben",
+          "explanations": {
+            "ru": "Род и число определяет существительное, а падеж зависит от роли местоимения в придаточном – „die Brötchen, die wir gebacken haben“.",
+            "de": "Genus und Zahl kommen vom Bezugswort, der Kasus hängt von der Rolle im Relativsatz ab – „die Brötchen, die wir gebacken haben“.",
+            "en": "The noun gives the gender and number, while the role in the relative clause determines the case – „die Brötchen, die wir gebacken haben“."
+          }
+        },
+        {
+          "number": 26,
+          "prompt": "…",
+          "options": {
+            "a": "denn",
+            "b": "dass",
+            "c": "ob"
+          },
+          "answer": "b",
+          "evidence": "gedacht, dass wir so viele Kunden haben",
+          "explanations": {
+            "ru": "Dass вводит содержание сообщения или мысли – „gedacht, dass wir so viele Kunden haben“.",
+            "de": "Dass leitet den Inhalt einer Aussage oder eines Gedankens ein – „gedacht, dass wir so viele Kunden haben“.",
+            "en": "Dass introduces the content of a statement or thought – „gedacht, dass wir so viele Kunden haben“."
+          }
+        },
+        {
+          "number": 27,
+          "prompt": "…",
+          "options": {
+            "a": "lernte",
+            "b": "gelernt",
+            "c": "lernen"
+          },
+          "answer": "b",
+          "evidence": "habe ich schnell gelernt",
+          "explanations": {
+            "ru": "Нужна форма Partizip II – „habe ich schnell gelernt“.",
+            "de": "Hier braucht man das Partizip II – „habe ich schnell gelernt“.",
+            "en": "Use the past participle – „habe ich schnell gelernt“."
+          }
+        },
+        {
+          "number": 28,
+          "prompt": "…",
+          "options": {
+            "a": "mein",
+            "b": "mir",
+            "c": "mich"
+          },
+          "answer": "c",
+          "evidence": "ich muss mich daran gewöhnen",
+          "explanations": {
+            "ru": "Возвратное местоимение зависит от лица подлежащего – „ich muss mich daran gewöhnen“.",
+            "de": "Das Reflexivpronomen richtet sich nach dem Subjekt – „ich muss mich daran gewöhnen“.",
+            "en": "The reflexive pronoun matches the subject – „ich muss mich daran gewöhnen“."
+          }
+        },
+        {
+          "number": 29,
+          "prompt": "…",
+          "options": {
+            "a": "aufstehen",
+            "b": "aufzustehen",
+            "c": "zu aufstehen"
+          },
+          "answer": "b",
+          "evidence": "so früh aufzustehen",
+          "explanations": {
+            "ru": "Здесь нужен инфинитив с zu – „so früh aufzustehen“.",
+            "de": "Hier steht der Infinitiv mit zu – „so früh aufzustehen“.",
+            "en": "Use the infinitive with zu – „so früh aufzustehen“."
+          }
+        },
+        {
+          "number": 30,
+          "prompt": "…",
+          "options": {
+            "a": "um",
+            "b": "denn",
+            "c": "damit"
+          },
+          "answer": "a",
+          "evidence": "um unser Brot zu probieren",
+          "explanations": {
+            "ru": "Цель при одном и том же действующем лице выражаем через um … zu – „um unser Brot zu probieren“.",
+            "de": "Bei gleichem Subjekt zeigt um … zu das Ziel – „um unser Brot zu probieren“.",
+            "en": "Use um … zu for a purpose when the subject stays the same – „um unser Brot zu probieren“."
+          }
+        }
+      ]
+    },
+    {
+      "id": "sprachbausteine-teil-1-12",
+      "title": "Eine Rolle im Theaterstück",
+      "materialType": "grammar",
+      "text": "Hallo Timo,\n\nerinnerst du [[21]] noch an unsere Theatergruppe? Gestern hat mich die Leiterin angerufen, [[22]] ein Schauspieler krank ist. Sie wollte wissen, [[23]] ich seine Rolle übernehmen kann.\n\nJetzt spiele ich [[24]] Detektiv, [[25]] seine eigene Brille sucht. Der Text ist [[26]] als erwartet. Trotzdem fällt es mir schwer, alles auswendig [[27]] lernen.\n\n[[28]] du mir am Freitag helfen? Du liest die Fragen vor und ich [[29]] ohne Buch. Nach [[30]] Probe lade ich dich zum Essen ein.\n\nBis bald\nLeo",
+      "questions": [
+        {
+          "number": 21,
+          "prompt": "…",
+          "options": {
+            "a": "dich",
+            "b": "dir",
+            "c": "du"
+          },
+          "answer": "a",
+          "evidence": "du erinnerst dich",
+          "explanations": {
+            "ru": "Возвратное местоимение зависит от лица подлежащего – „du erinnerst dich“.",
+            "de": "Das Reflexivpronomen richtet sich nach dem Subjekt – „du erinnerst dich“.",
+            "en": "The reflexive pronoun matches the subject – „du erinnerst dich“."
+          }
+        },
+        {
+          "number": 22,
+          "prompt": "…",
+          "options": {
+            "a": "denn",
+            "b": "deshalb",
+            "c": "weil"
+          },
+          "answer": "c",
+          "evidence": "weil ein Schauspieler krank ist",
+          "explanations": {
+            "ru": "Weil вводит причину, глагол стоит в конце – „weil ein Schauspieler krank ist“.",
+            "de": "Weil nennt den Grund, das Verb steht am Ende – „weil ein Schauspieler krank ist“.",
+            "en": "Weil gives the reason with the verb at the end – „weil ein Schauspieler krank ist“."
+          }
+        },
+        {
+          "number": 23,
+          "prompt": "…",
+          "options": {
+            "a": "ob",
+            "b": "als",
+            "c": "wenn"
+          },
+          "answer": "a",
+          "evidence": "ob ich seine Rolle übernehmen kann",
+          "explanations": {
+            "ru": "Косвенный вопрос с ответом «да» или «нет» вводится через ob – „ob ich seine Rolle übernehmen kann“.",
+            "de": "Ob leitet eine indirekte Ja-Nein-Frage ein – „ob ich seine Rolle übernehmen kann“.",
+            "en": "Ob introduces an indirect yes-or-no question – „ob ich seine Rolle übernehmen kann“."
+          }
+        },
+        {
+          "number": 24,
+          "prompt": "…",
+          "options": {
+            "a": "ein",
+            "b": "einem",
+            "c": "einen"
+          },
+          "answer": "c",
+          "evidence": "ich spiele einen Detektiv",
+          "explanations": {
+            "ru": "Здесь нужен винительный падеж – „ich spiele einen Detektiv“.",
+            "de": "Hier steht der Akkusativ – „ich spiele einen Detektiv“.",
+            "en": "This phrase takes the accusative – „ich spiele einen Detektiv“."
+          }
+        },
+        {
+          "number": 25,
+          "prompt": "…",
+          "options": {
+            "a": "dem",
+            "b": "den",
+            "c": "der"
+          },
+          "answer": "c",
+          "evidence": "ein Detektiv, der seine Brille sucht",
+          "explanations": {
+            "ru": "Род и число определяет существительное, а падеж зависит от роли местоимения в придаточном – „ein Detektiv, der seine Brille sucht“.",
+            "de": "Genus und Zahl kommen vom Bezugswort, der Kasus hängt von der Rolle im Relativsatz ab – „ein Detektiv, der seine Brille sucht“.",
+            "en": "The noun gives the gender and number, while the role in the relative clause determines the case – „ein Detektiv, der seine Brille sucht“."
+          }
+        },
+        {
+          "number": 26,
+          "prompt": "…",
+          "options": {
+            "a": "kürzeste",
+            "b": "kurz",
+            "c": "kürzer"
+          },
+          "answer": "c",
+          "evidence": "kürzer als erwartet",
+          "explanations": {
+            "ru": "При сравнении двух разных величин используем сравнительную степень и als – „kürzer als erwartet“.",
+            "de": "Bei einem Unterschied steht der Komparativ mit als – „kürzer als erwartet“.",
+            "en": "Use a comparative with als to express a difference – „kürzer als erwartet“."
+          }
+        },
+        {
+          "number": 27,
+          "prompt": "…",
+          "options": {
+            "a": "zu",
+            "b": "für",
+            "c": "um"
+          },
+          "answer": "a",
+          "evidence": "auswendig zu lernen",
+          "explanations": {
+            "ru": "Здесь нужен инфинитив с zu – „auswendig zu lernen“.",
+            "de": "Hier steht der Infinitiv mit zu – „auswendig zu lernen“.",
+            "en": "Use the infinitive with zu – „auswendig zu lernen“."
+          }
+        },
+        {
+          "number": 28,
+          "prompt": "…",
+          "options": {
+            "a": "Könnten",
+            "b": "Könntest",
+            "c": "Könnte"
+          },
+          "answer": "b",
+          "evidence": "Könntest du mir helfen",
+          "explanations": {
+            "ru": "Для пожелания или вежливой просьбы нужен Konjunktiv II – „Könntest du mir helfen“.",
+            "de": "Der Konjunktiv II drückt einen Wunsch oder eine höfliche Bitte aus – „Könntest du mir helfen“.",
+            "en": "Use the subjunctive for a wish or polite request – „Könntest du mir helfen“."
+          }
+        },
+        {
+          "number": 29,
+          "prompt": "…",
+          "options": {
+            "a": "antworten",
+            "b": "antwortet",
+            "c": "antworte"
+          },
+          "answer": "c",
+          "evidence": "ich antworte",
+          "explanations": {
+            "ru": "Форма глагола согласуется с подлежащим – „ich antworte“.",
+            "de": "Die Verbform richtet sich nach dem Subjekt – „ich antworte“.",
+            "en": "The verb agrees with its subject – „ich antworte“."
+          }
+        },
+        {
+          "number": 30,
+          "prompt": "…",
+          "options": {
+            "a": "die",
+            "b": "den",
+            "c": "der"
+          },
+          "answer": "c",
+          "evidence": "nach der Probe",
+          "explanations": {
+            "ru": "Здесь нужен дательный падеж – „nach der Probe“.",
+            "de": "Hier steht der Dativ – „nach der Probe“.",
+            "en": "This phrase requires the dative – „nach der Probe“."
+          }
+        }
+      ]
+    },
+    {
+      "id": "sprachbausteine-teil-1-13",
+      "title": "Mit dem Nachtzug nach Wien",
+      "materialType": "grammar",
+      "text": "Liebe Marie,\n\ndiesmal sind wir mit [[21]] Nachtzug nach Wien gefahren. [[22]] ich sehr müde war, konnte ich zunächst nicht [[23]]. Neben uns saß eine Familie, [[24]] Kinder noch lange Karten spielten.\n\nKurz nach Mitternacht [[25]] unser Zug plötzlich angehalten. Niemand wusste, wie lange wir warten [[26]]. Am Morgen hat uns der Schaffner Kaffee [[27]]. Da war die schlechte Laune sofort weg!\n\nVom Bahnhof aus sind wir direkt in [[28]] Altstadt gelaufen. Dort haben wir [[29]] mit Paula getroffen. Beim nächsten Mal [[30]] ich gern länger bleiben.\n\nAlles Liebe\nAnna",
+      "questions": [
+        {
+          "number": 21,
+          "prompt": "…",
+          "options": {
+            "a": "dem",
+            "b": "der",
+            "c": "den"
+          },
+          "answer": "a",
+          "evidence": "mit dem Nachtzug",
+          "explanations": {
+            "ru": "Здесь нужен дательный падеж – „mit dem Nachtzug“.",
+            "de": "Hier steht der Dativ – „mit dem Nachtzug“.",
+            "en": "This phrase requires the dative – „mit dem Nachtzug“."
+          }
+        },
+        {
+          "number": 22,
+          "prompt": "…",
+          "options": {
+            "a": "Denn",
+            "b": "Deshalb",
+            "c": "Obwohl"
+          },
+          "answer": "c",
+          "evidence": "Obwohl ich sehr müde war",
+          "explanations": {
+            "ru": "Obwohl вводит обстоятельство, вопреки которому происходит действие – „Obwohl ich sehr müde war“.",
+            "de": "Obwohl leitet einen Gegensatz zur Erwartung ein – „Obwohl ich sehr müde war“.",
+            "en": "Obwohl introduces a contrast with what one would expect – „Obwohl ich sehr müde war“."
+          }
+        },
+        {
+          "number": 23,
+          "prompt": "…",
+          "options": {
+            "a": "einzuschlafen",
+            "b": "einschlafen",
+            "c": "eingeschlafen"
+          },
+          "answer": "b",
+          "evidence": "konnte nicht einschlafen",
+          "explanations": {
+            "ru": "Здесь глагол стоит в инфинитиве – „konnte nicht einschlafen“.",
+            "de": "Hier steht der Infinitiv – „konnte nicht einschlafen“.",
+            "en": "The infinitive is required here – „konnte nicht einschlafen“."
+          }
+        },
+        {
+          "number": 24,
+          "prompt": "…",
+          "options": {
+            "a": "dessen",
+            "b": "denen",
+            "c": "deren"
+          },
+          "answer": "c",
+          "evidence": "eine Familie, deren Kinder Karten spielten",
+          "explanations": {
+            "ru": "Род и число определяет существительное, а падеж зависит от роли местоимения в придаточном – „eine Familie, deren Kinder Karten spielten“.",
+            "de": "Genus und Zahl kommen vom Bezugswort, der Kasus hängt von der Rolle im Relativsatz ab – „eine Familie, deren Kinder Karten spielten“.",
+            "en": "The noun gives the gender and number, while the role in the relative clause determines the case – „eine Familie, deren Kinder Karten spielten“."
+          }
+        },
+        {
+          "number": 25,
+          "prompt": "…",
+          "options": {
+            "a": "wurde",
+            "b": "wurden",
+            "c": "werde"
+          },
+          "answer": "a",
+          "evidence": "wurde unser Zug angehalten",
+          "explanations": {
+            "ru": "В пассиве действия используется werden с Partizip II – „wurde unser Zug angehalten“.",
+            "de": "Das Vorgangspassiv bildet man mit werden und Partizip II – „wurde unser Zug angehalten“.",
+            "en": "The passive uses werden with a past participle – „wurde unser Zug angehalten“."
+          }
+        },
+        {
+          "number": 26,
+          "prompt": "…",
+          "options": {
+            "a": "musste",
+            "b": "musstet",
+            "c": "mussten"
+          },
+          "answer": "c",
+          "evidence": "wir warten mussten",
+          "explanations": {
+            "ru": "Форма глагола согласуется с подлежащим – „wir warten mussten“.",
+            "de": "Die Verbform richtet sich nach dem Subjekt – „wir warten mussten“.",
+            "en": "The verb agrees with its subject – „wir warten mussten“."
+          }
+        },
+        {
+          "number": 27,
+          "prompt": "…",
+          "options": {
+            "a": "gebracht",
+            "b": "gebringen",
+            "c": "bringen"
+          },
+          "answer": "a",
+          "evidence": "hat uns Kaffee gebracht",
+          "explanations": {
+            "ru": "Нужна форма Partizip II – „hat uns Kaffee gebracht“.",
+            "de": "Hier braucht man das Partizip II – „hat uns Kaffee gebracht“.",
+            "en": "Use the past participle – „hat uns Kaffee gebracht“."
+          }
+        },
+        {
+          "number": 28,
+          "prompt": "…",
+          "options": {
+            "a": "den",
+            "b": "die",
+            "c": "der"
+          },
+          "answer": "b",
+          "evidence": "in die Altstadt gelaufen",
+          "explanations": {
+            "ru": "Здесь нужен винительный падеж – „in die Altstadt gelaufen“.",
+            "de": "Hier steht der Akkusativ – „in die Altstadt gelaufen“.",
+            "en": "This phrase takes the accusative – „in die Altstadt gelaufen“."
+          }
+        },
+        {
+          "number": 29,
+          "prompt": "…",
+          "options": {
+            "a": "euch",
+            "b": "uns",
+            "c": "sich"
+          },
+          "answer": "b",
+          "evidence": "wir haben uns getroffen",
+          "explanations": {
+            "ru": "Возвратное местоимение зависит от лица подлежащего – „wir haben uns getroffen“.",
+            "de": "Das Reflexivpronomen richtet sich nach dem Subjekt – „wir haben uns getroffen“.",
+            "en": "The reflexive pronoun matches the subject – „wir haben uns getroffen“."
+          }
+        },
+        {
+          "number": 30,
+          "prompt": "…",
+          "options": {
+            "a": "würden",
+            "b": "würde",
+            "c": "würdest"
+          },
+          "answer": "b",
+          "evidence": "ich würde gern länger bleiben",
+          "explanations": {
+            "ru": "Для пожелания или вежливой просьбы нужен Konjunktiv II – „ich würde gern länger bleiben“.",
+            "de": "Der Konjunktiv II drückt einen Wunsch oder eine höfliche Bitte aus – „ich würde gern länger bleiben“.",
+            "en": "Use the subjunctive for a wish or polite request – „ich würde gern länger bleiben“."
+          }
+        }
+      ]
+    },
+    {
+      "id": "sprachbausteine-teil-1-14",
+      "title": "Ein Schal für Opa",
+      "materialType": "grammar",
+      "text": "Liebe Jana,\n\nzum Geburtstag [[21]] Opas wollte ich diesmal etwas selbst machen. Deshalb habe ich Oma gefragt, [[22]] man einen Schal strickt. Sie hat mir zwei Nadeln [[23]] und mit mir zusammen angefangen.\n\nDie Wolle, [[24]] ich den Schal mache, ist dunkelblau. Das ist doch Opas Lieblingsfarbe! Leider stricke ich viel langsamer [[25]] Oma. Jeden Abend setze ich [[26]] aufs Sofa, [[27]] noch ein paar Reihen zu schaffen.\n\n[[28]] ich bis Sonntag fertig werde, kann ich den Schal persönlich [[29]]. Hast du schon [[30]] Geschenk für ihn?\n\nViele Grüße\nLotte",
+      "questions": [
+        {
+          "number": 21,
+          "prompt": "…",
+          "options": {
+            "a": "unseren",
+            "b": "unserem",
+            "c": "unseres"
+          },
+          "answer": "c",
+          "evidence": "zum Geburtstag unseres Opas",
+          "explanations": {
+            "ru": "Принадлежность выражена родительным падежом – „zum Geburtstag unseres Opas“.",
+            "de": "Der Genitiv zeigt die Zugehörigkeit – „zum Geburtstag unseres Opas“.",
+            "en": "The genitive expresses possession – „zum Geburtstag unseres Opas“."
+          }
+        },
+        {
+          "number": 22,
+          "prompt": "…",
+          "options": {
+            "a": "denn",
+            "b": "wie",
+            "c": "als"
+          },
+          "answer": "b",
+          "evidence": "wie man einen Schal strickt",
+          "explanations": {
+            "ru": "Запомните устойчивое сочетание – „wie man einen Schal strickt“.",
+            "de": "Das ist eine feste Verbindung – „wie man einen Schal strickt“.",
+            "en": "Use the fixed expression – „wie man einen Schal strickt“."
+          }
+        },
+        {
+          "number": 23,
+          "prompt": "…",
+          "options": {
+            "a": "geliehet",
+            "b": "leihen",
+            "c": "geliehen"
+          },
+          "answer": "c",
+          "evidence": "hat mir zwei Nadeln geliehen",
+          "explanations": {
+            "ru": "Нужна форма Partizip II – „hat mir zwei Nadeln geliehen“.",
+            "de": "Hier braucht man das Partizip II – „hat mir zwei Nadeln geliehen“.",
+            "en": "Use the past participle – „hat mir zwei Nadeln geliehen“."
+          }
+        },
+        {
+          "number": 24,
+          "prompt": "…",
+          "options": {
+            "a": "aus dem",
+            "b": "aus die",
+            "c": "aus der"
+          },
+          "answer": "c",
+          "evidence": "die Wolle, aus der ich den Schal mache",
+          "explanations": {
+            "ru": "Род и число определяет существительное, а падеж зависит от роли местоимения в придаточном – „die Wolle, aus der ich den Schal mache“.",
+            "de": "Genus und Zahl kommen vom Bezugswort, der Kasus hängt von der Rolle im Relativsatz ab – „die Wolle, aus der ich den Schal mache“.",
+            "en": "The noun gives the gender and number, while the role in the relative clause determines the case – „die Wolle, aus der ich den Schal mache“."
+          }
+        },
+        {
+          "number": 25,
+          "prompt": "…",
+          "options": {
+            "a": "als",
+            "b": "wie",
+            "c": "wenn"
+          },
+          "answer": "a",
+          "evidence": "langsamer als Oma",
+          "explanations": {
+            "ru": "При сравнении двух разных величин используем сравнительную степень и als – „langsamer als Oma“.",
+            "de": "Bei einem Unterschied steht der Komparativ mit als – „langsamer als Oma“.",
+            "en": "Use a comparative with als to express a difference – „langsamer als Oma“."
+          }
+        },
+        {
+          "number": 26,
+          "prompt": "…",
+          "options": {
+            "a": "ich",
+            "b": "mich",
+            "c": "mir"
+          },
+          "answer": "b",
+          "evidence": "ich setze mich aufs Sofa",
+          "explanations": {
+            "ru": "Возвратное местоимение зависит от лица подлежащего – „ich setze mich aufs Sofa“.",
+            "de": "Das Reflexivpronomen richtet sich nach dem Subjekt – „ich setze mich aufs Sofa“.",
+            "en": "The reflexive pronoun matches the subject – „ich setze mich aufs Sofa“."
+          }
+        },
+        {
+          "number": 27,
+          "prompt": "…",
+          "options": {
+            "a": "um",
+            "b": "ohne dass",
+            "c": "damit"
+          },
+          "answer": "a",
+          "evidence": "um ein paar Reihen zu schaffen",
+          "explanations": {
+            "ru": "Цель при одном и том же действующем лице выражаем через um … zu – „um ein paar Reihen zu schaffen“.",
+            "de": "Bei gleichem Subjekt zeigt um … zu das Ziel – „um ein paar Reihen zu schaffen“.",
+            "en": "Use um … zu for a purpose when the subject stays the same – „um ein paar Reihen zu schaffen“."
+          }
+        },
+        {
+          "number": 28,
+          "prompt": "…",
+          "options": {
+            "a": "Wenn",
+            "b": "Ob",
+            "c": "Als"
+          },
+          "answer": "a",
+          "evidence": "Wenn ich bis Sonntag fertig werde",
+          "explanations": {
+            "ru": "Wenn вводит условие – „Wenn ich bis Sonntag fertig werde“.",
+            "de": "Wenn leitet eine Bedingung ein – „Wenn ich bis Sonntag fertig werde“.",
+            "en": "Wenn introduces a condition – „Wenn ich bis Sonntag fertig werde“."
+          }
+        },
+        {
+          "number": 29,
+          "prompt": "…",
+          "options": {
+            "a": "übergegeben",
+            "b": "zu übergeben",
+            "c": "übergeben"
+          },
+          "answer": "c",
+          "evidence": "kann ich den Schal übergeben",
+          "explanations": {
+            "ru": "Здесь глагол стоит в инфинитиве – „kann ich den Schal übergeben“.",
+            "de": "Hier steht der Infinitiv – „kann ich den Schal übergeben“.",
+            "en": "The infinitive is required here – „kann ich den Schal übergeben“."
+          }
+        },
+        {
+          "number": 30,
+          "prompt": "…",
+          "options": {
+            "a": "ein",
+            "b": "einem",
+            "c": "einen"
+          },
+          "answer": "a",
+          "evidence": "ein Geschenk für ihn",
+          "explanations": {
+            "ru": "Здесь нужен винительный падеж – „ein Geschenk für ihn“.",
+            "de": "Hier steht der Akkusativ – „ein Geschenk für ihn“.",
+            "en": "This phrase takes the accusative – „ein Geschenk für ihn“."
+          }
+        }
+      ]
+    },
+    {
+      "id": "sprachbausteine-teil-1-15",
+      "title": "Ein verlorener Schlüssel",
+      "materialType": "grammar",
+      "text": "Hallo Paul,\n\ngestern habe ich auf [[21]] Heimweg meinen Schlüssel verloren. [[22]] ich vor der Haustür stand, habe ich alle Taschen [[23]]. Nichts! Zum Glück war die Nachbarin, bei [[24]] ein Ersatzschlüssel liegt, zu Hause.\n\nHeute rief ein Mann an, [[25]] ich gar nicht kannte. Er hatte [[26]] Schlüssel auf einer Bank gefunden. Weißt du noch, [[27]] du mir einen Anhänger mit meiner Telefonnummer geschenkt hast? Genau der hat mir jetzt [[28]]!\n\nMorgen hole ich den Schlüssel ab. Ich möchte [[29]] bei dem Finder mit [[30]] Kuchen bedanken.\n\nLiebe Grüße\nSina",
+      "questions": [
+        {
+          "number": 21,
+          "prompt": "…",
+          "options": {
+            "a": "dem",
+            "b": "den",
+            "c": "das"
+          },
+          "answer": "a",
+          "evidence": "auf dem Heimweg",
+          "explanations": {
+            "ru": "Здесь нужен дательный падеж – „auf dem Heimweg“.",
+            "de": "Hier steht der Dativ – „auf dem Heimweg“.",
+            "en": "This phrase requires the dative – „auf dem Heimweg“."
+          }
+        },
+        {
+          "number": 22,
+          "prompt": "…",
+          "options": {
+            "a": "Wann",
+            "b": "Wenn",
+            "c": "Als"
+          },
+          "answer": "c",
+          "evidence": "Als ich vor der Haustür stand",
+          "explanations": {
+            "ru": "Als вводит однократное событие в прошлом – „Als ich vor der Haustür stand“.",
+            "de": "Als bezeichnet ein einmaliges Ereignis in der Vergangenheit – „Als ich vor der Haustür stand“.",
+            "en": "Als introduces a single event in the past – „Als ich vor der Haustür stand“."
+          }
+        },
+        {
+          "number": 23,
+          "prompt": "…",
+          "options": {
+            "a": "durchsucht",
+            "b": "durchsuchen",
+            "c": "gedurchsucht"
+          },
+          "answer": "a",
+          "evidence": "habe alle Taschen durchsucht",
+          "explanations": {
+            "ru": "Нужна форма Partizip II – „habe alle Taschen durchsucht“.",
+            "de": "Hier braucht man das Partizip II – „habe alle Taschen durchsucht“.",
+            "en": "Use the past participle – „habe alle Taschen durchsucht“."
+          }
+        },
+        {
+          "number": 24,
+          "prompt": "…",
+          "options": {
+            "a": "die",
+            "b": "der",
+            "c": "dem"
+          },
+          "answer": "b",
+          "evidence": "die Nachbarin, bei der ein Ersatzschlüssel liegt",
+          "explanations": {
+            "ru": "Род и число определяет существительное, а падеж зависит от роли местоимения в придаточном – „die Nachbarin, bei der ein Ersatzschlüssel liegt“.",
+            "de": "Genus und Zahl kommen vom Bezugswort, der Kasus hängt von der Rolle im Relativsatz ab – „die Nachbarin, bei der ein Ersatzschlüssel liegt“.",
+            "en": "The noun gives the gender and number, while the role in the relative clause determines the case – „die Nachbarin, bei der ein Ersatzschlüssel liegt“."
+          }
+        },
+        {
+          "number": 25,
+          "prompt": "…",
+          "options": {
+            "a": "dem",
+            "b": "der",
+            "c": "den"
+          },
+          "answer": "c",
+          "evidence": "ein Mann, den ich nicht kannte",
+          "explanations": {
+            "ru": "Род и число определяет существительное, а падеж зависит от роли местоимения в придаточном – „ein Mann, den ich nicht kannte“.",
+            "de": "Genus und Zahl kommen vom Bezugswort, der Kasus hängt von der Rolle im Relativsatz ab – „ein Mann, den ich nicht kannte“.",
+            "en": "The noun gives the gender and number, while the role in the relative clause determines the case – „ein Mann, den ich nicht kannte“."
+          }
+        },
+        {
+          "number": 26,
+          "prompt": "…",
+          "options": {
+            "a": "meiner",
+            "b": "meinen",
+            "c": "meinem"
+          },
+          "answer": "b",
+          "evidence": "meinen Schlüssel gefunden",
+          "explanations": {
+            "ru": "Здесь нужен винительный падеж – „meinen Schlüssel gefunden“.",
+            "de": "Hier steht der Akkusativ – „meinen Schlüssel gefunden“.",
+            "en": "This phrase takes the accusative – „meinen Schlüssel gefunden“."
+          }
+        },
+        {
+          "number": 27,
+          "prompt": "…",
+          "options": {
+            "a": "dass",
+            "b": "denn",
+            "c": "als"
+          },
+          "answer": "a",
+          "evidence": "Weißt du noch, dass du mir einen Anhänger geschenkt hast",
+          "explanations": {
+            "ru": "Dass вводит содержание сообщения или мысли – „Weißt du noch, dass du mir einen Anhänger geschenkt hast“.",
+            "de": "Dass leitet den Inhalt einer Aussage oder eines Gedankens ein – „Weißt du noch, dass du mir einen Anhänger geschenkt hast“.",
+            "en": "Dass introduces the content of a statement or thought – „Weißt du noch, dass du mir einen Anhänger geschenkt hast“."
+          }
+        },
+        {
+          "number": 28,
+          "prompt": "…",
+          "options": {
+            "a": "helfen",
+            "b": "geholfen",
+            "c": "gehelft"
+          },
+          "answer": "b",
+          "evidence": "hat mir geholfen",
+          "explanations": {
+            "ru": "Нужна форма Partizip II – „hat mir geholfen“.",
+            "de": "Hier braucht man das Partizip II – „hat mir geholfen“.",
+            "en": "Use the past participle – „hat mir geholfen“."
+          }
+        },
+        {
+          "number": 29,
+          "prompt": "…",
+          "options": {
+            "a": "mein",
+            "b": "mir",
+            "c": "mich"
+          },
+          "answer": "c",
+          "evidence": "ich möchte mich bedanken",
+          "explanations": {
+            "ru": "Возвратное местоимение зависит от лица подлежащего – „ich möchte mich bedanken“.",
+            "de": "Das Reflexivpronomen richtet sich nach dem Subjekt – „ich möchte mich bedanken“.",
+            "en": "The reflexive pronoun matches the subject – „ich möchte mich bedanken“."
+          }
+        },
+        {
+          "number": 30,
+          "prompt": "…",
+          "options": {
+            "a": "einem",
+            "b": "einen",
+            "c": "einer"
+          },
+          "answer": "a",
+          "evidence": "mit einem Kuchen",
+          "explanations": {
+            "ru": "Здесь нужен дательный падеж – „mit einem Kuchen“.",
+            "de": "Hier steht der Dativ – „mit einem Kuchen“.",
+            "en": "This phrase requires the dative – „mit einem Kuchen“."
+          }
+        }
+      ]
+    },
+    {
+      "id": "sprachbausteine-teil-1-16",
+      "title": "Unsere erste Radiosendung",
+      "materialType": "grammar",
+      "text": "Hi Lisa,\n\nseit [[21]] Monat arbeite ich beim Bürgerradio mit. Wir machen eine Sendung für Leute, [[22]] neu in der Stadt sind. Letzte Woche haben wir zum ersten Mal jemanden [[23]].\n\nUnser Gast war ein Koch aus Peru. Er erzählte, [[24]] er hier sein erstes Restaurant eröffnet hat. Am Anfang war ich nervös, [[25]] ich meine Fragen zu Hause vergessen hatte. Aber das Gespräch lief sogar [[26]] als geplant.\n\nAm Dienstag [[27]] die Sendung um acht ausgestrahlt. Du brauchst kein Radio, [[28]] uns zu hören. Es reicht, auf den Link unten [[29]] klicken. Schreib mir bitte danach, wie dir die Sendung [[30]] hat!\n\nDein Max",
+      "questions": [
+        {
+          "number": 21,
+          "prompt": "…",
+          "options": {
+            "a": "einer",
+            "b": "einen",
+            "c": "einem"
+          },
+          "answer": "c",
+          "evidence": "seit einem Monat",
+          "explanations": {
+            "ru": "Здесь нужен дательный падеж – „seit einem Monat“.",
+            "de": "Hier steht der Dativ – „seit einem Monat“.",
+            "en": "This phrase requires the dative – „seit einem Monat“."
+          }
+        },
+        {
+          "number": 22,
+          "prompt": "…",
+          "options": {
+            "a": "denen",
+            "b": "die",
+            "c": "der"
+          },
+          "answer": "b",
+          "evidence": "Leute, die neu in der Stadt sind",
+          "explanations": {
+            "ru": "Род и число определяет существительное, а падеж зависит от роли местоимения в придаточном – „Leute, die neu in der Stadt sind“.",
+            "de": "Genus und Zahl kommen vom Bezugswort, der Kasus hängt von der Rolle im Relativsatz ab – „Leute, die neu in der Stadt sind“.",
+            "en": "The noun gives the gender and number, while the role in the relative clause determines the case – „Leute, die neu in der Stadt sind“."
+          }
+        },
+        {
+          "number": 23,
+          "prompt": "…",
+          "options": {
+            "a": "interviewen",
+            "b": "interviewt",
+            "c": "geinterviewt"
+          },
+          "answer": "b",
+          "evidence": "haben wir jemanden interviewt",
+          "explanations": {
+            "ru": "Нужна форма Partizip II – „haben wir jemanden interviewt“.",
+            "de": "Hier braucht man das Partizip II – „haben wir jemanden interviewt“.",
+            "en": "Use the past participle – „haben wir jemanden interviewt“."
+          }
+        },
+        {
+          "number": 24,
+          "prompt": "…",
+          "options": {
+            "a": "als",
+            "b": "wie",
+            "c": "denn"
+          },
+          "answer": "b",
+          "evidence": "wie er sein Restaurant eröffnet hat",
+          "explanations": {
+            "ru": "Запомните устойчивое сочетание – „wie er sein Restaurant eröffnet hat“.",
+            "de": "Das ist eine feste Verbindung – „wie er sein Restaurant eröffnet hat“.",
+            "en": "Use the fixed expression – „wie er sein Restaurant eröffnet hat“."
+          }
+        },
+        {
+          "number": 25,
+          "prompt": "…",
+          "options": {
+            "a": "darum",
+            "b": "denn",
+            "c": "weil"
+          },
+          "answer": "c",
+          "evidence": "weil ich meine Fragen vergessen hatte",
+          "explanations": {
+            "ru": "Weil вводит причину, глагол стоит в конце – „weil ich meine Fragen vergessen hatte“.",
+            "de": "Weil nennt den Grund, das Verb steht am Ende – „weil ich meine Fragen vergessen hatte“.",
+            "en": "Weil gives the reason with the verb at the end – „weil ich meine Fragen vergessen hatte“."
+          }
+        },
+        {
+          "number": 26,
+          "prompt": "…",
+          "options": {
+            "a": "besser",
+            "b": "gut",
+            "c": "bestes"
+          },
+          "answer": "a",
+          "evidence": "besser als geplant",
+          "explanations": {
+            "ru": "При сравнении двух разных величин используем сравнительную степень и als – „besser als geplant“.",
+            "de": "Bei einem Unterschied steht der Komparativ mit als – „besser als geplant“.",
+            "en": "Use a comparative with als to express a difference – „besser als geplant“."
+          }
+        },
+        {
+          "number": 27,
+          "prompt": "…",
+          "options": {
+            "a": "wird",
+            "b": "wirst",
+            "c": "werden"
+          },
+          "answer": "a",
+          "evidence": "wird die Sendung ausgestrahlt",
+          "explanations": {
+            "ru": "В пассиве действия используется werden с Partizip II – „wird die Sendung ausgestrahlt“.",
+            "de": "Das Vorgangspassiv bildet man mit werden und Partizip II – „wird die Sendung ausgestrahlt“.",
+            "en": "The passive uses werden with a past participle – „wird die Sendung ausgestrahlt“."
+          }
+        },
+        {
+          "number": 28,
+          "prompt": "…",
+          "options": {
+            "a": "um",
+            "b": "damit",
+            "c": "weil"
+          },
+          "answer": "a",
+          "evidence": "um uns zu hören",
+          "explanations": {
+            "ru": "Цель при одном и том же действующем лице выражаем через um … zu – „um uns zu hören“.",
+            "de": "Bei gleichem Subjekt zeigt um … zu das Ziel – „um uns zu hören“.",
+            "en": "Use um … zu for a purpose when the subject stays the same – „um uns zu hören“."
+          }
+        },
+        {
+          "number": 29,
+          "prompt": "…",
+          "options": {
+            "a": "mit",
+            "b": "zu",
+            "c": "um"
+          },
+          "answer": "b",
+          "evidence": "auf den Link zu klicken",
+          "explanations": {
+            "ru": "Здесь нужен инфинитив с zu – „auf den Link zu klicken“.",
+            "de": "Hier steht der Infinitiv mit zu – „auf den Link zu klicken“.",
+            "en": "Use the infinitive with zu – „auf den Link zu klicken“."
+          }
+        },
+        {
+          "number": 30,
+          "prompt": "…",
+          "options": {
+            "a": "gefiel",
+            "b": "gefallen",
+            "c": "gefällt"
+          },
+          "answer": "b",
+          "evidence": "wie dir die Sendung gefallen hat",
+          "explanations": {
+            "ru": "Нужна форма Partizip II – „wie dir die Sendung gefallen hat“.",
+            "de": "Hier braucht man das Partizip II – „wie dir die Sendung gefallen hat“.",
+            "en": "Use the past participle – „wie dir die Sendung gefallen hat“."
+          }
+        }
+      ]
+    },
+    {
+      "id": "sprachbausteine-teil-1-17",
+      "title": "Ein ruhiger Ort zum Lernen",
+      "materialType": "grammar",
+      "text": "Liebe Selin,\n\nin zwei Wochen schreibe ich die letzte Prüfung [[21]] Studiums. Bei uns im Haus [[22]] gerade zwei Wohnungen renoviert. Der Lärm ist so laut, [[23]] ich kaum lesen kann.\n\nGestern bin ich deshalb in [[24]] Lesesaal gegangen, [[25]] mir ein Freund empfohlen hat. Dort darf man weder essen [[26]] telefonieren. Ich konnte [[27]] endlich wieder konzentrieren.\n\nHättest du Lust, morgen [[28]]? [[29]] du deinen Ausweis mitbringst, bekommst du an der Information [[30]] kostenlose Tageskarte.\n\nBis morgen\nYara",
+      "questions": [
+        {
+          "number": 21,
+          "prompt": "…",
+          "options": {
+            "a": "meinem",
+            "b": "meinen",
+            "c": "meines"
+          },
+          "answer": "c",
+          "evidence": "die letzte Prüfung meines Studiums",
+          "explanations": {
+            "ru": "Принадлежность выражена родительным падежом – „die letzte Prüfung meines Studiums“.",
+            "de": "Der Genitiv zeigt die Zugehörigkeit – „die letzte Prüfung meines Studiums“.",
+            "en": "The genitive expresses possession – „die letzte Prüfung meines Studiums“."
+          }
+        },
+        {
+          "number": 22,
+          "prompt": "…",
+          "options": {
+            "a": "wird",
+            "b": "werdet",
+            "c": "werden"
+          },
+          "answer": "c",
+          "evidence": "werden zwei Wohnungen renoviert",
+          "explanations": {
+            "ru": "В пассиве действия используется werden с Partizip II – „werden zwei Wohnungen renoviert“.",
+            "de": "Das Vorgangspassiv bildet man mit werden und Partizip II – „werden zwei Wohnungen renoviert“.",
+            "en": "The passive uses werden with a past participle – „werden zwei Wohnungen renoviert“."
+          }
+        },
+        {
+          "number": 23,
+          "prompt": "…",
+          "options": {
+            "a": "dass",
+            "b": "denn",
+            "c": "ob"
+          },
+          "answer": "a",
+          "evidence": "so laut, dass ich kaum lesen kann",
+          "explanations": {
+            "ru": "Dass вводит содержание сообщения или мысли – „so laut, dass ich kaum lesen kann“.",
+            "de": "Dass leitet den Inhalt einer Aussage oder eines Gedankens ein – „so laut, dass ich kaum lesen kann“.",
+            "en": "Dass introduces the content of a statement or thought – „so laut, dass ich kaum lesen kann“."
+          }
+        },
+        {
+          "number": 24,
+          "prompt": "…",
+          "options": {
+            "a": "einen",
+            "b": "einer",
+            "c": "einem"
+          },
+          "answer": "a",
+          "evidence": "in einen Lesesaal gegangen",
+          "explanations": {
+            "ru": "Здесь нужен винительный падеж – „in einen Lesesaal gegangen“.",
+            "de": "Hier steht der Akkusativ – „in einen Lesesaal gegangen“.",
+            "en": "This phrase takes the accusative – „in einen Lesesaal gegangen“."
+          }
+        },
+        {
+          "number": 25,
+          "prompt": "…",
+          "options": {
+            "a": "der",
+            "b": "dem",
+            "c": "den"
+          },
+          "answer": "c",
+          "evidence": "ein Lesesaal, den mir ein Freund empfohlen hat",
+          "explanations": {
+            "ru": "Род и число определяет существительное, а падеж зависит от роли местоимения в придаточном – „ein Lesesaal, den mir ein Freund empfohlen hat“.",
+            "de": "Genus und Zahl kommen vom Bezugswort, der Kasus hängt von der Rolle im Relativsatz ab – „ein Lesesaal, den mir ein Freund empfohlen hat“.",
+            "en": "The noun gives the gender and number, while the role in the relative clause determines the case – „ein Lesesaal, den mir ein Freund empfohlen hat“."
+          }
+        },
+        {
+          "number": 26,
+          "prompt": "…",
+          "options": {
+            "a": "noch",
+            "b": "aber",
+            "c": "oder"
+          },
+          "answer": "a",
+          "evidence": "weder essen noch telefonieren",
+          "explanations": {
+            "ru": "Запомните устойчивое сочетание – „weder essen noch telefonieren“.",
+            "de": "Das ist eine feste Verbindung – „weder essen noch telefonieren“.",
+            "en": "Use the fixed expression – „weder essen noch telefonieren“."
+          }
+        },
+        {
+          "number": 27,
+          "prompt": "…",
+          "options": {
+            "a": "mir",
+            "b": "ich",
+            "c": "mich"
+          },
+          "answer": "c",
+          "evidence": "ich konnte mich konzentrieren",
+          "explanations": {
+            "ru": "Возвратное местоимение зависит от лица подлежащего – „ich konnte mich konzentrieren“.",
+            "de": "Das Reflexivpronomen richtet sich nach dem Subjekt – „ich konnte mich konzentrieren“.",
+            "en": "The reflexive pronoun matches the subject – „ich konnte mich konzentrieren“."
+          }
+        },
+        {
+          "number": 28,
+          "prompt": "…",
+          "options": {
+            "a": "zu mitkommen",
+            "b": "mitzukommen",
+            "c": "mitgekommen"
+          },
+          "answer": "b",
+          "evidence": "Lust, morgen mitzukommen",
+          "explanations": {
+            "ru": "Здесь нужен инфинитив с zu – „Lust, morgen mitzukommen“.",
+            "de": "Hier steht der Infinitiv mit zu – „Lust, morgen mitzukommen“.",
+            "en": "Use the infinitive with zu – „Lust, morgen mitzukommen“."
+          }
+        },
+        {
+          "number": 29,
+          "prompt": "…",
+          "options": {
+            "a": "Als",
+            "b": "Ob",
+            "c": "Wenn"
+          },
+          "answer": "c",
+          "evidence": "Wenn du deinen Ausweis mitbringst",
+          "explanations": {
+            "ru": "Wenn вводит условие – „Wenn du deinen Ausweis mitbringst“.",
+            "de": "Wenn leitet eine Bedingung ein – „Wenn du deinen Ausweis mitbringst“.",
+            "en": "Wenn introduces a condition – „Wenn du deinen Ausweis mitbringst“."
+          }
+        },
+        {
+          "number": 30,
+          "prompt": "…",
+          "options": {
+            "a": "eine",
+            "b": "einer",
+            "c": "einem"
+          },
+          "answer": "a",
+          "evidence": "du bekommst eine Tageskarte",
+          "explanations": {
+            "ru": "Здесь нужен винительный падеж – „du bekommst eine Tageskarte“.",
+            "de": "Hier steht der Akkusativ – „du bekommst eine Tageskarte“.",
+            "en": "This phrase takes the accusative – „du bekommst eine Tageskarte“."
+          }
+        }
+      ]
+    },
+    {
+      "id": "sprachbausteine-teil-1-18",
+      "title": "Die Katze vom Dach",
+      "materialType": "grammar",
+      "text": "Hallo Ben,\n\ndu glaubst kaum, was heute [[21]] ist! Beim Frühstück hörte ich ein Geräusch, [[22]] vom Dach kam. [[23]] ich das Fenster öffnete, sah ich dort eine kleine Katze.\n\nIch versuchte, sie mit etwas Milch [[24]]. Sie rührte sich aber nicht, [[25]] sie offensichtlich großen Hunger hatte. Also bat ich [[26]] Nachbarn um Hilfe. Er holte eine Leiter aus [[27]] Garage.\n\nKaum stand die Leiter da, sprang die Katze von selbst auf meinen Balkon. Dort hat sie gleich die ganze Milch [[28]]. Jetzt frage ich mich, [[29]] die Katze gehört. Hast du sie schon einmal in [[30]] Straße gesehen?\n\nLiebe Grüße\nIda",
+      "questions": [
+        {
+          "number": 21,
+          "prompt": "…",
+          "options": {
+            "a": "passieren",
+            "b": "passiert",
+            "c": "passierte"
+          },
+          "answer": "b",
+          "evidence": "was heute passiert ist",
+          "explanations": {
+            "ru": "Нужна форма Partizip II – „was heute passiert ist“.",
+            "de": "Hier braucht man das Partizip II – „was heute passiert ist“.",
+            "en": "Use the past participle – „was heute passiert ist“."
+          }
+        },
+        {
+          "number": 22,
+          "prompt": "…",
+          "options": {
+            "a": "dem",
+            "b": "den",
+            "c": "das"
+          },
+          "answer": "c",
+          "evidence": "ein Geräusch, das vom Dach kam",
+          "explanations": {
+            "ru": "Род и число определяет существительное, а падеж зависит от роли местоимения в придаточном – „ein Geräusch, das vom Dach kam“.",
+            "de": "Genus und Zahl kommen vom Bezugswort, der Kasus hängt von der Rolle im Relativsatz ab – „ein Geräusch, das vom Dach kam“.",
+            "en": "The noun gives the gender and number, while the role in the relative clause determines the case – „ein Geräusch, das vom Dach kam“."
+          }
+        },
+        {
+          "number": 23,
+          "prompt": "…",
+          "options": {
+            "a": "Wann",
+            "b": "Als",
+            "c": "Wenn"
+          },
+          "answer": "b",
+          "evidence": "Als ich das Fenster öffnete",
+          "explanations": {
+            "ru": "Als вводит однократное событие в прошлом – „Als ich das Fenster öffnete“.",
+            "de": "Als bezeichnet ein einmaliges Ereignis in der Vergangenheit – „Als ich das Fenster öffnete“.",
+            "en": "Als introduces a single event in the past – „Als ich das Fenster öffnete“."
+          }
+        },
+        {
+          "number": 24,
+          "prompt": "…",
+          "options": {
+            "a": "zu anlocken",
+            "b": "anzulocken",
+            "c": "anlocken"
+          },
+          "answer": "b",
+          "evidence": "sie mit Milch anzulocken",
+          "explanations": {
+            "ru": "Здесь нужен инфинитив с zu – „sie mit Milch anzulocken“.",
+            "de": "Hier steht der Infinitiv mit zu – „sie mit Milch anzulocken“.",
+            "en": "Use the infinitive with zu – „sie mit Milch anzulocken“."
+          }
+        },
+        {
+          "number": 25,
+          "prompt": "…",
+          "options": {
+            "a": "denn",
+            "b": "obwohl",
+            "c": "deshalb"
+          },
+          "answer": "b",
+          "evidence": "obwohl sie großen Hunger hatte",
+          "explanations": {
+            "ru": "Obwohl вводит обстоятельство, вопреки которому происходит действие – „obwohl sie großen Hunger hatte“.",
+            "de": "Obwohl leitet einen Gegensatz zur Erwartung ein – „obwohl sie großen Hunger hatte“.",
+            "en": "Obwohl introduces a contrast with what one would expect – „obwohl sie großen Hunger hatte“."
+          }
+        },
+        {
+          "number": 26,
+          "prompt": "…",
+          "options": {
+            "a": "meinem",
+            "b": "meiner",
+            "c": "meinen"
+          },
+          "answer": "c",
+          "evidence": "ich bat meinen Nachbarn",
+          "explanations": {
+            "ru": "Здесь нужен винительный падеж – „ich bat meinen Nachbarn“.",
+            "de": "Hier steht der Akkusativ – „ich bat meinen Nachbarn“.",
+            "en": "This phrase takes the accusative – „ich bat meinen Nachbarn“."
+          }
+        },
+        {
+          "number": 27,
+          "prompt": "…",
+          "options": {
+            "a": "seine",
+            "b": "seiner",
+            "c": "seinen"
+          },
+          "answer": "b",
+          "evidence": "aus seiner Garage",
+          "explanations": {
+            "ru": "Здесь нужен дательный падеж – „aus seiner Garage“.",
+            "de": "Hier steht der Dativ – „aus seiner Garage“.",
+            "en": "This phrase requires the dative – „aus seiner Garage“."
+          }
+        },
+        {
+          "number": 28,
+          "prompt": "…",
+          "options": {
+            "a": "getrunken",
+            "b": "getrinkt",
+            "c": "trinken"
+          },
+          "answer": "a",
+          "evidence": "hat sie die Milch getrunken",
+          "explanations": {
+            "ru": "Нужна форма Partizip II – „hat sie die Milch getrunken“.",
+            "de": "Hier braucht man das Partizip II – „hat sie die Milch getrunken“.",
+            "en": "Use the past participle – „hat sie die Milch getrunken“."
+          }
+        },
+        {
+          "number": 29,
+          "prompt": "…",
+          "options": {
+            "a": "wen",
+            "b": "wem",
+            "c": "wer"
+          },
+          "answer": "b",
+          "evidence": "wem die Katze gehört",
+          "explanations": {
+            "ru": "Здесь нужен дательный падеж – „wem die Katze gehört“.",
+            "de": "Hier steht der Dativ – „wem die Katze gehört“.",
+            "en": "This phrase requires the dative – „wem die Katze gehört“."
+          }
+        },
+        {
+          "number": 30,
+          "prompt": "…",
+          "options": {
+            "a": "unsere",
+            "b": "unserem",
+            "c": "unserer"
+          },
+          "answer": "c",
+          "evidence": "in unserer Straße",
+          "explanations": {
+            "ru": "Здесь нужен дательный падеж – „in unserer Straße“.",
+            "de": "Hier steht der Dativ – „in unserer Straße“.",
+            "en": "This phrase requires the dative – „in unserer Straße“."
+          }
+        }
+      ]
+    },
+    {
+      "id": "sprachbausteine-teil-1-19",
+      "title": "Ein Foto für die Schülerzeitung",
+      "materialType": "grammar",
+      "text": "Lieber Sami,\n\nunsere Tochter hat an [[21]] Wettbewerb teilgenommen. Gesucht war das [[22]] Foto vom Schulhof. Stell [[23]] vor, Mila hat gewonnen!\n\nAuf ihrem Bild sieht man zwei Jungen, [[24]] im Regen tanzen. Einer trägt [[25]] roten Hut. Das Foto [[26]] nächste Woche auf die erste Seite der Schülerzeitung gedruckt.\n\nMila weiß noch nicht, [[27]] sie auch einen Preis bekommt. Sie sagt, sie [[28]] später gern Fotografin. Ich habe ihr versprochen, mit ihr eine Ausstellung [[29]] besuchen. Vielleicht [[30]] du ja am Sonntag Zeit?\n\nAlles Liebe\nFatma",
+      "questions": [
+        {
+          "number": 21,
+          "prompt": "…",
+          "options": {
+            "a": "einen",
+            "b": "einem",
+            "c": "einer"
+          },
+          "answer": "b",
+          "evidence": "an einem Wettbewerb teilgenommen",
+          "explanations": {
+            "ru": "Здесь нужен дательный падеж – „an einem Wettbewerb teilgenommen“.",
+            "de": "Hier steht der Dativ – „an einem Wettbewerb teilgenommen“.",
+            "en": "This phrase requires the dative – „an einem Wettbewerb teilgenommen“."
+          }
+        },
+        {
+          "number": 22,
+          "prompt": "…",
+          "options": {
+            "a": "schönster",
+            "b": "schönste",
+            "c": "schönsten"
+          },
+          "answer": "b",
+          "evidence": "das schönste Foto",
+          "explanations": {
+            "ru": "Подлежащее стоит в именительном падеже – „das schönste Foto“.",
+            "de": "Das Subjekt steht im Nominativ – „das schönste Foto“.",
+            "en": "The subject takes the nominative – „das schönste Foto“."
+          }
+        },
+        {
+          "number": 23,
+          "prompt": "…",
+          "options": {
+            "a": "dich",
+            "b": "dir",
+            "c": "du"
+          },
+          "answer": "b",
+          "evidence": "Stell dir vor",
+          "explanations": {
+            "ru": "Возвратное местоимение зависит от лица подлежащего – „Stell dir vor“.",
+            "de": "Das Reflexivpronomen richtet sich nach dem Subjekt – „Stell dir vor“.",
+            "en": "The reflexive pronoun matches the subject – „Stell dir vor“."
+          }
+        },
+        {
+          "number": 24,
+          "prompt": "…",
+          "options": {
+            "a": "die",
+            "b": "denen",
+            "c": "deren"
+          },
+          "answer": "a",
+          "evidence": "zwei Jungen, die im Regen tanzen",
+          "explanations": {
+            "ru": "Род и число определяет существительное, а падеж зависит от роли местоимения в придаточном – „zwei Jungen, die im Regen tanzen“.",
+            "de": "Genus und Zahl kommen vom Bezugswort, der Kasus hängt von der Rolle im Relativsatz ab – „zwei Jungen, die im Regen tanzen“.",
+            "en": "The noun gives the gender and number, while the role in the relative clause determines the case – „zwei Jungen, die im Regen tanzen“."
+          }
+        },
+        {
+          "number": 25,
+          "prompt": "…",
+          "options": {
+            "a": "einem",
+            "b": "einen",
+            "c": "ein"
+          },
+          "answer": "b",
+          "evidence": "einen roten Hut",
+          "explanations": {
+            "ru": "Здесь нужен винительный падеж – „einen roten Hut“.",
+            "de": "Hier steht der Akkusativ – „einen roten Hut“.",
+            "en": "This phrase takes the accusative – „einen roten Hut“."
+          }
+        },
+        {
+          "number": 26,
+          "prompt": "…",
+          "options": {
+            "a": "wird",
+            "b": "werden",
+            "c": "wurdest"
+          },
+          "answer": "a",
+          "evidence": "das Foto wird gedruckt",
+          "explanations": {
+            "ru": "В пассиве действия используется werden с Partizip II – „das Foto wird gedruckt“.",
+            "de": "Das Vorgangspassiv bildet man mit werden und Partizip II – „das Foto wird gedruckt“.",
+            "en": "The passive uses werden with a past participle – „das Foto wird gedruckt“."
+          }
+        },
+        {
+          "number": 27,
+          "prompt": "…",
+          "options": {
+            "a": "als",
+            "b": "ob",
+            "c": "wenn"
+          },
+          "answer": "b",
+          "evidence": "ob sie einen Preis bekommt",
+          "explanations": {
+            "ru": "Косвенный вопрос с ответом «да» или «нет» вводится через ob – „ob sie einen Preis bekommt“.",
+            "de": "Ob leitet eine indirekte Ja-Nein-Frage ein – „ob sie einen Preis bekommt“.",
+            "en": "Ob introduces an indirect yes-or-no question – „ob sie einen Preis bekommt“."
+          }
+        },
+        {
+          "number": 28,
+          "prompt": "…",
+          "options": {
+            "a": "wäre",
+            "b": "wärst",
+            "c": "wären"
+          },
+          "answer": "a",
+          "evidence": "sie wäre gern Fotografin",
+          "explanations": {
+            "ru": "Для пожелания или вежливой просьбы нужен Konjunktiv II – „sie wäre gern Fotografin“.",
+            "de": "Der Konjunktiv II drückt einen Wunsch oder eine höfliche Bitte aus – „sie wäre gern Fotografin“.",
+            "en": "Use the subjunctive for a wish or polite request – „sie wäre gern Fotografin“."
+          }
+        },
+        {
+          "number": 29,
+          "prompt": "…",
+          "options": {
+            "a": "zu",
+            "b": "bei",
+            "c": "um"
+          },
+          "answer": "a",
+          "evidence": "eine Ausstellung zu besuchen",
+          "explanations": {
+            "ru": "Здесь нужен инфинитив с zu – „eine Ausstellung zu besuchen“.",
+            "de": "Hier steht der Infinitiv mit zu – „eine Ausstellung zu besuchen“.",
+            "en": "Use the infinitive with zu – „eine Ausstellung zu besuchen“."
+          }
+        },
+        {
+          "number": 30,
+          "prompt": "…",
+          "options": {
+            "a": "haben",
+            "b": "habt",
+            "c": "hast"
+          },
+          "answer": "c",
+          "evidence": "du hast Zeit",
+          "explanations": {
+            "ru": "Форма глагола согласуется с подлежащим – „du hast Zeit“.",
+            "de": "Die Verbform richtet sich nach dem Subjekt – „du hast Zeit“.",
+            "en": "The verb agrees with its subject – „du hast Zeit“."
+          }
+        }
+      ]
+    },
+    {
+      "id": "sprachbausteine-teil-1-20",
+      "title": "Wandern im Nebel",
+      "materialType": "grammar",
+      "text": "Hallo Emil,\n\nam Sonntag wollten wir auf den Berg steigen, von [[21]] man den ganzen See sieht. Wir sind schon vor Sonnenaufgang [[22]], [[23]] wir früh oben sein wollten.\n\nJe höher wir kamen, [[24]] dichter wurde der Nebel. Bald konnten wir kaum noch die Hand vor [[25]] Augen sehen. Wir beschlossen, lieber [[26]]. Auf dem Rückweg begegneten wir [[27]] Frau mit zwei Hunden.\n\nSie zeigte uns einen Weg, [[28]] direkt zum Bahnhof führt. Dort mussten wir eine Stunde auf [[29]] nächsten Zug warten. Beim nächsten Mal nehmen wir uns mehr Zeit, [[30]] unterwegs eine Pause zu machen.\n\nViele Grüße\nMaja",
+      "questions": [
+        {
+          "number": 21,
+          "prompt": "…",
+          "options": {
+            "a": "der",
+            "b": "dem",
+            "c": "den"
+          },
+          "answer": "b",
+          "evidence": "der Berg, von dem man den See sieht",
+          "explanations": {
+            "ru": "Род и число определяет существительное, а падеж зависит от роли местоимения в придаточном – „der Berg, von dem man den See sieht“.",
+            "de": "Genus und Zahl kommen vom Bezugswort, der Kasus hängt von der Rolle im Relativsatz ab – „der Berg, von dem man den See sieht“.",
+            "en": "The noun gives the gender and number, while the role in the relative clause determines the case – „der Berg, von dem man den See sieht“."
+          }
+        },
+        {
+          "number": 22,
+          "prompt": "…",
+          "options": {
+            "a": "losgehen",
+            "b": "losgegangen",
+            "c": "gelosgangen"
+          },
+          "answer": "b",
+          "evidence": "sind schon vor Sonnenaufgang losgegangen",
+          "explanations": {
+            "ru": "Нужна форма Partizip II – „sind schon vor Sonnenaufgang losgegangen“.",
+            "de": "Hier braucht man das Partizip II – „sind schon vor Sonnenaufgang losgegangen“.",
+            "en": "Use the past participle – „sind schon vor Sonnenaufgang losgegangen“."
+          }
+        },
+        {
+          "number": 23,
+          "prompt": "…",
+          "options": {
+            "a": "weil",
+            "b": "denn",
+            "c": "also"
+          },
+          "answer": "a",
+          "evidence": "weil wir früh oben sein wollten",
+          "explanations": {
+            "ru": "Weil вводит причину, глагол стоит в конце – „weil wir früh oben sein wollten“.",
+            "de": "Weil nennt den Grund, das Verb steht am Ende – „weil wir früh oben sein wollten“.",
+            "en": "Weil gives the reason with the verb at the end – „weil wir früh oben sein wollten“."
+          }
+        },
+        {
+          "number": 24,
+          "prompt": "…",
+          "options": {
+            "a": "desto",
+            "b": "als",
+            "c": "wie"
+          },
+          "answer": "a",
+          "evidence": "je höher, desto dichter",
+          "explanations": {
+            "ru": "Запомните устойчивое сочетание – „je höher, desto dichter“.",
+            "de": "Das ist eine feste Verbindung – „je höher, desto dichter“.",
+            "en": "Use the fixed expression – „je höher, desto dichter“."
+          }
+        },
+        {
+          "number": 25,
+          "prompt": "…",
+          "options": {
+            "a": "der",
+            "b": "den",
+            "c": "die"
+          },
+          "answer": "b",
+          "evidence": "vor den Augen",
+          "explanations": {
+            "ru": "Здесь нужен дательный падеж – „vor den Augen“.",
+            "de": "Hier steht der Dativ – „vor den Augen“.",
+            "en": "This phrase requires the dative – „vor den Augen“."
+          }
+        },
+        {
+          "number": 26,
+          "prompt": "…",
+          "options": {
+            "a": "umkehren",
+            "b": "zu umkehren",
+            "c": "umzukehren"
+          },
+          "answer": "c",
+          "evidence": "lieber umzukehren",
+          "explanations": {
+            "ru": "Здесь нужен инфинитив с zu – „lieber umzukehren“.",
+            "de": "Hier steht der Infinitiv mit zu – „lieber umzukehren“.",
+            "en": "Use the infinitive with zu – „lieber umzukehren“."
+          }
+        },
+        {
+          "number": 27,
+          "prompt": "…",
+          "options": {
+            "a": "einen",
+            "b": "einer",
+            "c": "eine"
+          },
+          "answer": "b",
+          "evidence": "wir begegneten einer Frau",
+          "explanations": {
+            "ru": "Здесь нужен дательный падеж – „wir begegneten einer Frau“.",
+            "de": "Hier steht der Dativ – „wir begegneten einer Frau“.",
+            "en": "This phrase requires the dative – „wir begegneten einer Frau“."
+          }
+        },
+        {
+          "number": 28,
+          "prompt": "…",
+          "options": {
+            "a": "den",
+            "b": "dem",
+            "c": "der"
+          },
+          "answer": "c",
+          "evidence": "ein Weg, der direkt zum Bahnhof führt",
+          "explanations": {
+            "ru": "Род и число определяет существительное, а падеж зависит от роли местоимения в придаточном – „ein Weg, der direkt zum Bahnhof führt“.",
+            "de": "Genus und Zahl kommen vom Bezugswort, der Kasus hängt von der Rolle im Relativsatz ab – „ein Weg, der direkt zum Bahnhof führt“.",
+            "en": "The noun gives the gender and number, while the role in the relative clause determines the case – „ein Weg, der direkt zum Bahnhof führt“."
+          }
+        },
+        {
+          "number": 29,
+          "prompt": "…",
+          "options": {
+            "a": "dem",
+            "b": "der",
+            "c": "den"
+          },
+          "answer": "c",
+          "evidence": "auf den nächsten Zug warten",
+          "explanations": {
+            "ru": "Здесь нужен винительный падеж – „auf den nächsten Zug warten“.",
+            "de": "Hier steht der Akkusativ – „auf den nächsten Zug warten“.",
+            "en": "This phrase takes the accusative – „auf den nächsten Zug warten“."
+          }
+        },
+        {
+          "number": 30,
+          "prompt": "…",
+          "options": {
+            "a": "damit",
+            "b": "um",
+            "c": "denn"
+          },
+          "answer": "b",
+          "evidence": "um unterwegs eine Pause zu machen",
+          "explanations": {
+            "ru": "Цель при одном и том же действующем лице выражаем через um … zu – „um unterwegs eine Pause zu machen“.",
+            "de": "Bei gleichem Subjekt zeigt um … zu das Ziel – „um unterwegs eine Pause zu machen“.",
+            "en": "Use um … zu for a purpose when the subject stays the same – „um unterwegs eine Pause zu machen“."
+          }
+        }
+      ]
     }
   ]
 }
