@@ -1,0 +1,603 @@
+{
+  "id": "exam-10",
+  "parts": [
+    {
+      "clips": [
+        {
+          "number": 41,
+          "lines": [
+            [
+              "Markus",
+              "Ich wohne mitten in der Stadt und habe keinen Garten. Aber auf dem Dach unseres Hauses stehen jetzt sechs große Kisten. Dort pflanzen wir gemeinsam Gemüse an. Gestern konnten wir die ersten Tomaten ernten."
+            ]
+          ]
+        },
+        {
+          "number": 42,
+          "lines": [
+            [
+              "Amelie",
+              "Früher bin ich jeden Samstag mit einer Gruppe am Fluss entlanggegangen und habe Müll gesammelt. Seit meine Tochter auf der Welt ist, fehlt mir dafür die Zeit. Vielleicht machen wir später zusammen mit."
+            ]
+          ]
+        },
+        {
+          "number": 43,
+          "lines": [
+            [
+              "Markus",
+              "Immer wenn ich etwas brauche, schaue ich zuerst im Gebrauchtwarenladen nach. Bei Schuhen mache ich eine Ausnahme. Die kaufe ich grundsätzlich neu. Aber meine Jacke und sogar mein Schreibtisch sind gebraucht."
+            ]
+          ]
+        },
+        {
+          "number": 44,
+          "lines": [
+            [
+              "Amelie",
+              "Zu Weihnachten habe ich eine Nähmaschine bekommen. Jetzt kann ich endlich meine Hosen kürzen. Aus alten Hemden mache ich Taschen. Einige habe ich schon an Freunde verschenkt, die waren richtig begeistert."
+            ]
+          ]
+        },
+        {
+          "number": 45,
+          "lines": [
+            [
+              "Markus",
+              "Ich würde gern öfter mit der Bahn in den Urlaub fahren. Aber mit vier Kindern ist das ziemlich teuer. Auch diesen Sommer nehmen wir wieder das Auto. Dafür lassen wir es am Urlaubsort dann stehen."
+            ]
+          ]
+        }
+      ],
+      "questions": [
+        [
+          41,
+          "Der Mann baut mit anderen Hausbewohnern Gemüse an.",
+          true,
+          "Die Bewohner teilen sich die Pflanzkisten."
+        ],
+        [
+          42,
+          "Die Frau sammelt weiterhin jedes Wochenende Müll.",
+          false,
+          "Seit der Geburt ihrer Tochter schafft sie es nicht mehr."
+        ],
+        [
+          43,
+          "Der Mann kauft auch Schuhe aus zweiter Hand.",
+          false,
+          "Schuhe sind ausdrücklich die Ausnahme."
+        ],
+        [
+          44,
+          "Die Frau stellt aus alter Kleidung neue Dinge her.",
+          true,
+          "Sie näht Taschen aus Hemden."
+        ],
+        [
+          45,
+          "Der Mann fährt diesen Sommer mit dem Zug in die Ferien.",
+          false,
+          "Er wünscht sich Bahnreisen, fährt aber mit dem Auto."
+        ]
+      ],
+      "review": {
+        "41": {
+          "quote": "Dort pflanzen wir gemeinsam Gemüse an",
+          "ru": {
+            "statement": "Мужчина выращивает овощи вместе с другими жильцами дома.",
+            "quote": "Там мы вместе выращиваем овощи.",
+            "explanation": "Жильцы сообща пользуются ящиками для посадки овощей."
+          },
+          "en": {
+            "statement": "The man grows vegetables with other residents of his building.",
+            "quote": "We grow vegetables there together.",
+            "explanation": "The residents share the planter boxes."
+          }
+        },
+        "42": {
+          "quote": "fehlt mir dafür die Zeit",
+          "ru": {
+            "statement": "Женщина по-прежнему каждые выходные собирает мусор.",
+            "quote": "У меня на это не хватает времени.",
+            "explanation": "После рождения дочери она больше не успевает собирать мусор."
+          },
+          "en": {
+            "statement": "The woman still picks up litter every weekend.",
+            "quote": "I don't have time for that.",
+            "explanation": "She hasn't had time since her daughter was born."
+          }
+        },
+        "43": {
+          "quote": "Die kaufe ich grundsätzlich neu",
+          "ru": {
+            "statement": "Мужчина покупает в том числе и подержанную обувь.",
+            "quote": "Её я всегда покупаю новой.",
+            "explanation": "Он отдельно оговаривает, что для обуви делает исключение."
+          },
+          "en": {
+            "statement": "The man buys second-hand shoes too.",
+            "quote": "I always buy those new.",
+            "explanation": "He specifically says shoes are the exception."
+          }
+        },
+        "44": {
+          "quote": "Aus alten Hemden mache ich Taschen",
+          "ru": {
+            "statement": "Женщина делает новые вещи из старой одежды.",
+            "quote": "Из старых рубашек я делаю сумки.",
+            "explanation": "Она шьёт сумки из рубашек."
+          },
+          "en": {
+            "statement": "The woman makes new things out of old clothes.",
+            "quote": "I make bags out of old shirts.",
+            "explanation": "She sews bags from shirts."
+          }
+        },
+        "45": {
+          "quote": "Auch diesen Sommer nehmen wir wieder das Auto",
+          "ru": {
+            "statement": "Этим летом мужчина поедет в отпуск на поезде.",
+            "quote": "Этим летом мы снова поедем на машине.",
+            "explanation": "Он хотел бы путешествовать на поезде, но поедет на машине."
+          },
+          "en": {
+            "statement": "The man is going on holiday by train this summer.",
+            "quote": "We're taking the car again this summer.",
+            "explanation": "He would like to travel by train but is taking the car."
+          }
+        }
+      },
+      "intro": "Fünf Personen erzählen, was sie in ihrer Freizeit für die Umwelt tun."
+    },
+    {
+      "clips": [
+        {
+          "lines": [
+            [
+              "Markus",
+              "Heute geht es um den ersten Nachtmarkt unserer Stadt. Bei uns im Studio ist die Organisatorin Frau Vogt. Woher kam der Vorschlag?"
+            ],
+            [
+              "Amelie",
+              "Viele Berufstätige schaffen es morgens nicht zum Markt. Ein paar Kunden haben uns deshalb um längere Öffnungszeiten gebeten."
+            ],
+            [
+              "Markus",
+              "Wird der normale Wochenmarkt jetzt ersetzt?"
+            ],
+            [
+              "Amelie",
+              "Nein, samstags bleibt alles beim Alten. Der Nachtmarkt findet zusätzlich am ersten Donnerstag im Monat statt."
+            ],
+            [
+              "Markus",
+              "Wann öffnen die Stände?"
+            ],
+            [
+              "Amelie",
+              "Wir wollten ursprünglich um sechs anfangen. Aber viele Büros schließen schon früher. Deshalb geht es bereits um fünf los. Bis zehn können Sie bei uns einkaufen."
+            ],
+            [
+              "Markus",
+              "Stehen die Händler wie gewohnt vor der Kirche?"
+            ],
+            [
+              "Amelie",
+              "Nein, da wohnen viele Familien mit kleinen Kindern. Wir ziehen für den Abend auf den Parkplatz am Hafen. Dort stören wir niemanden."
+            ],
+            [
+              "Markus",
+              "Was kann man bei Ihnen kaufen?"
+            ],
+            [
+              "Amelie",
+              "Neben Obst und Gemüse gibt es Brot und Käse. Auch einige Künstler verkaufen ihre Arbeiten, zum Beispiel handgemachte Tassen und bunte Schalen."
+            ],
+            [
+              "Markus",
+              "Und wenn man gleich vor Ort essen möchte?"
+            ],
+            [
+              "Amelie",
+              "Zwei Restaurants bieten warme Gerichte an. Sitzplätze haben wir allerdings noch zu wenige. Bringen Sie am besten eine Decke mit und setzen Sie sich auf die Wiese."
+            ],
+            [
+              "Markus",
+              "Gibt es ein Programm für die Kinder?"
+            ],
+            [
+              "Amelie",
+              "Ja, eine Kindergruppe führt ein kleines Stück auf. Das geplante Ponyreiten mussten wir leider absagen. Die Tiere brauchen abends ihre Ruhe."
+            ],
+            [
+              "Markus",
+              "Wie komme ich denn mit dem Bus zum Hafen?"
+            ],
+            [
+              "Amelie",
+              "Nehmen Sie die Linie neun bis zur Brücke. Von dort sind es noch fünf Minuten zu Fuß. Die Haltestelle direkt am Hafen ist zurzeit gesperrt."
+            ],
+            [
+              "Markus",
+              "Was machen Sie bei Regen?"
+            ],
+            [
+              "Amelie",
+              "Wir haben Glück. Bei schlechtem Wetter dürfen wir in die alte Fischhalle. Der Besitzer stellt uns sogar Tische zur Verfügung."
+            ],
+            [
+              "Markus",
+              "Und wie geht es im Winter weiter?"
+            ],
+            [
+              "Amelie",
+              "Im Oktober machen wir erst einmal Schluss. Dann fragen wir die Händler nach ihren Erfahrungen. Ob wir im Frühjahr weitermachen, ist noch offen."
+            ]
+          ]
+        }
+      ],
+      "questions": [
+        [
+          46,
+          "Kunden wünschten sich mehr Zeit zum Einkaufen.",
+          true,
+          "Berufstätige wollten auch später einkaufen können."
+        ],
+        [
+          47,
+          "Der Markt am Samstag fällt künftig weg.",
+          false,
+          "Der Nachtmarkt ergänzt den Wochenmarkt."
+        ],
+        [
+          48,
+          "Der Verkauf beginnt um achtzehn Uhr.",
+          false,
+          "Die Öffnung wurde auf siebzehn Uhr vorgezogen."
+        ],
+        [
+          49,
+          "Der Nachtmarkt findet am Hafen statt.",
+          true,
+          "Der Kirchplatz wäre für die Anwohner zu laut."
+        ],
+        [
+          50,
+          "Es werden auch selbst gemachte Gegenstände angeboten.",
+          true,
+          "Künstler bringen ihre Keramik mit."
+        ],
+        [
+          51,
+          "Frau Vogt empfiehlt eine Picknickdecke.",
+          true,
+          "Es gibt noch nicht genug Sitzplätze."
+        ],
+        [
+          52,
+          "Kinder können auf Ponys reiten.",
+          false,
+          "Das Reiten wurde abgesagt."
+        ],
+        [
+          53,
+          "Man kann direkt vor dem Markt aussteigen.",
+          false,
+          "Ab der Brücke muss man ein Stück laufen."
+        ],
+        [
+          54,
+          "Der Markt kann auch bei Regen stattfinden.",
+          true,
+          "Die Halle bietet Schutz."
+        ],
+        [
+          55,
+          "Die Termine für das kommende Frühjahr stehen schon fest.",
+          false,
+          "Die Fortsetzung ist noch ungewiss."
+        ]
+      ],
+      "review": {
+        "46": {
+          "quote": "Ein paar Kunden haben uns deshalb um längere Öffnungszeiten gebeten",
+          "ru": {
+            "statement": "Покупатели хотели, чтобы у них было больше времени на покупки.",
+            "quote": "Поэтому несколько покупателей попросили нас продлить часы работы.",
+            "explanation": "Работающие люди хотели иметь возможность делать покупки и позже."
+          },
+          "en": {
+            "statement": "Customers wanted more time to shop.",
+            "quote": "So a few customers asked us to extend our opening hours.",
+            "explanation": "People with jobs wanted to be able to shop later too."
+          }
+        },
+        "47": {
+          "quote": "samstags bleibt alles beim Alten",
+          "ru": {
+            "statement": "Субботнего рынка больше не будет.",
+            "quote": "По субботам всё останется как прежде.",
+            "explanation": "Ночной рынок дополняет еженедельный субботний рынок."
+          },
+          "en": {
+            "statement": "The Saturday market will be discontinued.",
+            "quote": "Everything will stay the same on Saturdays.",
+            "explanation": "The night market is in addition to the weekly market."
+          }
+        },
+        "48": {
+          "quote": "Deshalb geht es bereits um fünf los",
+          "ru": {
+            "statement": "Торговля начинается в 18 часов.",
+            "quote": "Поэтому мы начинаем уже в пять.",
+            "explanation": "Время открытия перенесли на 17 часов."
+          },
+          "en": {
+            "statement": "Sales start at 6 pm.",
+            "quote": "That's why we start as early as five.",
+            "explanation": "Opening time was brought forward to 5 pm."
+          }
+        },
+        "49": {
+          "quote": "Wir ziehen für den Abend auf den Parkplatz am Hafen",
+          "ru": {
+            "statement": "Ночной рынок проходит в порту.",
+            "quote": "На вечер мы перебираемся на парковку у порта.",
+            "explanation": "На площади перед церковью шум мешал бы местным жителям."
+          },
+          "en": {
+            "statement": "The night market takes place at the harbour.",
+            "quote": "We're moving to the car park by the harbour for the evening.",
+            "explanation": "A market in the church square would be too noisy for residents."
+          }
+        },
+        "50": {
+          "quote": "Auch einige Künstler verkaufen ihre Arbeiten",
+          "ru": {
+            "statement": "В продаже есть и изделия ручной работы.",
+            "quote": "Несколько мастеров тоже продают свои работы.",
+            "explanation": "Мастера привозят собственную керамику."
+          },
+          "en": {
+            "statement": "Handmade items are also on sale.",
+            "quote": "Some artists also sell their work.",
+            "explanation": "The artists bring their own pottery."
+          }
+        },
+        "51": {
+          "quote": "Bringen Sie am besten eine Decke mit",
+          "ru": {
+            "statement": "Госпожа Фогт советует взять плед для пикника.",
+            "quote": "Лучше всего возьмите с собой плед.",
+            "explanation": "Мест для сидения пока не хватает."
+          },
+          "en": {
+            "statement": "Ms Vogt recommends bringing a picnic blanket.",
+            "quote": "It's best to bring a blanket.",
+            "explanation": "There isn't enough seating yet."
+          }
+        },
+        "52": {
+          "quote": "Das geplante Ponyreiten mussten wir leider absagen",
+          "ru": {
+            "statement": "Дети смогут покататься на пони.",
+            "quote": "К сожалению, запланированное катание на пони пришлось отменить.",
+            "explanation": "Катание на пони отменили."
+          },
+          "en": {
+            "statement": "Children can ride ponies.",
+            "quote": "Unfortunately, we had to cancel the planned pony rides.",
+            "explanation": "The rides have been cancelled."
+          }
+        },
+        "53": {
+          "quote": "Von dort sind es noch fünf Minuten zu Fuß",
+          "ru": {
+            "statement": "Из автобуса можно выйти прямо перед рынком.",
+            "quote": "Оттуда ещё пять минут пешком.",
+            "explanation": "От моста нужно немного пройти пешком."
+          },
+          "en": {
+            "statement": "You can get off the bus right outside the market.",
+            "quote": "It's another five minutes on foot from there.",
+            "explanation": "You have to walk a short distance from the bridge."
+          }
+        },
+        "54": {
+          "quote": "Bei schlechtem Wetter dürfen wir in die alte Fischhalle",
+          "ru": {
+            "statement": "Рынок может работать и в дождь.",
+            "quote": "В плохую погоду нам разрешают перейти в старый рыбный павильон.",
+            "explanation": "В павильоне можно укрыться от дождя."
+          },
+          "en": {
+            "statement": "The market can take place even when it rains.",
+            "quote": "In bad weather we can use the old fish market hall.",
+            "explanation": "The hall provides shelter."
+          }
+        },
+        "55": {
+          "quote": "Ob wir im Frühjahr weitermachen, ist noch offen",
+          "ru": {
+            "statement": "Даты на будущую весну уже определены.",
+            "quote": "Будем ли мы продолжать весной, пока неизвестно.",
+            "explanation": "Пока неясно, продолжит ли рынок работу."
+          },
+          "en": {
+            "statement": "The dates for next spring have already been set.",
+            "quote": "It's still an open question whether we'll continue in the spring.",
+            "explanation": "The future of the market is still uncertain."
+          }
+        }
+      }
+    },
+    {
+      "clips": [
+        {
+          "number": 56,
+          "lines": [
+            [
+              "Markus",
+              "Gute Nachrichten für alle Radfahrer! Die Arbeiten an der Südbrücke sind früher fertig als geplant. Ab heute Abend dürfen Fahrräder wieder über die Brücke. Für Autos bleibt sie noch bis Montag gesperrt."
+            ]
+          ],
+          "effect": "radio",
+          "context": "Sie hören das Lokalradio.",
+          "musicStart": 10
+        },
+        {
+          "number": 57,
+          "lines": [
+            [
+              "Amelie",
+              "Liebe Fahrgäste, der Zug nach Erfurt wird in Weimar geteilt. Nur die vorderen Wagen fahren weiter nach Erfurt. Bitte beachten Sie die Anzeigen an den Türen."
+            ]
+          ],
+          "effect": "station",
+          "context": "Sie hören eine Durchsage am Bahnsteig."
+        },
+        {
+          "number": 58,
+          "lines": [
+            [
+              "Amelie",
+              "Sollen wir die Rechnung teilen? Ich habe ja nur einen Tee getrunken."
+            ],
+            [
+              "Markus",
+              "Lass mal, heute lade ich dich ein. Du hast mir gestern so beim Umzug geholfen."
+            ],
+            [
+              "Amelie",
+              "Das ist aber nett. Vielen Dank!"
+            ]
+          ],
+          "effect": "cafe",
+          "context": "Sie hören zwei Gäste im Café."
+        },
+        {
+          "number": 59,
+          "lines": [
+            [
+              "Markus",
+              "Eine kurze Mitteilung an alle Mannschaften. Der Beginn des Endspiels verschiebt sich um eine halbe Stunde. Wir starten um halb vier statt um drei. Bitte kommen Sie zehn Minuten vorher zum Spielfeld."
+            ]
+          ],
+          "effect": "loudspeaker",
+          "context": "Sie sind bei einem Sportfest."
+        },
+        {
+          "number": 60,
+          "lines": [
+            [
+              "Amelie",
+              "Guten Tag, hier ist Frau Klein von der Musikschule. Ihr Klavierlehrer ist leider krank. Die Stunde am Mittwoch muss ausfallen. Als Ersatz bieten wir Ihnen Freitag um vier an. Bitte melden Sie sich kurz bei uns."
+            ]
+          ],
+          "effect": "phone",
+          "context": "Sie hören eine Nachricht von der Musikschule."
+        }
+      ],
+      "questions": [
+        [
+          56,
+          "Radfahrer können die Brücke früher nutzen als Autofahrer.",
+          true,
+          "Autos müssen bis Montag warten."
+        ],
+        [
+          57,
+          "Für Erfurt sollen Sie hinten einsteigen.",
+          false,
+          "Nur der vordere Zugteil erreicht Erfurt."
+        ],
+        [
+          58,
+          "Der Mann möchte für beide bezahlen.",
+          true,
+          "Er bedankt sich mit einer Einladung."
+        ],
+        [
+          59,
+          "Das Endspiel beginnt um fünfzehn Uhr.",
+          false,
+          "Halb vier bedeutet fünfzehn Uhr dreißig."
+        ],
+        [
+          60,
+          "Die Musikschule schlägt einen anderen Termin vor.",
+          true,
+          "Am Freitag kann die Stunde nachgeholt werden."
+        ]
+      ],
+      "review": {
+        "56": {
+          "quote": "Ab heute Abend dürfen Fahrräder wieder über die Brücke",
+          "ru": {
+            "statement": "Велосипедистам откроют проезд по мосту раньше, чем автомобилистам.",
+            "quote": "С сегодняшнего вечера по мосту снова можно ездить на велосипеде.",
+            "explanation": "Автомобилистам придётся ждать до понедельника."
+          },
+          "en": {
+            "statement": "Cyclists can use the bridge sooner than drivers.",
+            "quote": "Bicycles will be allowed back on the bridge from this evening.",
+            "explanation": "Drivers have to wait until Monday."
+          }
+        },
+        "57": {
+          "quote": "Nur die vorderen Wagen fahren weiter nach Erfurt",
+          "ru": {
+            "statement": "Если вы едете в Эрфурт, садитесь в задние вагоны.",
+            "quote": "Дальше до Эрфурта идут только передние вагоны.",
+            "explanation": "В Эрфурт прибудет только передняя часть поезда."
+          },
+          "en": {
+            "statement": "You should board at the back for Erfurt.",
+            "quote": "Only the front carriages continue to Erfurt.",
+            "explanation": "Only the front part of the train reaches Erfurt."
+          }
+        },
+        "58": {
+          "quote": "heute lade ich dich ein",
+          "ru": {
+            "statement": "Мужчина хочет заплатить за двоих.",
+            "quote": "Сегодня я тебя угощаю.",
+            "explanation": "Так он благодарит собеседницу за помощь."
+          },
+          "en": {
+            "statement": "The man wants to pay for both of them.",
+            "quote": "It's my treat today.",
+            "explanation": "He offers to pay as a way of saying thank you."
+          }
+        },
+        "59": {
+          "quote": "Wir starten um halb vier statt um drei",
+          "ru": {
+            "statement": "Финальный матч начинается в 15 часов.",
+            "quote": "Мы начнём в половине четвёртого вместо трёх.",
+            "explanation": "Немецкое «halb vier» означает половину четвёртого, то есть 15 часов 30 минут."
+          },
+          "en": {
+            "statement": "The final starts at 3 pm.",
+            "quote": "We'll start at half past three instead of three.",
+            "explanation": "The German expression “halb vier” means half past three."
+          }
+        },
+        "60": {
+          "quote": "Als Ersatz bieten wir Ihnen Freitag um vier an",
+          "ru": {
+            "statement": "Музыкальная школа предлагает другое время занятия.",
+            "quote": "Взамен предлагаем вам пятницу в четыре.",
+            "explanation": "Пропущенное занятие можно будет провести в пятницу."
+          },
+          "en": {
+            "statement": "The music school suggests a different lesson time.",
+            "quote": "We can offer you Friday at four instead.",
+            "explanation": "The missed lesson can be made up on Friday."
+          }
+        }
+      }
+    }
+  ]
+}

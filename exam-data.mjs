@@ -113,3 +113,26 @@ Mit freundlichen Grüßen
 Nora Berg`;
 export const bank = ['ausstellen','beginnt','damit','deshalb','falls','für','gegen','nämlich','noch','ob','seit','statt','Voraus','wegen','zum'];
 export const keys = ['bacabcacba', 'fibhjeodam'];
+
+export const readingNotes = [
+  'Mit der Nummer aus der E-Mail kann man das Fach „rund um die Uhr“ öffnen, also auch nach 18 Uhr.',
+  'Die Gäste arbeiten selbst unter Anleitung. Man kann das Gerät nicht einfach zur Reparatur abgeben.',
+  'Die Kinder untersuchen Tiere und Wasser am Teich. Der Unterricht findet draußen statt.',
+  'Die Familien leihen sich Geräte gegenseitig aus. „Zurückbringen“ zeigt, dass niemand sie kauft.',
+  'Der Bus wartet bis zum Ende des Stücks. Die Gäste müssen das Theater nicht mehr früher verlassen.',
+  'Die Gemeinde suchte einen Händler. Nach sechs Monaten hatte sich immer noch niemand gemeldet.',
+  '„Ein Eingang ohne Stufen“ bedeutet, dass man keine Treppe steigen muss. Die Küche musste dagegen erneuert werden.',
+  '„Alle, die im Dorf wohnen“ schließt auch Menschen ein, die kein Geld in den Laden investiert haben.',
+  'Erst mit Nudeln, Reis und Waschmittel stieg der Umsatz. Das Sortiment wurde größer.',
+  'Die Nachbarn haben schon Bänke angeboten. Die Gemeinde muss noch entscheiden, ob Musikabende erlaubt sind.',
+  'Entscheidend ist der Kindersitz am Rad für Erwachsene. Die Tochter muss nicht selbst fahren.',
+  '„Ohne Fleisch und Fisch“ bedeutet vegetarisch. Der Kurs beginnt erst um 19 Uhr.',
+  'Die Tierpension betreut Hunde im Urlaub. In der Hundeschule müssen die Besitzer selbst dabei sein.',
+  'Beim Lernstudio ist nur die erste Stunde kostenlos. Das kostenlose Sprachcafé bietet keinen Onlinekurs an.',
+  'In der Medienwerkstatt übt man samstags mit dem eigenen Handy. Das Fotohaus druckt Bilder nur aus.',
+  'Sechs Wochen reichen für die bezahlte Aushilfe. Er hat auch das nötige eigene Fahrrad.',
+  '45 Gäste passen in den Saal für 60 Personen. In der Küche kann man selbst Essen vorbereiten.',
+  'Der Lieferdienst bringt am Wochenende Brötchen bis vor die Haustür. Man muss bis Freitag bestellen.',
+  'Das Festival sucht Helfer für die Gästebetreuung. Es gibt keinen Filmkurs für Kinder.',
+  'Im Sprachcafé können Erwachsene Deutsch sprechen, während jemand auf die Kinder aufpasst.',
+];

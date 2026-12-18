@@ -7,7 +7,7 @@ export const choiceFiles = {
   'practice-1': 'data/language-elements/language-elements-part-1.json',
 };
 export const writingFile = 'data/writing/writing.json';
-export const listeningExamFiles = [1, 2, 3, 4, 5].map(number => `data/listening/exam-${number}.json`);
+export const listeningExamFiles = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10].map(number => `data/listening/exam-${number}.json`);
 export const listeningAudioFiles = listeningExamFiles.flatMap(file =>
   [1, 2, 3].map(part => file.replace('.json', `-part-${part}.webm`)));
 export const speakingFiles = [

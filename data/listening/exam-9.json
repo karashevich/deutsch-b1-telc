@@ -1,0 +1,603 @@
+{
+  "id": "exam-9",
+  "parts": [
+    {
+      "clips": [
+        {
+          "number": 41,
+          "lines": [
+            [
+              "Amelie",
+              "Als Kind wollte ich unbedingt einen Hund haben. Meine Eltern waren dagegen. Heute habe ich einen großen Garten und genug Platz, aber mein Mann verträgt leider keine Hundehaare. Also bleibt der Wunsch wohl ein Traum."
+            ]
+          ]
+        },
+        {
+          "number": 42,
+          "lines": [
+            [
+              "Markus",
+              "Ich bin viel auf Geschäftsreisen. Früher habe ich meine Katze in eine Pension gebracht. Dort war sie immer sehr nervös. Jetzt kommt mein Nachbar zweimal am Tag zum Füttern. So kann sie in ihrer gewohnten Umgebung bleiben."
+            ]
+          ]
+        },
+        {
+          "number": 43,
+          "lines": [
+            [
+              "Amelie",
+              "Mein Sohn wollte unbedingt Kaninchen. Ich habe gedacht, nach zwei Wochen muss ich mich allein um alles kümmern. Aber er macht den Stall immer noch selbst sauber, sogar bevor er morgens zur Schule geht."
+            ]
+          ]
+        },
+        {
+          "number": 44,
+          "lines": [
+            [
+              "Markus",
+              "Eigentlich wollte ich nur einmal im Tierheim aushelfen. Dann habe ich dort den alten Bruno kennengelernt. Er geht nicht mehr so schnell und das passt gut zu mir. Seit März wohnt er bei mir."
+            ]
+          ]
+        },
+        {
+          "number": 45,
+          "lines": [
+            [
+              "Amelie",
+              "Unser Hund hat früher immer gebellt, wenn es an der Tür geklingelt hat. Wir waren mit ihm in einer Hundeschule. Inzwischen bleibt er ruhig auf seiner Decke liegen, auch wenn fremde Leute kommen."
+            ]
+          ]
+        }
+      ],
+      "questions": [
+        [
+          41,
+          "Die Frau hat sich inzwischen einen Hund gekauft.",
+          false,
+          "Wegen der Unverträglichkeit ihres Mannes hat sie keinen Hund."
+        ],
+        [
+          42,
+          "Während der Reisen wird die Katze zu Hause versorgt.",
+          true,
+          "Der Nachbar kümmert sich um das Futter."
+        ],
+        [
+          43,
+          "Die Mutter muss den Stall allein reinigen.",
+          false,
+          "Der Sohn übernimmt diese Aufgabe weiterhin."
+        ],
+        [
+          44,
+          "Der Mann hat ein älteres Tier aufgenommen.",
+          true,
+          "Bruno ist aus dem Tierheim zu ihm gezogen."
+        ],
+        [
+          45,
+          "Das Verhalten des Hundes hat sich verbessert.",
+          true,
+          "Er bellt bei Besuch nicht mehr."
+        ]
+      ],
+      "review": {
+        "41": {
+          "quote": "mein Mann verträgt leider keine Hundehaare",
+          "ru": {
+            "statement": "Женщина уже купила собаку.",
+            "quote": "Мой муж, к сожалению, не переносит собачью шерсть.",
+            "explanation": "Из-за этого мечта пока не сбылась."
+          },
+          "en": {
+            "statement": "The woman has bought a dog.",
+            "quote": "Unfortunately my husband cannot tolerate dog hair.",
+            "explanation": "This has kept her from getting one."
+          }
+        },
+        "42": {
+          "quote": "kommt mein Nachbar zweimal am Tag zum Füttern",
+          "ru": {
+            "statement": "Во время поездок за кошкой ухаживают дома.",
+            "quote": "Сосед приходит кормить её дважды в день.",
+            "explanation": "Её кормит сосед."
+          },
+          "en": {
+            "statement": "The cat is cared for at home during trips.",
+            "quote": "My neighbor comes to feed her twice a day.",
+            "explanation": "The neighbor takes care of feeding her."
+          }
+        },
+        "43": {
+          "quote": "er macht den Stall immer noch selbst sauber",
+          "ru": {
+            "statement": "Мать должна сама убирать клетку.",
+            "quote": "Он до сих пор сам чистит клетку.",
+            "explanation": "Этим по-прежнему занимается сын."
+          },
+          "en": {
+            "statement": "The mother must clean the hutch alone.",
+            "quote": "He still cleans the hutch himself.",
+            "explanation": "Her son still does it."
+          }
+        },
+        "44": {
+          "quote": "Seit März wohnt er bei mir",
+          "ru": {
+            "statement": "Мужчина взял пожилое животное.",
+            "quote": "С марта он живёт у меня.",
+            "explanation": "Бруно переехал к нему из приюта."
+          },
+          "en": {
+            "statement": "The man adopted an older animal.",
+            "quote": "He has lived with me since March.",
+            "explanation": "Bruno moved in from the shelter."
+          }
+        },
+        "45": {
+          "quote": "bleibt er ruhig auf seiner Decke liegen",
+          "ru": {
+            "statement": "Поведение собаки улучшилось.",
+            "quote": "Он спокойно остаётся на своей подстилке.",
+            "explanation": "Он больше не лает на гостей."
+          },
+          "en": {
+            "statement": "The dog’s behavior has improved.",
+            "quote": "He stays calmly on his blanket.",
+            "explanation": "He no longer barks at visitors."
+          }
+        }
+      },
+      "intro": "Fünf Personen erzählen von ihren Erfahrungen mit Haustieren."
+    },
+    {
+      "clips": [
+        {
+          "lines": [
+            [
+              "Amelie",
+              "Herr Beck, Sie arbeiten in einer Werkstatt, in der Jugendliche alte Fahrräder reparieren. Ist das ein Schulprojekt?"
+            ],
+            [
+              "Markus",
+              "Nicht ganz. Wir gehören zu einem Sportverein. Die Schule nebenan stellt uns nur den Keller zur Verfügung."
+            ],
+            [
+              "Amelie",
+              "Wie hat alles angefangen?"
+            ],
+            [
+              "Markus",
+              "Vor fünf Jahren planten wir eine Radtour. Einige Jugendliche hatten kein eigenes Fahrrad. Also fragten wir im Viertel nach alten Rädern und machten sie gemeinsam wieder fit."
+            ],
+            [
+              "Amelie",
+              "Bekommen Sie noch immer Fahrräder geschenkt?"
+            ],
+            [
+              "Markus",
+              "Ja, sogar zu viele. Im Moment können wir keine weiteren Räder annehmen, weil unser Lager voll ist. Ersatzteile nehmen wir aber gern."
+            ],
+            [
+              "Amelie",
+              "Ab welchem Alter darf man bei Ihnen mitmachen?"
+            ],
+            [
+              "Markus",
+              "Normalerweise ab vierzehn. In Begleitung eines Elternteils dürfen auch Zwölfjährige kommen. Für sie haben wir besonders leichtes Werkzeug."
+            ],
+            [
+              "Amelie",
+              "Brauchen die Jugendlichen schon Erfahrung?"
+            ],
+            [
+              "Markus",
+              "Überhaupt nicht. Wir zeigen zuerst, wie man einen Reifen wechselt. Später kümmern wir uns um die Bremsen und die Beleuchtung."
+            ],
+            [
+              "Amelie",
+              "Wer hilft Ihnen beim Unterricht?"
+            ],
+            [
+              "Markus",
+              "Unter der Woche arbeite ich meistens allein. Samstags kommt eine Mechanikerin dazu. Sie kennt sich besonders gut mit alten Modellen aus."
+            ],
+            [
+              "Amelie",
+              "Darf man das fertige Rad dann behalten?"
+            ],
+            [
+              "Markus",
+              "Wer mindestens sechs Nachmittage mitgearbeitet hat, darf sich eins aussuchen. Bezahlen muss man dafür nichts. Die übrigen Räder verkaufen wir beim Sommerfest."
+            ],
+            [
+              "Amelie",
+              "Und was machen Sie mit dem Geld vom Fest?"
+            ],
+            [
+              "Markus",
+              "Letztes Jahr haben wir davon neue Werkzeuge gekauft. Diesmal sparen wir für einen Anhänger, damit wir die Räder leichter transportieren können."
+            ],
+            [
+              "Amelie",
+              "Gibt es wieder eine gemeinsame Tour?"
+            ],
+            [
+              "Markus",
+              "Natürlich. Wir wollten eigentlich ans Meer, aber dafür reicht ein Wochenende nicht. Jetzt geht es zu einem See in der Nähe. Dort übernachten wir auf dem Campingplatz."
+            ],
+            [
+              "Amelie",
+              "Wie kann ich mich anmelden?"
+            ],
+            [
+              "Markus",
+              "Für die Tour brauchen wir eine schriftliche Anmeldung. Für die Werkstatt kommen Sie einfach vorbei. Am besten gleich nach der Schule, dann ist noch nicht so viel los."
+            ]
+          ]
+        }
+      ],
+      "questions": [
+        [
+          46,
+          "Die Werkstatt wird von der Schule geleitet.",
+          false,
+          "Der Verein betreibt sie, die Schule bietet den Raum."
+        ],
+        [
+          47,
+          "Für einen Ausflug fehlten Fahrräder.",
+          true,
+          "Einige Teilnehmer hatten kein Rad."
+        ],
+        [
+          48,
+          "Zurzeit sucht die Werkstatt dringend weitere Fahrräder.",
+          false,
+          "Für zusätzliche Räder ist kein Platz."
+        ],
+        [
+          49,
+          "Mit einem Elternteil kann man schon mit zwölf teilnehmen.",
+          true,
+          "Für begleitete Kinder gilt eine Ausnahme."
+        ],
+        [
+          50,
+          "Am Anfang lernen die Teilnehmer, das Licht zu reparieren.",
+          false,
+          "Die Beleuchtung kommt erst später dran."
+        ],
+        [
+          51,
+          "Am Wochenende erhält Herr Beck Unterstützung.",
+          true,
+          "Die Mechanikerin hilft samstags."
+        ],
+        [
+          52,
+          "Nach ausreichender Mitarbeit bekommt man ein Rad kostenlos.",
+          true,
+          "Sechs Nachmittage sind die Voraussetzung."
+        ],
+        [
+          53,
+          "Dieses Jahr ist das Geld für Werkzeug bestimmt.",
+          false,
+          "Werkzeug wurde im Vorjahr gekauft."
+        ],
+        [
+          54,
+          "Die nächste Fahrt führt ans Meer.",
+          false,
+          "Wegen der kurzen Zeit geht es an einen See."
+        ],
+        [
+          55,
+          "Man kann die Werkstatt spontan besuchen.",
+          true,
+          "Nur für die Fahrt muss man sich anmelden."
+        ]
+      ],
+      "review": {
+        "46": {
+          "quote": "Wir gehören zu einem Sportverein",
+          "ru": {
+            "statement": "Школа руководит мастерской.",
+            "quote": "Мы относимся к спортивному клубу.",
+            "explanation": "Клуб управляет мастерской, школа даёт помещение."
+          },
+          "en": {
+            "statement": "The school runs the workshop.",
+            "quote": "We belong to a sports club.",
+            "explanation": "The club runs it. The school provides the space."
+          }
+        },
+        "47": {
+          "quote": "Einige Jugendliche hatten kein eigenes Fahrrad",
+          "ru": {
+            "statement": "Для поездки не хватало велосипедов.",
+            "quote": "У некоторых подростков не было своего велосипеда.",
+            "explanation": "Некоторым участникам требовался велосипед."
+          },
+          "en": {
+            "statement": "There were not enough bicycles for a trip.",
+            "quote": "Some teenagers had no bicycle of their own.",
+            "explanation": "Some participants needed bikes."
+          }
+        },
+        "48": {
+          "quote": "Im Moment können wir keine weiteren Räder annehmen",
+          "ru": {
+            "statement": "Мастерская срочно ищет ещё велосипеды.",
+            "quote": "Сейчас мы не можем принять больше велосипедов.",
+            "explanation": "На складе нет места."
+          },
+          "en": {
+            "statement": "The workshop urgently needs more bicycles.",
+            "quote": "We cannot accept any more bikes right now.",
+            "explanation": "The storage area is full."
+          }
+        },
+        "49": {
+          "quote": "In Begleitung eines Elternteils dürfen auch Zwölfjährige kommen",
+          "ru": {
+            "statement": "С родителем можно участвовать с двенадцати лет.",
+            "quote": "С одним из родителей могут приходить и двенадцатилетние.",
+            "explanation": "Для детей с родителями есть исключение."
+          },
+          "en": {
+            "statement": "With a parent you can join at twelve.",
+            "quote": "Twelve-year-olds may also come with a parent.",
+            "explanation": "There is an exception for accompanied children."
+          }
+        },
+        "50": {
+          "quote": "Wir zeigen zuerst, wie man einen Reifen wechselt",
+          "ru": {
+            "statement": "Сначала участников учат чинить освещение.",
+            "quote": "Сначала мы показываем, как менять шину.",
+            "explanation": "Освещением занимаются позже."
+          },
+          "en": {
+            "statement": "Participants learn to fix lights first.",
+            "quote": "We start by showing how to change a tire.",
+            "explanation": "Lights come later."
+          }
+        },
+        "51": {
+          "quote": "Samstags kommt eine Mechanikerin dazu",
+          "ru": {
+            "statement": "В выходные господину Беку помогают.",
+            "quote": "По субботам приходит женщина-механик.",
+            "explanation": "Механик помогает по субботам."
+          },
+          "en": {
+            "statement": "Mr Beck gets help on weekends.",
+            "quote": "A mechanic joins us on Saturdays.",
+            "explanation": "She helps on Saturdays."
+          }
+        },
+        "52": {
+          "quote": "Bezahlen muss man dafür nichts",
+          "ru": {
+            "statement": "Если достаточно поработать, велосипед можно получить бесплатно.",
+            "quote": "Платить за него не нужно.",
+            "explanation": "Нужно отработать шесть смен после обеда."
+          },
+          "en": {
+            "statement": "You get a free bike after helping enough.",
+            "quote": "You do not have to pay for it.",
+            "explanation": "You need to help for six afternoons."
+          }
+        },
+        "53": {
+          "quote": "sparen wir für einen Anhänger",
+          "ru": {
+            "statement": "В этом году деньги пойдут на инструменты.",
+            "quote": "Мы копим на прицеп.",
+            "explanation": "Инструменты купили в прошлом году."
+          },
+          "en": {
+            "statement": "This year the money is for tools.",
+            "quote": "We are saving for a trailer.",
+            "explanation": "Tools were bought last year."
+          }
+        },
+        "54": {
+          "quote": "Jetzt geht es zu einem See in der Nähe",
+          "ru": {
+            "statement": "Следующая поездка будет к морю.",
+            "quote": "Теперь мы едем на соседнее озеро.",
+            "explanation": "Из-за нехватки времени выбрали озеро."
+          },
+          "en": {
+            "statement": "The next trip goes to the seaside.",
+            "quote": "Now we are going to a nearby lake.",
+            "explanation": "They chose the lake because of limited time."
+          }
+        },
+        "55": {
+          "quote": "Für die Werkstatt kommen Sie einfach vorbei",
+          "ru": {
+            "statement": "В мастерскую можно прийти без записи.",
+            "quote": "В мастерскую просто приходите.",
+            "explanation": "Записываться нужно только на поездку."
+          },
+          "en": {
+            "statement": "You can drop in at the workshop.",
+            "quote": "Just come by for the workshop.",
+            "explanation": "Only the trip requires registration."
+          }
+        }
+      }
+    },
+    {
+      "clips": [
+        {
+          "number": 56,
+          "lines": [
+            [
+              "Amelie",
+              "Liebe Messegäste, der Vortrag zum Thema Energiesparen beginnt wie geplant um vierzehn Uhr. Wegen der großen Nachfrage wechseln wir von Raum drei in den großen Saal. Folgen Sie bitte den grünen Schildern."
+            ]
+          ],
+          "effect": "loudspeaker",
+          "context": "Sie befinden sich in einer Messehalle."
+        },
+        {
+          "number": 57,
+          "lines": [
+            [
+              "Markus",
+              "Entschuldigung, könnte ich mit Karte zahlen?"
+            ],
+            [
+              "Amelie",
+              "Unser Gerät ist leider kaputt. Heute geht es nur bar. Gleich nebenan ist ein Geldautomat."
+            ],
+            [
+              "Markus",
+              "Dann hole ich schnell Geld. Meine Frau wartet hier."
+            ]
+          ],
+          "effect": "cafe",
+          "context": "Sie hören ein Gespräch in einem Restaurant."
+        },
+        {
+          "number": 58,
+          "lines": [
+            [
+              "Amelie",
+              "Guten Tag, hier spricht Frau Roth vom Reisebüro. Ihre Unterlagen sind eingetroffen. Wir schicken sie Ihnen heute noch mit der Post. Sie brauchen also nicht extra in unser Büro zu kommen. Gute Reise!"
+            ]
+          ],
+          "effect": "phone",
+          "context": "Sie hören eine Nachricht vom Reisebüro."
+        },
+        {
+          "number": 59,
+          "lines": [
+            [
+              "Markus",
+              "Sehr geehrte Fahrgäste, in wenigen Minuten erreichen wir Köln Hauptbahnhof. Der Anschlusszug nach Aachen wartet heute auf uns. Sie haben zum Umsteigen zwölf Minuten Zeit. Bitte denken Sie an Ihr Gepäck."
+            ]
+          ],
+          "effect": "station",
+          "context": "Sie sitzen im Zug und hören eine Ansage."
+        },
+        {
+          "number": 60,
+          "lines": [
+            [
+              "Amelie",
+              "Auf der Autobahn Richtung Süden hat sich der Stau nach einem Unfall aufgelöst. Dafür ist in der Innenstadt heute viel los. Meiden Sie wegen des Straßenfestes den Bereich um den Dom. Nutzen Sie am besten die Straßenbahn."
+            ]
+          ],
+          "effect": "radio",
+          "context": "Sie hören die Verkehrsmeldungen.",
+          "musicStart": 9
+        }
+      ],
+      "questions": [
+        [
+          56,
+          "Der Vortrag findet in einem anderen Raum statt.",
+          true,
+          "Die Uhrzeit bleibt gleich, der Ort ändert sich."
+        ],
+        [
+          57,
+          "Der Gast kann mit Karte bezahlen.",
+          false,
+          "Das Gerät funktioniert nicht."
+        ],
+        [
+          58,
+          "Sie müssen die Unterlagen im Reisebüro abholen.",
+          false,
+          "Das Büro verschickt sie per Post."
+        ],
+        [
+          59,
+          "Sie können den Anschluss nach Aachen noch erreichen.",
+          true,
+          "Der Anschlusszug wartet."
+        ],
+        [
+          60,
+          "Auf der Autobahn Richtung Süden stehen die Autos noch im Stau.",
+          false,
+          "Der Stau ist vorbei. Probleme gibt es in der Stadt."
+        ]
+      ],
+      "review": {
+        "56": {
+          "quote": "wechseln wir von Raum drei in den großen Saal",
+          "ru": {
+            "statement": "Лекция пройдёт в другом помещении.",
+            "quote": "Мы переходим из третьей аудитории в большой зал.",
+            "explanation": "Время прежнее, место изменилось."
+          },
+          "en": {
+            "statement": "The talk will be in a different room.",
+            "quote": "We are moving from room three to the main hall.",
+            "explanation": "The time stays the same but the venue changes."
+          }
+        },
+        "57": {
+          "quote": "Heute geht es nur bar",
+          "ru": {
+            "statement": "Гость может заплатить картой.",
+            "quote": "Сегодня только наличными.",
+            "explanation": "Терминал сломан."
+          },
+          "en": {
+            "statement": "The guest can pay by card.",
+            "quote": "Today it is cash only.",
+            "explanation": "The card reader is broken."
+          }
+        },
+        "58": {
+          "quote": "Wir schicken sie Ihnen heute noch mit der Post",
+          "ru": {
+            "statement": "Документы нужно забрать в турагентстве.",
+            "quote": "Мы отправим их вам по почте ещё сегодня.",
+            "explanation": "Агентство пришлёт их по почте."
+          },
+          "en": {
+            "statement": "You must collect the documents at the travel agency.",
+            "quote": "We will mail them to you today.",
+            "explanation": "The agency is mailing them."
+          }
+        },
+        "59": {
+          "quote": "Der Anschlusszug nach Aachen wartet heute auf uns.",
+          "ru": {
+            "statement": "Вы ещё успеваете на поезд в Ахен.",
+            "quote": "Сегодня поезд в Ахен нас дождётся.",
+            "explanation": "Поезд ждёт пассажиров."
+          },
+          "en": {
+            "statement": "You can still catch the connection to Aachen.",
+            "quote": "The connecting train to Aachen is waiting for us today.",
+            "explanation": "The connecting train is waiting."
+          }
+        },
+        "60": {
+          "quote": "Auf der Autobahn Richtung Süden hat sich der Stau nach einem Unfall aufgelöst.",
+          "ru": {
+            "statement": "На автобане в южном направлении всё ещё пробка.",
+            "quote": "На автобане в южном направлении пробка после аварии рассосалась.",
+            "explanation": "Пробка уже рассосалась, сложности в городе."
+          },
+          "en": {
+            "statement": "Traffic is still backed up on the southbound motorway.",
+            "quote": "The traffic jam after an accident on the southbound motorway has cleared.",
+            "explanation": "The jam has cleared. The problems are in town."
+          }
+        }
+      }
+    }
+  ]
+}

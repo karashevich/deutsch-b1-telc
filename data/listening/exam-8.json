@@ -1,0 +1,603 @@
+{
+  "id": "exam-8",
+  "parts": [
+    {
+      "clips": [
+        {
+          "number": 41,
+          "lines": [
+            [
+              "Amelie",
+              "In der Schule habe ich jahrelang Französisch gelernt. Als ich dann zum ersten Mal in Paris war, habe ich kaum etwas verstanden. Jetzt höre ich jeden Morgen französische Nachrichten, auch wenn ich nur zehn Minuten Zeit habe."
+            ]
+          ]
+        },
+        {
+          "number": 42,
+          "lines": [
+            [
+              "Markus",
+              "Ich hatte eine App auf dem Handy, aber die vielen Erinnerungen haben mich gestört. Seit kurzem schreibe ich neue Wörter wieder auf kleine Karten. Die nehme ich mit in den Bus und übe unterwegs."
+            ]
+          ]
+        },
+        {
+          "number": 43,
+          "lines": [
+            [
+              "Amelie",
+              "Meine Freundin aus Spanien will ihr Deutsch verbessern. Also treffen wir uns am Mittwoch im Park. Eine halbe Stunde sprechen wir Deutsch, danach Spanisch. So lernen wir beide etwas und haben viel Spaß dabei."
+            ]
+          ]
+        },
+        {
+          "number": 44,
+          "lines": [
+            [
+              "Markus",
+              "Ich habe einen Italienischkurs im Internet gebucht. Eigentlich dachte ich, dass ich abends besser lernen kann. Aber da bin ich oft müde. Am liebsten übe ich vor dem Frühstück, wenn die Wohnung noch ruhig ist."
+            ]
+          ]
+        },
+        {
+          "number": 45,
+          "lines": [
+            [
+              "Amelie",
+              "In meiner alten Gruppe hat der Lehrer jeden Fehler sofort verbessert. Da habe ich mich irgendwann gar nicht mehr gemeldet. Meine neue Lehrerin lässt mich erst einmal ausreden. Das finde ich viel angenehmer."
+            ]
+          ]
+        }
+      ],
+      "questions": [
+        [
+          41,
+          "Die Frau trainiert täglich ihr Hörverständnis.",
+          true,
+          "Sie hört jeden Morgen Nachrichten."
+        ],
+        [
+          42,
+          "Der Mann lernt seine Vokabeln mit dem Handy.",
+          false,
+          "Er ist zu Karten aus Papier zurückgekehrt."
+        ],
+        [
+          43,
+          "Beide Frauen profitieren von den Treffen.",
+          true,
+          "Jede kann ihre Fremdsprache üben."
+        ],
+        [
+          44,
+          "Der Mann lernt besonders gern am Abend.",
+          false,
+          "Morgens ist er aufmerksamer."
+        ],
+        [
+          45,
+          "Die Frau möchte beim Sprechen sofort korrigiert werden.",
+          false,
+          "Sie möchte erst zu Ende sprechen."
+        ]
+      ],
+      "review": {
+        "41": {
+          "quote": "höre ich jeden Morgen französische Nachrichten",
+          "ru": {
+            "statement": "Женщина ежедневно тренирует понимание речи на слух.",
+            "quote": "Каждое утро я слушаю новости на французском.",
+            "explanation": "Она слушает новости каждый день."
+          },
+          "en": {
+            "statement": "The woman practices listening daily.",
+            "quote": "I listen to French news every morning.",
+            "explanation": "She listens every morning."
+          }
+        },
+        "42": {
+          "quote": "schreibe ich neue Wörter wieder auf kleine Karten",
+          "ru": {
+            "statement": "Мужчина учит слова с телефона.",
+            "quote": "Я снова пишу новые слова на маленьких карточках.",
+            "explanation": "Он вернулся к бумажным карточкам."
+          },
+          "en": {
+            "statement": "The man uses his phone to learn vocabulary.",
+            "quote": "I write new words on small cards again.",
+            "explanation": "He went back to paper cards."
+          }
+        },
+        "43": {
+          "quote": "Eine halbe Stunde sprechen wir Deutsch, danach Spanisch",
+          "ru": {
+            "statement": "Встречи полезны обеим женщинам.",
+            "quote": "Полчаса мы говорим по-немецки, потом по-испански.",
+            "explanation": "Каждая тренирует свой иностранный язык."
+          },
+          "en": {
+            "statement": "Both women benefit from the meetings.",
+            "quote": "We speak German for half an hour, then Spanish.",
+            "explanation": "Each gets to practice her foreign language."
+          }
+        },
+        "44": {
+          "quote": "Am liebsten übe ich vor dem Frühstück",
+          "ru": {
+            "statement": "Мужчине особенно нравится учиться вечером.",
+            "quote": "Больше всего я люблю заниматься до завтрака.",
+            "explanation": "Вечером он часто устаёт."
+          },
+          "en": {
+            "statement": "The man particularly enjoys studying in the evening.",
+            "quote": "I prefer practicing before breakfast.",
+            "explanation": "He is often tired in the evening."
+          }
+        },
+        "45": {
+          "quote": "Meine neue Lehrerin lässt mich erst einmal ausreden",
+          "ru": {
+            "statement": "Женщина хочет, чтобы её сразу поправляли.",
+            "quote": "Новая учительница сначала даёт мне договорить.",
+            "explanation": "Ей нравится говорить без перебиваний."
+          },
+          "en": {
+            "statement": "The woman wants immediate corrections.",
+            "quote": "My new teacher lets me finish first.",
+            "explanation": "She prefers speaking without interruptions."
+          }
+        }
+      },
+      "intro": "Fünf Menschen erzählen, wie sie eine Fremdsprache lernen."
+    },
+    {
+      "clips": [
+        {
+          "lines": [
+            [
+              "Amelie",
+              "Zu Gast ist heute der Bergführer Felix Lenz. Herr Lenz, sind Sie in den Bergen aufgewachsen?"
+            ],
+            [
+              "Markus",
+              "Nein, ich komme von der Nordsee. Als Kind kannte ich die Berge nur von Fotos. Erst mit siebzehn war ich in den Alpen."
+            ],
+            [
+              "Amelie",
+              "Sind Sie damals schon mit einer Gruppe unterwegs gewesen?"
+            ],
+            [
+              "Markus",
+              "Ja, unsere Klasse hat eine Wanderwoche gemacht. Obwohl es fast jeden Tag geregnet hat, wollte ich sofort wieder hin."
+            ],
+            [
+              "Amelie",
+              "Wie wurde daraus ein Beruf?"
+            ],
+            [
+              "Markus",
+              "Zuerst habe ich in einem Sportladen gearbeitet. Die Kunden fragten ständig nach schönen Wegen. Irgendwann dachte ich, ich möchte die Leute lieber selbst begleiten. Also begann ich eine Ausbildung."
+            ],
+            [
+              "Amelie",
+              "Wie groß sind Ihre Gruppen?"
+            ],
+            [
+              "Markus",
+              "Ein Kollege nimmt bis zu fünfzehn Personen mit. Bei mir ist bei acht Schluss. Ich möchte unterwegs mit allen ins Gespräch kommen."
+            ],
+            [
+              "Amelie",
+              "Braucht man für Ihre Touren viel Kondition?"
+            ],
+            [
+              "Markus",
+              "Das hängt von der Strecke ab. Für die kurze Runde reicht es, wenn man eine Stunde gehen kann. Wir machen auch mehrere Pausen."
+            ],
+            [
+              "Amelie",
+              "Was gehört unbedingt in den Rucksack?"
+            ],
+            [
+              "Markus",
+              "Wasser und eine Regenjacke. Etwas zu essen bekommt die Gruppe von mir. Auf der langen Tour besuchen wir außerdem eine Hütte."
+            ],
+            [
+              "Amelie",
+              "Und wenn jemand keine passenden Schuhe hat?"
+            ],
+            [
+              "Markus",
+              "Dann helfe ich gern. Neben unserem Büro vermietet ein Geschäft Wanderschuhe. Bitte probieren Sie die Schuhe schon am Tag vorher an."
+            ],
+            [
+              "Amelie",
+              "Sagen Sie bei schlechtem Wetter ab?"
+            ],
+            [
+              "Markus",
+              "Bei Regen gehen wir meistens trotzdem los. Wenn allerdings ein Gewitter angekündigt ist, verschieben wir die Wanderung auf einen anderen Tag. Sicherheit geht vor."
+            ],
+            [
+              "Amelie",
+              "Dürfen Hunde mitkommen?"
+            ],
+            [
+              "Markus",
+              "Auf den normalen Touren nicht. Aber einmal im Monat gibt es eine Wanderung für Menschen mit Hund. Wir haben dafür einen Weg ohne Kühe gefunden."
+            ],
+            [
+              "Amelie",
+              "Wo finde ich die nächsten Termine?"
+            ],
+            [
+              "Markus",
+              "Den neuen Kalender gibt es schon auf unserer Webseite. Die gedruckte Ausgabe kommt erst nächste Woche. Sie liegt dann im Tourismusbüro aus."
+            ]
+          ]
+        }
+      ],
+      "questions": [
+        [
+          46,
+          "Herr Lenz hat seine Kindheit in den Alpen verbracht.",
+          false,
+          "Er stammt von der Küste."
+        ],
+        [
+          47,
+          "Seine erste Reise in die Berge war eine Klassenfahrt.",
+          true,
+          "Er wanderte mit seiner Klasse."
+        ],
+        [
+          48,
+          "Im Verkauf kam ihm die Idee, Wanderungen zu leiten.",
+          true,
+          "Die Fragen der Kunden brachten ihn darauf."
+        ],
+        [
+          49,
+          "Herr Lenz nimmt bis zu fünfzehn Gäste mit.",
+          false,
+          "Das gilt für seinen Kollegen."
+        ],
+        [
+          50,
+          "Es gibt eine Tour für weniger geübte Wanderer.",
+          true,
+          "Die kurze Strecke erfordert wenig Ausdauer."
+        ],
+        [
+          51,
+          "Jeder muss sein Essen selbst mitbringen.",
+          false,
+          "Der Bergführer stellt Essen bereit."
+        ],
+        [
+          52,
+          "In der Nähe des Büros kann man Schuhe leihen.",
+          true,
+          "Ein Geschäft nebenan bietet sie zur Miete an."
+        ],
+        [
+          53,
+          "Schon bei leichtem Regen wird die Tour verschoben.",
+          false,
+          "Erst Gewitter führen zur Verschiebung."
+        ],
+        [
+          54,
+          "Für Hundehalter gibt es besondere Termine.",
+          true,
+          "Einmal monatlich sind Hunde willkommen."
+        ],
+        [
+          55,
+          "Der gedruckte Kalender ist bereits erhältlich.",
+          false,
+          "Bisher stehen die Termine nur online."
+        ]
+      ],
+      "review": {
+        "46": {
+          "quote": "ich komme von der Nordsee",
+          "ru": {
+            "statement": "Господин Ленц провёл детство в Альпах.",
+            "quote": "Я родом с побережья Северного моря.",
+            "explanation": "Он вырос на побережье."
+          },
+          "en": {
+            "statement": "Mr Lenz spent his childhood in the Alps.",
+            "quote": "I come from the North Sea coast.",
+            "explanation": "He grew up by the sea."
+          }
+        },
+        "47": {
+          "quote": "unsere Klasse hat eine Wanderwoche gemacht",
+          "ru": {
+            "statement": "Впервые он поехал в горы с классом.",
+            "quote": "Наш класс отправился в недельный поход.",
+            "explanation": "Он ходил в поход с классом."
+          },
+          "en": {
+            "statement": "His first trip to the mountains was a class trip.",
+            "quote": "Our class went hiking for a week.",
+            "explanation": "He went with his class."
+          }
+        },
+        "48": {
+          "quote": "ich möchte die Leute lieber selbst begleiten",
+          "ru": {
+            "statement": "Идея водить группы появилась у него во время работы продавцом.",
+            "quote": "Я бы лучше сам сопровождал людей.",
+            "explanation": "Его вдохновили вопросы покупателей."
+          },
+          "en": {
+            "statement": "He thought of leading hikes while working in sales.",
+            "quote": "I would prefer to accompany people myself.",
+            "explanation": "Customers’ questions inspired him."
+          }
+        },
+        "49": {
+          "quote": "Bei mir ist bei acht Schluss",
+          "ru": {
+            "statement": "Господин Ленц берёт до пятнадцати гостей.",
+            "quote": "У меня максимум восемь.",
+            "explanation": "Пятнадцать берёт его коллега."
+          },
+          "en": {
+            "statement": "Mr Lenz takes up to fifteen guests.",
+            "quote": "Eight is my limit.",
+            "explanation": "Fifteen is his colleague’s limit."
+          }
+        },
+        "50": {
+          "quote": "Für die kurze Runde reicht es, wenn man eine Stunde gehen kann",
+          "ru": {
+            "statement": "Есть маршрут для менее опытных туристов.",
+            "quote": "Для короткого маршрута достаточно уметь идти час.",
+            "explanation": "Короткий маршрут не требует большой выносливости."
+          },
+          "en": {
+            "statement": "There is a hike for less experienced walkers.",
+            "quote": "For the short circuit you only need to be able to walk for an hour.",
+            "explanation": "The short route requires little stamina."
+          }
+        },
+        "51": {
+          "quote": "Etwas zu essen bekommt die Gruppe von mir",
+          "ru": {
+            "statement": "Каждый должен принести свою еду.",
+            "quote": "Еду для группы предоставляю я.",
+            "explanation": "Еду даёт проводник."
+          },
+          "en": {
+            "statement": "Everyone must bring their own food.",
+            "quote": "The group gets food from me.",
+            "explanation": "The guide provides food."
+          }
+        },
+        "52": {
+          "quote": "Neben unserem Büro vermietet ein Geschäft Wanderschuhe",
+          "ru": {
+            "statement": "Рядом с офисом можно взять обувь напрокат.",
+            "quote": "По соседству с офисом магазин сдаёт походные ботинки напрокат.",
+            "explanation": "Прокат находится в соседнем магазине."
+          },
+          "en": {
+            "statement": "You can rent shoes near the office.",
+            "quote": "A shop next to our office rents hiking boots.",
+            "explanation": "The shop next door offers rentals."
+          }
+        },
+        "53": {
+          "quote": "verschieben wir die Wanderung auf einen anderen Tag",
+          "ru": {
+            "statement": "Даже при небольшом дожде поход переносят.",
+            "quote": "Мы переносим поход на другой день.",
+            "explanation": "Переносят из-за грозы, а не обычного дождя."
+          },
+          "en": {
+            "statement": "Even light rain postpones the hike.",
+            "quote": "We move the hike to another day.",
+            "explanation": "This happens for thunderstorms, not ordinary rain."
+          }
+        },
+        "54": {
+          "quote": "einmal im Monat gibt es eine Wanderung für Menschen mit Hund",
+          "ru": {
+            "statement": "Для владельцев собак есть специальные даты.",
+            "quote": "Раз в месяц проходит поход для людей с собаками.",
+            "explanation": "Собаки допускаются раз в месяц."
+          },
+          "en": {
+            "statement": "There are special dates for dog owners.",
+            "quote": "Once a month there is a hike for people with dogs.",
+            "explanation": "Dogs are welcome once a month."
+          }
+        },
+        "55": {
+          "quote": "Die gedruckte Ausgabe kommt erst nächste Woche",
+          "ru": {
+            "statement": "Печатный календарь уже доступен.",
+            "quote": "Печатное издание появится только на следующей неделе.",
+            "explanation": "Пока даты есть лишь в интернете."
+          },
+          "en": {
+            "statement": "The printed calendar is already available.",
+            "quote": "The printed edition will come out next week.",
+            "explanation": "Only online dates are available so far."
+          }
+        }
+      }
+    },
+    {
+      "clips": [
+        {
+          "number": 56,
+          "lines": [
+            [
+              "Markus",
+              "Haben Sie noch einen Platz auf der Terrasse?"
+            ],
+            [
+              "Amelie",
+              "Draußen ist leider alles besetzt. Hier am Fenster wäre noch ein Tisch frei."
+            ],
+            [
+              "Markus",
+              "Gut, den nehmen wir. Könnten Sie uns bitte die Karte bringen?"
+            ]
+          ],
+          "effect": "cafe",
+          "context": "Sie hören ein Gespräch in einem Café."
+        },
+        {
+          "number": 57,
+          "lines": [
+            [
+              "Markus",
+              "Liebe Gäste, die Führung durch die neue Ausstellung beginnt in fünf Minuten. Wir treffen uns heute nicht wie üblich an der Kasse, sondern im Innenhof neben dem Brunnen. Bitte halten Sie Ihre Karte bereit."
+            ]
+          ],
+          "effect": "loudspeaker",
+          "context": "Sie sind in einem Museum."
+        },
+        {
+          "number": 58,
+          "lines": [
+            [
+              "Amelie",
+              "Eine Information für Reisende nach Mainz. Die Regionalbahn um elf Uhr fällt heute aus. Nutzen Sie bitte den Schnellzug um elf Uhr zehn. Für diese Fahrt brauchen Sie keinen Zuschlag zu bezahlen."
+            ]
+          ],
+          "effect": "station",
+          "context": "Sie warten auf den Zug."
+        },
+        {
+          "number": 59,
+          "lines": [
+            [
+              "Markus",
+              "Hallo, hier ist Jens. Ich habe gerade die Umzugskartons geholt. Mein Bruder bringt seinen Wagen mit. Du brauchst also kein Auto zu mieten. Sei einfach am Samstag um acht bei mir. Danke!"
+            ]
+          ],
+          "effect": "phone",
+          "context": "Sie hören Ihre Mailbox ab."
+        },
+        {
+          "number": 60,
+          "lines": [
+            [
+              "Amelie",
+              "Der Stadtlauf am Sonntag ist fast ausgebucht. Für Erwachsene gibt es leider keine freien Plätze mehr. Kinder können sich noch bis Freitag anmelden. Die Startnummern gibt es am Sonntag direkt am Rathaus."
+            ]
+          ],
+          "effect": "radio",
+          "context": "Sie hören einen Hinweis im Radio.",
+          "musicStart": 8
+        }
+      ],
+      "questions": [
+        [
+          56,
+          "Die Gäste entscheiden sich für einen Platz im Café.",
+          true,
+          "Sie nehmen den Tisch am Fenster."
+        ],
+        [
+          57,
+          "Die Führung startet an der Kasse.",
+          false,
+          "Heute ist der Treffpunkt im Hof."
+        ],
+        [
+          58,
+          "Sie dürfen ohne Aufpreis den Schnellzug nehmen.",
+          true,
+          "Der Zuschlag entfällt wegen des Ausfalls."
+        ],
+        [
+          59,
+          "Sie sollen für Samstag einen Wagen mieten.",
+          false,
+          "Der Bruder stellt ein Auto zur Verfügung."
+        ],
+        [
+          60,
+          "Anmeldungen für Kinder sind noch möglich.",
+          true,
+          "Nur die Plätze für Erwachsene sind alle vergeben."
+        ]
+      ],
+      "review": {
+        "56": {
+          "quote": "Hier am Fenster wäre noch ein Tisch frei",
+          "ru": {
+            "statement": "Гости выбирают место внутри кафе.",
+            "quote": "Здесь у окна ещё есть свободный столик.",
+            "explanation": "Они соглашаются на столик у окна."
+          },
+          "en": {
+            "statement": "The guests choose indoor seating.",
+            "quote": "There is a free table here by the window.",
+            "explanation": "They accept the window table."
+          }
+        },
+        "57": {
+          "quote": "im Innenhof neben dem Brunnen",
+          "ru": {
+            "statement": "Экскурсия начинается у кассы.",
+            "quote": "Во внутреннем дворе рядом с фонтаном.",
+            "explanation": "Сегодня встреча во дворе."
+          },
+          "en": {
+            "statement": "The tour starts at the ticket counter.",
+            "quote": "In the courtyard by the fountain.",
+            "explanation": "Today they meet outside in the courtyard."
+          }
+        },
+        "58": {
+          "quote": "Für diese Fahrt brauchen Sie keinen Zuschlag zu bezahlen.",
+          "ru": {
+            "statement": "Можно ехать на скором поезде без доплаты.",
+            "quote": "За эту поездку доплачивать не нужно.",
+            "explanation": "Из-за отмены доплаты нет."
+          },
+          "en": {
+            "statement": "You can take the express without a surcharge.",
+            "quote": "You do not need to pay a surcharge for this trip.",
+            "explanation": "The cancellation means the surcharge is waived."
+          }
+        },
+        "59": {
+          "quote": "Du brauchst also kein Auto zu mieten",
+          "ru": {
+            "statement": "На субботу нужно арендовать машину.",
+            "quote": "Тебе не нужно арендовать машину.",
+            "explanation": "Машину предоставит брат."
+          },
+          "en": {
+            "statement": "You should rent a car for Saturday.",
+            "quote": "You do not need to rent a car.",
+            "explanation": "His brother is bringing one."
+          }
+        },
+        "60": {
+          "quote": "Kinder können sich noch bis Freitag anmelden",
+          "ru": {
+            "statement": "Детей ещё можно зарегистрировать.",
+            "quote": "Дети ещё могут записаться до пятницы.",
+            "explanation": "Закончились только взрослые места."
+          },
+          "en": {
+            "statement": "Children can still register.",
+            "quote": "Children can still register until Friday.",
+            "explanation": "Only the adult places are full."
+          }
+        }
+      }
+    }
+  ]
+}
