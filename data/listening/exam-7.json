@@ -1,0 +1,603 @@
+{
+  "id": "exam-7",
+  "parts": [
+    {
+      "clips": [
+        {
+          "number": 41,
+          "lines": [
+            [
+              "Markus",
+              "Ich sammle Kochbücher. Die Fotos machen mir sofort Appetit. Nur wenn ich dann in der Küche stehe, fehlt immer irgendeine Zutat. Deshalb halte ich mich selten genau an ein Rezept. Oft schmeckt das Ergebnis überraschend gut."
+            ]
+          ]
+        },
+        {
+          "number": 42,
+          "lines": [
+            [
+              "Amelie",
+              "Mit zwölf wollte ich unbedingt Konditorin werden. Meine Oma hat mir viele Tricks gezeigt. Heute arbeite ich in einer Bank, doch jeden Sonntag backe ich mit meinen Kindern. Die dürfen sich aussuchen, was es gibt."
+            ]
+          ]
+        },
+        {
+          "number": 43,
+          "lines": [
+            [
+              "Markus",
+              "Nach der Arbeit möchte ich nicht lange am Herd stehen. Früher habe ich oft Pizza bestellt. Heute nehme ich mir samstags ein paar Stunden Zeit und koche für die ganze Woche vor. Die Portionen friere ich dann ein."
+            ]
+          ]
+        },
+        {
+          "number": 44,
+          "lines": [
+            [
+              "Amelie",
+              "Im Kochkurs habe ich gelernt, was man aus Gemüse alles machen kann. Zu Hause gibt es jetzt weniger Fleisch. Auf das Schnitzel am Sonntag verzichte ich aber nicht. Das gehört für mich einfach dazu."
+            ]
+          ]
+        },
+        {
+          "number": 45,
+          "lines": [
+            [
+              "Markus",
+              "Seit ich allein lebe, kaufe ich oft zu viel ein. Früher landeten die Reste im Müll. Jetzt mache ich daraus eine Suppe und werfe fast nichts mehr weg. Das spart natürlich auch Geld."
+            ]
+          ]
+        }
+      ],
+      "questions": [
+        [
+          41,
+          "Der Mann kocht immer genau nach Anleitung.",
+          false,
+          "Er ersetzt fehlende Zutaten."
+        ],
+        [
+          42,
+          "Die Frau backt regelmäßig mit ihrer Familie.",
+          true,
+          "Sonntags helfen die Kinder beim Backen."
+        ],
+        [
+          43,
+          "Der Mann bereitet mehrere Mahlzeiten im Voraus zu.",
+          true,
+          "Am Samstag kocht er für mehrere Tage."
+        ],
+        [
+          44,
+          "Die Frau ernährt sich inzwischen vegetarisch.",
+          false,
+          "Sie isst weiterhin Schnitzel."
+        ],
+        [
+          45,
+          "Der Mann nutzt übrig gebliebene Lebensmittel.",
+          true,
+          "Er verarbeitet die Reste zu Suppe."
+        ]
+      ],
+      "review": {
+        "41": {
+          "quote": "halte ich mich selten genau an ein Rezept",
+          "ru": {
+            "statement": "Мужчина всегда готовит строго по рецепту.",
+            "quote": "Я редко следую рецепту в точности.",
+            "explanation": "Он заменяет недостающие ингредиенты."
+          },
+          "en": {
+            "statement": "The man always follows the instructions exactly when cooking.",
+            "quote": "I rarely follow a recipe exactly.",
+            "explanation": "He substitutes missing ingredients."
+          }
+        },
+        "42": {
+          "quote": "jeden Sonntag backe ich mit meinen Kindern",
+          "ru": {
+            "statement": "Женщина регулярно печёт вместе с семьёй.",
+            "quote": "Каждое воскресенье я пеку вместе с детьми.",
+            "explanation": "По воскресеньям дети помогают ей с выпечкой."
+          },
+          "en": {
+            "statement": "The woman regularly bakes with her family.",
+            "quote": "I bake with my children every Sunday.",
+            "explanation": "Her children help with the baking on Sundays."
+          }
+        },
+        "43": {
+          "quote": "koche für die ganze Woche vor",
+          "ru": {
+            "statement": "Мужчина заранее готовит еду на несколько приёмов пищи.",
+            "quote": "Готовлю заранее на всю неделю.",
+            "explanation": "В субботу он готовит сразу на несколько дней."
+          },
+          "en": {
+            "statement": "The man prepares several meals in advance.",
+            "quote": "I cook ahead for the whole week.",
+            "explanation": "On Saturday he cooks enough for several days."
+          }
+        },
+        "44": {
+          "quote": "Auf das Schnitzel am Sonntag verzichte ich aber nicht.",
+          "ru": {
+            "statement": "Женщина перешла на вегетарианское питание.",
+            "quote": "Но от воскресного шницеля я не отказываюсь.",
+            "explanation": "Она по-прежнему ест шницель."
+          },
+          "en": {
+            "statement": "The woman is now a vegetarian.",
+            "quote": "But I am not giving up my Sunday schnitzel.",
+            "explanation": "She still eats schnitzel."
+          }
+        },
+        "45": {
+          "quote": "werfe fast nichts mehr weg",
+          "ru": {
+            "statement": "Мужчина использует оставшиеся продукты.",
+            "quote": "Теперь почти ничего не выбрасываю.",
+            "explanation": "Из остатков он варит суп."
+          },
+          "en": {
+            "statement": "The man uses up leftover food.",
+            "quote": "I hardly throw anything away any more.",
+            "explanation": "He turns the leftovers into soup."
+          }
+        }
+      },
+      "intro": "Fünf Personen berichten über ihre Erfahrungen mit dem Kochen."
+    },
+    {
+      "clips": [
+        {
+          "lines": [
+            [
+              "Markus",
+              "Bei uns im Studio ist heute Frau Berger. Sie leiten die mobile Bibliothek im Landkreis. Wie viele Orte besuchen Sie?"
+            ],
+            [
+              "Amelie",
+              "Anfangs waren es nur sechs. Seit dem Frühjahr fahren wir zwölf Dörfer an."
+            ],
+            [
+              "Markus",
+              "Kommt der Bücherbus jede Woche?"
+            ],
+            [
+              "Amelie",
+              "Das schaffen wir leider nicht. Alle vierzehn Tage sind wir im selben Dorf, immer zur gleichen Uhrzeit. Den Plan finden Sie auch im Rathaus."
+            ],
+            [
+              "Markus",
+              "Wer fährt den großen Wagen?"
+            ],
+            [
+              "Amelie",
+              "Mein Kollege ist eigentlich unser Fahrer. Aber ich habe inzwischen selbst den nötigen Führerschein und springe ein, wenn er Urlaub hat."
+            ],
+            [
+              "Markus",
+              "Gibt es im Bus nur Bücher?"
+            ],
+            [
+              "Amelie",
+              "Nein, wir haben auch Zeitschriften und Hörspiele dabei. Filme bekommt man allerdings nur in der Stadtbibliothek. Dafür reicht der Platz im Bus nicht aus."
+            ],
+            [
+              "Markus",
+              "Was nehmen Ihre Leser besonders gern mit?"
+            ],
+            [
+              "Amelie",
+              "Früher waren es Liebesromane. Heute sind es vor allem Bücher über den eigenen Garten. Gerade im Frühjahr sind die Regale schnell leer."
+            ],
+            [
+              "Markus",
+              "Und wenn ein Titel gerade fehlt?"
+            ],
+            [
+              "Amelie",
+              "Dann bestellen wir ihn aus der Stadt. Dafür berechnen wir nichts extra. Wer möchte, kann uns seine Wünsche auch vorher am Telefon sagen."
+            ],
+            [
+              "Markus",
+              "Wie lange darf ich die Bücher behalten?"
+            ],
+            [
+              "Amelie",
+              "Vier Wochen. Falls Sie dann noch nicht fertig sind, können Sie uns anrufen. Wir verlängern die Frist einmal um zwei Wochen, sofern niemand auf das Buch wartet."
+            ],
+            [
+              "Markus",
+              "Erreichen Sie auch Menschen, die nicht zur Haltestelle kommen können?"
+            ],
+            [
+              "Amelie",
+              "Ja, in drei Orten helfen uns Jugendliche. Sie bringen die Bücher nach der Schule zu älteren Menschen. Das klappt prima."
+            ],
+            [
+              "Markus",
+              "Was passiert in den Sommerferien?"
+            ],
+            [
+              "Amelie",
+              "Da steht der Bus für eine Woche in der Werkstatt. Den Rest der Ferien fahren wir ganz normal. Wir haben dann sogar mehr Kinder als sonst an Bord."
+            ],
+            [
+              "Markus",
+              "Haben Sie noch einen Wunsch für die Zukunft?"
+            ],
+            [
+              "Amelie",
+              "Gern würde ich auf dem Dorfplatz vorlesen. Dafür brauchen wir ein Zelt. Wir suchen noch einen Verein, der uns eins leiht."
+            ]
+          ]
+        }
+      ],
+      "questions": [
+        [
+          46,
+          "Die Zahl der besuchten Orte hat sich verdoppelt.",
+          true,
+          "Aus sechs Dörfern wurden zwölf."
+        ],
+        [
+          47,
+          "Der Bus hält wöchentlich in jedem Dorf.",
+          false,
+          "Zwischen zwei Besuchen liegen zwei Wochen."
+        ],
+        [
+          48,
+          "Frau Berger darf den Bus selbst fahren.",
+          true,
+          "Sie kann ihren Kollegen vertreten."
+        ],
+        [
+          49,
+          "Im Bus kann man Filme ausleihen.",
+          false,
+          "Filme gibt es ausschließlich in der Stadt."
+        ],
+        [
+          50,
+          "Gartenbücher sind zurzeit besonders gefragt.",
+          true,
+          "Sie werden häufiger als Liebesromane ausgeliehen."
+        ],
+        [
+          51,
+          "Eine Bestellung kostet eine zusätzliche Gebühr.",
+          false,
+          "Der Bestellservice ist kostenlos."
+        ],
+        [
+          52,
+          "Unter bestimmten Bedingungen sind sechs Wochen möglich.",
+          true,
+          "Vier Wochen plus zwei Wochen ergeben sechs."
+        ],
+        [
+          53,
+          "Schüler helfen bei der Lieferung.",
+          true,
+          "Sie übernehmen den Weg zu Senioren."
+        ],
+        [
+          54,
+          "Der Bus macht den ganzen Sommer Pause.",
+          false,
+          "Er fehlt nur eine Woche."
+        ],
+        [
+          55,
+          "Für Lesungen im Freien fehlt noch ein Zelt.",
+          true,
+          "Frau Berger möchte ein Zelt ausleihen."
+        ]
+      ],
+      "review": {
+        "46": {
+          "quote": "fahren wir zwölf Dörfer an",
+          "ru": {
+            "statement": "Число населённых пунктов на маршруте удвоилось.",
+            "quote": "Мы заезжаем в двенадцать деревень.",
+            "explanation": "Раньше деревень было шесть, теперь их двенадцать."
+          },
+          "en": {
+            "statement": "The number of places visited has doubled.",
+            "quote": "We visit twelve villages.",
+            "explanation": "The number of villages went from six to twelve."
+          }
+        },
+        "47": {
+          "quote": "Alle vierzehn Tage sind wir im selben Dorf",
+          "ru": {
+            "statement": "Автобус останавливается в каждой деревне раз в неделю.",
+            "quote": "Мы возвращаемся в ту же деревню каждые четырнадцать дней.",
+            "explanation": "Между двумя визитами проходит две недели."
+          },
+          "en": {
+            "statement": "The bus stops in each village every week.",
+            "quote": "We visit the same village every fourteen days.",
+            "explanation": "There are two weeks between visits."
+          }
+        },
+        "48": {
+          "quote": "ich habe inzwischen selbst den nötigen Führerschein",
+          "ru": {
+            "statement": "У госпожи Бергер есть право самой водить автобус.",
+            "quote": "Теперь у меня самой есть права нужной категории.",
+            "explanation": "Она может подменять коллегу."
+          },
+          "en": {
+            "statement": "Ms Berger is allowed to drive the bus herself.",
+            "quote": "I now have the required driving licence myself.",
+            "explanation": "She can fill in for her colleague."
+          }
+        },
+        "49": {
+          "quote": "Filme bekommt man allerdings nur in der Stadtbibliothek",
+          "ru": {
+            "statement": "В автобусе можно брать фильмы напрокат.",
+            "quote": "А вот фильмы можно взять только в городской библиотеке.",
+            "explanation": "Фильмы выдают только в городе."
+          },
+          "en": {
+            "statement": "You can borrow films on the bus.",
+            "quote": "Films are only available at the city library, though.",
+            "explanation": "You can only borrow them in town."
+          }
+        },
+        "50": {
+          "quote": "vor allem Bücher über den eigenen Garten",
+          "ru": {
+            "statement": "Сейчас особенно популярны книги по садоводству.",
+            "quote": "В первую очередь книги о том, как ухаживать за своим садом.",
+            "explanation": "Их берут чаще, чем любовные романы."
+          },
+          "en": {
+            "statement": "Gardening books are especially popular at the moment.",
+            "quote": "In particular, books about looking after your own garden.",
+            "explanation": "People borrow them more often than romance novels."
+          }
+        },
+        "51": {
+          "quote": "Dafür berechnen wir nichts extra",
+          "ru": {
+            "statement": "За заказ взимают дополнительную плату.",
+            "quote": "За это мы не берём дополнительной платы.",
+            "explanation": "Заказать книгу можно бесплатно."
+          },
+          "en": {
+            "statement": "There is an extra fee for placing an order.",
+            "quote": "We do not charge extra for that.",
+            "explanation": "The ordering service is free."
+          }
+        },
+        "52": {
+          "quote": "Wir verlängern die Frist einmal um zwei Wochen",
+          "ru": {
+            "statement": "При определённых условиях книгу можно взять на шесть недель.",
+            "quote": "Мы продлеваем срок один раз на две недели.",
+            "explanation": "К четырём неделям можно добавить ещё две, всего получится шесть."
+          },
+          "en": {
+            "statement": "Under certain conditions you can keep a book for six weeks.",
+            "quote": "We extend the loan period once by two weeks.",
+            "explanation": "Four weeks plus two more make six."
+          }
+        },
+        "53": {
+          "quote": "Sie bringen die Bücher nach der Schule zu älteren Menschen",
+          "ru": {
+            "statement": "Школьники помогают с доставкой.",
+            "quote": "После школы они разносят книги пожилым людям.",
+            "explanation": "Именно школьники относят книги пожилым читателям."
+          },
+          "en": {
+            "statement": "Schoolchildren help with deliveries.",
+            "quote": "They take books to older people after school.",
+            "explanation": "They deliver the books to older readers."
+          }
+        },
+        "54": {
+          "quote": "Den Rest der Ferien fahren wir ganz normal",
+          "ru": {
+            "statement": "Автобус не ходит всё лето.",
+            "quote": "В остальное время каникул мы ездим по обычному расписанию.",
+            "explanation": "Автобус не ходит только одну неделю."
+          },
+          "en": {
+            "statement": "The bus takes the whole summer off.",
+            "quote": "We run as usual for the rest of the holidays.",
+            "explanation": "It is out of service for just one week."
+          }
+        },
+        "55": {
+          "quote": "Wir suchen noch einen Verein, der uns eins leiht",
+          "ru": {
+            "statement": "Для чтений на открытом воздухе пока не хватает шатра.",
+            "quote": "Мы ещё ищем объединение, которое одолжило бы нам шатёр.",
+            "explanation": "Госпожа Бергер хочет взять шатёр на время."
+          },
+          "en": {
+            "statement": "They still need a tent for outdoor readings.",
+            "quote": "We are still looking for a club that will lend us one.",
+            "explanation": "Ms Berger would like to borrow a tent."
+          }
+        }
+      }
+    },
+    {
+      "clips": [
+        {
+          "number": 56,
+          "lines": [
+            [
+              "Amelie",
+              "Hallo, hier ist Eva. Die Post hat dein Paket bei mir abgegeben. Ich muss gleich zum Sport und bin erst nach neun wieder da. Falls dir das zu spät ist, komm einfach morgen früh vorbei."
+            ]
+          ],
+          "effect": "phone",
+          "context": "Sie hören eine Nachricht von Ihrer Nachbarin."
+        },
+        {
+          "number": 57,
+          "lines": [
+            [
+              "Markus",
+              "Heute bleibt es an der Küste noch trocken. Morgen früh ziehen von Westen Schauer auf. Am Nachmittag kommt die Sonne wieder heraus. Bei schwachem Wind erreichen wir angenehme zwanzig Grad."
+            ]
+          ],
+          "effect": "radio",
+          "context": "Sie hören den Wetterbericht.",
+          "musicStart": 7
+        },
+        {
+          "number": 58,
+          "lines": [
+            [
+              "Amelie",
+              "Achtung, liebe Badegäste. Wegen eines technischen Problems ist das große Becken vorübergehend gesperrt. Das Kinderbecken bleibt geöffnet. Wir informieren Sie, sobald die Reparatur beendet ist."
+            ]
+          ],
+          "effect": "loudspeaker",
+          "context": "Sie sind im Schwimmbad."
+        },
+        {
+          "number": 59,
+          "lines": [
+            [
+              "Markus",
+              "Guten Abend. Wir haben für vier Personen reserviert, auf den Namen Winter."
+            ],
+            [
+              "Amelie",
+              "Am Fenster, richtig? Ihr Tisch ist gleich frei. Möchten Sie solange an der Bar warten?"
+            ],
+            [
+              "Markus",
+              "Ja, gern."
+            ]
+          ],
+          "effect": "cafe",
+          "context": "Sie hören ein Gespräch in einem Restaurant."
+        },
+        {
+          "number": 60,
+          "lines": [
+            [
+              "Markus",
+              "Reisende nach Bremen, bitte beachten Sie: Wegen Bauarbeiten endet dieser Zug in Verden. Dort stehen vor dem Bahnhof Ersatzbusse bereit. Ihre Fahrkarte gilt auch in den Bussen."
+            ]
+          ],
+          "effect": "station",
+          "context": "Sie hören eine Durchsage im Bahnhof."
+        }
+      ],
+      "questions": [
+        [
+          56,
+          "Sie können das Paket heute um acht abholen.",
+          false,
+          "Eva kommt erst nach neun zurück."
+        ],
+        [
+          57,
+          "Morgen Nachmittag wird es wieder sonnig.",
+          true,
+          "Der Regen wird für den Morgen erwartet."
+        ],
+        [
+          58,
+          "Alle Becken sind geschlossen.",
+          false,
+          "Kinder können ihr Becken weiter nutzen."
+        ],
+        [
+          59,
+          "Die Gäste sollen kurz an der Bar warten.",
+          true,
+          "Der reservierte Tisch ist noch besetzt."
+        ],
+        [
+          60,
+          "Für die Weiterfahrt braucht man kein neues Ticket.",
+          true,
+          "Die vorhandene Fahrkarte gilt im Ersatzbus."
+        ]
+      ],
+      "review": {
+        "56": {
+          "quote": "bin erst nach neun wieder da",
+          "ru": {
+            "statement": "Посылку можно забрать сегодня в восемь вечера.",
+            "quote": "Я вернусь только после девяти.",
+            "explanation": "В восемь Евы ещё не будет дома."
+          },
+          "en": {
+            "statement": "You can collect the parcel at eight this evening.",
+            "quote": "I will not be back until after nine.",
+            "explanation": "Eva only returns after nine."
+          }
+        },
+        "57": {
+          "quote": "Am Nachmittag kommt die Sonne wieder heraus",
+          "ru": {
+            "statement": "Завтра во второй половине дня снова будет солнечно.",
+            "quote": "После обеда снова выглянет солнце.",
+            "explanation": "Дождь ожидается утром."
+          },
+          "en": {
+            "statement": "It will be sunny again tomorrow afternoon.",
+            "quote": "The sun will come out again in the afternoon.",
+            "explanation": "Rain is expected in the morning."
+          }
+        },
+        "58": {
+          "quote": "Das Kinderbecken bleibt geöffnet",
+          "ru": {
+            "statement": "Все бассейны закрыты.",
+            "quote": "Детский бассейн остаётся открытым.",
+            "explanation": "Дети по-прежнему могут пользоваться своим бассейном."
+          },
+          "en": {
+            "statement": "All the pools are closed.",
+            "quote": "The children's pool remains open.",
+            "explanation": "Children can still use their pool."
+          }
+        },
+        "59": {
+          "quote": "Möchten Sie solange an der Bar warten",
+          "ru": {
+            "statement": "Гостей просят немного подождать у бара.",
+            "quote": "Хотите пока подождать у барной стойки?",
+            "explanation": "Забронированный столик ещё занят."
+          },
+          "en": {
+            "statement": "The guests are asked to wait briefly at the bar.",
+            "quote": "Would you like to wait at the bar in the meantime?",
+            "explanation": "Their reserved table is still occupied."
+          }
+        },
+        "60": {
+          "quote": "Ihre Fahrkarte gilt auch in den Bussen",
+          "ru": {
+            "statement": "Для продолжения поездки новый билет не нужен.",
+            "quote": "Ваш билет действителен и в автобусах.",
+            "explanation": "В автобусе, который заменяет поезд, действует прежний билет."
+          },
+          "en": {
+            "statement": "You do not need a new ticket to continue your journey.",
+            "quote": "Your ticket is also valid on the buses.",
+            "explanation": "Your existing ticket covers the replacement bus."
+          }
+        }
+      }
+    }
+  ]
+}

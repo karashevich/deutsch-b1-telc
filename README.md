@@ -30,9 +30,9 @@ telc Deutsch B1
 │   │       ├── Part 1 · Choose the correct grammar forms (10 gaps)         [Available]
 │   │       └── Part 2 · Fill gaps from a shared word bank (10 gaps)       [Available]
 │   ├── Listening (Hören) · about 30 min
-│   │   ├── Part 1 · Listen for the main idea (5 true/false items)          [1 exam]
-│   │   ├── Part 2 · Listen for details (10 true/false items)               [1 exam]
-│   │   └── Part 3 · Listen for specific information (5 true/false items)   [1 exam]
+│   │   ├── Part 1 · Listen for the main idea (5 true/false items)          [10 exams]
+│   │   ├── Part 2 · Listen for details (10 true/false items)               [10 exams]
+│   │   └── Part 3 · Listen for specific information (5 true/false items)   [10 exams]
 │   └── Writing (Schreiben) · 30 min
 │       └── Reply to an email and address four points                     [Available]
 └── Oral exam · 20 min preparation + about 15 min speaking in pairs
@@ -44,7 +44,7 @@ telc Deutsch B1
 
 In the written exam, you move from Reading and Language Elements to Listening, then to Writing. In the official mock exam, you hear the recordings once in Listening Part 1 and twice in Parts 2 and 3. In the oral exam, candidates prepare individually, then normally speak in pairs with two licensed telc examiners. To pass, you need at least **135 of 225 points** in the written exam and **45 of 75 points** in the oral exam. [Written exam procedure](https://shop.telc.net/media/catalog/product/file/2/0/20201225_5061-b00-010301_web.pdf#page=31) · [Listening instructions](https://shop.telc.net/media/catalog/product/file/2/0/20201225_5061-b00-010301_web.pdf#page=16) · [Oral exam procedure](https://shop.telc.net/media/catalog/product/file/2/0/20201225_5061-b00-010301_web.pdf#page=32) · [Scoring](https://shop.telc.net/media/catalog/product/file/2/0/20201225_5061-b00-010301_web.pdf#page=41)
 
-The trainer currently offers individual exercises. A continuous timed mock exam with official scoring is also missing.
+Open **Exam** to choose one of six timed mock written exams. Each includes 60 questions and an email. Results show the points lost, the correct answers in context and the reasons behind them. In listening you can replay each part and check the wording against a transcript excerpt. Signed-in users can request an estimated writing score with corrections by paragraph and feedback on all four prompts. Attempts are kept separately in the current browser tab until reset or closed.
 
 ### Official telc resources
 
@@ -118,7 +118,9 @@ To export the committed source for Lovable, create an archive with `git archive 
 
 ### Listening audio
 
-The five original German listening exams are in [data/listening](data/listening/). Each exam has three bundled recordings with prompts, reading pauses and repetitions. The station, telephone and café scenes use effects mixed into the audio. The player runs without a speech service or a login.
+The ten original German listening exams are in [data/listening](data/listening/). Each exam has three bundled recordings with prompts, reading pauses and repetitions. The station, telephone and café scenes use effects mixed into the audio. The player runs without a speech service or a login.
+
+The Sites Worker build needs FFmpeg with libopus to make compact copies of practice tracks 1–4. The six mock exams use their original audio files.
 
 To render updated audio, set `OPENROUTER_API_KEY` in the environment or local `.env` and run `python3 scripts/build-listening-audio.py exam-2` with the desired exam ID. The renderer uses the Amelie and Markus voices already configured for Speaking. It requires Node.js and FFmpeg with the Opus encoder `libopus`. Use `--part 3` to replace only the third recording. Set `OPENROUTER_LISTENING_MODEL` to select another compatible Fish Audio model when needed.
 

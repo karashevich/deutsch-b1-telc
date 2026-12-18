@@ -72,14 +72,20 @@ function progressKey() {
   return profile ? STORAGE_KEY + ':profile:' + profile : STORAGE_KEY;
 }
 
-const examKey = owner => owner + ':mock-1';
+const examKey = owner => owner + ':mock-';
 function transferGuestExam(owner) {
   if (location.hash !== '#exam') return;
   try {
-    const guest = sessionStorage.getItem(examKey(STORAGE_KEY));
-    if (guest && !sessionStorage.getItem(examKey(owner))) {
-      sessionStorage.setItem(examKey(owner), guest);
-      sessionStorage.removeItem(examKey(STORAGE_KEY));
+    const from = examKey(STORAGE_KEY);
+    const to = examKey(owner);
+    const selected = sessionStorage.getItem(from + 'selected') || '1';
+    if (!sessionStorage.getItem(to + selected)) {
+      sessionStorage.setItem(to + 'selected', selected);
+      const guest = sessionStorage.getItem(from + selected);
+      if (guest) {
+        sessionStorage.setItem(to + selected, guest);
+        sessionStorage.removeItem(from + selected);
+      }
     }
   } catch { /* Storage is optional. */ }
 }
@@ -923,7 +929,7 @@ function start(exercises, speakingExercises, writingExercises) {
     }
     if (activeSection === 'start') app.innerHTML = renderStart(drawLogo);
     else if (activeSection === 'exam') {
-      disposeExam = mountExam(app, { listening: listeningExams.find(exam => exam?.id === 'exam-5'), language, t, escape,
+      disposeExam = mountExam(app, { listeningExams, translation, language, t, escape,
         openProfile, modelChecks, modelError, requestReview, renderFeedback, storageKey: examKey(progressKey()), signedIn: Boolean(googleUser || token) });
     }
     else if (activeSection === 'theory') mountTheory(app, language);
@@ -988,12 +994,12 @@ function start(exercises, speakingExercises, writingExercises) {
       <small>${escape(reviewStats(result))}</small>
       <div class="score-grid">${result.criteria.map(({ grade, score, reason }, i) => `
         <div><strong lang="de">${labels[i]}</strong>
-          <div class="score-line">${grade} · ${score}/15
+          <div class="score-line">${grade} · ${score}/15 ${score < 15 ? `<strong class="exam-loss">−${15-score}</strong>` : ''}
             <span><i style="width:${score / 15 * 100}%"></i></span>
           </div>${escape(reason)}</div>`).join('')}</div>
       <h3>${t('writingPoints')}</h3>
       <ol class="writing-list">${result.points.map(({met,note}, i) => `
-        <li><b>${met ? '✓' : '✗'} ${escape(task.points[i].question)}</b><br>${escape(note)}</li>`).join('')}</ol>
+        <li class="${met ? '' : 'exam-missed'}"><b>${met ? '✓' : '✗'} ${escape(task.points[i].question)}</b><br>${escape(note)}</li>`).join('')}</ol>
       <h3>${t(result.paragraphs.length ? 'reviewDetails' : 'scoreOnlyNote')}</h3>
       ${result.paragraphs.map(({original, corrected, errors, advice}) => {
         let cursor = 0;

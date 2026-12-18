@@ -5,6 +5,7 @@ import { createVoiceService } from '../voice/server.mjs';
 const path = '/api/speaking/speech';
 const speak = createVoiceService({
   apiKey: process.env.OPENROUTER_API_KEY,
+  allowPaid: process.env.OPENROUTER_ALLOW_PAID === "true",
   speechModel: process.env.OPENROUTER_LISTENING_MODEL?.trim() || undefined,
 });
 const body = readFileSync(0, 'utf8');

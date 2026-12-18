@@ -1,0 +1,603 @@
+{
+  "id": "exam-6",
+  "parts": [
+    {
+      "clips": [
+        {
+          "number": 41,
+          "lines": [
+            [
+              "Amelie",
+              "Früher stand ich mit dem Auto jeden Morgen im Stau. Der Zug fährt zwar nur einmal in der Stunde, aber im Zug kann ich schon meine Mails beantworten. Wenn ich im Büro ankomme, ist die Hälfte der Arbeit schon erledigt."
+            ]
+          ]
+        },
+        {
+          "number": 42,
+          "lines": [
+            [
+              "Markus",
+              "Im Sommer radle ich fast immer zur Firma. Für den Winter habe ich mir extra eine warme Jacke gekauft. Aber sobald es glatt wird, nehme ich den Bus. Das Risiko ist mir einfach zu groß."
+            ]
+          ]
+        },
+        {
+          "number": 43,
+          "lines": [
+            [
+              "Amelie",
+              "Mein Kollege wohnt gleich um die Ecke. Wir hatten vor, uns am Steuer abzuwechseln. Seit er im Schichtdienst arbeitet, klappt das leider nicht mehr. Jetzt fahre ich wieder allein. Schade, wir haben uns immer so nett unterhalten."
+            ]
+          ]
+        },
+        {
+          "number": 44,
+          "lines": [
+            [
+              "Markus",
+              "Die neue Wohnung ist kleiner und teurer als die alte. Aber zu Fuß bin ich in sieben Minuten in der Praxis. Früher saß ich täglich zwei Stunden im Auto. Die gewonnene Zeit verbringe ich jetzt mit meiner Tochter."
+            ]
+          ]
+        },
+        {
+          "number": 45,
+          "lines": [
+            [
+              "Amelie",
+              "Viele Leute sagen, ich soll doch von zu Hause aus arbeiten. Das wäre bei uns sogar möglich. Aber ich brauche den Weg am Abend. Beim Laufen bekomme ich den Kopf frei und kann dann zu Hause wirklich abschalten."
+            ]
+          ]
+        }
+      ],
+      "questions": [
+        [
+          41,
+          "Die Frau nutzt die Fahrt zum Arbeiten.",
+          true,
+          "Sie bearbeitet ihre Post unterwegs."
+        ],
+        [
+          42,
+          "Auch bei Eis fährt der Mann Rad.",
+          false,
+          "Bei Glätte steigt er auf den Bus um."
+        ],
+        [
+          43,
+          "Die Frau fährt regelmäßig mit einem Kollegen.",
+          false,
+          "Der Wechsel zum Schichtdienst hat die gemeinsame Fahrt unmöglich gemacht."
+        ],
+        [
+          44,
+          "Der Mann kann seinen Arbeitsplatz zu Fuß erreichen.",
+          true,
+          "Der Weg zur Praxis dauert nur sieben Minuten."
+        ],
+        [
+          45,
+          "Der Heimweg hilft der Frau, sich zu entspannen.",
+          true,
+          "Die Bewegung schafft Abstand zur Arbeit."
+        ]
+      ],
+      "review": {
+        "41": {
+          "quote": "im Zug kann ich schon meine Mails beantworten",
+          "ru": {
+            "statement": "Женщина работает по дороге.",
+            "quote": "В поезде я уже могу отвечать на письма.",
+            "explanation": "Она разбирает почту в пути."
+          },
+          "en": {
+            "statement": "The woman uses her commute to work.",
+            "quote": "I can already answer emails on the train.",
+            "explanation": "She deals with her mail on the way."
+          }
+        },
+        "42": {
+          "quote": "sobald es glatt wird, nehme ich den Bus",
+          "ru": {
+            "statement": "Мужчина ездит на велосипеде даже в гололёд.",
+            "quote": "Как только становится скользко, я еду на автобусе.",
+            "explanation": "В гололёд он пересаживается на автобус."
+          },
+          "en": {
+            "statement": "The man cycles even when it is icy.",
+            "quote": "As soon as it gets slippery, I take the bus.",
+            "explanation": "He switches to the bus in icy conditions."
+          }
+        },
+        "43": {
+          "quote": "Jetzt fahre ich wieder allein",
+          "ru": {
+            "statement": "Женщина регулярно ездит с коллегой.",
+            "quote": "Теперь я снова езжу одна.",
+            "explanation": "Коллега стал работать посменно, и ездить вместе больше не получается."
+          },
+          "en": {
+            "statement": "The woman regularly travels with a colleague.",
+            "quote": "Now I travel alone again.",
+            "explanation": "Her colleague started working shifts, so they can no longer travel together."
+          }
+        },
+        "44": {
+          "quote": "zu Fuß bin ich in sieben Minuten in der Praxis",
+          "ru": {
+            "statement": "Мужчина может дойти до работы пешком.",
+            "quote": "Пешком я добираюсь до клиники за семь минут.",
+            "explanation": "До работы всего семь минут ходьбы."
+          },
+          "en": {
+            "statement": "The man can walk to work.",
+            "quote": "I can get to the practice in seven minutes on foot.",
+            "explanation": "The walk to the practice takes only seven minutes."
+          }
+        },
+        "45": {
+          "quote": "Beim Laufen bekomme ich den Kopf frei",
+          "ru": {
+            "statement": "Дорога домой помогает женщине расслабиться.",
+            "quote": "На ходу у меня проясняется голова.",
+            "explanation": "Движение помогает ей отвлечься от работы."
+          },
+          "en": {
+            "statement": "The journey home helps the woman relax.",
+            "quote": "Walking clears my head.",
+            "explanation": "Exercise helps her switch off from work."
+          }
+        }
+      },
+      "intro": "Fünf Personen erzählen, wie sie ihren Arbeitsweg gestalten."
+    },
+    {
+      "clips": [
+        {
+          "lines": [
+            [
+              "Amelie",
+              "Heute ist Herr König bei uns. Sie organisieren eine kleine Bühne in einem alten Bahnhof. Wann fuhr denn dort der letzte Zug?"
+            ],
+            [
+              "Markus",
+              "Das ist schon zwanzig Jahre her. Danach stand das Haus aber nicht leer. Bis vor zwei Jahren war dort ein Möbelgeschäft."
+            ],
+            [
+              "Amelie",
+              "Wie kamen Sie auf die Idee, dort Theater zu spielen?"
+            ],
+            [
+              "Markus",
+              "Unsere Gruppe probte früher in der Schule. Als die renoviert wurde, suchten wir dringend einen Raum. Eine Schülerin machte uns auf den Bahnhof aufmerksam."
+            ],
+            [
+              "Amelie",
+              "War der Umbau teuer?"
+            ],
+            [
+              "Markus",
+              "Ein bisschen schon. Die Stadt übernahm die Kosten für die Heizung. Die Bühne haben wir selbst gebaut, mit Hilfe von zwei Tischlern aus dem Verein."
+            ],
+            [
+              "Amelie",
+              "Und wie viele Zuschauer passen hinein?"
+            ],
+            [
+              "Markus",
+              "Wir hätten Platz für achtzig Stühle. Aber dann sieht man hinten kaum etwas. Wir verkaufen daher höchstens sechzig Karten pro Abend."
+            ],
+            [
+              "Amelie",
+              "Was spielen Sie denn gerade?"
+            ],
+            [
+              "Markus",
+              "Im letzten Jahr hatten wir ein Märchen für Kinder. Diesmal wird es spannend. Unser neues Stück ist ein Krimi, der natürlich im Zug spielt."
+            ],
+            [
+              "Amelie",
+              "Wer schreibt die Stücke?"
+            ],
+            [
+              "Markus",
+              "Meist kaufen wir fertige Texte. Doch die Geschichte vom Zug hat unsere Regisseurin erfunden. Einige Szenen sind sogar bei den Proben entstanden."
+            ],
+            [
+              "Amelie",
+              "Kann man bei Ihnen auch ohne Erfahrung mitspielen?"
+            ],
+            [
+              "Markus",
+              "Unbedingt. Wer möchte, kommt am Dienstag zu einer Probe. Vorsprechen muss bei uns niemand. Wichtig ist nur, dass man zuverlässig kommt."
+            ],
+            [
+              "Amelie",
+              "Gibt es auch Aufgaben hinter der Bühne?"
+            ],
+            [
+              "Markus",
+              "Ja, für Licht und Ton haben wir inzwischen genug Leute. Aber wir suchen noch jemanden, der Kostüme ändern kann. Unsere Schneiderin zieht bald weg."
+            ],
+            [
+              "Amelie",
+              "Wie komme ich denn abends ohne Auto zu Ihnen?"
+            ],
+            [
+              "Markus",
+              "Der Bus fährt nach acht nicht mehr. Aber wir holen Sie an der Haltestelle am Markt ab, wenn Sie uns am Vortag anrufen."
+            ],
+            [
+              "Amelie",
+              "Und wo bekomme ich Karten?"
+            ],
+            [
+              "Markus",
+              "Reservieren können Sie auf unserer Internetseite. Bezahlt wird nur an der Abendkasse, bitte in bar. Wir freuen uns auf Sie!"
+            ]
+          ]
+        }
+      ],
+      "questions": [
+        [
+          46,
+          "Direkt nach der Stilllegung wurde der Bahnhof zum Theater.",
+          false,
+          "Dazwischen nutzte ein Geschäft das Gebäude."
+        ],
+        [
+          47,
+          "Der Hinweis auf den Bahnhof kam von einer Schülerin.",
+          true,
+          "Sie brachte die Gruppe auf das Gebäude."
+        ],
+        [
+          48,
+          "Die Stadt hat die Bühne gebaut.",
+          false,
+          "Die Stadt bezahlte die Heizung. Die Gruppe baute die Bühne selbst."
+        ],
+        [
+          49,
+          "Für eine Vorstellung gibt es maximal sechzig Eintrittskarten.",
+          true,
+          "Achtzig Stühle wären möglich, aber die Sicht wäre schlecht."
+        ],
+        [
+          50,
+          "Zurzeit zeigt die Gruppe ein Märchen.",
+          false,
+          "Das Märchen lief im letzten Jahr."
+        ],
+        [
+          51,
+          "Das aktuelle Stück stammt aus der eigenen Gruppe.",
+          true,
+          "Die Regisseurin hat die Handlung entwickelt."
+        ],
+        [
+          52,
+          "Neue Mitglieder müssen zuerst eine Rolle vorspielen.",
+          false,
+          "Die Teilnahme ist ohne Vorsprechen möglich."
+        ],
+        [
+          53,
+          "Die Gruppe braucht Hilfe beim Nähen.",
+          true,
+          "Jemand soll die Kleidung anpassen."
+        ],
+        [
+          54,
+          "Besucher können eine Abholung vereinbaren.",
+          true,
+          "Dafür ist ein Anruf am Vortag nötig."
+        ],
+        [
+          55,
+          "Man kann die Karten online bezahlen.",
+          false,
+          "Online ist nur die Reservierung möglich."
+        ]
+      ],
+      "review": {
+        "46": {
+          "quote": "Bis vor zwei Jahren war dort ein Möbelgeschäft",
+          "ru": {
+            "statement": "Сразу после закрытия вокзал превратили в театр.",
+            "quote": "Ещё два года назад там был мебельный магазин.",
+            "explanation": "Между закрытием вокзала и появлением театра здание занимал магазин."
+          },
+          "en": {
+            "statement": "The station became a theatre immediately after it closed.",
+            "quote": "Until two years ago there was a furniture shop there.",
+            "explanation": "A shop used the building in between."
+          }
+        },
+        "47": {
+          "quote": "Eine Schülerin machte uns auf den Bahnhof aufmerksam",
+          "ru": {
+            "statement": "На вокзал обратила внимание школьница.",
+            "quote": "Одна школьница подсказала нам насчёт вокзала.",
+            "explanation": "Именно она посоветовала группе присмотреться к зданию."
+          },
+          "en": {
+            "statement": "A schoolgirl suggested the station.",
+            "quote": "A schoolgirl drew our attention to the station.",
+            "explanation": "She was the one who pointed out the building to the group."
+          }
+        },
+        "48": {
+          "quote": "Die Bühne haben wir selbst gebaut",
+          "ru": {
+            "statement": "Сцену построили городские власти.",
+            "quote": "Сцену мы построили сами.",
+            "explanation": "Город оплатил отопление. Сцену построила сама труппа."
+          },
+          "en": {
+            "statement": "The city built the stage.",
+            "quote": "We built the stage ourselves.",
+            "explanation": "The city paid for heating. The group built the stage."
+          }
+        },
+        "49": {
+          "quote": "Wir verkaufen daher höchstens sechzig Karten pro Abend",
+          "ru": {
+            "statement": "На один спектакль продают максимум шестьдесят билетов.",
+            "quote": "Поэтому на каждый вечер мы продаём не больше шестидесяти билетов.",
+            "explanation": "Восемьдесят стульев поместились бы, но сзади было бы плохо видно."
+          },
+          "en": {
+            "statement": "There are at most sixty tickets for each performance.",
+            "quote": "So we sell at most sixty tickets per evening.",
+            "explanation": "Eighty chairs would fit, but the view from the back would be poor."
+          }
+        },
+        "50": {
+          "quote": "Unser neues Stück ist ein Krimi",
+          "ru": {
+            "statement": "Сейчас труппа показывает сказку.",
+            "quote": "Наш новый спектакль — детектив.",
+            "explanation": "Сказку показывали в прошлом году."
+          },
+          "en": {
+            "statement": "The group is currently performing a fairy tale.",
+            "quote": "Our new play is a crime story.",
+            "explanation": "The fairy tale was on last year."
+          }
+        },
+        "51": {
+          "quote": "die Geschichte vom Zug hat unsere Regisseurin erfunden",
+          "ru": {
+            "statement": "Нынешнюю пьесу придумали в самой труппе.",
+            "quote": "Историю про поезд придумала наша режиссёр.",
+            "explanation": "Сюжет придумала режиссёр труппы."
+          },
+          "en": {
+            "statement": "The current play originated within the group.",
+            "quote": "Our director came up with the train story.",
+            "explanation": "The group's own director developed the plot."
+          }
+        },
+        "52": {
+          "quote": "Vorsprechen muss bei uns niemand",
+          "ru": {
+            "statement": "Новички сначала должны пройти прослушивание.",
+            "quote": "У нас никому не нужно проходить прослушивание.",
+            "explanation": "Присоединиться к труппе можно без проб."
+          },
+          "en": {
+            "statement": "New members must audition first.",
+            "quote": "Nobody has to audition here.",
+            "explanation": "People can join without an audition."
+          }
+        },
+        "53": {
+          "quote": "wir suchen noch jemanden, der Kostüme ändern kann",
+          "ru": {
+            "statement": "Труппе нужна помощь с шитьём.",
+            "quote": "Мы всё ещё ищем человека, который умеет переделывать костюмы.",
+            "explanation": "Нужно будет подгонять одежду по размеру."
+          },
+          "en": {
+            "statement": "The group needs help with sewing.",
+            "quote": "We are still looking for someone who can alter costumes.",
+            "explanation": "They need someone to adjust the clothes."
+          }
+        },
+        "54": {
+          "quote": "wir holen Sie an der Haltestelle am Markt ab",
+          "ru": {
+            "statement": "Зрители могут договориться, чтобы их встретили.",
+            "quote": "Мы заберём вас с остановки у рынка.",
+            "explanation": "Для этого нужно позвонить накануне."
+          },
+          "en": {
+            "statement": "Visitors can arrange to be picked up.",
+            "quote": "We will pick you up at the stop by the market.",
+            "explanation": "They need to call the day before."
+          }
+        },
+        "55": {
+          "quote": "Bezahlt wird nur an der Abendkasse",
+          "ru": {
+            "statement": "Билеты можно оплатить онлайн.",
+            "quote": "Оплатить можно только в вечерней кассе.",
+            "explanation": "На сайте билеты можно только забронировать."
+          },
+          "en": {
+            "statement": "Tickets can be paid for online.",
+            "quote": "Payment is only possible at the box office on the night.",
+            "explanation": "Only reservations are available online."
+          }
+        }
+      }
+    },
+    {
+      "clips": [
+        {
+          "number": 56,
+          "lines": [
+            [
+              "Amelie",
+              "Achtung an Gleis vier. Der Regionalexpress nach Lübeck fährt heute ausnahmsweise von Gleis sieben. Die Abfahrtszeit bleibt unverändert. Bitte benutzen Sie die Unterführung."
+            ]
+          ],
+          "effect": "station",
+          "context": "Sie hören eine Durchsage am Bahnhof."
+        },
+        {
+          "number": 57,
+          "lines": [
+            [
+              "Markus",
+              "Guten Tag, hier ist Herr Braun vom Fahrradladen. Ihr Rad ist fertig. Sie können es heute noch bis sechs abholen. Bitte bringen Sie den Abholschein mit. Morgen bleibt unser Laden wegen Inventur geschlossen."
+            ]
+          ],
+          "effect": "phone",
+          "context": "Sie hören eine Nachricht auf Ihrer Mailbox."
+        },
+        {
+          "number": 58,
+          "lines": [
+            [
+              "Amelie",
+              "Entschuldigung, ist der Apfelkuchen ohne Nüsse?"
+            ],
+            [
+              "Markus",
+              "Im Teig sind Mandeln. Aber den Kirschkuchen backen wir ganz ohne Nüsse."
+            ],
+            [
+              "Amelie",
+              "Dann nehme ich davon ein Stück und einen Kaffee, bitte."
+            ]
+          ],
+          "effect": "cafe",
+          "context": "Sie hören ein Gespräch in einem Café."
+        },
+        {
+          "number": 59,
+          "lines": [
+            [
+              "Markus",
+              "Lust auf Musik unter freiem Himmel? Das Konzert am See findet trotz der dunklen Wolken statt. Denkt an eine Jacke. Der Eintritt ist frei, nur für Essen und Getränke braucht ihr Geld."
+            ]
+          ],
+          "effect": "radio",
+          "context": "Sie hören einen Veranstaltungstipp im Radio.",
+          "musicStart": 6
+        },
+        {
+          "number": 60,
+          "lines": [
+            [
+              "Amelie",
+              "Liebe Kundinnen und Kunden, wir schließen in zehn Minuten. Die Kassen im ersten Stock sind bereits geschlossen. Bitte bezahlen Sie im Erdgeschoss. Wir wünschen Ihnen einen schönen Abend."
+            ]
+          ],
+          "effect": "loudspeaker",
+          "context": "Sie sind in einem Kaufhaus."
+        }
+      ],
+      "questions": [
+        [
+          56,
+          "Der Zug nach Lübeck fährt heute von Gleis vier ab.",
+          false,
+          "Der Bahnsteig wurde geändert."
+        ],
+        [
+          57,
+          "Sie sollen bei der Abholung einen Beleg vorzeigen.",
+          true,
+          "Der Händler bittet um den Abholschein."
+        ],
+        [
+          58,
+          "Die Kundin bestellt Kirschkuchen.",
+          true,
+          "Sie wählt die angebotene Alternative ohne Nüsse."
+        ],
+        [
+          59,
+          "Für das Konzert muss man Eintritt bezahlen.",
+          false,
+          "Nur die Verpflegung kostet etwas."
+        ],
+        [
+          60,
+          "Im Erdgeschoss kann man noch bezahlen.",
+          true,
+          "Die Kassen oben sind bereits geschlossen."
+        ]
+      ],
+      "review": {
+        "56": {
+          "quote": "von Gleis sieben",
+          "ru": {
+            "statement": "Поезд в Любек сегодня отправляется с четвёртого пути.",
+            "quote": "С седьмого пути.",
+            "explanation": "Путь отправления изменили."
+          },
+          "en": {
+            "statement": "The train to Lübeck leaves from platform four today.",
+            "quote": "From platform seven.",
+            "explanation": "The departure platform has changed."
+          }
+        },
+        "57": {
+          "quote": "Bitte bringen Sie den Abholschein mit",
+          "ru": {
+            "statement": "При получении нужно предъявить квитанцию.",
+            "quote": "Пожалуйста, принесите квитанцию на получение.",
+            "explanation": "Сотрудник магазина просит взять с собой квитанцию."
+          },
+          "en": {
+            "statement": "You need to show a receipt when collecting your bike.",
+            "quote": "Please bring the collection slip with you.",
+            "explanation": "The shop asks for the collection slip."
+          }
+        },
+        "58": {
+          "quote": "den Kirschkuchen backen wir ganz ohne Nüsse",
+          "ru": {
+            "statement": "Посетительница заказывает вишнёвый пирог.",
+            "quote": "Вишнёвый пирог мы печём совсем без орехов.",
+            "explanation": "Она выбирает предложенный вариант без орехов."
+          },
+          "en": {
+            "statement": "The customer orders cherry cake.",
+            "quote": "We bake the cherry cake without any nuts.",
+            "explanation": "She chooses the nut-free alternative offered to her."
+          }
+        },
+        "59": {
+          "quote": "Der Eintritt ist frei",
+          "ru": {
+            "statement": "За вход на концерт нужно заплатить.",
+            "quote": "Вход свободный.",
+            "explanation": "Платить нужно только за еду и напитки."
+          },
+          "en": {
+            "statement": "You have to pay to get into the concert.",
+            "quote": "Admission is free.",
+            "explanation": "Only food and drinks cost money."
+          }
+        },
+        "60": {
+          "quote": "Bitte bezahlen Sie im Erdgeschoss",
+          "ru": {
+            "statement": "На первом этаже ещё можно расплатиться.",
+            "quote": "Пожалуйста, расплатитесь на первом этаже.",
+            "explanation": "Кассы этажом выше уже закрыты."
+          },
+          "en": {
+            "statement": "You can still pay on the ground floor.",
+            "quote": "Please pay on the ground floor.",
+            "explanation": "The tills upstairs are already closed."
+          }
+        }
+      }
+    }
+  ]
+}

@@ -14,14 +14,34 @@ const contentTypes = {
 };
 const directory = new URL('./dist/server/', import.meta.url);
 const assetsFile = new URL('browser-assets.mjs', directory);
+await mkdir(directory, { recursive: true });
+
+async function compactAudio(source) {
+  // Write to a seekable file so browsers get the duration and cue index.
+  const target = new URL(source.pathname.split('/').at(-1), directory);
+  try {
+    execFileSync('ffmpeg', [
+      '-v', 'error', '-y', '-i', fileURLToPath(source), '-c:a', 'libopus', '-application', 'voip',
+      '-b:a', '13k', '-frame_duration', '60', fileURLToPath(target),
+    ]);
+    return await readFile(target, 'base64');
+  } finally {
+    await rm(target, { force: true });
+  }
+}
+
 const assets = await Promise.all(siteFiles.map(async file => {
   const contentType = contentTypes[extname(file)];
   const encoding = contentType === 'audio/webm' ? 'base64' : 'utf8';
-  const body = await readFile(new URL(file, import.meta.url), encoding);
+  const source = new URL(file, import.meta.url);
+  // Keep the embedded Worker below 10 MiB compressed. Only the four
+  // legacy practice sets need smaller copies. Keep mock exams untouched.
+  const body = /^data\/listening\/exam-[1-4]-part-\d\.webm$/.test(file)
+    ? await compactAudio(source)
+    : await readFile(source, encoding);
   return ['/' + file, { body, contentType }];
 }));
 
-await mkdir(directory, { recursive: true });
 await writeFile(assetsFile, 'export default new Map(' + JSON.stringify(assets) + ');\n');
 try {
   execFileSync('esbuild', [

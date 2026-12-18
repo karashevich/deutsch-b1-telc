@@ -245,7 +245,7 @@ def main():
             encoded.unlink(missing_ok=True)
             subprocess.run([
                 'ffmpeg', '-v', 'error', '-i', str(wav), '-c:a', 'libopus',
-                '-application', 'voip', '-b:a', '20k', str(encoded),
+                '-application', 'voip', '-b:a', '13k', '-frame_duration', '60', str(encoded),
             ], check=True)
             tracks.append((encoded, target))
             print(f'{target.name}: {len(audio) / RATE:.1f} s', flush=True)
