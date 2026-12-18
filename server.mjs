@@ -1,3 +1,4 @@
+import { loadEnvFile } from 'node:process';
 import { randomBytes } from 'node:crypto';
 import { readFile } from 'node:fs/promises';
 import { createServer } from 'node:http';
@@ -8,6 +9,13 @@ import { siteFiles } from './site-files.mjs';
 import { speakingFiles, speakingExercisesFrom } from './exercises.mjs';
 import { RequestError, hasText, json, jsonBody } from './http.mjs';
 import { createVoiceService } from './voice/server.mjs';
+
+// Keep direct launches equivalent to node --run dev.
+try {
+  loadEnvFile(new URL('./.env', import.meta.url));
+} catch (error) {
+  if (error.code !== 'ENOENT') throw error;
+}
 
 const port = Number(process.env.PORT ?? 4173);
 const contentTypes = {
