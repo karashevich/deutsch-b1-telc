@@ -194,6 +194,7 @@ function localizePage() {
   document.querySelector('#partner-voice-label').textContent = t('partnerVoice');
   document.querySelector('#partner-voice-hint').textContent = t('partnerVoiceHint');
   document.querySelector('#settings-close').textContent = t('settingsDone');
+  document.querySelector('#model-settings').innerHTML = modelChecks();
   showOnboarding.textContent = t('onboardingShow');
   account.querySelector('span').textContent = t(profile ? 'logout' : 'login');
   account.title = profile || t('profile');
@@ -371,6 +372,30 @@ function translation(text, hidden = false, prepared) {
   </span>`;
 }
 
+function modelChecks() {
+  const tr = (ru,de,en) => ({ru,de,en})[language];
+  const check = (id,label) => `<div><button type="button" class="secondary" data-probe="${id}">${label}</button>
+    <span role="status"></span></div>`;
+  return `<details class="model-checks">
+    <summary>${tr('Проверить работу ИИ','KI testen','Test AI')}</summary>
+    <p>${tr('В OpenRouter отправятся только тестовые тексты. Ответы по чтению проверяются по ключу без ИИ.',
+      'Nur Beispieltexte gehen an OpenRouter. Leseaufgaben werden mit dem Lösungsschlüssel geprüft.',
+      'Only sample texts are sent to OpenRouter. Reading answers use an answer key.')}</p>
+    ${check('translate',tr('Чтение · перевод','Lesen · Übersetzung','Reading · translation'))}
+    ${check('review',tr('Письмо · оценка','Schreiben · Bewertung','Writing · assessment'))}
+  </details>`;
+}
+
+function modelError(error) {
+  const keys = new Map([['login','reviewLogin'], ['rate','voiceRate'], ['credits','voiceCredits'],
+    ['key','voiceKey'], ['unconfigured','reviewConfig'], ['review','reviewFailed']]);
+  if (error.message === 'login' && profile) {
+    return {ru:'Сессия истекла. Выйди и войди снова в настройках.',de:'Sitzung abgelaufen. In den Einstellungen abmelden und erneut anmelden.',en:'Session expired. Sign out and sign back in through settings.'}[language];
+  }
+  return keys.has(error.message) ? t(keys.get(error.message)) :
+    ({ru:'Модель не ответила. Попробуй ещё раз.', de:'Keine Antwort vom Modell. Versuche es erneut.', en:'No response from the model. Try again.'})[language];
+}
+
 async function translateText(text, targetLanguage) {
   const options = { sourceLanguage: 'de', targetLanguage };
   if (globalThis.Translator) {
@@ -382,6 +407,10 @@ async function translateText(text, targetLanguage) {
       }
     } catch { /* Try the configured service if the browser model fails. */ }
   }
+  return serverTranslation(text, targetLanguage);
+}
+
+async function serverTranslation(text, targetLanguage) {
   const auth = googleHosted ? await googleUser?.getIdToken() : token;
   if (!auth) throw new Error('login');
   const response = await fetch('./api/speaking/translate', {
@@ -389,8 +418,9 @@ async function translateText(text, targetLanguage) {
     headers: { 'Content-Type': 'application/json', Authorization: 'Bearer ' + auth },
     body: JSON.stringify({ text, language: targetLanguage }),
   });
-  if (!response.ok) throw new Error('translation');
-  return (await response.json()).text;
+  const result = await response.json();
+  if (!response.ok) throw new Error(response.status === 401 ? 'login' : result.error);
+  return result.text;
 }
 
 async function toggleTranslation(button) {
@@ -410,9 +440,7 @@ async function toggleTranslation(button) {
     output.textContent = await translateText(button.dataset.translate, language);
     output.dataset.ready = 'true';
   } catch (error) {
-    output.textContent = error.message === 'login'
-      ? (ru ? 'Войдите для перевода на странице или откройте' : 'Sign in for inline translation or open')
-      : (ru ? 'Не удалось перевести. Открыть в' : 'Translation unavailable. Open in');
+    output.textContent = modelError(error);
     fallback.hidden = false;
   } finally {
     output.removeAttribute('aria-busy');
@@ -524,7 +552,7 @@ function mountFocus(app, { section, list, part, progress, language, t, escape: e
     const feedback = chosen ? `<div class="fback" role="status"><strong class="${correct?'good':'wrong'}">${correct?t('right'):t('tryAgain')}</strong>
       <q class="fevidence" lang="de">${esc(q.evidence)}</q>
       <div>${button('continue',(complete ? finish : next)+' →','primary')}</div></div>` : '';
-    return `<div class="fread"><article lang="de"><h1>${esc(ex.title)}</h1><div>${passage(ex,q,chosen)}</div></article>
+    return `<div class="fread"><article lang="de"><h1>${esc(ex.title)}</h1><div>${passage(ex,q,chosen)}</div>${translation(ex.text)}</article>
       <aside><div class="question-body"><h2 lang="de" tabindex="-1">${esc(q.prompt)}</h2>${choices}</div>${pager}${feedback}</aside></div>`;
   }
   function passage(ex,q,chosen) {
@@ -888,7 +916,7 @@ function start(exercises, speakingExercises, writingExercises) {
     if (activeSection === 'start') app.innerHTML = renderStart(drawLogo);
     else if (activeSection === 'exam') {
       disposeExam = mountExam(app, { listening: listeningExams.find(exam => exam?.id === 'exam-5'), language, t, escape,
-        openProfile, requestReview, renderFeedback, storageKey: examKey(progressKey()), signedIn: Boolean(googleUser || token) });
+        openProfile, modelChecks, modelError, requestReview, renderFeedback, storageKey: examKey(progressKey()), signedIn: Boolean(googleUser || token) });
     }
     else if (activeSection === 'theory') mountTheory(app, language);
     else if (activeSection === 'review' && byId.size) app.innerHTML = renderReview();
@@ -1041,6 +1069,30 @@ function start(exercises, speakingExercises, writingExercises) {
     return result;
   }
 
+  document.addEventListener('click', async event => {
+    const button = event.target.closest('button[data-probe]');
+    if (!button || button.disabled) return;
+    if (!googleUser && !token) return openProfile();
+    const status = button.nextElementSibling;
+    button.disabled = true;
+    try {
+      if (button.dataset.probe === 'translate') {
+        status.textContent = {ru:'Проверяем перевод…',de:'Übersetzung wird geprüft…',en:'Testing translation…'}[language];
+        const text = await serverTranslation('Der Zug kommt heute um acht Uhr.', language === 'ru' ? 'ru' : 'en');
+        status.textContent = '✓ ' + text;
+      } else {
+        status.textContent = t('reviewPending');
+        const sample = 'Hallo Paula, ich komme im Mai für drei Tage. Ich möchte mit dem Schiff fahren, weil ich das Wasser liebe. Die Matratze ist ideal. Du könntest in einem Verein Leute kennenlernen. Liebe Grüße, Alex';
+        const result = await requestReview({ id:'exam-01-letter' }, sample, AbortSignal.timeout(125000));
+        status.textContent = '✓ ' + t('reviewEstimate') + ' · ' + result.total + ' / 45';
+      }
+    } catch (error) {
+      status.textContent = modelError(error);
+    } finally {
+      button.disabled = false;
+    }
+  });
+
   async function checkLetter(button) {
     const task = writingExercises[writingPosition];
     const draft = app.querySelector('#draft').value;
@@ -1061,9 +1113,7 @@ function start(exercises, speakingExercises, writingExercises) {
       if (!controller.signal.aborted) showFeedback(output, task, result, progressView.started);
     } catch (error) {
       if (!controller.signal.aborted) {
-        const keys = new Map([['login','reviewLogin'], ['rate','voiceRate'], ['credits','voiceCredits'],
-          ['key','voiceKey'], ['unconfigured','reviewConfig']]);
-        output.textContent = t(keys.get(error.message) ?? 'reviewFailed');
+        output.textContent = modelError(error);
       }
     } finally {
       progressView.stop();
@@ -1083,6 +1133,7 @@ function start(exercises, speakingExercises, writingExercises) {
           <div class="fmeter">${t('writingName')} <progress value="${writingPosition+1}" max="${writingExercises.length}"></progress> ${writingPosition+1} / ${writingExercises.length}</div>
           <button class="flink" data-letter-next>${t('nextLetter')} →</button>
         </div>
+        ${modelChecks()}
         <div class="fread">
           <article lang="de">
             <h1>${escape(title)}</h1>
@@ -1168,6 +1219,7 @@ function start(exercises, speakingExercises, writingExercises) {
           <progress aria-label="${t('completed')}" value="${finished}" max="${choiceExercises.length}"></progress>
         </div>
       </section>
+      ${grammar ? '' : modelChecks()}
       <div class="workspace reading-workspace${grammar ? ' grammar grammar-choice' : ''}">
         <article class="sheet reading-article">
           <div class="sheet-header">
@@ -1176,6 +1228,8 @@ function start(exercises, speakingExercises, writingExercises) {
           </div>
           <h2 lang="de">${escape(title)}</h2>
           ${grammar ? grammarText(currentChoice, answers, checked) : exerciseMaterial(currentChoice, checked)}
+          ${grammar ? '' : translation(currentChoice.text ?? Object.entries(currentChoice.material)
+            .map(([key,item]) => key.toUpperCase() + ') ' + item.title + ' ' + (item.text ?? '')).join('\n'))}
         </article>
         <section class="bank reading-questions" aria-labelledby="questions-title" ${grammar ? 'data-grammar-panel' : ''}>
           <div class="bank-heading"><h2 id="questions-title" tabindex="-1">${activeGap ? t('grammarGapOptions', { number: activeGap.number }) : t(checked ? 'result' : grammar ? 'answerOptions' : 'readingQuestions')}</h2>
@@ -1250,6 +1304,7 @@ function start(exercises, speakingExercises, writingExercises) {
       <q lang="de">${escape(question.evidence)}</q></p>`;
     if (matching) return `<div class="reading-question match-question">
       <label for="match-${number}" lang="de">${number}. ${escape(prompt)}</label>
+      ${translation(prompt)}
       <select id="match-${number}" data-reading-answer="${number}" ${checked ? 'disabled' : ''}>
         <option value="">${t('chooseAnswer')}</option>${Object.entries(options).map(([key, label]) =>
           `<option value="${key}" ${chosen === key ? 'selected' : ''} ${!checked && key !== chosen && key !== 'x' &&

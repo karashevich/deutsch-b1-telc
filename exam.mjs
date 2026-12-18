@@ -26,7 +26,7 @@ export function advance(run, now) {
   }
 }
 
-export function mountExam(app, { listening, language, escape, t, storageKey, signedIn, openProfile, requestReview, renderFeedback }) {
+export function mountExam(app, { listening, language, escape, t, storageKey, signedIn, openProfile, modelChecks, modelError, requestReview, renderFeedback }) {
   const tr = (ru, de, en) => ({ru, de, en})[language];
   const controller = new AbortController();
   const { signal } = controller;
@@ -58,6 +58,7 @@ export function mountExam(app, { listening, language, escape, t, storageKey, sig
       'Ton einschalten. Die Aufnahmen starten automatisch. Danach kannst du deine Antworten bis zum Blockende prüfen.',
       'Turn on sound. Audio starts automatically. Afterwards you can check your answers until the block ends.')}</p>
     <small>${t('reviewEstimate')} · ${signedIn ? '' : t('reviewLogin')} ${privacy}</small>
+    ${modelChecks()}
     <div class="exam-actions">
       ${listening ? button('start',tr('Начать','Starten','Start'),'primary exam-start') : t('loadError')}
       ${signedIn ? '' : button('login',t('login'))}
@@ -142,7 +143,7 @@ export function mountExam(app, { listening, language, escape, t, storageKey, sig
       save();
       draw();
     } catch (error) {
-      status.textContent = t(error.message === 'login' ? 'reviewLogin' : error.message === 'unconfigured' ? 'reviewConfig' : 'reviewFailed');
+      status.textContent = modelError(error);
       retry.disabled = false;
       manual.disabled = false;
     }
