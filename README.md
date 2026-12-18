@@ -59,8 +59,8 @@ Open **Exam** to choose one of six timed mock written exams. Each includes 60 qu
 | Reading, Part 1 | Match five texts to headings in each of 10 exercises. |
 | Reading, Part 2 | Read 25 texts and answer five questions per text. The feedback highlights the passage that supports each answer. |
 | Reading, Part 3 | Match ten situations to advertisements in each of 10 exercises. |
-| Language Elements, Part 1 | Choose one of three options per gap in each of 10 texts. |
-| Language Elements, Part 2 | Work through 25 gap-fill texts. Choose from a shared word bank and check the explanation for each gap. |
+| Language Elements, Part 1 | Choose one of three options per gap in each of 20 texts. |
+| Language Elements, Part 2 | Work through 35 gap-fill texts. Choose from a shared word bank and check the explanation for each gap. |
 | Writing | Reply to 10 emails. Each task gives you four points to cover and a sample reply with a breakdown. |
 | Speaking | Practise one get-to-know-you task, 15 discussion topics with A/B cards, and 25 planning scenarios. Sample dialogues and useful phrases are available in guest mode. |
 
@@ -102,7 +102,7 @@ The exercise text, answers, sample dialogues, and explanations are in JSON under
 | Material | Path |
 | --- | --- |
 | Reading | [`data/reading/reading-part-2.json`](data/reading/reading-part-2.json) |
-| Language Elements | [`data/language-elements/language-elements-part-2.json`](data/language-elements/language-elements-part-2.json) |
+| Language Elements | [Part 1](data/language-elements/language-elements-part-1.json), [Part 2](data/language-elements/language-elements-part-2.json) |
 | Writing | [`data/writing/writing.json`](data/writing/writing.json) |
 | Speaking | [`data/speaking/`](data/speaking/), with one JSON file per part |
 
