@@ -1,3 +1,4 @@
+import { mountExam } from './exam.mjs';
 import { mountTheory } from './theory.mjs';
 import { STORAGE_KEY, emptyProgress, assignWord, recordAttempt, recordReview } from './progress.mjs';
 
@@ -18,7 +19,7 @@ const nameInput = document.querySelector('#profile-name');
 const modePicker = document.querySelector('.mode-switch');
 const tabs = document.querySelector('.tabs');
 const sectionsMenu = document.querySelector('#sections-menu');
-const compactHeader = matchMedia('(max-width: 800px)');
+const compactHeader = matchMedia('(max-width: 920px)');
 function layoutHeader() {
   tabs.toggleAttribute('popover', compactHeader.matches);
   sectionsMenu.hidden = !compactHeader.matches || tabs.hidden;
@@ -28,9 +29,9 @@ layoutHeader();
 tabs.addEventListener('click', () => {
   if (tabs.matches(':popover-open')) tabs.hidePopover();
 });
-let examRoute = 'start';
+let trainingRoute = 'start';
 modePicker.addEventListener('change', () => {
-  location.hash = modePicker.value === 'theory' ? 'theory' : examRoute;
+  location.hash = modePicker.value === 'training' ? trainingRoute : modePicker.value;
 });
 const settings = document.querySelector('#settings');
 const settingsDialog = document.querySelector('#settings-dialog');
@@ -69,6 +70,18 @@ loadProgress();
 function progressKey() {
   if (googleUser) return STORAGE_KEY + ':google:' + googleUser.uid;
   return profile ? STORAGE_KEY + ':profile:' + profile : STORAGE_KEY;
+}
+
+const examKey = owner => owner + ':mock-1';
+function transferGuestExam(owner) {
+  if (location.hash !== '#exam') return;
+  try {
+    const guest = sessionStorage.getItem(examKey(STORAGE_KEY));
+    if (guest && !sessionStorage.getItem(examKey(owner))) {
+      sessionStorage.setItem(examKey(owner), guest);
+      sessionStorage.removeItem(examKey(STORAGE_KEY));
+    }
+  } catch { /* Storage is optional. */ }
 }
 
 function loadProgress() {
@@ -171,6 +184,7 @@ const wordCount = text => text.trim().split(/\s+/).filter(Boolean).length;
 function localizePage() {
   document.documentElement.lang = language;
   languagePicker.value = language;
+  languagePicker.parentElement.dataset.flag = languagePicker.selectedOptions[0].dataset.flag;
   document.querySelector('#microphone-label').textContent = t('voiceInput');
   microphoneAccess.textContent = t('voiceAccess');
   renderMicrophones();
@@ -195,7 +209,8 @@ function localizePage() {
   document.querySelector('.tabs').setAttribute('aria-label', t('nav'));
   sectionsMenu.setAttribute('aria-label', t('nav'));
   modePicker.setAttribute('aria-label', {ru:'Режим', de:'Modus', en:'Mode'}[language]);
-  modePicker.options[0].textContent = {ru:'Экзамен', de:'Prüfung', en:'Exam'}[language];
+  modePicker.options[0].textContent = {ru:'Тренажёр', de:'Training', en:'Practice'}[language];
+  modePicker.options[2].textContent = {ru:'Экзамен', de:'Prüfung', en:'Exam'}[language];
   modePicker.options[1].textContent = {ru:'Теория', de:'Theorie', en:'Theory'}[language];
   for (const [section, label] of Object.entries(sectionNames)) {
     document.getElementById(section + '-link').textContent = t(label);
@@ -232,7 +247,8 @@ partnerVoicePicker.addEventListener('change', () => {
   }
 });
 
-account.addEventListener('click', () => {
+account.addEventListener('click', openProfile);
+function openProfile() {
   if (settingsDialog.open) settingsDialog.close();
   const error = document.querySelector('#profile-error');
   error.hidden = !googleAuthFailed;
@@ -240,7 +256,7 @@ account.addEventListener('click', () => {
   nameInput.value = '';
   dialog.showModal();
   if (!googleHosted && !profile) nameInput.focus();
-});
+}
 document.querySelector('#profile-cancel').addEventListener('click', () => dialog.close());
 function signOut() {
   if (googleHosted) return googleAuth.signOutFromGoogleProfile();
@@ -260,7 +276,11 @@ document.querySelector('#profile-form').addEventListener('submit', async event =
   try {
     if (googleHosted) {
       if (googleUser) await googleAuth.signOutFromGoogleProfile();
-      else await googleAuth.signInWithGoogle();
+      else {
+        const { user } = await googleAuth.signInWithGoogle();
+        transferGuestExam(STORAGE_KEY + ':google:' + user.uid);
+        if (googleUser) refresh();
+      }
       dialog.close();
       return;
     }
@@ -280,6 +300,7 @@ document.querySelector('#profile-form').addEventListener('submit', async event =
     sessionStorage.setItem(languageKey, language);
     sessionStorage.setItem(sessionKey, name);
     sessionStorage.setItem(tokenKey, data.token);
+    transferGuestExam(STORAGE_KEY + ':profile:' + name);
     const speakingExercise = app.querySelector('[data-speaking-exercise]')?.dataset.speakingExercise;
     if (speakingExercise) {
       const role = app.querySelector('#speaking-role')?.value;
@@ -656,7 +677,7 @@ const choiceGroups = Object.fromEntries(choiceRoutes.map((route, index) => [rout
 start(languageElements.value ?? [], groups.slice(choiceRoutes.length).map(result => result.value ?? []), writing.value ?? []);
 
 function start(exercises, speakingExercises, writingExercises) {
-  const sections = [...Object.keys(sectionNames), 'review', 'theory'];
+  const sections = [...Object.keys(sectionNames), 'review', 'theory', 'exam'];
   let activeSection;
   let onboardingPart;
   const onboardingDismissed = new Map();
@@ -675,6 +696,7 @@ function start(exercises, speakingExercises, writingExercises) {
   function choiceSelectionKey(route) {
     return writtenParts[route].selection ?? route;
   }
+  let disposeExam;
   let disposeVoice;
   let disposeListening;
   let pendingReview;
@@ -829,19 +851,21 @@ function start(exercises, speakingExercises, writingExercises) {
       ? choiceExercises.find(({ id }) => id === progress[choiceSelectionKey(choiceRoute)]) ?? choiceExercises[0]
       : undefined;
     for (const section of sections) {
-      if (section === 'theory') continue;
+      if (section === 'theory' || section === 'exam') continue;
       const link = document.getElementById(`${section}-link`);
       if (section === activeSection) link.setAttribute('aria-current', 'page');
       else link.removeAttribute('aria-current');
     }
-    const theoryMode = activeSection === 'theory';
-    tabs.hidden = theoryMode;
+    const training = !['theory','exam'].includes(activeSection);
+    tabs.hidden = !training;
     layoutHeader();
-    modePicker.value = theoryMode ? 'theory' : 'exam';
-    if (!theoryMode) examRoute = route || 'start';
+    modePicker.value = training ? 'training' : activeSection;
+    if (training) trainingRoute = route || 'start';
     const home = document.querySelector('.brand');
     if (activeSection === 'start') home.setAttribute('aria-current', 'page');
     else home.removeAttribute('aria-current');
+    disposeExam?.();
+    disposeExam = undefined;
     disposeVoice?.();
     disposeVoice = undefined;
     disposeListening?.();
@@ -862,6 +886,10 @@ function start(exercises, speakingExercises, writingExercises) {
       return;
     }
     if (activeSection === 'start') app.innerHTML = renderStart(drawLogo);
+    else if (activeSection === 'exam') {
+      disposeExam = mountExam(app, { listening: listeningExams.find(exam => exam?.id === 'exam-5'), language, t, escape,
+        openProfile, requestReview, renderFeedback, storageKey: examKey(progressKey()), signedIn: Boolean(googleUser || token) });
+    }
     else if (activeSection === 'theory') mountTheory(app, language);
     else if (activeSection === 'review' && byId.size) app.innerHTML = renderReview();
     else if (currentChoice) app.innerHTML = writtenNavigation(choiceRoute) + renderChoiceExercise();
@@ -997,6 +1025,22 @@ function start(exercises, speakingExercises, writingExercises) {
     count(start);
   }
 
+  async function requestReview(task, draft, signal, progressView) {
+    const auth = googleHosted ? await googleUser?.getIdToken() : token;
+    if (!auth) throw new Error('login');
+    const request = fetch('./api/writing/review', {
+      method: 'POST', signal,
+      headers: { 'Content-Type': 'application/json', Authorization: 'Bearer ' + auth },
+      body: JSON.stringify({ id: task.id, draft, language }),
+    });
+    progressView?.stage(1);
+    const response = await request;
+    progressView?.stage(2);
+    const result = await response.json();
+    if (!response.ok) throw new Error(response.status === 401 ? 'login' : result.error);
+    return result;
+  }
+
   async function checkLetter(button) {
     const task = writingExercises[writingPosition];
     const draft = app.querySelector('#draft').value;
@@ -1013,18 +1057,7 @@ function start(exercises, speakingExercises, writingExercises) {
     if (output.getBoundingClientRect().bottom > innerHeight)
       output.scrollIntoView({ block: 'nearest' });
     try {
-      const auth = googleHosted ? await googleUser?.getIdToken() : token;
-      if (!auth) throw new Error('login');
-      const request = fetch('./api/writing/review', {
-        method: 'POST', signal: controller.signal,
-        headers: { 'Content-Type': 'application/json', Authorization: 'Bearer ' + auth },
-        body: JSON.stringify({ id: task.id, draft, language }),
-      });
-      progressView.stage(1);
-      const response = await request;
-      progressView.stage(2);
-      const result = await response.json();
-      if (!response.ok) throw new Error(response.status === 401 ? 'login' : result.error);
+      const result = await requestReview(task, draft, controller.signal, progressView);
       if (!controller.signal.aborted) showFeedback(output, task, result, progressView.started);
     } catch (error) {
       if (!controller.signal.aborted) {

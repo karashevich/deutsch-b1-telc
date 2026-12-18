@@ -56,3 +56,17 @@ test('ignore unchanged suggestions and preserve lowercase after greeting', () =>
   const result = scoreReview(review, ['Hallo Jonas,', 'ich komme.']);
   assert.ok(result.paragraphs.every(part => !part.errors.length && !part.incomplete));
 });
+
+test('exam writing review receives the four prompts for Paula', async () => {
+  const request = new Request('http://localhost', { method: 'POST',
+    headers: {'Content-Type':'application/json'},
+    body: JSON.stringify({ id: 'exam-01-letter', draft: line, language: 'ru' }) });
+  const result = await reviewWriting(request, { chatModel: 'test', openRouter: async (_, payload) => {
+    const input = JSON.parse(payload.messages[1].content);
+    assert.match(input.incoming, /Deine Paula/);
+    assert.equal(input.points.length, 4);
+    assert.match(input.points[2], /Übernachten/);
+    return Response.json({choices:[{message:{content: JSON.stringify(sample())}}]});
+  }});
+  assert.equal((await result.json()).total, 45);
+});
