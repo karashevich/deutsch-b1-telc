@@ -1,3 +1,4 @@
+import { authorizeRouter } from './router-auth.mjs';
 import { mountExam } from './exam.mjs';
 import { mountTheory } from './theory.mjs';
 import { STORAGE_KEY, emptyProgress, assignWord, recordAttempt, recordReview } from './progress.mjs';
@@ -36,6 +37,108 @@ modePicker.addEventListener('change', () => {
 const settings = document.querySelector('#settings');
 const settingsDialog = document.querySelector('#settings-dialog');
 const showOnboarding = document.querySelector('#show-onboarding');
+const router = document.querySelector('#router');
+const keyInput = router.querySelector('[type=password]');
+const freeOnly = router.querySelector('#free-only');
+const limitInput = router.querySelector('#router-limit');
+const keyStatus = router.querySelector('[role=status]');
+let personalKey = '';
+let keyLimit = null;
+let keyCheck;
+
+function routerHeaders() {
+  return personalKey ? {
+    'X-OpenRouter-Key': personalKey,
+    'X-OpenRouter-Paid': String(!freeOnly.checked),
+  } : {};
+}
+
+function renderRouter() {
+  router.querySelector('summary').textContent = 'OpenRouter · ' + t(personalKey ? 'routerActive' : 'routerKey');
+  for (const element of router.querySelectorAll('[data-router]')) element.textContent = t(element.dataset.router);
+  router.querySelector('#router-info').textContent = t(profile ? 'routerInfo' : 'routerLogin');
+  router.querySelector('#router-controls').hidden = !profile;
+  router.querySelector('#router-setup').hidden = Boolean(personalKey || keyCheck);
+  router.querySelector('#router-connected').hidden = !personalKey;
+  router.querySelector('#router-cancel').hidden = !keyCheck;
+  router.querySelector('#router-mode').textContent = t(freeOnly.checked ? 'routerStop' : 'routerPaid');
+  router.querySelector('#router-budget').textContent = keyLimit === null ? t('routerUnlimited') :
+    t('routerBudget', { limit: keyLimit });
+}
+
+function cancelKeyCheck() {
+  keyCheck?.abort();
+  keyCheck = undefined;
+  keyInput.value = keyStatus.textContent = '';
+  renderRouter();
+}
+
+function clearRouter() {
+  personalKey = '';
+  keyLimit = null;
+  freeOnly.checked = true;
+  limitInput.value = '1';
+  cancelKeyCheck();
+}
+
+window.addEventListener('pagehide', clearRouter);
+settingsDialog.addEventListener('close', cancelKeyCheck);
+freeOnly.addEventListener('change', renderRouter);
+router.querySelector('#router-cancel').addEventListener('click', cancelKeyCheck);
+router.querySelector('#router-remove').addEventListener('click', () => {
+  clearRouter();
+  window.dispatchEvent(new Event('routerchange'));
+});
+keyInput.addEventListener('keydown', event => {
+  if (event.key === 'Enter') {
+    event.preventDefault();
+    void connectRouter(false);
+  }
+});
+router.querySelector('#router-connect').addEventListener('click', () => connectRouter(false));
+router.querySelector('#router-oauth').addEventListener('click', () => connectRouter(true));
+
+async function connectRouter(oauth) {
+  if (keyCheck || !profile) return;
+  if (oauth && (!limitInput.value || !limitInput.checkValidity())) {
+    keyStatus.textContent = t('routerInvalid');
+    limitInput.focus();
+    return;
+  }
+  let candidate = keyInput.value.trim();
+  keyInput.value = '';
+  keyCheck = new AbortController();
+  const { signal } = keyCheck;
+  keyStatus.textContent = t(oauth ? 'routerWaiting' : 'voiceConnecting');
+  renderRouter();
+  try {
+    if (oauth) candidate = await authorizeRouter(limitInput.valueAsNumber.toFixed(2), signal);
+    if (!/^sk-or-[A-Za-z0-9_-]{10,250}$/.test(candidate)) throw new Error('key');
+    const auth = googleHosted ? await googleUser?.getIdToken() : token;
+    if (!auth) throw new Error('login');
+    const response = await fetch('./api/speaking/check-key', {
+      method: 'POST', redirect: 'error', signal: AbortSignal.any([signal, AbortSignal.timeout(12000)]),
+      headers: { Authorization: 'Bearer ' + auth, 'X-OpenRouter-Key': candidate },
+    });
+    const data = await response.json();
+    if (signal.aborted) return;
+    if (!response.ok || !data.verified) throw new Error(response.status === 401 ? 'login' : data.error);
+    personalKey = candidate;
+    keyLimit = data.limit ?? null;
+    if (keyLimit === null || (oauth && keyLimit > limitInput.valueAsNumber)) freeOnly.checked = true;
+    keyStatus.textContent = '';
+    window.dispatchEvent(new Event('routerchange'));
+  } catch (error) {
+    if (!signal.aborted) keyStatus.textContent = ['routerPopup','routerFailed'].includes(error.message)
+      ? t(error.message) : modelError(error);
+  } finally {
+    if (!signal.aborted) {
+      keyCheck = undefined;
+      renderRouter();
+    }
+  }
+}
+
 const partnerVoicePicker = document.querySelector('#partner-voice');
 const partnerVoiceKey = STORAGE_KEY + ':partner-voice';
 const googleHosted = location.hostname === 'deutsch-b1-telc.sergeykarashevich.chatgpt.site';
@@ -194,6 +297,7 @@ function localizePage() {
   document.querySelector('#microphone-label').textContent = t('voiceInput');
   microphoneAccess.textContent = t('voiceAccess');
   renderMicrophones();
+  renderRouter();
   settings.title = t('settings');
   settings.setAttribute('aria-label', settings.title);
   document.querySelector('#settings-title').textContent = settings.title;
@@ -266,6 +370,7 @@ function openProfile() {
 }
 document.querySelector('#profile-cancel').addEventListener('click', () => dialog.close());
 function signOut() {
+  clearRouter();
   if (googleHosted) return googleAuth.signOutFromGoogleProfile();
   sessionStorage.removeItem(tokenKey);
   sessionStorage.removeItem(sessionKey);
@@ -335,6 +440,7 @@ if (googleHosted) {
     auth.watchGoogleProfile(user => {
       submit.disabled = false;
       if (googleUser?.uid === user?.uid) return;
+      clearRouter();
       googleUser = user;
       profile = user ? user.displayName || user.email || t('profile') : '';
       loadProgress();
@@ -398,7 +504,7 @@ function reviewStats(result) {
 
 function modelError(error) {
   const keys = new Map([['login','reviewLogin'], ['rate','voiceRate'], ['credits','voiceCredits'],
-    ['key','voiceKey'], ['unconfigured','reviewConfig'], ['review','reviewIncomplete'],
+    ['key','voiceKey'], ['unconfigured','voiceSetup'], ['review','reviewIncomplete'],
     ['timeout','modelTimeout'], ['modelUnavailable','modelUnavailable'], ['authCheckFailed','authCheckFailed'],
     ['network','modelNetwork'], ['invalid','reviewLimit']]);
   if (error.message === 'login' && profile) {
@@ -429,7 +535,7 @@ async function serverTranslation(text, targetLanguage) {
   if (!auth) throw new Error('login');
   const response = await fetch('./api/speaking/translate', {
     method: 'POST', signal: AbortSignal.timeout(25000),
-    headers: { 'Content-Type': 'application/json', Authorization: 'Bearer ' + auth },
+    redirect: 'error', headers: { ...routerHeaders(), 'Content-Type': 'application/json', Authorization: 'Bearer ' + auth },
     body: JSON.stringify({ text, language: targetLanguage }),
   });
   const result = await response.json();
@@ -538,9 +644,8 @@ function mountFocus(app, { section, list, part, progress, language, t, escape: e
     } else {
       const panel = app.querySelector('#voice-practice');
       const getToken = googleHosted ? () => googleUser.getIdToken() : () => token;
-      const voiceText = (key, values) => t(googleHosted && key === 'voiceSetup' ? 'voiceHostedUnavailable' : key, values);
-      stopVoice = mountVoicePractice(panel, { exerciseId: ex.id, role: part === 2 ? discussionRole : undefined },
-        app.querySelectorAll('[data-voice-step]'), voiceText, draw, getToken, signOut, () => partnerVoice, microphones);
+      stopVoice = mountVoicePractice(panel, { exerciseId: ex.id, language, role: part === 2 ? discussionRole : undefined },
+        app.querySelectorAll('[data-voice-step]'), t, draw, getToken, signOut, () => partnerVoice, microphones, routerHeaders);
     }
   }
   function result(ex, run) {
@@ -1077,7 +1182,7 @@ function start(exercises, speakingExercises, writingExercises) {
     if (!auth) throw new Error('login');
     const request = fetch('./api/writing/review', {
       method: 'POST', signal: AbortSignal.any([signal, AbortSignal.timeout(70000)]),
-      headers: { 'Content-Type': 'application/json', Authorization: 'Bearer ' + auth },
+      redirect: 'error', headers: { ...routerHeaders(), 'Content-Type': 'application/json', Authorization: 'Bearer ' + auth },
       body: JSON.stringify({ id: task.id, draft, language, scoreOnly }),
     });
     progressView?.stage(1);

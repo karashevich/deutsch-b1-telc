@@ -68,7 +68,17 @@ Open Reading and Language Elements to switch among all five parts. The five sugg
 
 On the hosted trainer, sign in with Google to use the voice partner. Progress for each signed-in profile is stored in the current browser.
 
-## Set up the voice partner locally
+## Connect a personal OpenRouter key
+
+Sign in, open **Settings → OpenRouter** and select **Connect OpenRouter**. The [OAuth PKCE flow](https://openrouter.ai/docs/guides/overview/auth/oauth) opens a separate window. Confirm the new key’s spending limit there (default suggestion $1). This does not purchase credits. Alternatively, paste an existing [personal key](https://openrouter.ai/settings/keys) and select **Verify and connect**. Manage or revoke issued keys in OpenRouter. Disconnecting locally does not revoke them. This works on both the hosted trainer and the local server. The server verifies the key with OpenRouter before use. The key stays in this tab’s memory until disconnect, reload or sign-out. The browser sends it through the trainer server with each AI request. Use HTTPS when hosting the trainer.
+
+Personal keys override site credentials for speech recognition, dialogue, spoken replies, server translations and writing reviews. They use the free models listed below. Paid fallback requires a separate opt-in in Settings. Disconnect to return to the site configuration. A failed personal request never retries with the site key.
+
+The [free allowance](https://openrouter.ai/collections/free-models) of 50 calls per day covers up to 16 three-call exchanges without other usage or retries. For a fully paid example, 15 seconds of [transcription](https://openrouter.ai/fish-audio/transcribe-1-pro) at $0.0001/s, 1,500 input and 150 output [tokens](https://openrouter.ai/openai/gpt-4.1-mini) at $0.40 and $1.60 per million respectively, and 150 UTF-8 bytes of [synthesis](https://openrouter.ai/fish-audio/s2.1-pro) at $15 per million total $0.00459 per exchange. Prices can change. The trainer charges no fee.
+
+Expand **Feedback on your German** under your turn to see the model’s comments on the transcript when available. Feedback is separate from the spoken reply and does not assess pronunciation.
+
+## Set up a shared voice partner key locally
 
 1. Sign in to OpenRouter and create one API key. Creating a key is free. The default models work without buying credits, subject to the free usage limits. [Create an API key](https://openrouter.ai/settings/keys) · [Free usage limits](https://openrouter.ai/collections/free-models/)
 2. In the repository root, next to `package.json`, create a file named `.env`. If it does not exist yet, you can copy the blank template with `cp .env.example .env`. Paste your key after the equals sign.
@@ -112,7 +122,7 @@ The [`voice/`](voice/) folder holds the browser code for recording and playback 
 
 Run `node --run check` to check the JavaScript syntax and `node --run build` to write the static site to `dist/`. Static hosting supports the exercises and sample dialogues. The local Node.js server and the ChatGPT Sites Worker also support live voice practice.
 
-For ChatGPT Sites, run `node --run build:sites` to build the Worker at `dist/server/index.js`. Configure `OPENROUTER_API_KEY` as a Sites runtime secret. The Worker verifies Firebase sign-in before it sends voice requests to OpenRouter.
+For ChatGPT Sites, run `node --run build:sites` to build the Worker at `dist/server/index.js`. For a shared key, configure `OPENROUTER_API_KEY` as a Sites runtime secret. The Worker verifies Firebase sign-in before it sends voice requests to OpenRouter.
 
 To export the committed source for Lovable, create an archive with `git archive --format=zip -o telc-b1-lovable.zip HEAD` and upload it through the code import flow. [Lovable code import](https://docs.lovable.dev/features/projects/import-project) · [Lovable GitHub integration](https://docs.lovable.dev/integrations/github)
 

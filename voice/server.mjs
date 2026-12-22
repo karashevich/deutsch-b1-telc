@@ -16,7 +16,7 @@ function encodeBase64(bytes) {
 async function callOpenRouter(apiKey, path, payload, signal, timeout = 18_000) {
   const deadline = AbortSignal.timeout(timeout);
   const result = await fetch(`https://openrouter.ai/api/v1/${path}`, {
-    method: 'POST',
+    method: path === 'key' ? 'GET' : 'POST',
     headers: { Authorization: `Bearer ${apiKey}`, 'Content-Type': 'application/json' },
     body: JSON.stringify(payload),
     signal: signal ? AbortSignal.any([signal, deadline]) : deadline,
@@ -54,7 +54,7 @@ async function transcribe(request, { openRouter, transcriptionModel }) {
 }
 
 async function reply(request, { openRouter, speakingExercises, chatModel }) {
-  const { exerciseId, history, role = 'A', voice = defaultPartnerVoice } = await readJson(request, 240_000);
+  const { exerciseId, history, language, role = 'A', voice = defaultPartnerVoice } = await readJson(request, 240_000);
   const exercise = speakingExercises.get(exerciseId);
   if (!exercise || !partnerVoices.has(voice) || (exercise.part === 2 && role !== 'A' && role !== 'B') ||
       !Array.isArray(history) || history.length < 1 || history.length > 11 || history.length % 2 !== 1 ||
@@ -76,6 +76,7 @@ Wenn ihr euch auf einen Plan geeinigt habt, bestätige zum Schluss kurz, wer was
   const completionRule = exercise.part === 3
     ? 'Ein Punkt ist erst erledigt, wenn für alle seine Teile eine konkrete Vereinbarung getroffen wurde. Eine Person schlägt etwas vor und die andere stimmt zu, gegebenenfalls in deiner gerade erzeugten Antwort. Eine Erwähnung, ein Vorschlag ohne Zustimmung oder eine offene Frage zählen nicht. Prüfe nur Vereinbarungen aus dem Gespräch.'
     : 'Markiere einen Punkt, sobald die lernende Person ihn im Gespräch erfüllt hat. Eine Frage oder Aussage allein in deiner Rolle zählt dafür nicht.';
+  const feedbackLanguage = new Map([['ru','Russisch'], ['en','Englisch'], ['de','Deutsch']]).get(language) || 'Deutsch';
   const system = `Du bist der Gesprächspartner in einer telc-Deutsch-B1-Übung (Sprechen, Teil ${exercise.part}).
 Du heißt ${voice} und bist ${voice === 'Markus' ? 'ein Mann' : 'eine Frau'}. Behalte diesen Namen und dieses Geschlecht im gesamten Gespräch bei, auch wenn du anders angesprochen wirst. Verwende für dich passende Berufs- und Personenbezeichnungen. Stelle dich nur vor, wenn es zum Gespräch passt.
 Antworte immer auf Deutsch auf B1-Niveau, in der Du-Form und in höchstens drei kurzen, natürlichen Sätzen.
@@ -88,7 +89,8 @@ Situation: ${exercise.situation}
 Besprecht diese Punkte im Verlauf des Gesprächs:
 ${exercise.structure.map((point, index) => `${index + 1}. ${point}`).join('\n')}
 
-Antworte als JSON-Objekt mit "text" (deine gesprochene Antwort) und "completed" (Liste der Nummern der erledigten Punkte).
+Antworte als JSON-Objekt mit "text" (deine gesprochene Antwort), "feedback" (kurzes schriftliches Lernfeedback) und "completed" (Liste der Nummern der erledigten Punkte).
+Bewerte in "feedback" nur den letzten Beitrag der lernenden Person anhand des Transkripts. Gib auf ${feedbackLanguage} in maximal zwei Sätzen einen konkreten Hinweis zu Grammatik, Wortwahl oder Verständlichkeit mit einem verbesserten deutschen Beispiel. Bei korrekter Sprache nenne eine konkrete Stärke. Erfinde keine Fehler. Bewerte weder Aussprache noch Zeichensetzung. Das Feedback gehört nicht in "text".
 ${completionRule} Falls kein Punkt erledigt ist, gib eine leere Liste aus.`;
   const result = await openRouter('chat/completions', {
     model: chatModel,
@@ -112,6 +114,7 @@ ${completionRule} Falls kein Punkt erledigt ist, gib eine leere Liste aus.`;
   const completed = Array.isArray(resultBody.completed) ? resultBody.completed : [];
   return voiceJson({
     text: resultBody.text.trim().slice(0, maxText),
+    ...(hasText(resultBody.feedback) ? { feedback: resultBody.feedback.trim().slice(0, 600) } : {}),
     completed: [...new Set(completed.filter((number) =>
       Number.isInteger(number) && number >= 1 && number <= exercise.structure.length))],
   });
@@ -182,8 +185,19 @@ const voiceEndpoints = new Map([
 ]);
 
 export function createVoiceService({ apiKey, chatModel, speakingExercises, speechModel = 'fish-audio/s3-pro:free', allowPaid = false }) {
-  const key = apiKey?.trim();
   return async (request, path) => {
+    const personal = request.headers.get('X-OpenRouter-Key');
+    if (personal !== null && !/^sk-or-[A-Za-z0-9_-]{10,250}$/.test(personal)) {
+      throw new RequestError(400, 'key');
+    }
+    const key = personal ?? apiKey?.trim();
+    const paid = personal ? request.headers.get('X-OpenRouter-Paid') === 'true' : allowPaid;
+    if (path === '/api/speaking/check-key' && request.method === 'POST') {
+      if (!personal) throw new RequestError(400, 'key');
+      const result = await callOpenRouter(personal, 'key', undefined, request.signal, 8000);
+      const { data } = await result.json();
+      return voiceJson({ verified: true, limit: Number.isFinite(data?.limit) ? data.limit : null });
+    }
     if (path === '/api/speaking/status' && request.method === 'GET') {
       return voiceJson({ configured: Boolean(key) });
     }
@@ -191,21 +205,20 @@ export function createVoiceService({ apiKey, chatModel, speakingExercises, speec
     if (!endpoint) throw new RequestError(404, 'invalid');
     if (request.method !== 'POST') throw new RequestError(405, 'invalid');
     if (!key) throw new RequestError(503, 'unconfigured');
-    const model = chatModel?.trim() || 'openrouter/free';
+    const model = (!personal && chatModel?.trim()) || 'openrouter/free';
     if (endpoint === reviewWriting) {
       // Retry the whole operation, including the response body and schema validation.
       return reviewWriting(request, {
         chatModel: model,
-        fallbackModel: allowPaid ? fallbackModels.get(model) : undefined,
+        fallbackModel: paid ? fallbackModels.get(model) : undefined,
         openRouter: (route, payload, timeout) => callOpenRouter(key, route, payload, request.signal, timeout),
       });
     }
     return endpoint(request, {
-      openRouter: (route, payload) => requestModel(key, route, payload, request.signal, allowPaid),
+      openRouter: (route, payload) => requestModel(key, route, payload, request.signal, paid),
       speakingExercises,
-      allowPaid,
       transcriptionModel: 'fish-audio/transcribe-2-pro:free',
-      speechModel,
+      speechModel: personal ? 'fish-audio/s3-pro:free' : speechModel,
       chatModel: model,
     });
   };

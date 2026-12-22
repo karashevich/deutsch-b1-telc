@@ -127,7 +127,7 @@ export function createMicrophones(key, media = navigator.mediaDevices) {
   return { bind, refresh, open };
 }
 
-export function mountVoicePractice(panel, exercise, steps, t, reset, getToken, signOut, getPartnerVoice, microphones) {
+export function mountVoicePractice(panel, exercise, steps, t, reset, getToken, signOut, getPartnerVoice, microphones, routerHeaders) {
   const lifetime = new AbortController();
   const { signal } = lifetime;
   const recordButton = panel.querySelector('[data-voice-record]');
@@ -183,8 +183,8 @@ export function mountVoicePractice(panel, exercise, steps, t, reset, getToken, s
   }
 
   async function request(step, payload) {
-    const headers = {};
-    const options = { headers };
+    const headers = routerHeaders();
+    const options = { headers, redirect: 'error' };
     if (payload !== undefined) {
       options.method = 'POST';
       headers['Content-Type'] = payload instanceof Blob ? payload.type : 'application/json';
@@ -195,6 +195,11 @@ export function mountVoicePractice(panel, exercise, steps, t, reset, getToken, s
       signal.throwIfAborted();
       try {
         headers.Authorization = 'Bearer ' + await getToken();
+        signal.throwIfAborted();
+        // A retry must not reuse a disconnected key or a revoked paid fallback.
+        const current = routerHeaders();
+        if (headers['X-OpenRouter-Key'] !== current['X-OpenRouter-Key'] ||
+            headers['X-OpenRouter-Paid'] !== current['X-OpenRouter-Paid']) throw new Error('voiceUnavailable');
         const response = await fetch(`./api/speaking/${step}`, {
           ...options, signal: AbortSignal.any([signal, AbortSignal.timeout(step === 'status' ? 6000 : 27000)]),
         });
@@ -308,8 +313,15 @@ export function mountVoicePractice(panel, exercise, steps, t, reset, getToken, s
     update('voiceThinking');
     try {
       dialogueVoice ??= getPartnerVoice();
-      const { text, completed = [] } = await request('reply', { ...exercise, voice: dialogueVoice, history: history.slice(-11) });
+      const { text, feedback, completed = [] } = await request('reply', { ...exercise, voice: dialogueVoice, history: history.slice(-11) });
       if (signal.aborted) return;
+      if (feedback && turns.lastElementChild) {
+        const note = document.createElement('details');
+        const summary = document.createElement('summary');
+        summary.textContent = t('voiceFeedback');
+        note.append(summary, feedback);
+        turns.lastElementChild.append(note);
+      }
       const turn = addTurn('assistant', text);
       for (const number of completed) {
         const step = steps[number - 1];
@@ -498,6 +510,9 @@ export function mountVoicePractice(panel, exercise, steps, t, reset, getToken, s
   });
   retryButton.addEventListener('click', () => retry?.());
   resetButton.addEventListener('click', reset);
+  window.addEventListener('routerchange', () => {
+    if (panel.dataset.phase === 'voiceSetup') void connect();
+  }, { signal });
   void connect();
 
   return () => {
