@@ -73,7 +73,8 @@ export function scoreReview(data, lines) {
     total: criteria.reduce((sum, item) => sum + item.score, 0) };
 }
 
-export async function reviewWriting(request, { openRouter, chatModel, fallbackModel }) {
+export async function reviewWriting(request, options) {
+  const { openRouter, chatModel } = options;
   const { id, draft, language, scoreOnly = false } = await readJson(request, 18000);
   const task = exams.find(exam => exam.letter.id === id)?.letter ?? tasks.exercises.find(item => item.id === id);
   if (typeof scoreOnly !== 'boolean' || !task || !hasText(draft) || draft.length > 3000 || !['ru','de','en'].includes(language))
@@ -85,10 +86,11 @@ export async function reviewWriting(request, { openRouter, chatModel, fallbackMo
     response_format: feedbackSchema(scoreOnly ? 0 : paragraphs.length),
     messages: [{ role: 'system', content: rubric(scoreOnly) + ' All explanations MUST be in ' + ({ru:'Russian',de:'German',en:'English'})[language] + '. Only assess paragraphs, never the incoming message. Use exactly the four points in points, not questions from incoming.' }, { role: 'user', content: JSON.stringify(input) }],
   };
-  const models = chatModel === 'openrouter/free' ? [chatModel, fallbackModel || chatModel] : [chatModel];
+  const attempts = chatModel === 'openrouter/free' ? 2 : 1;
   const started = Date.now();
-  for (const [index, model] of models.entries()) {
-    const timeout = models.length === 1 ? 55000 : index === 0 ? 15000 : 40000;
+  for (let index = 0; index < attempts; index++) {
+    const model = index === 0 ? chatModel : options.fallbackModel || chatModel;
+    const timeout = attempts === 1 ? 55000 : index === 0 ? 15000 : 40000;
     try {
       const review = await requestFeedback(openRouter, { ...payload, model }, paragraphs, language, scoreOnly, timeout);
       return voiceJson({ ...review, attempts: index + 1, elapsedMs: Date.now() - started });
@@ -98,9 +100,9 @@ export async function reviewWriting(request, { openRouter, chatModel, fallbackMo
         : error instanceof SyntaxError ? 'review'
         : error instanceof TypeError ? 'network'
         : error instanceof RequestError ? error.message : 'provider';
-      const retry = index + 1 < models.length &&
+      const retry = index + 1 < attempts &&
         (['timeout','network','review','modelUnavailable'].includes(reason) ||
-          (fallbackModel && ['rate','credits'].includes(reason)));
+          (options.fallbackModel && ['rate','credits'].includes(reason)));
       console.warn('Letter review', { attempt: index + 1, reason, retry: Boolean(retry), scoreOnly, elapsedMs: Date.now() - started });
       if (!retry) {
         const status = reason === 'timeout' ? 504 : error.status || 502;

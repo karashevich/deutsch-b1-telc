@@ -1146,3 +1146,6 @@ progress::-moz-progress-bar {background:var(--violet)}
 #router #router-oauth {width:100%;margin:4px 0}
 #router [for=router-limit], #router label:has(#free-only) {font-weight:600}
 #router input[type=checkbox] {width:18px;height:18px;vertical-align:middle;accent-color:var(--violet)}
+#router .router-safety {padding:12px 14px;background:var(--soft);border-radius:12px}
+#router .router-safety a {display:block;margin-top:8px;overflow-wrap:anywhere}
+#router #router-last {color:var(--ink);font-weight:550}

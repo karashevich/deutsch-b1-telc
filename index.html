@@ -55,6 +55,15 @@
       </button>
       <details id="router" class="model-checks">
         <summary></summary>
+        <p data-router="routerOrder"></p>
+        <details class="router-safety">
+          <summary data-router="routerSafety"></summary>
+          <p data-router="routerBilling"></p>
+          <p data-router="routerStorage"></p>
+          <p data-router="routerProvider"></p>
+          <a href="https://openrouter.ai/privacy" target="_blank" rel="noopener noreferrer" data-router="routerPrivacy"></a>
+          <a href="https://github.com/karashevich/deutsch-b1-telc" target="_blank" rel="noopener noreferrer" data-router="routerSource"></a>
+        </details>
         <p data-router="routerFree"></p>
         <details class="router-cost">
           <summary data-router="routerCost"></summary>
@@ -79,6 +88,7 @@
           </div>
           <button type="button" class="secondary" id="router-cancel" data-router="cancel" hidden></button>
           <div id="router-connected" hidden>
+            <p id="router-last" role="note" hidden></p>
             <p id="router-budget"></p>
             <button type="button" class="secondary" id="router-remove" data-router="routerRemove"></button>
           </div>
@@ -111,7 +121,7 @@
     <p role="status" data-status="loading">Загружаем задания…</p>
   </main>
   <footer class="shell footer">
-    <span>Deutsch B1 · v35</span>
+    <span>Deutsch B1 · v38</span>
     <a href="#review" id="review-link"><span id="review-label">Повторение</span> <span id="review-count" class="count">0</span></a>
     <span id="storage-note">Прогресс сохраняется в этом браузере</span>
   </footer>

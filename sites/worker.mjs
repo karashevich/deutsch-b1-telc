@@ -71,8 +71,6 @@ export default {
         }
         const voice = createVoiceService({
           apiKey: env.OPENROUTER_API_KEY,
-          chatModel: env.OPENROUTER_CHAT_MODEL,
-          allowPaid: env.OPENROUTER_ALLOW_PAID === 'true',
           speakingExercises,
         });
         return await voice(request, pathname);

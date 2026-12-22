@@ -45,6 +45,15 @@ const keyStatus = router.querySelector('[role=status]');
 let personalKey = '';
 let keyLimit = null;
 let keyCheck;
+let lastRouterSource = '';
+
+function showRouterSource(response) {
+  const source = response?.headers.get('X-OpenRouter-Source');
+  if (source && response.ok && personalKey) lastRouterSource = source;
+  const note = router.querySelector('#router-last');
+  note.hidden = !lastRouterSource;
+  if (lastRouterSource) note.textContent = t(lastRouterSource === 'personal' ? 'routerLastPersonal' : 'routerLastShared');
+}
 
 function routerHeaders() {
   return personalKey ? {
@@ -54,6 +63,7 @@ function routerHeaders() {
 }
 
 function renderRouter() {
+  showRouterSource();
   router.querySelector('summary').textContent = 'OpenRouter · ' + t(personalKey ? 'routerActive' : 'routerKey');
   for (const element of router.querySelectorAll('[data-router]')) element.textContent = t(element.dataset.router);
   router.querySelector('#router-info').textContent = t(profile ? 'routerInfo' : 'routerLogin');
@@ -74,6 +84,7 @@ function cancelKeyCheck() {
 }
 
 function clearRouter() {
+  lastRouterSource = '';
   personalKey = '';
   keyLimit = null;
   freeOnly.checked = true;
@@ -503,7 +514,7 @@ function reviewStats(result) {
 }
 
 function modelError(error) {
-  const keys = new Map([['login','reviewLogin'], ['rate','voiceRate'], ['credits','voiceCredits'],
+  const keys = new Map([['login','reviewLogin'], ['sharedLimit','voiceSharedLimit'], ['rate','voiceRate'], ['credits','voiceCredits'],
     ['key','voiceKey'], ['unconfigured','voiceSetup'], ['review','reviewIncomplete'],
     ['timeout','modelTimeout'], ['modelUnavailable','modelUnavailable'], ['authCheckFailed','authCheckFailed'],
     ['network','modelNetwork'], ['invalid','reviewLimit']]);
@@ -538,6 +549,7 @@ async function serverTranslation(text, targetLanguage) {
     redirect: 'error', headers: { ...routerHeaders(), 'Content-Type': 'application/json', Authorization: 'Bearer ' + auth },
     body: JSON.stringify({ text, language: targetLanguage }),
   });
+  showRouterSource(response);
   const result = await response.json();
   if (!response.ok) throw new Error(response.status === 401 ? 'login' : result.error);
   return result.text;
@@ -645,7 +657,7 @@ function mountFocus(app, { section, list, part, progress, language, t, escape: e
       const panel = app.querySelector('#voice-practice');
       const getToken = googleHosted ? () => googleUser.getIdToken() : () => token;
       stopVoice = mountVoicePractice(panel, { exerciseId: ex.id, language, role: part === 2 ? discussionRole : undefined },
-        app.querySelectorAll('[data-voice-step]'), t, draw, getToken, signOut, () => partnerVoice, microphones, routerHeaders);
+        app.querySelectorAll('[data-voice-step]'), t, draw, getToken, signOut, () => partnerVoice, microphones, routerHeaders, showRouterSource);
     }
   }
   function result(ex, run) {
@@ -1187,6 +1199,7 @@ function start(exercises, speakingExercises, writingExercises) {
     });
     progressView?.stage(1);
     const response = await request;
+    showRouterSource(response);
     progressView?.stage(2);
     const result = await response.json().catch(() => null);
     if (!response.ok || !Array.isArray(result?.criteria)) {

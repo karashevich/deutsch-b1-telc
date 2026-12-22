@@ -78,14 +78,17 @@ test('concurrent personal and site dialogues isolate billing, model and written 
     const payload = JSON.parse(options.body);
     assert.match(payload.messages[0].content, /auf Russisch/);
     calls.set(options.headers.Authorization, payload.model);
+    if (options.headers.Authorization === 'Bearer site') return new Response(null, { status: 429 });
     return Response.json({ choices: [{ message: { content: JSON.stringify({
       text: 'Hallo!', completed: [1], feedback: 'Хорошее приветствие.',
     }) } }] });
   });
   const body = { exerciseId: 'demo', language: 'ru', history: [{ role: 'user', content: 'Hallo!' }] };
-  const responses = await Promise.all([personalKey, undefined, personalKey + '2'].map(key =>
+  const responses = await Promise.all([personalKey, personalKey + '2'].map(key =>
     service(...personalRequest('reply', key, body))));
-  assert.equal(calls.get('Bearer site'), 'custom/model');
+  await assert.rejects(service(...personalRequest('reply', undefined, body)), { message: 'sharedLimit' });
+  assert.equal(calls.get('Bearer site'), 'openrouter/free');
+  assert.equal(responses[0].headers.get('X-OpenRouter-Source'), 'personal');
   assert.equal(calls.get('Bearer ' + personalKey), 'openrouter/free');
   assert.equal(calls.get('Bearer ' + personalKey + '2'), 'openrouter/free');
   assert.deepEqual(await responses[0].json(), { text: 'Hallo!', completed: [1], feedback: 'Хорошее приветствие.' });
@@ -96,6 +99,7 @@ test('personal keys never inherit paid fallback or switch to site credentials af
   const models = [];
   let status = 429;
   t.mock.method(globalThis, 'fetch', async (_, options) => {
+    if (options.headers.Authorization === 'Bearer site') return new Response(null, { status: 402 });
     assert.equal(options.headers.Authorization, 'Bearer ' + personalKey);
     models.push(JSON.parse(options.body).model);
     return new Response(null, { status });
@@ -108,4 +112,66 @@ test('personal keys never inherit paid fallback or switch to site credentials af
   status = 401;
   await assert.rejects(call(true), { message: 'key' });
   assert.equal(models.length, 4);
+});
+
+test('shared success uses free models even with user opt-in and legacy paid configuration', async t => {
+  const service = createVoiceService({ apiKey: 'site', allowPaid: true, chatModel: 'custom/model' });
+  const calls = [];
+  t.mock.method(globalThis, 'fetch', async (_, options) => {
+    calls.push([options.headers.Authorization, JSON.parse(options.body).model]);
+    return Response.json({ choices: [{ message: { content: 'Hello' } }] });
+  });
+  for (const key of [personalKey, undefined]) {
+    const response = await service(...personalRequest('translate', key, { text: 'Hallo', language: 'en' }, true));
+    assert.equal(response.headers.get('X-OpenRouter-Source'), 'shared');
+  }
+  assert.deepEqual(calls, Array(2).fill(['Bearer site', 'openrouter/free']));
+});
+
+test('invalid shared key and unrelated provider failures do not spend personal quota', async t => {
+  const service = createVoiceService({ apiKey: 'site' });
+  let status;
+  const mock = t.mock.method(globalThis, 'fetch', async (_, options) => {
+    assert.equal(options.headers.Authorization, 'Bearer site');
+    return new Response(null, { status });
+  });
+  for (status of [401, 403, 503]) {
+    await assert.rejects(service(...personalRequest('speech', personalKey, { text: 'Hallo' }, true)), { status: 502 });
+  }
+  assert.equal(mock.mock.callCount(), 3);
+});
+
+test('writing retries stay free on site and only switch to paid after both limits with consent', async t => {
+  const service = createVoiceService({ apiKey: 'site', allowPaid: true });
+  const calls = [];
+  let status = 429;
+  t.mock.method(globalThis, 'fetch', async (_, options) => {
+    calls.push([options.headers.Authorization, JSON.parse(options.body).model]);
+    return new Response(null, { status });
+  });
+  const call = paid => {
+    const [request] = personalRequest('writing', personalKey, {
+      id: 'schreiben-01', draft: 'Hallo!', language: 'ru',
+    }, paid);
+    return service(request, '/api/writing/review');
+  };
+  const shared = ['Bearer site', 'openrouter/free'];
+  const free = ['Bearer ' + personalKey, 'openrouter/free'];
+  await call(false);
+  assert.deepEqual(calls.splice(0), [shared, free]);
+  await call(true);
+  assert.deepEqual(calls.splice(0), [shared, free, ['Bearer ' + personalKey, 'openai/gpt-4.1-mini']]);
+  status = 503;
+  await call(true);
+  assert.deepEqual(calls, [shared, shared]);
+});
+
+test('no shared key still permits personal-only deployments', async t => {
+  const service = createVoiceService({});
+  t.mock.method(globalThis, 'fetch', async (_, options) => {
+    assert.equal(options.headers.Authorization, 'Bearer ' + personalKey);
+    return new Response('audio', { headers: { 'Content-Type': 'audio/mpeg' } });
+  });
+  const result = await service(...personalRequest('speech', personalKey, { text: 'Hallo' }));
+  assert.equal(result.headers.get('X-OpenRouter-Source'), 'personal');
 });

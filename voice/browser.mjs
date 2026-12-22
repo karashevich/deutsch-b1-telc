@@ -127,7 +127,7 @@ export function createMicrophones(key, media = navigator.mediaDevices) {
   return { bind, refresh, open };
 }
 
-export function mountVoicePractice(panel, exercise, steps, t, reset, getToken, signOut, getPartnerVoice, microphones, routerHeaders) {
+export function mountVoicePractice(panel, exercise, steps, t, reset, getToken, signOut, getPartnerVoice, microphones, routerHeaders, showRouterSource) {
   const lifetime = new AbortController();
   const { signal } = lifetime;
   const recordButton = panel.querySelector('[data-voice-record]');
@@ -203,12 +203,14 @@ export function mountVoicePractice(panel, exercise, steps, t, reset, getToken, s
         const response = await fetch(`./api/speaking/${step}`, {
           ...options, signal: AbortSignal.any([signal, AbortSignal.timeout(step === 'status' ? 6000 : 27000)]),
         });
+        showRouterSource(response);
         if (response.status === 401) {
           if (!signal.aborted) await signOut();
           throw new Error('voiceLogin');
         }
         if (!response.ok) {
           const { error } = await response.json().catch(() => ({}));
+          if (error === 'sharedLimit') throw new Error('voiceSharedLimit');
           if (response.status === 429) throw new Error('voiceRate');
           if (error === 'credits') throw new Error('voiceCredits');
           if (error === 'key') throw new Error('voiceKey');
@@ -230,7 +232,7 @@ export function mountVoicePractice(panel, exercise, steps, t, reset, getToken, s
         return data;
       } catch (error) {
         signal.throwIfAborted();
-        if (['voiceKey','voiceLogin','voiceSetup','voiceUnavailable','voiceRate','voiceCredits'].includes(error.message)) throw error;
+        if (['voiceSharedLimit','voiceKey','voiceLogin','voiceSetup','voiceUnavailable','voiceRate','voiceCredits'].includes(error.message)) throw error;
         if (number === limit) throw new Error('voiceBackend');
         await new Promise(resolve => {
           const id = setTimeout(done, number * 1000);
@@ -306,7 +308,7 @@ export function mountVoicePractice(panel, exercise, steps, t, reset, getToken, s
   }
 
   function apiError(error) {
-    return ['voiceKey', 'voiceSetup', 'voiceBackend', 'voiceLogin', 'voiceRate', 'voiceCredits'].includes(error.message) ? error.message : 'voiceUnavailable';
+    return ['voiceSharedLimit','voiceKey', 'voiceSetup', 'voiceBackend', 'voiceLogin', 'voiceRate', 'voiceCredits'].includes(error.message) ? error.message : 'voiceUnavailable';
   }
 
   async function getReply() {

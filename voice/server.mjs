@@ -184,14 +184,14 @@ const voiceEndpoints = new Map([
   ['/api/speaking/speech', speech],
 ]);
 
-export function createVoiceService({ apiKey, chatModel, speakingExercises, speechModel = 'fish-audio/s3-pro:free', allowPaid = false }) {
+export function createVoiceService({ apiKey, speakingExercises }) {
+  const shared = apiKey?.trim();
   return async (request, path) => {
     const personal = request.headers.get('X-OpenRouter-Key');
     if (personal !== null && !/^sk-or-[A-Za-z0-9_-]{10,250}$/.test(personal)) {
       throw new RequestError(400, 'key');
     }
-    const key = personal ?? apiKey?.trim();
-    const paid = personal ? request.headers.get('X-OpenRouter-Paid') === 'true' : allowPaid;
+    const paid = Boolean(personal) && request.headers.get('X-OpenRouter-Paid') === 'true';
     if (path === '/api/speaking/check-key' && request.method === 'POST') {
       if (!personal) throw new RequestError(400, 'key');
       const result = await callOpenRouter(personal, 'key', undefined, request.signal, 8000);
@@ -199,27 +199,40 @@ export function createVoiceService({ apiKey, chatModel, speakingExercises, speec
       return voiceJson({ verified: true, limit: Number.isFinite(data?.limit) ? data.limit : null });
     }
     if (path === '/api/speaking/status' && request.method === 'GET') {
-      return voiceJson({ configured: Boolean(key) });
+      return voiceJson({ configured: Boolean(shared || personal) });
     }
     const endpoint = voiceEndpoints.get(path);
     if (!endpoint) throw new RequestError(404, 'invalid');
     if (request.method !== 'POST') throw new RequestError(405, 'invalid');
-    if (!key) throw new RequestError(503, 'unconfigured');
-    const model = (!personal && chatModel?.trim()) || 'openrouter/free';
-    if (endpoint === reviewWriting) {
-      // Retry the whole operation, including the response body and schema validation.
-      return reviewWriting(request, {
-        chatModel: model,
-        fallbackModel: paid ? fallbackModels.get(model) : undefined,
-        openRouter: (route, payload, timeout) => callOpenRouter(key, route, payload, request.signal, timeout),
-      });
+    if (!shared && !personal) throw new RequestError(503, 'unconfigured');
+
+    // Keep routing local to this request, including retries of a writing review.
+    let usePersonal = !shared;
+    const chatModel = 'openrouter/free';
+    async function openRouter(route, payload, timeout) {
+      if (!usePersonal) {
+        try {
+          return await callOpenRouter(shared, route, payload, request.signal, timeout);
+        } catch (error) {
+          request.signal.throwIfAborted();
+          if (!(error instanceof RequestError) || !['rate', 'credits'].includes(error.message)) throw error;
+          if (!personal) throw new RequestError(429, 'sharedLimit');
+          usePersonal = true;
+        }
+      }
+      // Writing reviews handle their own retry and schema validation.
+      if (endpoint === reviewWriting) return callOpenRouter(personal, route, payload, request.signal, timeout);
+      return requestModel(personal, route, payload, request.signal, paid);
     }
-    return endpoint(request, {
-      openRouter: (route, payload) => requestModel(key, route, payload, request.signal, paid),
-      speakingExercises,
+    const result = await endpoint(request, {
+      openRouter, speakingExercises, chatModel,
+      get fallbackModel() {
+        return usePersonal && paid ? fallbackModels.get(chatModel) : undefined;
+      },
       transcriptionModel: 'fish-audio/transcribe-2-pro:free',
-      speechModel: personal ? 'fish-audio/s3-pro:free' : speechModel,
-      chatModel: model,
+      speechModel: 'fish-audio/s3-pro:free',
     });
+    result.headers.set('X-OpenRouter-Source', usePersonal ? 'personal' : 'shared');
+    return result;
   };
 }
