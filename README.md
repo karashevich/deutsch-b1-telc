@@ -151,3 +151,21 @@ The café background uses Stephan's field recording [Restaurant ambience](https:
 Radio announcements use excerpts of [Bright Side Street by WSOS](https://wsos.app/music/bright-side-street), dedicated to the public domain under CC0. The music fades under the presenter.
 
 The renderer sends Fish Audio delivery directions as inline tags through OpenRouter. It sets defaults for interviews, café conversations, station and public-address announcements, voice messages, and radio hosts. Set a clip's `delivery` to a preset from the renderer, or add a third field such as `"friendly, slightly surprised"` to one spoken line for a custom direction. Directions are separate from the displayed German transcript.
+
+### b1exam.de
+
+The IP-Projects host polls the public GitHub main branch every two minutes using
+`b1exam-update.timer`. The installed copy of `deploy/update.sh` is root-owned
+outside the checkout. Changes to the host script, timer and Caddy config require
+separate installation. Only fast-forward releases are accepted. Tests run without
+network or credentials. A loopback candidate must serve the homepage, reject
+unauthenticated reviews and hide .env before replacing the running container.
+Inspect `journalctl -u b1exam-update` and `/srv/b1exam/current` for the release.
+Revert a faulty change with a new commit on main. Protect write access to main
+because production code has access to the shared provider key.
+
+The production adapter uses the Sites Worker with Firebase authentication.
+Authorize b1exam.de in Firebase Authentication. Mount the raw OpenRouter key
+from /etc/b1exam/openrouter (root-only parent, file root:31081 mode 0440).
+Recreate the container after replacing this file. Keep credentials out of Git,
+container images and build logs. Use the local development server only on loopback.

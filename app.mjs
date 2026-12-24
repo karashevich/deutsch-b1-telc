@@ -152,7 +152,7 @@ async function connectRouter(oauth) {
 
 const partnerVoicePicker = document.querySelector('#partner-voice');
 const partnerVoiceKey = STORAGE_KEY + ':partner-voice';
-const googleHosted = location.hostname === 'deutsch-b1-telc.sergeykarashevich.chatgpt.site';
+const googleHosted = ['deutsch-b1-telc.sergeykarashevich.chatgpt.site', 'b1exam.de'].includes(location.hostname);
 const tokenKey = sessionKey + ':token';
 const pendingExerciseKey = sessionKey + ':exercise';
 let token = '';

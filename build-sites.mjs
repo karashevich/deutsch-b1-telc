@@ -12,6 +12,7 @@ const contentTypes = {
   '.json': 'application/json; charset=utf-8',
   '.webm': 'audio/webm',
 };
+const forNode = process.argv.includes('--node-assets');
 const directory = new URL('./dist/server/', import.meta.url);
 const assetsFile = new URL('browser-assets.mjs', directory);
 await mkdir(directory, { recursive: true });
@@ -36,13 +37,14 @@ const assets = await Promise.all(siteFiles.map(async file => {
   const source = new URL(file, import.meta.url);
   // Keep the embedded Worker below 10 MiB compressed. Only the four
   // legacy practice sets need smaller copies. Keep mock exams untouched.
-  const body = /^data\/listening\/exam-[1-4]-part-\d\.webm$/.test(file)
+  const body = !forNode && /^data\/listening\/exam-[1-4]-part-\d\.webm$/.test(file)
     ? await compactAudio(source)
     : await readFile(source, encoding);
   return ['/' + file, { body, contentType }];
 }));
 
 await writeFile(assetsFile, 'export default new Map(' + JSON.stringify(assets) + ');\n');
+if (forNode) process.exit(0);
 try {
   execFileSync('esbuild', [
     'sites/worker.mjs', '--bundle', '--format=esm', '--platform=browser', '--target=es2022',
