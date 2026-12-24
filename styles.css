@@ -1149,3 +1149,17 @@ progress::-moz-progress-bar {background:var(--violet)}
 #router .router-safety {padding:12px 14px;background:var(--soft);border-radius:12px}
 #router .router-safety a {display:block;margin-top:8px;overflow-wrap:anywhere}
 #router #router-last {color:var(--ink);font-weight:550}
+
+#analytics-consent:not([hidden]) {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-block: 16px;
+  padding: 16px;
+  background: var(--soft);
+  border-radius: 16px;
+}
+#analytics-consent p { flex: 1 1 26rem; }
+#analytics-consent button { flex: 1 0 auto; }
+#analytics-consent[hidden], #analytics-toggle[hidden] { display: none; }

@@ -46,6 +46,11 @@
       </div>
     </div>
   </header>
+  <aside class="shell" id="analytics-consent" aria-label="Google Analytics" hidden>
+    <p><span></span> <a href="https://policies.google.com/privacy" target="_blank" rel="noreferrer"></a></p>
+    <button class="secondary" type="button"></button>
+    <button class="secondary" type="button"></button>
+  </aside>
   <dialog id="settings-dialog" aria-labelledby="settings-title">
     <form method="dialog" class="settings-form" novalidate>
       <h2 id="settings-title">Настройки</h2>
@@ -105,6 +110,7 @@
       <p id="microphone-hint" role="status"></p>
       <button type="button" class="primary" id="microphone-access" hidden></button>
       <button type="button" class="secondary" id="show-onboarding" hidden></button>
+      <button type="button" class="secondary" id="analytics-toggle" hidden></button>
       <button type="submit" class="primary" id="settings-close">Готово</button>
     </form>
   </dialog>

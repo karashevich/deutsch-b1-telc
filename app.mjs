@@ -10,6 +10,9 @@ import { getListeningRoute, mountListening } from './listening/browser.mjs';
 import { createMicrophones, mountVoicePractice } from './voice/browser.mjs';
 import { defaultPartnerVoice, partnerVoices } from './voice/voices.mjs';
 
+import { setupAnalytics } from './analytics.mjs';
+
+const analytics = setupAnalytics(window);
 const app = document.querySelector('#app');
 const languagePicker = document.querySelector('#language');
 const sessionKey = STORAGE_KEY + ':session';
@@ -302,6 +305,7 @@ const speakingGuideSteps = [
 const wordCount = text => text.trim().split(/\s+/).filter(Boolean).length;
 
 function localizePage() {
+  analytics?.localize(language);
   document.documentElement.lang = language;
   languagePicker.value = language;
   languagePicker.parentElement.dataset.flag = languagePicker.selectedOptions[0].dataset.flag;
@@ -1002,6 +1006,7 @@ function start(exercises, speakingExercises, writingExercises) {
     const listeningRoute = getListeningRoute(hash);
     const writtenRoute = Object.hasOwn(writtenParts, hash) ? hash : undefined;
     activeSection = focus ?? (listeningRoute ? 'hoeren' : writtenRoute ? 'lesen' : sections.includes(hash) ? hash : 'start');
+    analytics?.view(activeSection);
     onboardingPart = part ? (part === 1 ? 'talk' : hash) : writtenRoute ?? (focus === 'lesen' ? 'lesen' : activeSection);
     if (!Object.hasOwn(onboarding, onboardingPart)) onboardingPart = undefined;
     choiceRoute = Object.hasOwn(choiceGroups, hash) ? hash : undefined;
