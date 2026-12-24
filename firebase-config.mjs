@@ -1,4 +1,5 @@
-// Public browser configuration for Firebase Authentication.
+// Firebase web identifiers are public. The Worker verifies the sign-in token separately.
+// Restrict this key to Firebase APIs. See https://firebase.google.com/docs/projects/api-keys
 export const firebaseConfig = {
   apiKey: 'AIzaSyAfK5fYuG5ie22jpm0PHwmwxUuZ4sG59b8',
   authDomain: 'deutsch-b1-telc.firebaseapp.com',

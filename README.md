@@ -2,6 +2,10 @@
 
 A local trainer for the telc Deutsch B1 exam. Read for detail, fill gaps in German texts, write email replies, or practise a conversation with a voice partner. The interface and explanations are available in English, German, and Russian. The exercises are in German.
 
+This independent practice project has no affiliation with an exam provider or textbook publisher.
+
+The [standalone letter guide](brief-training/letter-guide.html) compares seven writing tasks and shows how to adapt a sample reply. Download the HTML file and open it in a browser to expand the answers.
+
 ## Run locally
 
 Install Node.js 22.9 or later. No dependencies need to be installed.
@@ -121,6 +125,14 @@ The [`voice/`](voice/) folder holds the browser code for recording and playback 
 ## Build or export
 
 Run `node --run check` to check the JavaScript syntax and `node --run build` to write the static site to `dist/`. Static hosting supports the exercises and sample dialogues. The local Node.js server and the ChatGPT Sites Worker also support live voice practice.
+
+### Firebase sign-in
+
+[Firebase web configuration](firebase-config.mjs) identifies the app in the browser. The app ID and Firebase API key are public identifiers. The Worker validates each Google sign-in token with Firebase before forwarding a request. Keep service account credentials and the shared OpenRouter key out of client code and Git.
+
+For this sign-in flow, allow the Identity Toolkit API and Token Service API. Check other clients before removing any other APIs from a shared key. Use separate credentials for unrelated Google services. See [Firebase API key restrictions](https://firebase.google.com/docs/projects/api-keys).
+
+### Deployment
 
 For ChatGPT Sites, run `node --run build:sites` to build the Worker at `dist/server/index.js`. For a shared key, configure `OPENROUTER_API_KEY` as a Sites runtime secret. The Worker verifies Firebase sign-in before it sends voice requests to OpenRouter.
 
