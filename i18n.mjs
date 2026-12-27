@@ -1,9 +1,9 @@
 const messages = {
   ru: {
     release_title: "Что нового",
-    release_settings: "Настройки стали просторнее. Звук, ключ OpenRouter и стоимость теперь на отдельных вкладках.",
-    release_ai: "В разделе «Тест ИИ» можно бесплатно проверить перевод и оценку письма.",
-    release_brezel: "Кнопка Buy me a Brezel открывает страницу автора.",
+    release_report: "Нажмите на флажок, чтобы сообщить об ошибке прямо из задания.",
+    release_image: "Перед отправкой можно проверить и приложить снимок страницы.",
+    release_voice: "На b1exam.de можно надиктовать сообщение на русском, немецком или английском и отредактировать текст.",
     release_diff: "Изменения на GitHub",
     generalTab: "Основное",
     audioTab: "Звук",
@@ -317,9 +317,9 @@ const messages = {
   },
   de: {
     release_title: "Was ist neu?",
-    release_settings: "Das größere Einstellungsfenster hat eigene Tabs für Audio, OpenRouter und Kosten.",
-    release_ai: "Unter „KI-Test“ kannst du Übersetzung und Briefbewertung kostenlos testen.",
-    release_brezel: "„Buy me a Brezel“ öffnet die Seite des Entwicklers.",
+    release_report: "Über die Flagge kannst du Fehler direkt aus der Aufgabe melden.",
+    release_image: "Du kannst einen Screenshot prüfen und deiner Meldung beifügen.",
+    release_voice: "Auf b1exam.de kannst du auf Deutsch, Russisch oder Englisch diktieren und den Text bearbeiten.",
     release_diff: "Änderungen auf GitHub",
     generalTab: "Allgemein",
     audioTab: "Audio",
@@ -633,9 +633,9 @@ const messages = {
   },
   en: {
     release_title: "What’s new",
-    release_settings: "The larger settings window has separate tabs for audio, OpenRouter and costs.",
-    release_ai: "Use Test AI to try translation and writing feedback for free.",
-    release_brezel: "Buy me a Brezel opens the developer’s page.",
+    release_report: "Use the flag to report an issue directly from an exercise.",
+    release_image: "Preview a page screenshot and choose whether to attach it.",
+    release_voice: "On b1exam.de you can dictate in English, German or Russian and edit the transcript.",
     release_diff: "View changes on GitHub",
     generalTab: "General",
     audioTab: "Audio",

@@ -169,3 +169,58 @@ Authorize b1exam.de in Firebase Authentication. Mount the raw OpenRouter key
 from /etc/b1exam/openrouter (root-only parent, file root:31081 mode 0440).
 Recreate the container after replacing this file. Keep credentials out of Git,
 container images and build logs. Use the local development server only on loopback.
+
+### Telegram feedback
+
+The footer opens a guest-friendly form on the local server and the Worker.
+Set `TELEGRAM_BOT_TOKEN` and `TELEGRAM_CHAT_ID` in the ignored local `.env`
+or as Sites runtime secrets. Restart the server after changing them.
+The static-only build requires a same-origin backend for `POST /api/feedback`.
+Without the two settings the endpoint returns 503 and the form retains the text for retry.
+
+For b1exam.de, install the updated root-owned deploy/update.sh separately.
+Store only the two Telegram variables in /etc/b1exam/telegram.env (root, mode 0600)
+and recreate the container. Never include these values in a checkout or image.
+
+The bot posts to one configured chat. Reports include the optional
+reply address, section, exercise and question when available, interface language
+and coarse device/browser names. The report dialog makes a local JPEG preview of the visible
+trainer page using the vendored MIT-licensed html2canvas 1.4.1. Checking
+the attachment box expands the preview and includes it on submission.
+Text inputs, writing drafts and conversation turns are masked. Visible
+answers may appear. Browser rendering may differ from the actual screen.
+Short reports use a photo caption. Longer reports send a separate photo
+reply. Recordings never go to Telegram. Each server process or Worker instance allows three reports per
+client address per minute. Instances without a client address share one bucket.
+
+### Self-hosted feedback dictation
+
+Whisper base runs on CPU in a separate container. The build downloads
+the multilingual model once. The service listens only on the Docker
+network when run as below. Do not publish port 8000 on the public host.
+Build from a reviewed copy of deploy/whisper on the server.
+
+```sh
+docker build -t b1exam-whisper:base deploy/whisper
+docker network create b1exam-speech
+docker run -d --name b1exam-whisper --network b1exam-speech \
+  --restart unless-stopped --read-only --cap-drop ALL --security-opt no-new-privileges \
+  --memory 1536m --cpus 2 --pids-limit 128 --tmpfs /tmp:size=32m b1exam-whisper:base
+```
+
+Install the reviewed deploy/update.sh as /usr/local/sbin/b1exam-update
+before deploying the new revision. The updater joins the web container to
+that network and sets FEEDBACK_STT_URL when the network exists. It skips
+unchanged revisions. Verify that GET /api/feedback/transcribe returns
+`{"enabled":true}` and test a recording before sending any report.
+
+For local testing publish the container port on loopback only with
+`-p 127.0.0.1:8000:8000` and set FEEDBACK_STT_URL in .env to
+`http://127.0.0.1:8000`. Without this setting (including on Sites),
+the form supports typing and screenshots and hides dictation.
+
+Dictation uses the interface language (ru/de/en). The browser stops after
+30 seconds and uploads audio for transcription. The service processes
+one clip at a time in memory and rejects oversized clips. The web API
+limits recordings to three per client per minute separately from reports.
+The user can edit the transcript before submitting.

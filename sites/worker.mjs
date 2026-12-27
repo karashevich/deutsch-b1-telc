@@ -1,3 +1,4 @@
+import { feedback } from '../feedback/server.mjs';
 import { audioResponse } from '../listening/media.mjs';
 import { speakingFiles, speakingExercisesFrom } from '../exercises.mjs';
 import { firebaseConfig } from '../firebase-config.mjs';
@@ -59,6 +60,9 @@ function decodeAudio(body) {
 export default {
   async fetch(request, env) {
     const { pathname, origin } = new URL(request.url);
+    if (pathname === '/api/feedback' || pathname === '/api/feedback/transcribe') {
+      return feedback(request, env, request.headers.get('CF-Connecting-IP') || 'shared');
+    }
     if (pathname.startsWith('/api/speaking/') || pathname === '/api/writing/review') {
       try {
         const requestOrigin = request.headers.get('Origin');

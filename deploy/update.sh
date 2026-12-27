@@ -23,8 +23,14 @@ opts=(--read-only --cap-drop ALL --security-opt no-new-privileges --pids-limit 9
   --memory 640m --cpus 1 --user 31081:31081 --workdir /app
   -v "$release:/app:ro" --tmpfs /app/dist:rw,noexec,nosuid,size=64m,mode=1777)
 docker run --rm --network none "${opts[@]}" "$image" sh -ec 'node --run check && node --test --test-reporter=dot'
+telegram=()
+if [[ -f /etc/b1exam/telegram.env ]]; then telegram=(--env-file /etc/b1exam/telegram.env); fi
+speech=()
+if docker network inspect b1exam-speech >/dev/null 2>&1; then
+  speech=(--network b1exam-speech -e FEEDBACK_STT_URL=http://b1exam-whisper:8000)
+fi
 start_app() {
-  docker run -d --name "$1" -p "127.0.0.1:$2:8080" "${opts[@]}" "$3" \
+  docker run -d "${speech[@]}" "${telegram[@]}" --name "$1" -p "127.0.0.1:$2:8080" "${opts[@]}" "$3" \
     --log-opt max-size=5m --log-opt max-file=2 \
     -v /etc/b1exam/openrouter:/run/secrets/openrouter:ro "$image" \
     sh -ec 'node build-sites.mjs --node-assets && exec node deploy/serve.mjs'

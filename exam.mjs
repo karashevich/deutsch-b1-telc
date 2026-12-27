@@ -181,7 +181,7 @@ export function mountExam(app, { listeningExams, translation, language, escape, 
       ${run.draft.trim() ? `<section class="sheet"><details><summary>${tr('Задание','Aufgabe','Writing prompt')}</summary>
       <p class="exam-text" lang="de">${escape(letter.incoming)}</p>
       <ol lang="de">${letter.points.map(p => `<li>${escape(p.question)}</li>`).join('')}</ol></details>
-      ${run.review?.paragraphs.length ? '' : `<h2>${t('reviewOriginal')}</h2><p class="exam-text">${escape(run.draft)}</p>`}
+      ${run.review?.paragraphs.length ? '' : `<h2>${t('reviewOriginal')}</h2><p class="exam-text" data-private>${escape(run.draft)}</p>`}
       ${run.review ? `<div id="letter-feedback">${renderFeedback(run.review,letter)}</div>` : ''}
       ${run.review?.paragraphs.length ? '' : `<p role="status" data-review-status>${signedIn ? '' : t('reviewLogin')}</p>
         ${signedIn ? button('review',t('reviewLetter'),'primary') : button('login',t('login'),'primary')}

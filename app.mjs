@@ -1,3 +1,4 @@
+import { localizeFeedback, openReportedExercise } from './feedback/browser.mjs';
 import { authorizeRouter } from './router-auth.mjs';
 import { mountExam } from './exam.mjs';
 import { mountTheory } from './theory.mjs';
@@ -322,6 +323,7 @@ const wordCount = text => text.trim().split(/\s+/).filter(Boolean).length;
 function localizePage() {
   analytics?.localize(language);
   document.documentElement.lang = language;
+  localizeFeedback(language);
   languagePicker.value = language;
   languagePicker.parentElement.dataset.flag = languagePicker.selectedOptions[0].dataset.flag;
   document.querySelector('#microphone-label').textContent = t('voiceInput');
@@ -364,7 +366,7 @@ function localizePage() {
     document.getElementById(section + '-link').textContent = t(label);
   }
   document.querySelector('#review-label').textContent = t('review');
-  for (const field of ['title', 'settings', 'ai', 'brezel', 'diff']) {
+  for (const field of ['title', 'report', 'image', 'voice', 'diff']) {
     document.getElementById('release-' + field).textContent = t('release_' + field);
   }
   document.querySelector('#brezel-note').textContent = t('brezelNote');
@@ -1954,6 +1956,7 @@ function start(exercises, speakingExercises, writingExercises) {
     render(!profileChanged && app.querySelector('#writing-answer')?.open);
   };
   render();
+  openReportedExercise();
 }
 
 function paragraphs(text, gapMarkup = (number) => `[[${number}]]`) {

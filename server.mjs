@@ -1,3 +1,4 @@
+import { feedback } from './feedback/server.mjs';
 import { loadEnvFile } from 'node:process';
 import { randomBytes } from 'node:crypto';
 import { readFile } from 'node:fs/promises';
@@ -55,7 +56,7 @@ const server = createServer(async (request, response) => {
   try {
     const host = request.headers.host;
     if (host !== `127.0.0.1:${port}` && host !== `localhost:${port}`) throw new RequestError(403, 'invalid');
-    const path = new URL(request.url, 'http://localhost').pathname;
+    const { pathname: path, search } = new URL(request.url, 'http://localhost');
     if (path === '/api/session') {
       if (request.headers.origin && request.headers.origin !== `http://${host}`) throw new RequestError(403, 'invalid');
       if (request.method === 'DELETE') {
@@ -71,14 +72,15 @@ const server = createServer(async (request, response) => {
       sessions.set(token, Date.now() + sessionLifetime);
       return json(response, { token });
     }
-    if (path.startsWith('/api/speaking/') || path === '/api/writing/review') {
-      requireSession(request);
+    const isFeedback = path === '/api/feedback' || path === '/api/feedback/transcribe';
+    if (isFeedback || path.startsWith('/api/speaking/') || path === '/api/writing/review') {
+      if (!isFeedback) requireSession(request);
       if (request.headers.origin && request.headers.origin !== `http://${host}`) throw new RequestError(403, 'invalid');
       const body = request.method === 'POST' ? Readable.toWeb(request) : undefined;
-      const incoming = new Request(`http://${host}${path}`, {
+      const incoming = new Request(`http://${host}${path}${search}`, {
         method: request.method, headers: request.headers, body, duplex: 'half', signal: disconnected.signal,
       });
-      const result = await voice(incoming, path);
+      const result = isFeedback ? await feedback(incoming, process.env, request.socket.remoteAddress) : await voice(incoming, path);
       const bytes = Buffer.from(await result.arrayBuffer());
       response.writeHead(result.status, Object.fromEntries(result.headers));
       response.end(bytes);
