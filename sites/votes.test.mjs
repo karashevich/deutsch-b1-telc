@@ -25,13 +25,14 @@ test('only authenticated accounts vote, once per language, with public aggregate
     return result.json();
   }
   await assert.rejects(poll(null, 'pl'), { status: 401 });
-  for (const lang of ['en', 'uk', 'ru', 'de', 'xyz']) await assert.rejects(poll('first', lang), { status: 400 });
+  for (const lang of ['en', 'uk', 'ru', 'de', 'aa', 'xyz']) await assert.rejects(poll('first', lang), { status: 400 });
   assert.deepEqual(await poll(), []);
   await poll('first', 'pl');
   assert.deepEqual(await poll('first', 'pl'), [{ language: 'pl', votes: 1, voted: 1 }]);
   await poll('second', 'pl');
   await poll('second', 'es');
-  assert.deepEqual(await poll(), [{ language: 'pl', votes: 2, voted: 0 }, { language: 'es', votes: 1, voted: 0 }]);
-  assert.deepEqual((await poll('first')).map(row => row.voted), [1, 0]);
+  await poll('first', 'pl');
+  assert.deepEqual(await poll(), [{ language: 'es', votes: 1, voted: 0 }, { language: 'pl', votes: 2, voted: 0 }]);
+  assert.deepEqual((await poll('first')).map(row => row.voted), [0, 1]);
   sqlite.close();
 });

@@ -2,6 +2,9 @@ import { readFileSync } from 'node:fs';
 import { createServer } from 'node:http';
 import { Readable } from 'node:stream';
 import { pipeline } from 'node:stream/promises';
+import { createVoteOrder } from './vote-order.mjs';
+import { voteLanguages } from '../vote-languages.mjs';
+import { readJson, RequestError } from '../voice/request.mjs';
 import worker from '../sites/worker.mjs';
 
 const env = {
@@ -11,6 +14,8 @@ const env = {
   OPENROUTER_API_KEY: readFileSync('/run/secrets/openrouter', 'utf8').trim(),
 };
 if (!env.OPENROUTER_API_KEY) throw new Error('Empty OpenRouter credential');
+
+const orderVotes = createVoteOrder();
 
 createServer(async (req, res) => {
   const controller = new AbortController();
@@ -37,11 +42,28 @@ createServer(async (req, res) => {
       for (const key of ['authorization', 'content-type']) {
         if (request.headers.has(key)) headers.set(key, request.headers.get(key));
       }
+      let body;
+      if (request.method === 'POST' && headers.has('authorization')) {
+        try {
+          const { language } = await readJson(request, 128);
+          if (!voteLanguages.includes(language)) throw new RequestError(400, 'invalid');
+          body = JSON.stringify({ language });
+        } catch (error) {
+          res.writeHead(error instanceof RequestError ? error.status : 400).end();
+          return;
+        }
+      }
       result = await fetch('https://deutsch-b1-telc.sergeykarashevich.chatgpt.site/api/language-votes', {
-        headers, method: request.method, body: request.body, duplex: 'half', redirect: 'error',
+        headers, method: request.method, body, redirect: 'error',
         signal: AbortSignal.any([controller.signal, AbortSignal.timeout(9000)]),
       });
-      res.writeHead(result.status, { 'Content-Type': 'application/json', 'Cache-Control': 'no-store' });
+      const responseHeaders = { 'Content-Type': 'application/json', 'Cache-Control': 'no-store' };
+      if (result.ok) {
+        const rows = orderVotes(await result.json());
+        res.writeHead(200, responseHeaders).end(JSON.stringify(rows));
+        return;
+      }
+      res.writeHead(result.status, responseHeaders);
     } else {
       result = await worker.fetch(request, env);
       res.writeHead(result.status, Object.fromEntries(result.headers));
