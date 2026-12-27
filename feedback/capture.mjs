@@ -25,6 +25,7 @@ export function prepareCapture(dialog, language, t) {
   const preview = form.querySelector('img');
   const submit = form.querySelector('[type=submit]');
   const hint = form.querySelector('.speech-hint');
+  const elapsed = form.querySelector('.speech-time');
   const lifetime = new AbortController();
   const { signal } = lifetime;
   capture().then(url => {
@@ -53,6 +54,8 @@ export function prepareCapture(dialog, language, t) {
     release();
     recorder = null;
     dictate.disabled = submit.disabled = description.readOnly = false;
+    dictate.removeAttribute('data-processing');
+    elapsed.textContent = '';
     dictate.textContent = t.dictate;
     hint.textContent = message;
   }
@@ -85,7 +88,15 @@ export function prepareCapture(dialog, language, t) {
         if (signal.aborted) return;
         dictate.disabled = true;
         dictate.textContent = t.processing;
+        dictate.setAttribute('data-processing', '');
         hint.textContent = '';
+        const started = performance.now();
+        const updateTime = () => {
+          const seconds = Math.floor((performance.now() - started) / 1000);
+          elapsed.textContent = Math.floor(seconds / 60) + ':' + String(seconds % 60).padStart(2, '0');
+        };
+        updateTime();
+        timer = setInterval(updateTime, 250);
         try {
           const result = await fetch(endpoint + '?language=' + language, {
             method: 'POST', body: new Blob(chunks, { type: mimeType }),
@@ -104,11 +115,12 @@ export function prepareCapture(dialog, language, t) {
       };
       recorder.start();
       dictate.disabled = false;
+      hint.textContent = '';
       dictate.textContent = t.stop;
       const end = Date.now() + 30000;
       const tick = () => {
         const left = Math.ceil((end - Date.now()) / 1000);
-        hint.textContent = '● ' + Math.max(0, left) + ' s';
+        elapsed.textContent = '● ' + Math.max(0, left) + ' s';
         if (left <= 0 && recorder.state === 'recording') recorder.stop();
       };
       tick();

@@ -8,7 +8,7 @@ import av
 import numpy as np
 from faster_whisper import WhisperModel
 
-model = WhisperModel("base", device="cpu", compute_type="int8",
+model = WhisperModel("small", device="cpu", compute_type="int8",
                      cpu_threads=2, local_files_only=True)
 
 
@@ -48,8 +48,14 @@ class Handler(BaseHTTPRequestHandler):
             self.send_error(400)
             return
         try:
-            segments, _ = model.transcribe(audio, language=self.path[1:], beam_size=2,
-                                           vad_filter=True, condition_on_previous_text=False)
+            language = self.path[1:]
+            prompt = ("Экзамен по немецкому языку telc B1. Аудирование, чтение, "
+                      "задания, ответы, баллы. Как засчитывается ответ?"
+                      if language == "ru" else None)
+            segments, _ = model.transcribe(
+                audio, language=language, initial_prompt=prompt, beam_size=2, temperature=0.0,
+                vad_filter=True, condition_on_previous_text=False,
+            )
             result = json.dumps({"text": "".join(s.text for s in segments).strip()}).encode()
         except Exception:
             self.send_error(500)
