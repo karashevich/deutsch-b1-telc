@@ -93,6 +93,11 @@
             "statement": "The woman has bought a dog.",
             "quote": "Unfortunately my husband cannot tolerate dog hair.",
             "explanation": "This has kept her from getting one."
+          },
+          "uk": {
+            "statement": "Жінка вже купила собаку.",
+            "quote": "Мій чоловік, на жаль, не переносить собачої шерсті.",
+            "explanation": "Через це мрія поки не здійснилася."
           }
         },
         "42": {
@@ -106,6 +111,11 @@
             "statement": "The cat is cared for at home during trips.",
             "quote": "My neighbor comes to feed her twice a day.",
             "explanation": "The neighbor takes care of feeding her."
+          },
+          "uk": {
+            "statement": "Під час поїздок кішку доглядають удома.",
+            "quote": "Сусід приходить годувати її двічі на день.",
+            "explanation": "Її годує сусід."
           }
         },
         "43": {
@@ -119,6 +129,11 @@
             "statement": "The mother must clean the hutch alone.",
             "quote": "He still cleans the hutch himself.",
             "explanation": "Her son still does it."
+          },
+          "uk": {
+            "statement": "Мати має сама прибирати клітку.",
+            "quote": "Він досі сам чистить клітку.",
+            "explanation": "Цим і далі займається син."
           }
         },
         "44": {
@@ -132,6 +147,11 @@
             "statement": "The man adopted an older animal.",
             "quote": "He has lived with me since March.",
             "explanation": "Bruno moved in from the shelter."
+          },
+          "uk": {
+            "statement": "Чоловік узяв літню тварину.",
+            "quote": "З березня він живе в мене.",
+            "explanation": "Бруно переїхав до нього з притулку."
           }
         },
         "45": {
@@ -145,6 +165,11 @@
             "statement": "The dog’s behavior has improved.",
             "quote": "He stays calmly on his blanket.",
             "explanation": "He no longer barks at visitors."
+          },
+          "uk": {
+            "statement": "Поведінка собаки покращилася.",
+            "quote": "Він спокійно залишається на своїй підстилці.",
+            "explanation": "Він більше не гавкає на гостей."
           }
         }
       },
@@ -311,6 +336,11 @@
             "statement": "The school runs the workshop.",
             "quote": "We belong to a sports club.",
             "explanation": "The club runs it. The school provides the space."
+          },
+          "uk": {
+            "statement": "Школа керує майстернею.",
+            "quote": "Ми належимо до спортивного клубу.",
+            "explanation": "Клуб керує майстернею, школа надає приміщення."
           }
         },
         "47": {
@@ -324,6 +354,11 @@
             "statement": "There were not enough bicycles for a trip.",
             "quote": "Some teenagers had no bicycle of their own.",
             "explanation": "Some participants needed bikes."
+          },
+          "uk": {
+            "statement": "Для поїздки бракувало велосипедів.",
+            "quote": "Деякі підлітки не мали власного велосипеда.",
+            "explanation": "Деяким учасникам потрібен був велосипед."
           }
         },
         "48": {
@@ -337,6 +372,11 @@
             "statement": "The workshop urgently needs more bicycles.",
             "quote": "We cannot accept any more bikes right now.",
             "explanation": "The storage area is full."
+          },
+          "uk": {
+            "statement": "Майстерня терміново шукає ще велосипеди.",
+            "quote": "Зараз ми не можемо прийняти більше велосипедів.",
+            "explanation": "На складі немає місця."
           }
         },
         "49": {
@@ -350,6 +390,11 @@
             "statement": "With a parent you can join at twelve.",
             "quote": "Twelve-year-olds may also come with a parent.",
             "explanation": "There is an exception for accompanied children."
+          },
+          "uk": {
+            "statement": "З кимось із батьків можна брати участь із дванадцяти років.",
+            "quote": "З одним із батьків можуть приходити й дванадцятирічні.",
+            "explanation": "Для дітей із батьками є виняток."
           }
         },
         "50": {
@@ -363,6 +408,11 @@
             "statement": "Participants learn to fix lights first.",
             "quote": "We start by showing how to change a tire.",
             "explanation": "Lights come later."
+          },
+          "uk": {
+            "statement": "Спочатку учасників учать ремонтувати освітлення.",
+            "quote": "Спершу ми показуємо, як міняти шину.",
+            "explanation": "Освітленням займаються пізніше."
           }
         },
         "51": {
@@ -376,6 +426,11 @@
             "statement": "Mr Beck gets help on weekends.",
             "quote": "A mechanic joins us on Saturdays.",
             "explanation": "She helps on Saturdays."
+          },
+          "uk": {
+            "statement": "У вихідні панові Беку допомагають.",
+            "quote": "Щосуботи приходить жінка-механік.",
+            "explanation": "Механік допомагає щосуботи."
           }
         },
         "52": {
@@ -389,6 +444,11 @@
             "statement": "You get a free bike after helping enough.",
             "quote": "You do not have to pay for it.",
             "explanation": "You need to help for six afternoons."
+          },
+          "uk": {
+            "statement": "Якщо достатньо попрацювати, велосипед можна отримати безплатно.",
+            "quote": "Платити за нього не потрібно.",
+            "explanation": "Треба відпрацювати шість післяобідніх змін."
           }
         },
         "53": {
@@ -402,6 +462,11 @@
             "statement": "This year the money is for tools.",
             "quote": "We are saving for a trailer.",
             "explanation": "Tools were bought last year."
+          },
+          "uk": {
+            "statement": "Цього року гроші підуть на інструменти.",
+            "quote": "Ми відкладаємо гроші на причіп.",
+            "explanation": "Інструменти купили торік."
           }
         },
         "54": {
@@ -415,6 +480,11 @@
             "statement": "The next trip goes to the seaside.",
             "quote": "Now we are going to a nearby lake.",
             "explanation": "They chose the lake because of limited time."
+          },
+          "uk": {
+            "statement": "Наступна поїздка буде до моря.",
+            "quote": "Тепер ми їдемо на сусіднє озеро.",
+            "explanation": "Через брак часу вибрали озеро."
           }
         },
         "55": {
@@ -428,6 +498,11 @@
             "statement": "You can drop in at the workshop.",
             "quote": "Just come by for the workshop.",
             "explanation": "Only the trip requires registration."
+          },
+          "uk": {
+            "statement": "До майстерні можна прийти без запису.",
+            "quote": "До майстерні просто приходьте.",
+            "explanation": "Записуватися треба лише на поїздку."
           }
         }
       }
@@ -543,6 +618,11 @@
             "statement": "The talk will be in a different room.",
             "quote": "We are moving from room three to the main hall.",
             "explanation": "The time stays the same but the venue changes."
+          },
+          "uk": {
+            "statement": "Лекція відбудеться в іншому приміщенні.",
+            "quote": "Ми переходимо з третьої аудиторії до великої зали.",
+            "explanation": "Час той самий, місце змінилося."
           }
         },
         "57": {
@@ -556,6 +636,11 @@
             "statement": "The guest can pay by card.",
             "quote": "Today it is cash only.",
             "explanation": "The card reader is broken."
+          },
+          "uk": {
+            "statement": "Гість може заплатити карткою.",
+            "quote": "Сьогодні лише готівкою.",
+            "explanation": "Термінал зламаний."
           }
         },
         "58": {
@@ -569,6 +654,11 @@
             "statement": "You must collect the documents at the travel agency.",
             "quote": "We will mail them to you today.",
             "explanation": "The agency is mailing them."
+          },
+          "uk": {
+            "statement": "Документи треба забрати в турагенції.",
+            "quote": "Ми надішлемо їх вам поштою ще сьогодні.",
+            "explanation": "Агенція надішле їх поштою."
           }
         },
         "59": {
@@ -582,6 +672,11 @@
             "statement": "You can still catch the connection to Aachen.",
             "quote": "The connecting train to Aachen is waiting for us today.",
             "explanation": "The connecting train is waiting."
+          },
+          "uk": {
+            "statement": "Ви ще встигаєте на потяг до Аахена.",
+            "quote": "Сьогодні потяг до Аахена на нас зачекає.",
+            "explanation": "Потяг чекає на пасажирів."
           }
         },
         "60": {
@@ -595,6 +690,11 @@
             "statement": "Traffic is still backed up on the southbound motorway.",
             "quote": "The traffic jam after an accident on the southbound motorway has cleared.",
             "explanation": "The jam has cleared. The problems are in town."
+          },
+          "uk": {
+            "statement": "На автобані в південному напрямку досі затор.",
+            "quote": "На автобані в південному напрямку затор після аварії вже зник.",
+            "explanation": "Затору вже немає, труднощі є в місті."
           }
         }
       }

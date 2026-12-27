@@ -323,6 +323,8 @@ const wordCount = text => text.trim().split(/\s+/).filter(Boolean).length;
 function localizePage() {
   analytics?.localize(language);
   document.documentElement.lang = language;
+  document.title = 'Deutsch B1 · ' + t('prep');
+  document.querySelector('meta[name="description"]').content = t('startDescription');
   localizeFeedback(language);
   languagePicker.value = language;
   languagePicker.parentElement.dataset.flag = languagePicker.selectedOptions[0].dataset.flag;
@@ -358,10 +360,10 @@ function localizePage() {
   document.querySelector('#brand-caption').textContent = t('prep');
   document.querySelector('.tabs').setAttribute('aria-label', t('nav'));
   sectionsMenu.setAttribute('aria-label', t('nav'));
-  modePicker.setAttribute('aria-label', {ru:'Режим', de:'Modus', en:'Mode'}[language]);
-  modePicker.options[0].textContent = {ru:'Тренажёр', de:'Training', en:'Practice'}[language];
-  modePicker.options[2].textContent = {ru:'Экзамен', de:'Prüfung', en:'Exam'}[language];
-  modePicker.options[1].textContent = {ru:'Теория', de:'Theorie', en:'Theory'}[language];
+  modePicker.setAttribute('aria-label', {uk:'Режим',ru:'Режим', de:'Modus', en:'Mode'}[language]);
+  modePicker.options[0].textContent = {uk:'Тренажер',ru:'Тренажёр', de:'Training', en:'Practice'}[language];
+  modePicker.options[2].textContent = {uk:'Іспит',ru:'Экзамен', de:'Prüfung', en:'Exam'}[language];
+  modePicker.options[1].textContent = {uk:'Теорія',ru:'Теория', de:'Theorie', en:'Theory'}[language];
   for (const [section, label] of Object.entries(sectionNames)) {
     document.getElementById(section + '-link').textContent = t(label);
   }
@@ -565,7 +567,7 @@ const mic = '<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="cur
 
 function translation(text, hidden = false, prepared) {
   if (language === 'de') return '';
-  const label = language === 'ru' ? 'Перевести' : 'Translate';
+  const label = t('translate');
   const params = !prepared && new URLSearchParams({ sl: 'de', tl: language, text, op: 'translate' });
   return `<span class="translation" lang="${language}" ${hidden ? 'hidden' : ''}>
     <button type="button" class="flink" data-translate="${escape(text)}" aria-expanded="false">${label}</button>
@@ -580,9 +582,9 @@ function modelProbe(id, label) {
 }
 
 function modelChecks() {
-  const tr = (ru,de,en) => ({ru,de,en})[language];
-  const tests = modelProbe('translate',tr('Чтение · перевод','Lesen · Übersetzung','Reading · translation')) +
-    modelProbe('review',tr('Письмо · оценка','Schreiben · Bewertung','Writing · assessment'));
+  const tr = (ru, de, en, uk) => ({ ru, de, en, uk })[language];
+  const tests = modelProbe('translate',tr('Чтение · перевод','Lesen · Übersetzung','Reading · translation', 'Читання · переклад')) +
+    modelProbe('review',tr('Письмо · оценка','Schreiben · Bewertung','Writing · assessment', 'Письмо · оцінка'));
   return `<div class="model-checks">${tests}</div>`;
 }
 
@@ -596,7 +598,7 @@ function modelError(error) {
     ['translationIncomplete','translationIncomplete'], ['timeout','modelTimeout'], ['modelUnavailable','modelUnavailable'], ['authCheckFailed','authCheckFailed'],
     ['network','modelNetwork'], ['invalid','reviewLimit']]);
   if (error.message === 'login' && profile) {
-    return {ru:'Сессия истекла. Выйди и войди снова в настройках.',de:'Sitzung abgelaufen. In den Einstellungen abmelden und erneut anmelden.',en:'Session expired. Sign out and sign back in through settings.'}[language];
+    return {uk:'Сеанс завершено. Вийди й увійди знову в налаштуваннях.',ru:'Сессия истекла. Выйди и войди снова в настройках.',de:'Sitzung abgelaufen. In den Einstellungen abmelden und erneut anmelden.',en:'Session expired. Sign out and sign back in through settings.'}[language];
   }
   const code = error.name === 'TimeoutError' ? 'timeout' : error instanceof TypeError ? 'network' : error.message;
   const message = t(keys.get(code) ?? 'modelProvider');
@@ -639,15 +641,14 @@ async function serverTranslation(text, targetLanguage, options = {}) {
 async function toggleTranslation(button) {
   const output = button.nextElementSibling;
   const fallback = output.nextElementSibling;
-  const ru = language === 'ru';
   const opening = output.hidden;
   output.hidden = !opening;
   if (fallback) fallback.hidden = true;
   button.setAttribute('aria-expanded', String(opening));
-  button.textContent = opening ? (ru ? 'Скрыть перевод' : 'Hide translation') : (ru ? 'Перевести' : 'Translate');
+  button.textContent = t(opening ? 'hideTranslation' : 'translate');
   if (!opening || output.dataset.ready) return;
   output.setAttribute('aria-busy', 'true');
-  output.textContent = ru ? 'Модель переводит текст…' : 'The model is translating…';
+  output.textContent = t('translating');
   button.disabled = true;
   try {
     output.textContent = await translateText(button.dataset.translate, language);
@@ -662,7 +663,7 @@ async function toggleTranslation(button) {
 }
 
 function mountFocus(app, { section, list, part, progress, language, t, escape: esc, save, updateOnboarding }) {
-  const tr = (ru, de, en) => ({ ru, de, en })[language];
+  const tr = (ru, de, en, uk) => ({ ru, de, en, uk })[language];
   const reading = section === 'lesen', speaking = section === 'sprechen';
   const key = speaking ? (part === 2 ? 'activeDiscussion' : 'activeSpeaking') : 'activeReading';
   const state = progress.focus ??= {};
@@ -689,8 +690,8 @@ function mountFocus(app, { section, list, part, progress, language, t, escape: e
   let stopVoice;
   const controller = new AbortController();
   const { signal } = controller;
-  const next = tr('Дальше', 'Weiter', 'Continue');
-  const finish = tr('Результат', 'Ergebnis', 'Results');
+  const next = tr('Дальше', 'Weiter', 'Continue', 'Далі');
+  const finish = tr('Результат', 'Ergebnis', 'Results', 'Результат');
   const full = t('onboardingFullReading');
   const dots = [5,10,17,9,21,32,14,39,23,11,20,32,14,24,10,16,7,5]
     .map((h,i) => `<i style="--height:${h}px;animation-delay:-${i * .14}s"></i>`).join('');
@@ -1301,8 +1302,8 @@ function start(exercises, speakingExercises, writingExercises) {
     button.disabled = true;
     try {
       if (button.dataset.probe === 'translate') {
-        status.textContent = {ru:'Проверяем перевод…',de:'Übersetzung wird geprüft…',en:'Testing translation…'}[language];
-        const text = await serverTranslation('Der Zug kommt heute um acht Uhr.', language === 'ru' ? 'ru' : 'en', { freeTest: true });
+        status.textContent = {uk:'Перевіряємо переклад…',ru:'Проверяем перевод…',de:'Übersetzung wird geprüft…',en:'Testing translation…'}[language];
+        const text = await serverTranslation('Der Zug kommt heute um acht Uhr.', language === 'de' ? 'en' : language, { freeTest: true });
         status.textContent = '✓ ' + text;
       } else {
         status.textContent = t('reviewPending');

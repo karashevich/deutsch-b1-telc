@@ -94,6 +94,11 @@
             "statement": "The speaker got to know her neighbours better at the courtyard party.",
             "quote": "It was only at a courtyard party that I had a longer conversation with two neighbours.",
             "explanation": "They used to just say hello. At the party they had a longer chat."
+          },
+          "uk": {
+            "statement": "На святі у дворі жінка краще познайомилася із сусідками.",
+            "quote": "Лише на святі у дворі мені вдалося довше поговорити з двома сусідками.",
+            "explanation": "Раніше вони лише віталися. На святі поговорили довше."
           }
         },
         "42": {
@@ -107,6 +112,11 @@
             "statement": "The speaker met someone while walking his dog.",
             "quote": "We always take the same route in the morning. Another dog owner is often out at the same time. After a few weeks we just walked on together, and now we meet without the dogs too.",
             "explanation": "He kept meeting another dog owner on the same route."
+          },
+          "uk": {
+            "statement": "Чоловік із кимось познайомився під час прогулянки із собакою.",
+            "quote": "Щоранку ми ходимо тим самим маршрутом. Інший власник собаки часто гуляє в цей же час. За кілька тижнів ми просто пішли далі разом, а тепер зустрічаємося й без собак.",
+            "explanation": "Він регулярно зустрічав іншого власника собаки на тому самому маршруті."
           }
         },
         "43": {
@@ -120,6 +130,11 @@
             "statement": "The speaker wanted to stop drawing after the course.",
             "quote": "Since the course we’ve been meeting in the park once a month to draw together.",
             "explanation": "She still meets classmates to draw."
+          },
+          "uk": {
+            "statement": "Жінка хотіла кинути малювання після курсу.",
+            "quote": "Після курсу ми раз на місяць зустрічаємося в парку й разом малюємо.",
+            "explanation": "Вона й далі зустрічається з учасниками курсу, щоб малювати."
           }
         },
         "44": {
@@ -133,6 +148,11 @@
             "statement": "The speaker met his neighbour across the street through an app.",
             "quote": "I read the messages there, but I haven’t met anyone in person that way. I know my neighbour across the street because she once lent me some tools.",
             "explanation": "They started talking when she lent him tools."
+          },
+          "uk": {
+            "statement": "Чоловік познайомився із сусідкою навпроти через застосунок.",
+            "quote": "Я там читаю повідомлення, але особисто так ні з ким і не зустрівся. Із сусідкою навпроти я знайомий, бо вона якось позичила мені інструменти.",
+            "explanation": "Вони розговорилися, коли вона позичила йому інструмент."
           }
         },
         "45": {
@@ -146,6 +166,11 @@
             "statement": "The speaker met people while helping at the flower stall.",
             "quote": "Then I started helping at the flower stall. That got me talking to lots of people, including neighbours from my own building.",
             "explanation": "She spoke to many people while helping at the stall."
+          },
+          "uk": {
+            "statement": "Жінка познайомилася з людьми, коли допомагала біля квіткового прилавка.",
+            "quote": "Потім я почала допомагати біля прилавка з квітами. Так я розговорилася з багатьма людьми, зокрема із сусідами з мого будинку.",
+            "explanation": "Допомагаючи біля прилавка, вона розговорилася з багатьма людьми."
           }
         }
       }
@@ -315,6 +340,11 @@
             "statement": "A single practice day developed into a regular programme.",
             "quote": "At first we only wanted to offer one practice day. But so many people came that we turned it into a whole course. It’s been running regularly since last autumn.",
             "explanation": "High demand turned a single practice day into a course."
+          },
+          "uk": {
+            "statement": "Одноразове заняття переросло в регулярний курс.",
+            "quote": "Спершу ми хотіли провести лише один день практики. Але прийшло стільки людей, що ми організували цілий курс. З минулої осені він проходить регулярно.",
+            "explanation": "Через великий інтерес разове заняття перетворилося на курс."
           }
         },
         "47": {
@@ -328,6 +358,11 @@
             "statement": "The course described is intended for children.",
             "quote": "Our course is for adults who have never cycled or feel unsure after a long break.",
             "explanation": "It’s for adults. The sports club offers separate classes for children."
+          },
+          "uk": {
+            "statement": "Описаний курс призначений для дітей.",
+            "quote": "Наш курс розрахований на дорослих, які ніколи не їздили велосипедом або почуваються невпевнено після тривалої перерви.",
+            "explanation": "Курс для дорослих. Для дітей є окремі заняття в спортклубі."
           }
         },
         "48": {
@@ -341,6 +376,11 @@
             "statement": "The group practises in traffic from the start.",
             "quote": "Only at the very end, if everyone agrees, do we take a short ride together on quiet streets.",
             "explanation": "The first sessions are in the courtyard."
+          },
+          "uk": {
+            "statement": "Група від самого початку тренується в умовах вуличного руху.",
+            "quote": "Лише наприкінці, якщо всі згодні, ми разом трохи їдемо тихими вулицями.",
+            "explanation": "Перші тренування проходять у дворі."
           }
         },
         "49": {
@@ -354,6 +394,11 @@
             "statement": "You don’t need your own bike to take part.",
             "quote": "We have bikes in different sizes. You can borrow helmets from us too.",
             "explanation": "The cycling school lends bikes and helmets."
+          },
+          "uk": {
+            "statement": "Для участі власний велосипед не потрібен.",
+            "quote": "У нас є велосипеди різних розмірів. Шоломи в нас теж можна взяти.",
+            "explanation": "Велошкола видає велосипеди й шоломи."
           }
         },
         "50": {
@@ -367,6 +412,11 @@
             "statement": "At most six people learn in one group.",
             "quote": "How many people are in a group? Six at most.",
             "explanation": "A small group makes individual help easier."
+          },
+          "uk": {
+            "statement": "В одній групі займається не більше шести осіб.",
+            "quote": "Скільки людей в одній групі? Не більше шести.",
+            "explanation": "У маленькій групі легше допомогти кожному."
           }
         },
         "51": {
@@ -380,6 +430,11 @@
             "statement": "You must pay for the course online in advance.",
             "quote": "The course costs nothing.",
             "explanation": "Participation is free. Only registration is online."
+          },
+          "uk": {
+            "statement": "Курс треба заздалегідь оплатити онлайн.",
+            "quote": "Курс безплатний.",
+            "explanation": "Участь безплатна. Онлайн лише записуються."
           }
         },
         "52": {
@@ -393,6 +448,11 @@
             "statement": "In heavy rain the group first studies traffic rules.",
             "quote": "In heavy rain we stay at the youth centre and talk about traffic rules.",
             "explanation": "They stay at the youth centre and make up the practical session later."
+          },
+          "uk": {
+            "statement": "За сильної зливи група спочатку вивчає правила дорожнього руху.",
+            "quote": "За сильного дощу ми залишаємося в молодіжному центрі й обговорюємо правила дорожнього руху.",
+            "explanation": "Група залишається в молодіжному центрі, практику проведуть пізніше."
           }
         },
         "53": {
@@ -406,6 +466,11 @@
             "statement": "There’s a final exam that everyone must pass.",
             "quote": "We don’t have an exam.",
             "explanation": "There’s an optional ride and individual feedback."
+          },
+          "uk": {
+            "statement": "Наприкінці є іспит, який усі мають скласти.",
+            "quote": "У нас немає іспиту.",
+            "explanation": "Є добровільна поїздка й індивідуальний зворотний зв’язок."
           }
         },
         "54": {
@@ -419,6 +484,11 @@
             "statement": "After the course participants can join monthly rides.",
             "quote": "We meet on the first Saturday of the month for a group ride. Former participants can just join in.",
             "explanation": "The group meets on the first Saturday of every month."
+          },
+          "uk": {
+            "statement": "Після курсу учасники можуть долучатися до щомісячних велопрогулянок.",
+            "quote": "Для цього ми збираємося в першу суботу місяця на спільну поїздку. Колишні учасники можуть просто долучитися.",
+            "explanation": "Група збирається в першу суботу кожного місяця."
           }
         },
         "55": {
@@ -432,6 +502,11 @@
             "statement": "You can only call in the afternoon with registration questions.",
             "quote": "Anyone needing help with registration can call there in the morning.",
             "explanation": "The office offers phone support in the morning."
+          },
+          "uk": {
+            "statement": "Щодо реєстрації можна телефонувати лише в другій половині дня.",
+            "quote": "Кому потрібна допомога з реєстрацією, може зателефонувати туди в першій половині дня.",
+            "explanation": "В офісі допомагають телефоном у першій половині дня."
           }
         }
       }
@@ -547,6 +622,11 @@
             "statement": "The customer must pay for the rolls immediately.",
             "quote": "You can pay later when you pick up your order.",
             "explanation": "He can pay on collection."
+          },
+          "uk": {
+            "statement": "Покупець має одразу заплатити за булочки.",
+            "quote": "Заплатити можна пізніше, коли забиратимете замовлення.",
+            "explanation": "Заплатити можна під час отримання."
           }
         },
         "57": {
@@ -560,6 +640,11 @@
             "statement": "The talk starts at half past seven in the evening as planned.",
             "quote": "The talk starts at 7:30 pm as announced.",
             "explanation": "Only the room changes. The start time is still 7:30 pm."
+          },
+          "uk": {
+            "statement": "Лекція почнеться за планом о пів на восьму вечора.",
+            "quote": "Лекція почнеться, як і оголошено, о 19:30.",
+            "explanation": "Змінюється лише зала. Початок, як і раніше, о 19:30."
           }
         },
         "58": {
@@ -573,6 +658,11 @@
             "statement": "The parcel can be picked up at the stationery shop today.",
             "quote": "Your parcel will be at the stationery shop on Rathausplatz from tomorrow.",
             "explanation": "It’s only available from tomorrow."
+          },
+          "uk": {
+            "statement": "Посилку можна забрати в магазині канцтоварів уже сьогодні.",
+            "quote": "Від завтра ваша посилка буде в магазині канцтоварів на Ратушній площі.",
+            "explanation": "Посилку можна буде забрати лише від завтра."
           }
         },
         "59": {
@@ -586,6 +676,11 @@
             "statement": "There are still bike spaces on the next service to Alfeld.",
             "quote": "There are still bike spaces on the next service at 16:42.",
             "explanation": "The 16:42 train has bike spaces."
+          },
+          "uk": {
+            "statement": "На наступному рейсі до Альфельда ще є місця для велосипедів.",
+            "quote": "На наступному рейсі о 16:42 ще є вільні місця для велосипедів.",
+            "explanation": "У потязі о 16:42 є місця для велосипедів."
           }
         },
         "60": {
@@ -599,6 +694,11 @@
             "statement": "The children’s programme starts at eleven.",
             "quote": "The stalls open at eleven in the market square. The children’s programme on stage doesn’t start until twelve.",
             "explanation": "The stalls open at eleven. The children’s programme begins at twelve."
+          },
+          "uk": {
+            "statement": "Дитяча програма починається об одинадцятій.",
+            "quote": "Стенди відкриваються об одинадцятій на ринковій площі. Дитяча програма на сцені починається лише о дванадцятій.",
+            "explanation": "Об одинадцятій відкриваються стенди. Дитяча програма починається о дванадцятій."
           }
         }
       }

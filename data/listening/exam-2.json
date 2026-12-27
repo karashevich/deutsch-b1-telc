@@ -94,6 +94,11 @@
             "statement": "The speaker finds commuting by train more relaxing.",
             "quote": "I now work near the station and usually take the train. … Since then I’ve been arriving at the office much more relaxed.",
             "explanation": "She can read on the train and arrives at work more relaxed."
+          },
+          "uk": {
+            "statement": "Жінка вважає поїздку на роботу потягом спокійнішою.",
+            "quote": "Зараз я працюю біля вокзалу й зазвичай їжджу потягом. … Відтоді я приїжджаю до офісу набагато спокійнішою.",
+            "explanation": "У потязі вона може читати й приїжджає на роботу спокійнішою."
           }
         },
         "42": {
@@ -107,6 +112,11 @@
             "statement": "The speaker usually cycles even in winter.",
             "quote": "In winter, though, I take the bus.",
             "explanation": "In winter he takes the bus because of darkness and ice."
+          },
+          "uk": {
+            "statement": "Навіть узимку чоловік зазвичай їздить велосипедом.",
+            "quote": "Але взимку я їжджу автобусом.",
+            "explanation": "Узимку через темряву й ожеледицю він їздить автобусом."
           }
         },
         "43": {
@@ -120,6 +130,11 @@
             "statement": "Walking takes the speaker about as long as taking the bus.",
             "quote": "Then I tried it and realised I was just as fast as the bus if I counted the waiting time.",
             "explanation": "Including waiting time, both take equally long."
+          },
+          "uk": {
+            "statement": "Пішки жінка дістається приблизно так само швидко, як автобусом.",
+            "quote": "Потім я спробувала й зрозуміла, що дістаюся так само швидко, як автобусом, якщо врахувати час очікування.",
+            "explanation": "З урахуванням очікування обидва способи займають однаково часу."
           }
         },
         "44": {
@@ -133,6 +148,11 @@
             "statement": "The speaker commutes with colleagues partly to share costs.",
             "quote": "We travel to work together and take turns driving. … We split the costs and can have a little chat on the way.",
             "explanation": "They take turns driving and share costs."
+          },
+          "uk": {
+            "statement": "Чоловік їздить на роботу з колегами зокрема й для того, щоб ділити витрати.",
+            "quote": "Ми їздимо на роботу разом, по черзі за кермом. … Ми ділимо витрати, та й дорогою можна трохи побалакати.",
+            "explanation": "Вони по черзі кермують і ділять витрати."
           }
         },
         "45": {
@@ -146,6 +166,11 @@
             "statement": "The speaker drives because she dislikes bus travel in general.",
             "quote": "I’d really like to take the bus, but the first bus arrives after my shift has already started.",
             "explanation": "The first bus is too late for her shift. She’d prefer the bus."
+          },
+          "uk": {
+            "statement": "Жінка їздить машиною, бо взагалі не любить автобусів.",
+            "quote": "Я б дуже хотіла їздити автобусом, але перший автобус приїжджає, коли моя зміна вже почалася.",
+            "explanation": "Перший рейс прибуває запізно для її зміни. Вона воліла б їздити автобусом."
           }
         }
       }
@@ -315,6 +340,11 @@
             "statement": "The mobile library has been running since February.",
             "quote": "The bus has been running since April. We’d planned on February but had to wait longer for the new shelves.",
             "explanation": "February was the plan. The bus actually started in April."
+          },
+          "uk": {
+            "statement": "Бібліобус курсує вже з лютого.",
+            "quote": "Автобус курсує з квітня. Взагалі-то планували з лютого, але довелося довше чекати на нові полиці.",
+            "explanation": "У лютому лише планували почати. Автобус курсує з квітня."
           }
         },
         "47": {
@@ -328,6 +358,11 @@
             "statement": "The mobile library usually visits each district on its route once a week.",
             "quote": "Each district has one fixed time slot per week.",
             "explanation": "Each district has a fixed weekly slot."
+          },
+          "uk": {
+            "statement": "Зазвичай бібліобус приїжджає до кожного району маршруту раз на тиждень.",
+            "quote": "Для кожного району є фіксований час раз на тиждень.",
+            "explanation": "У кожного району свій постійний день і час раз на тиждень."
           }
         },
         "48": {
@@ -341,6 +376,11 @@
             "statement": "The mobile library only has children’s books.",
             "quote": "So there are books for all ages on the bus.",
             "explanation": "There are also books for adults, including mysteries and travel guides."
+          },
+          "uk": {
+            "statement": "У бібліобусі є лише дитячі книжки.",
+            "quote": "Тож в автобусі є книжки для будь-якого віку.",
+            "explanation": "Є й книжки для дорослих, наприклад детективи й путівники."
           }
         },
         "49": {
@@ -354,6 +394,11 @@
             "statement": "Reserved books can be collected from the mobile library.",
             "quote": "You can reserve it online and pick it up on the bus at your next stop date.",
             "explanation": "A colleague packs reserved books for collection on the bus."
+          },
+          "uk": {
+            "statement": "Зарезервовані книжки можна забрати в бібліобусі.",
+            "quote": "Ви можете замовити книжку онлайн і забрати в автобусі, коли він приїде наступного разу.",
+            "explanation": "Працівниця бере замовлені книжки, щоб їх можна було забрати в автобусі."
           }
         },
         "50": {
@@ -367,6 +412,11 @@
             "statement": "You need a special library card for the mobile library.",
             "quote": "We accept the regular library card too.",
             "explanation": "The regular library card works on the bus too."
+          },
+          "uk": {
+            "statement": "Для бібліобуса потрібен спеціальний читацький квиток.",
+            "quote": "Звичайний читацький квиток діє й у нас.",
+            "explanation": "В автобусі діє звичайний читацький квиток."
           }
         },
         "51": {
@@ -380,6 +430,11 @@
             "statement": "There is a children’s story time on Friday.",
             "quote": "A colleague reads a story aloud to children there every Friday.",
             "explanation": "A colleague reads aloud at the last stop every Friday."
+          },
+          "uk": {
+            "statement": "У п’ятницю для дітей проводять читання вголос.",
+            "quote": "Там моя колега щоп’ятниці читає дітям оповідання вголос.",
+            "explanation": "Щоп’ятниці на останній зупинці працівниця читає вголос."
           }
         },
         "52": {
@@ -393,6 +448,11 @@
             "statement": "A book from the bus can also be returned to the city library.",
             "quote": "You can also return it at the city library.",
             "explanation": "Books can also be returned in town."
+          },
+          "uk": {
+            "statement": "Книжку з бібліобуса можна повернути й до міської бібліотеки.",
+            "quote": "Ви можете повернути її й у міській бібліотеці.",
+            "explanation": "Повернути книжку можна й у місті."
           }
         },
         "53": {
@@ -406,6 +466,11 @@
             "statement": "The mobile library has tables and seats for reading.",
             "quote": "The bus is too small for seats and tables.",
             "explanation": "The bus is too small for that."
+          },
+          "uk": {
+            "statement": "У бібліобусі є столи й місця для читання.",
+            "quote": "Автобус замалий для сидінь і столів.",
+            "explanation": "Для цього автобус замалий."
           }
         },
         "54": {
@@ -419,6 +484,11 @@
             "statement": "The stop at the outdoor pool will initially be tested for four weeks.",
             "quote": "In July we’ll try an extra stop at the outdoor pool. Just for four weeks at first.",
             "explanation": "The extra stop is initially planned for four weeks in July."
+          },
+          "uk": {
+            "statement": "Зупинку біля відкритого басейну спочатку випробують протягом чотирьох тижнів.",
+            "quote": "У липні ми випробуємо додаткову зупинку біля відкритого басейну. Спочатку лише на чотири тижні.",
+            "explanation": "У липні додаткову зупинку спершу планують на чотири тижні."
           }
         },
         "55": {
@@ -432,6 +502,11 @@
             "statement": "You must show ID just to look around the bus.",
             "quote": "You can just get on. You only need a library card to borrow books.",
             "explanation": "Anyone can board. A card is only needed to borrow books."
+          },
+          "uk": {
+            "statement": "Щоб просто роздивитися в автобусі, треба показати документ.",
+            "quote": "Можна просто зайти. Читацький квиток потрібен лише для видачі книжок.",
+            "explanation": "Зайти може кожен. Квиток потрібен лише для видачі книжок."
           }
         }
       }
@@ -547,6 +622,11 @@
             "statement": "The train to Lüneburg leaves from platform five today.",
             "quote": "The 9:20 train to Lüneburg is about fifteen minutes late today. It will still leave from platform three.",
             "explanation": "The Lüneburg train stays on platform three. Five is for Uelzen."
+          },
+          "uk": {
+            "statement": "Потяг до Люнебурга сьогодні вирушає з п’ятої колії.",
+            "quote": "Потяг до Люнебурга о 9:20 сьогодні затримується приблизно на 15 хвилин. Він і далі вирушає з третьої колії.",
+            "explanation": "До Люнебурга потяг іде з третьої колії. П’ята — до Ільцена."
           }
         },
         "57": {
@@ -560,6 +640,11 @@
             "statement": "The bike can be picked up today.",
             "quote": "Your bike is ready. You can pick it up today until 6 pm.",
             "explanation": "The bike is ready and the shop is open until 6 pm today."
+          },
+          "uk": {
+            "statement": "Велосипед можна забрати вже сьогодні.",
+            "quote": "Ваш велосипед уже готовий. Можете забрати його сьогодні до 18 години.",
+            "explanation": "Велосипед готовий, магазин сьогодні відчинений до 18 години."
           }
         },
         "58": {
@@ -573,6 +658,11 @@
             "statement": "Tea costs no extra with the small breakfast.",
             "quote": "Yes, coffee or tea is included in the price.",
             "explanation": "Coffee or tea is included. Only juice costs extra."
+          },
+          "uk": {
+            "statement": "За чай до малого сніданку доплачувати не треба.",
+            "quote": "Так, кава або чай входять у вартість.",
+            "explanation": "Кава або чай входять у вартість. Доплата лише за сік."
           }
         },
         "59": {
@@ -586,6 +676,11 @@
             "statement": "The museum tour starts at the entrance.",
             "quote": "The meeting point is by the main staircase, not at the entrance.",
             "explanation": "They meet by the main staircase."
+          },
+          "uk": {
+            "statement": "Екскурсія музеєм починається біля входу.",
+            "quote": "Місце зустрічі біля великих сходів, а не біля входу.",
+            "explanation": "Зустрічаються біля великих сходів."
           }
         },
         "60": {
@@ -599,6 +694,11 @@
             "statement": "The concert starts at 7 pm even if it rains.",
             "quote": "If it rains, the musicians will play in the primary school gym. Either way, the start time remains 7 pm.",
             "explanation": "Rain only changes the venue."
+          },
+          "uk": {
+            "statement": "Навіть у дощ концерт почнеться о 19 годині.",
+            "quote": "У разі дощу музиканти виступлять у спортзалі початкової школи. В обох випадках початок о 19 годині.",
+            "explanation": "Через дощ змінюється лише місце проведення."
           }
         }
       }

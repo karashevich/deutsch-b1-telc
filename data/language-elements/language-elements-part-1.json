@@ -22,7 +22,8 @@
           "explanations": {
             "ru": "Seit показывает, как давно началось действие, которое всё ещё продолжается. После seit здесь стоит дательный падеж: zwei Wochen.",
             "de": "Seit bezeichnet den Beginn eines Zeitraums, der bis heute andauert. Danach steht der Dativ: zwei Wochen.",
-            "en": "Seit introduces a period that began in the past and continues now. It takes the dative: zwei Wochen."
+            "en": "Seit introduces a period that began in the past and continues now. It takes the dative: zwei Wochen.",
+            "uk": "Seit позначає початок дії, яка досі триває. Тут після seit ужито давальний відмінок — zwei Wochen."
           }
         },
         {
@@ -38,7 +39,8 @@
           "explanations": {
             "ru": "После ich bin froh придаточное с dass объясняет, чему человек рад. Глагол hat уходит в конец.",
             "de": "Der dass-Satz erklärt, worüber sich die Person freut. Das finite Verb hat steht am Ende.",
-            "en": "The dass clause says what the speaker is happy about. The finite verb hat goes at the end."
+            "en": "The dass clause says what the speaker is happy about. The finite verb hat goes at the end.",
+            "uk": "Після ich bin froh підрядне речення з dass пояснює, чому людина рада. Дієслово hat стоїть у кінці."
           }
         },
         {
@@ -54,7 +56,8 @@
           "explanations": {
             "ru": "Mit требует дательного падежа. Во множественном числе mein принимает форму meinen: mit meinen Freunden.",
             "de": "Mit verlangt den Dativ. Im Plural wird mein zu meinen: mit meinen Freunden.",
-            "en": "Mit takes the dative. In the plural, mein becomes meinen: mit meinen Freunden."
+            "en": "Mit takes the dative. In the plural, mein becomes meinen: mit meinen Freunden.",
+            "uk": "Mit вимагає Dativ. У множині mein набуває форми meinen — mit meinen Freunden."
           }
         },
         {
@@ -70,7 +73,8 @@
           "explanations": {
             "ru": "После модального kannst нужен инфинитив kommen в конце вопроса.",
             "de": "Nach dem Modalverb kannst steht der Infinitiv kommen am Ende der Frage.",
-            "en": "The modal kannst is followed by the infinitive kommen at the end of the question."
+            "en": "The modal kannst is followed by the infinitive kommen at the end of the question.",
+            "uk": "Після модального kannst у кінці запитання потрібен інфінітив kommen."
           }
         },
         {
@@ -86,7 +90,8 @@
           "explanations": {
             "ru": "В Perfekt к вспомогательному habe нужен Partizip II. У kaufen это gekauft.",
             "de": "Das Perfekt besteht hier aus habe und dem Partizip II gekauft.",
-            "en": "The perfect tense here uses habe plus the past participle gekauft."
+            "en": "The perfect tense here uses habe plus the past participle gekauft.",
+            "uk": "У Perfekt після habe потрібен Partizip II від kaufen — gekauft."
           }
         },
         {
@@ -102,7 +107,8 @@
           "explanations": {
             "ru": "Falls вводит условие: «если захочешь поесть». Личная форма möchtest стоит в конце придаточного.",
             "de": "Falls leitet eine mögliche Bedingung ein. Das finite Verb möchtest steht am Ende des Nebensatzes.",
-            "en": "Falls introduces a possible condition, meaning “if.” The finite verb möchtest goes at the end of the subordinate clause."
+            "en": "Falls introduces a possible condition, meaning “if.” The finite verb möchtest goes at the end of the subordinate clause.",
+            "uk": "Falls вводить умову «якщо захочеш поїсти». Форма möchtest стоїть у кінці підрядного речення."
           }
         },
         {
@@ -118,7 +124,8 @@
           "explanations": {
             "ru": "Количество спрашивают с wie viele. В косвенном вопросе личная форма soll стоит в конце.",
             "de": "Nach einer Anzahl fragt man mit wie viele. In der indirekten Frage steht soll am Ende.",
-            "en": "Use wie viele to ask “how many.” In the indirect question, soll goes at the end."
+            "en": "Use wie viele to ask “how many.” In the indirect question, soll goes at the end.",
+            "uk": "Про кількість запитують за допомогою wie viele. У непрямому запитанні soll стоїть у кінці."
           }
         },
         {
@@ -134,7 +141,8 @@
           "explanations": {
             "ru": "Gegenüber здесь требует дательного падежа. У среднего рода das Rathaus форма dem Rathaus.",
             "de": "Gegenüber verlangt hier den Dativ. Aus das Rathaus wird dem Rathaus.",
-            "en": "Gegenüber takes the dative here. The neuter das Rathaus becomes dem Rathaus."
+            "en": "Gegenüber takes the dative here. The neuter das Rathaus becomes dem Rathaus.",
+            "uk": "Gegenüber вимагає Dativ, тому das Rathaus змінюється на dem Rathaus."
           }
         },
         {
@@ -150,7 +158,8 @@
           "explanations": {
             "ru": "Sobald значит «как только». Позвонить нужно сразу после того, как человек окажется у двери.",
             "de": "Sobald bedeutet „in dem Moment, in dem“. Geklingelt werden soll direkt nach der Ankunft an der Tür.",
-            "en": "Sobald means “as soon as.” The person should ring the bell right after reaching the door."
+            "en": "Sobald means “as soon as.” The person should ring the bell right after reaching the door.",
+            "uk": "Sobald означає «щойно». Треба подзвонити, щойно опинишся біля дверей."
           }
         },
         {
@@ -166,7 +175,8 @@
           "explanations": {
             "ru": "Sich auf etwas freuen с винительным падежом значит ждать будущего события с радостью. Визит ещё впереди.",
             "de": "Sich auf etwas freuen steht mit Akkusativ und drückt Vorfreude aus. Der Besuch steht noch bevor.",
-            "en": "Sich auf etwas freuen takes the accusative and means looking forward to something. The visit is still to come."
+            "en": "Sich auf etwas freuen takes the accusative and means looking forward to something. The visit is still to come.",
+            "uk": "Sich auf etwas freuen з Akkusativ означає з радістю чекати на майбутню подію. Візит ще попереду."
           }
         }
       ]
@@ -190,7 +200,8 @@
           "explanations": {
             "ru": "У sich interessieren постоянный предлог für, после которого стоит винительный падеж: für Ihren Schwimmkurs.",
             "de": "Sich interessieren verbindet man mit für und dem Akkusativ: für Ihren Schwimmkurs.",
-            "en": "Sich interessieren is used with für plus the accusative: für Ihren Schwimmkurs."
+            "en": "Sich interessieren is used with für plus the accusative: für Ihren Schwimmkurs.",
+            "uk": "Sich interessieren вживають із für та Akkusativ — für Ihren Schwimmkurs."
           }
         },
         {
@@ -206,7 +217,8 @@
           "explanations": {
             "ru": "Для подлежащего man нужна форма kann, как для er или sie в единственном числе. В dass-придаточном она стоит в конце.",
             "de": "Man verlangt die dritte Person Singular: kann. Im dass-Satz steht kann am Ende.",
-            "en": "Man takes the third-person singular form kann. In the dass clause, kann goes at the end."
+            "en": "Man takes the third-person singular form kann. In the dass clause, kann goes at the end.",
+            "uk": "Після man потрібна форма kann, як після er або sie в однині. У реченні з dass вона стоїть у кінці."
           }
         },
         {
@@ -222,7 +234,8 @@
           "explanations": {
             "ru": "Спрашивают о времени начала, поэтому косвенный вопрос начинается с wann. Глагол beginnt стоит в конце.",
             "de": "Wann fragt nach dem Zeitpunkt. In der indirekten Frage steht beginnt am Ende.",
-            "en": "Wann asks about time. In the indirect question, beginnt goes at the end."
+            "en": "Wann asks about time. In the indirect question, beginnt goes at the end.",
+            "uk": "Про час початку запитують за допомогою wann. У непрямому запитанні beginnt стоїть у кінці."
           }
         },
         {
@@ -238,7 +251,8 @@
           "explanations": {
             "ru": "Deshalb значит «поэтому» и связывает причину с результатом. Оно занимает первое место, затем идёт könnte.",
             "de": "Deshalb nennt die Folge. Es steht auf Position eins, unmittelbar danach folgt das finite Verb könnte.",
-            "en": "Deshalb introduces a consequence. It comes first, immediately followed by the finite verb könnte."
+            "en": "Deshalb introduces a consequence. It comes first, immediately followed by the finite verb könnte.",
+            "uk": "Deshalb означає «тому» й пов’язує причину з наслідком. Після нього одразу стоїть könnte."
           }
         },
         {
@@ -254,7 +268,8 @@
           "explanations": {
             "ru": "Оборот es gibt требует винительного падежа. У мужского рода ein Platz становится einen Platz.",
             "de": "Es gibt verlangt den Akkusativ. Aus ein Platz wird einen Platz.",
-            "en": "Es gibt takes the accusative. The masculine ein Platz becomes einen Platz."
+            "en": "Es gibt takes the accusative. The masculine ein Platz becomes einen Platz.",
+            "uk": "Після es gibt потрібен Akkusativ. У чоловічому роді ein Platz стає einen Platz."
           }
         },
         {
@@ -270,7 +285,8 @@
           "explanations": {
             "ru": "Außer требует дательного падежа. У женского рода eine Badehose становится einer Badehose.",
             "de": "Außer verlangt den Dativ. Aus eine Badehose wird einer Badehose.",
-            "en": "Außer takes the dative. The feminine eine Badehose becomes einer Badehose."
+            "en": "Außer takes the dative. The feminine eine Badehose becomes einer Badehose.",
+            "uk": "Außer вимагає Dativ. У жіночому роді eine Badehose стає einer Badehose."
           }
         },
         {
@@ -286,7 +302,8 @@
           "explanations": {
             "ru": "Perfekt глагола haben образуется с haben и Partizip II gehabt. Для ich форма вспомогательного глагола — habe.",
             "de": "Das Perfekt von haben bildet man mit haben und gehabt. Zu ich gehört die Form habe.",
-            "en": "The perfect of haben uses haben plus gehabt. With ich, the auxiliary is habe."
+            "en": "The perfect of haben uses haben plus gehabt. With ich, the auxiliary is habe.",
+            "uk": "Perfekt дієслова haben утворюється з haben і Partizip II gehabt. Для ich потрібна форма habe."
           }
         },
         {
@@ -302,7 +319,8 @@
           "explanations": {
             "ru": "Вопросы можно задать во время разговора. Это выражается через bei + Dativ: bei dem, где dem относится к das Gespräch.",
             "de": "Die Fragen können bei diesem Gespräch gestellt werden. Bei verlangt den Dativ, daher heißt es bei dem.",
-            "en": "The questions can be asked during the conversation. Bei takes the dative, so the relative phrase is bei dem."
+            "en": "The questions can be asked during the conversation. Bei takes the dative, so the relative phrase is bei dem.",
+            "uk": "Запитання можна поставити під час розмови. У сполученні bei dem вжито Dativ, а dem стосується das Gespräch."
           }
         },
         {
@@ -318,7 +336,8 @@
           "explanations": {
             "ru": "Модальный muss уже спрягается, а второе действие выражается инфинитивом überweisen.",
             "de": "Muss ist das finite Modalverb. Die Handlung steht im Infinitiv: überweisen.",
-            "en": "Muss is the finite modal verb. The action is expressed by the infinitive überweisen."
+            "en": "Muss is the finite modal verb. The action is expressed by the infinitive überweisen.",
+            "uk": "Модальне muss уже має особову форму, тому друге дієслово стоїть в інфінітиві — überweisen."
           }
         },
         {
@@ -334,7 +353,8 @@
           "explanations": {
             "ru": "Im Voraus — устойчивое выражение «заранее». Im здесь сокращение от in dem.",
             "de": "Im Voraus ist eine feste Wendung. Im ist die Kurzform von in dem.",
-            "en": "Im Voraus is a fixed expression meaning “in advance.” Im is short for in dem."
+            "en": "Im Voraus is a fixed expression meaning “in advance.” Im is short for in dem.",
+            "uk": "Im Voraus означає «заздалегідь». Im — скорочення від in dem."
           }
         }
       ]
@@ -358,7 +378,8 @@
           "explanations": {
             "ru": "В конструкции jemandem etwas leihen получатель стоит в дательном падеже. Для ich это mir, а вещь — dein Fahrrad.",
             "de": "Bei jemandem etwas leihen steht die Person im Dativ. Zu ich gehört mir, die Sache ist dein Fahrrad.",
-            "en": "In jemandem etwas leihen, the recipient takes the dative mir. Dein Fahrrad is the thing lent."
+            "en": "In jemandem etwas leihen, the recipient takes the dative mir. Dein Fahrrad is the thing lent.",
+            "uk": "У конструкції jemandem etwas leihen отримувач стоїть у Dativ. Для ich це mir, а річ — dein Fahrrad."
           }
         },
         {
@@ -374,7 +395,8 @@
           "explanations": {
             "ru": "Для направления «на работу» употребляется zu + Dativ. Zur Arbeit — это сокращение от zu der Arbeit.",
             "de": "Das Ziel gibt man hier mit zu und dem Dativ an. Zur Arbeit ist kurz für zu der Arbeit.",
-            "en": "Use zu with the dative for this destination. Zur Arbeit is short for zu der Arbeit."
+            "en": "Use zu with the dative for this destination. Zur Arbeit is short for zu der Arbeit.",
+            "uk": "Напрямок «на роботу» передає zu з Dativ. Zur Arbeit — скорочення від zu der Arbeit."
           }
         },
         {
@@ -390,7 +412,8 @@
           "explanations": {
             "ru": "Der hintere Reifen — подлежащее в единственном числе, а событие в прошлом. Нужна форма Präteritum war.",
             "de": "Der hintere Reifen ist Singular, und der Satz steht in der Vergangenheit. Daher passt die Präteritumform war.",
-            "en": "Der hintere Reifen is singular, and the sentence describes the past. War is the matching past-tense form."
+            "en": "Der hintere Reifen is singular, and the sentence describes the past. War is the matching past-tense form.",
+            "uk": "Der hintere Reifen — підмет в однині. Для минулої події потрібна форма Präteritum war."
           }
         },
         {
@@ -406,7 +429,8 @@
           "explanations": {
             "ru": "Aber противопоставляет намерение позвонить и разряженный телефон. После aber сохраняется порядок слов главного предложения.",
             "de": "Aber stellt die Absicht und den leeren Akku einander gegenüber. Danach bleibt die Wortstellung des Hauptsatzes erhalten.",
-            "en": "Aber contrasts the intention to call with the dead battery. The clause that follows keeps main-clause word order."
+            "en": "Aber contrasts the intention to call with the dead battery. The clause that follows keeps main-clause word order.",
+            "uk": "Aber протиставляє намір зателефонувати й розряджений телефон. Порядок слів головного речення зберігається."
           }
         },
         {
@@ -422,7 +446,8 @@
           "explanations": {
             "ru": "Damit объясняет цель поездки в мастерскую: вернуть исправный велосипед. Личная форма kann стоит в конце.",
             "de": "Damit gibt den Zweck an: Das reparierte Rad soll zurückgegeben werden. Kann steht am Ende des Nebensatzes.",
-            "en": "Damit introduces the purpose: returning the repaired bike. The finite verb kann goes at the end."
+            "en": "Damit introduces the purpose: returning the repaired bike. The finite verb kann goes at the end.",
+            "uk": "Damit пояснює мету поїздки до майстерні — повернути справний велосипед. Kann стоїть у кінці."
           }
         },
         {
@@ -438,7 +463,8 @@
           "explanations": {
             "ru": "После вынесенного natürlich глагол bezahle стоит на втором месте. Подлежащее должно быть в именительном падеже: ich.",
             "de": "Nach natürlich steht bezahle auf Position zwei. Das Subjekt steht im Nominativ: ich.",
-            "en": "After natürlich, bezahle is in second position. The subject is the nominative pronoun ich."
+            "en": "After natürlich, bezahle is in second position. The subject is the nominative pronoun ich.",
+            "uk": "Після natürlich дієслово bezahle стоїть на другому місці. Підмет має бути в Nominativ — ich."
           }
         },
         {
@@ -454,7 +480,8 @@
           "explanations": {
             "ru": "Косвенный вопрос, на который можно ответить «да» или «нет», вводят с ob. Здесь спрашивают, нужен ли велосипед.",
             "de": "Ob leitet eine indirekte Ja-Nein-Frage ein. Hier geht es darum, ob das Fahrrad benötigt wird.",
-            "en": "Ob introduces an indirect yes-or-no question. Here the question is whether the bike is needed."
+            "en": "Ob introduces an indirect yes-or-no question. Here the question is whether the bike is needed.",
+            "uk": "Ob вводить непряме запитання з відповіддю «так» або «ні». Тут запитують, чи потрібен велосипед."
           }
         },
         {
@@ -470,7 +497,8 @@
           "explanations": {
             "ru": "В вежливом предложении используется Konjunktiv II от können. С подлежащим ich подходит könnte.",
             "de": "Für das höfliche Angebot steht können im Konjunktiv II. Zu ich gehört könnte.",
-            "en": "The suggestion uses the polite conditional form of können. With ich, the form is könnte."
+            "en": "The suggestion uses the polite conditional form of können. With ich, the form is könnte.",
+            "uk": "Для ввічливої пропозиції з ich потрібна форма Konjunktiv II від können — könnte."
           }
         },
         {
@@ -486,7 +514,8 @@
           "explanations": {
             "ru": "Neben отвечает на вопрос «где?», потому что велосипед уже стоит на месте. Нужен дательный падеж: neben deiner Garage.",
             "de": "Neben beantwortet hier die Frage „wo?“. Daher steht der Dativ: neben deiner Garage.",
-            "en": "Neben describes a fixed location here, so it takes the dative: neben deiner Garage."
+            "en": "Neben describes a fixed location here, so it takes the dative: neben deiner Garage.",
+            "uk": "Велосипед уже стоїть на місці. На запитання «де?» після neben потрібен Dativ — neben deiner Garage."
           }
         },
         {
@@ -502,7 +531,8 @@
           "explanations": {
             "ru": "В Perfekt у geben форма Partizip II — gegeben. В предложении уже есть вспомогательное habe.",
             "de": "Das Partizip II von geben lautet gegeben. Das Hilfsverb habe steht bereits im Satz.",
-            "en": "The past participle of geben is gegeben. The auxiliary habe is already in the sentence."
+            "en": "The past participle of geben is gegeben. The auxiliary habe is already in the sentence.",
+            "uk": "Допоміжне habe вже є. Для Perfekt потрібен Partizip II від geben — gegeben."
           }
         }
       ]
@@ -526,7 +556,8 @@
           "explanations": {
             "ru": "В Perfekt после habe нужна форма Partizip II. У vereinbaren это vereinbart без приставки ge-.",
             "de": "Nach habe steht das Partizip II vereinbart. Verben mit ver- bilden es ohne zusätzliches ge-.",
-            "en": "With habe, use the past participle vereinbart. Verbs beginning with ver- do not add ge-."
+            "en": "With habe, use the past participle vereinbart. Verbs beginning with ver- do not add ge-.",
+            "uk": "Після habe потрібен Partizip II від vereinbaren — vereinbart без префікса ge-."
           }
         },
         {
@@ -542,7 +573,8 @@
           "explanations": {
             "ru": "С днями недели употребляют am, сокращение от an dem. Для точного времени в том же предложении уже стоит um 10 Uhr.",
             "de": "Bei Wochentagen steht am, kurz für an dem. Die Uhrzeit wird mit um 10 Uhr angegeben.",
-            "en": "Use am, short for an dem, with weekdays. The exact time is expressed separately with um 10 Uhr."
+            "en": "Use am, short for an dem, with weekdays. The exact time is expressed separately with um 10 Uhr.",
+            "uk": "З днями тижня вживають am, скорочення від an dem. Точний час уже вказано — um 10 Uhr."
           }
         },
         {
@@ -558,7 +590,8 @@
           "explanations": {
             "ru": "Sodass вводит следствие: график изменился, и в результате в это время нужно работать.",
             "de": "Sodass leitet die Folge ein: Der geänderte Dienstplan führt dazu, dass die Person arbeiten muss.",
-            "en": "Sodass introduces a consequence: the schedule change means the speaker has to work at that time."
+            "en": "Sodass introduces a consequence: the schedule change means the speaker has to work at that time.",
+            "uk": "Sodass вводить наслідок зміни графіка. Тепер у цей час треба працювати."
           }
         },
         {
@@ -574,7 +607,8 @@
           "explanations": {
             "ru": "Когда встречу переносят на новый день или время, говорят einen Termin auf etwas verschieben: auf Freitagnachmittag.",
             "de": "Den neuen Zeitpunkt nach einer Verschiebung nennt man mit auf: einen Termin auf Freitagnachmittag verschieben.",
-            "en": "Use auf to state the new time after rescheduling: einen Termin auf Freitagnachmittag verschieben."
+            "en": "Use auf to state the new time after rescheduling: einen Termin auf Freitagnachmittag verschieben.",
+            "uk": "Перенести зустріч на інший час — einen Termin auf etwas verschieben. Тут маємо auf Freitagnachmittag."
           }
         },
         {
@@ -590,7 +624,8 @@
           "explanations": {
             "ru": "Nach 14 Uhr означает «после двух часов дня». Здесь указано, когда человек освободится.",
             "de": "Nach 14 Uhr bedeutet später als 14 Uhr. So wird angegeben, wann die Person Zeit hat.",
-            "en": "Nach 14 Uhr means “after 2 p.m.” It tells the office when the person is free."
+            "en": "Nach 14 Uhr means “after 2 p.m.” It tells the office when the person is free.",
+            "uk": "Nach 14 Uhr означає «після другої години дня». Саме тоді людина звільниться."
           }
         },
         {
@@ -606,7 +641,8 @@
           "explanations": {
             "ru": "В косвенном вопросе welche относится к Unterlagen. Это прямое дополнение во множественном числе, поэтому форма — welche.",
             "de": "Welche bezieht sich auf Unterlagen im Akkusativ Plural. Die passende Form lautet welche.",
-            "en": "Welche refers to Unterlagen, the plural direct object of brauche. The correct form is welche."
+            "en": "Welche refers to Unterlagen, the plural direct object of brauche. The correct form is welche.",
+            "uk": "У непрямому запитанні welche стосується Unterlagen. Це прямий додаток у множині, тому потрібне welche."
           }
         },
         {
@@ -622,7 +658,8 @@
           "explanations": {
             "ru": "В Futur I после werde нужен инфинитив. Приставка mit- остаётся вместе с глаголом: mitbringen.",
             "de": "Im Futur I steht nach werde der Infinitiv. Das trennbare Verb bleibt im Infinitiv zusammen: mitbringen.",
-            "en": "Futur I uses werde with an infinitive. The separable prefix stays attached in the infinitive mitbringen."
+            "en": "Futur I uses werde with an infinitive. The separable prefix stays attached in the infinitive mitbringen.",
+            "uk": "У Futur I після werde потрібен інфінітив. Префікс mit- залишається з дієсловом — mitbringen."
           }
         },
         {
@@ -638,7 +675,8 @@
           "explanations": {
             "ru": "Средство оплаты выражают через mit: mit Karte bezahlen означает «платить картой».",
             "de": "Mit nennt das Zahlungsmittel: mit Karte bezahlen.",
-            "en": "Use mit to name a means of payment: mit Karte bezahlen means “to pay by card.”"
+            "en": "Use mit to name a means of payment: mit Karte bezahlen means “to pay by card.”",
+            "uk": "Спосіб оплати передає mit. Вираз mit Karte bezahlen означає «платити карткою»."
           }
         },
         {
@@ -654,7 +692,8 @@
           "explanations": {
             "ru": "Ihr Kartenlesegerät — подлежащее в единственном числе. В ob-придаточном нужна форма funktioniert в конце.",
             "de": "Ihr Kartenlesegerät steht im Singular. Im ob-Satz steht die Form funktioniert am Ende.",
-            "en": "Ihr Kartenlesegerät is singular. In the ob clause, the matching form funktioniert goes at the end."
+            "en": "Ihr Kartenlesegerät is singular. In the ob clause, the matching form funktioniert goes at the end.",
+            "uk": "Ihr Kartenlesegerät — підмет в однині. Після ob форма funktioniert стоїть у кінці."
           }
         },
         {
@@ -670,7 +709,8 @@
           "explanations": {
             "ru": "Für требует винительного падежа. Hilfe — женского рода, поэтому в вежливом обращении нужна форма Ihre Hilfe.",
             "de": "Für verlangt den Akkusativ. Zum femininen Nomen Hilfe passt die höfliche Possessivform Ihre.",
-            "en": "Für takes the accusative. The feminine Hilfe takes the formal possessive form Ihre."
+            "en": "Für takes the accusative. The feminine Hilfe takes the formal possessive form Ihre.",
+            "uk": "Für вимагає Akkusativ. Hilfe жіночого роду, тому у ввічливому звертанні вживаємо Ihre Hilfe."
           }
         }
       ]
@@ -694,7 +734,8 @@
           "explanations": {
             "ru": "В Perfekt глагол gehen употребляется с sein. Для ich нужна форма bin: ich bin gegangen.",
             "de": "Das Perfekt von gehen bildet man mit sein. Zu ich gehört bin: ich bin gegangen.",
-            "en": "Gehen forms the perfect with sein. With ich, use bin: ich bin gegangen."
+            "en": "Gehen forms the perfect with sein. With ich, use bin: ich bin gegangen.",
+            "uk": "У Perfekt дієслово gehen вживають із sein. Для ich потрібне bin — ich bin gegangen."
           }
         },
         {
@@ -710,7 +751,8 @@
           "explanations": {
             "ru": "Спрашивают, каким образом работает машина. Косвенный вопрос вводится с wie, а funktioniert стоит в конце.",
             "de": "Wie fragt nach der Funktionsweise. In der indirekten Frage steht funktioniert am Ende.",
-            "en": "Wie asks how the machine works. The finite verb funktioniert goes at the end of the indirect question."
+            "en": "Wie asks how the machine works. The finite verb funktioniert goes at the end of the indirect question.",
+            "uk": "Як працює машина? Непряме запитання починається з wie, а funktioniert стоїть у кінці."
           }
         },
         {
@@ -726,7 +768,8 @@
           "explanations": {
             "ru": "Относительное местоимение относится к Führung и само является подлежащим глагола dauerte. Нужна форма die в именительном падеже женского рода.",
             "de": "Das Relativpronomen bezieht sich auf Führung und ist Subjekt von dauerte. Daher steht die im Nominativ Femininum.",
-            "en": "The relative pronoun refers to feminine Führung and is the subject of dauerte. Use nominative die."
+            "en": "The relative pronoun refers to feminine Führung and is the subject of dauerte. Use nominative die.",
+            "uk": "Займенник стосується Führung і є підметом при dauerte. Потрібна форма жіночого роду в Nominativ — die."
           }
         },
         {
@@ -742,7 +785,8 @@
           "explanations": {
             "ru": "Внутри придаточного именно мужчина проводил экскурсию. Относительное местоимение здесь подлежащее мужского рода: der.",
             "de": "Der Mann leitete die Führung. Das Relativpronomen ist deshalb Subjekt im Nominativ Maskulinum: der.",
-            "en": "The man led the tour. The relative pronoun is therefore the masculine nominative subject der."
+            "en": "The man led the tour. The relative pronoun is therefore the masculine nominative subject der.",
+            "uk": "Екскурсію проводив чоловік. Відносний займенник є підметом чоловічого роду — der."
           }
         },
         {
@@ -758,7 +802,8 @@
           "explanations": {
             "ru": "Perfekt глагола gefallen образуется с haben. Здесь нужен hat, а mir обозначает того, кому понравилось.",
             "de": "Das Perfekt von gefallen bildet man mit haben. Hier steht hat, und mir bezeichnet die Person, der es gefallen hat.",
-            "en": "Gefallen forms the perfect with haben. Use hat here. Mir identifies the person who liked the experience."
+            "en": "Gefallen forms the perfect with haben. Use hat here. Mir identifies the person who liked the experience.",
+            "uk": "Perfekt дієслова gefallen утворюється з haben. Тут потрібне hat, а mir позначає того, кому сподобалося."
           }
         },
         {
@@ -774,7 +819,8 @@
           "explanations": {
             "ru": "Нужно объяснить причину, по которой вода важна. В косвенном вопросе о причине употребляется warum.",
             "de": "Gefragt ist der Grund, aus dem Wasser wichtig ist. Eine indirekte Frage nach dem Grund beginnt mit warum.",
-            "en": "The question asks for the reason water matters. Use warum to introduce that indirect question."
+            "en": "The question asks for the reason water matters. Use warum to introduce that indirect question.",
+            "uk": "Потрібно пояснити, чому вода важлива. Непряме запитання про причину вводить warum."
           }
         },
         {
@@ -790,7 +836,8 @@
           "explanations": {
             "ru": "Nach требует дательного падежа. У женского рода die Führung получается nach der Führung.",
             "de": "Nach verlangt den Dativ. Aus die Führung wird nach der Führung.",
-            "en": "Nach takes the dative. The feminine die Führung becomes nach der Führung."
+            "en": "Nach takes the dative. The feminine die Führung becomes nach der Führung.",
+            "uk": "Nach вимагає Dativ. Для die Führung отримуємо nach der Führung."
           }
         },
         {
@@ -806,7 +853,8 @@
           "explanations": {
             "ru": "Подлежащее главного предложения — ich, поэтому модальный глагол принимает форму kann. В главном предложении получится kann ich dir empfehlen.",
             "de": "Das Subjekt im Hauptsatz ist ich. Dazu passt die Modalverbform kann: kann ich dir empfehlen.",
-            "en": "The subject of the main clause is ich. Use the modal form kann: kann ich dir empfehlen."
+            "en": "The subject of the main clause is ich. Use the modal form kann: kann ich dir empfehlen.",
+            "uk": "Підмет ich вимагає форми kann. У головному реченні маємо kann ich dir empfehlen."
           }
         },
         {
@@ -822,7 +870,8 @@
           "explanations": {
             "ru": "Здесь über обозначает способ бронирования: через сайт. В таком значении нужен винительный падеж: über die Internetseite.",
             "de": "Über bezeichnet hier den Buchungsweg und steht mit Akkusativ: über die Internetseite.",
-            "en": "Über describes the booking channel here and takes the accusative: über die Internetseite."
+            "en": "Über describes the booking channel here and takes the accusative: über die Internetseite.",
+            "uk": "Über указує на спосіб бронювання через сайт. Потрібен Akkusativ — über die Internetseite."
           }
         },
         {
@@ -838,7 +887,8 @@
           "explanations": {
             "ru": "В придаточном с sobald нужен глагол sein в форме для ich. Поэтому в конце стоит bin.",
             "de": "Im sobald-Satz richtet sich sein nach dem Subjekt ich. Die finite Form bin steht am Ende.",
-            "en": "In the sobald clause, sein agrees with ich. The finite form bin goes at the end."
+            "en": "In the sobald clause, sein agrees with ich. The finite form bin goes at the end.",
+            "uk": "У кінці підрядного речення із sobald потрібна форма sein для ich — bin."
           }
         }
       ]
@@ -862,7 +912,8 @@
           "explanations": {
             "ru": "Речь о том, с кем едет семья. Mit означает «с» и требует дательного падежа: mit zwei Kindern.",
             "de": "Es geht darum, wer mitfährt. Mit nennt die Begleitung und verlangt den Dativ: mit zwei Kindern.",
-            "en": "Use mit to say who is coming along. It takes the dative: mit zwei Kindern."
+            "en": "Use mit to say who is coming along. It takes the dative: mit zwei Kindern.",
+            "uk": "З ким їде сім’я? Mit означає «з» і вимагає Dativ — mit zwei Kindern."
           }
         },
         {
@@ -878,7 +929,8 @@
           "explanations": {
             "ru": "С глаголом gefallen тот, кому что-то нравится, стоит в дательном падеже. Для wir нужна форма uns.",
             "de": "Bei gefallen steht die Person, der etwas gefällt, im Dativ. Zu wir gehört uns.",
-            "en": "With gefallen, the person who likes something takes the dative. The dative form of wir is uns."
+            "en": "With gefallen, the person who likes something takes the dative. The dative form of wir is uns.",
+            "uk": "З gefallen той, кому щось подобається, стоїть у Dativ. Для wir потрібна форма uns."
           }
         },
         {
@@ -894,7 +946,8 @@
           "explanations": {
             "ru": "После ist прилагательное описывает состояние квартиры. В этой позиции оно без окончания: frei.",
             "de": "Nach ist steht das Adjektiv prädikativ und ohne Endung: frei.",
-            "en": "After ist, the adjective describes the apartment and takes no ending: frei."
+            "en": "After ist, the adjective describes the apartment and takes no ending: frei.",
+            "uk": "Після ist прикметник описує стан квартири й не має закінчення — frei."
           }
         },
         {
@@ -910,7 +963,8 @@
           "explanations": {
             "ru": "После würden употребляется инфинитив. Приставка an- сохраняется вместе с глаголом: ankommen.",
             "de": "Nach würden steht der Infinitiv. Das trennbare Verb bleibt im Infinitiv zusammen: ankommen.",
-            "en": "Würden takes an infinitive. The separable prefix remains attached in ankommen."
+            "en": "Würden takes an infinitive. The separable prefix remains attached in ankommen.",
+            "uk": "Після würden потрібен інфінітив. Префікс an- залишається з дієсловом — ankommen."
           }
         },
         {
@@ -926,7 +980,8 @@
           "explanations": {
             "ru": "Bei требует дательного падежа. Вежливое Sie меняется на Ihnen: bei Ihnen.",
             "de": "Bei verlangt den Dativ. Die Dativform der höflichen Anrede Sie ist Ihnen.",
-            "en": "Bei takes the dative. The dative form of formal Sie is Ihnen."
+            "en": "Bei takes the dative. The dative form of formal Sie is Ihnen.",
+            "uk": "Bei вимагає Dativ. Ввічливе Sie змінюється на Ihnen — bei Ihnen."
           }
         },
         {
@@ -942,7 +997,8 @@
           "explanations": {
             "ru": "Семья спрашивает, входят ли полотенца в цену. Такой косвенный вопрос с ответом «да» или «нет» вводится через ob.",
             "de": "Die Frage nach den Handtüchern lässt sich mit Ja oder Nein beantworten. Die indirekte Frage beginnt mit ob.",
-            "en": "The question about towels can be answered yes or no. Introduce the indirect question with ob."
+            "en": "The question about towels can be answered yes or no. Introduce the indirect question with ob.",
+            "uk": "Чи входять рушники у вартість? Непряме запитання з відповіддю «так» або «ні» вводить ob."
           }
         },
         {
@@ -958,7 +1014,8 @@
           "explanations": {
             "ru": "Deshalb показывает следствие: ребёнок маленький, поэтому пригодилась бы детская кроватка. После deshalb сразу стоит wäre.",
             "de": "Deshalb leitet die Folge ein: Wegen des Alters des Kindes wäre ein Kinderbett praktisch. Auf deshalb folgt wäre.",
-            "en": "Deshalb introduces a consequence: the child’s age makes a cot useful. The finite verb wäre comes next."
+            "en": "Deshalb introduces a consequence: the child’s age makes a cot useful. The finite verb wäre comes next.",
+            "uk": "Deshalb указує на наслідок. Дитина маленька, тому знадобилося б дитяче ліжечко. Після deshalb одразу стоїть wäre."
           }
         },
         {
@@ -974,7 +1031,8 @@
           "explanations": {
             "ru": "В придаточном кроватку берут напрокат, поэтому местоимение — прямое дополнение. Для среднего рода das Bett в винительном падеже форма das.",
             "de": "Das Relativpronomen ist das Akkusativobjekt von ausleihen. Zu das Bett gehört hier die Form das.",
-            "en": "The relative pronoun is the direct object of ausleihen. For neuter das Bett, the accusative form is das."
+            "en": "The relative pronoun is the direct object of ausleihen. For neuter das Bett, the accusative form is das.",
+            "uk": "Ліжечко беруть напрокат, тому займенник є прямим додатком. Для das Bett в Akkusativ потрібне das."
           }
         },
         {
@@ -990,7 +1048,8 @@
           "explanations": {
             "ru": "Письмо — прямое дополнение к schreiben. У женского рода E-Mail неопределённый артикль в винительном падеже — eine.",
             "de": "E-Mail ist das Akkusativobjekt von schreiben. Der unbestimmte Artikel für das feminine Nomen lautet hier eine.",
-            "en": "E-Mail is the direct object of schreiben. The feminine indefinite article is eine in the accusative."
+            "en": "E-Mail is the direct object of schreiben. The feminine indefinite article is eine in the accusative.",
+            "uk": "Лист — прямий додаток при schreiben. Для E-Mail жіночого роду в Akkusativ потрібен артикль eine."
           }
         },
         {
@@ -1006,7 +1065,8 @@
           "explanations": {
             "ru": "Ab 16 Uhr значит «начиная с 16:00». Здесь указано время, с которого по будням можно звонить.",
             "de": "Ab 16 Uhr nennt den Beginn der telefonischen Erreichbarkeit an Werktagen.",
-            "en": "Ab 16 Uhr means “from 4 p.m. onward.” It marks when callers can start reaching the family on weekdays."
+            "en": "Ab 16 Uhr means “from 4 p.m. onward.” It marks when callers can start reaching the family on weekdays.",
+            "uk": "Ab 16 Uhr означає «починаючи з 16:00». З цього часу можна телефонувати в будні."
           }
         }
       ]
@@ -1030,7 +1090,8 @@
           "explanations": {
             "ru": "Праздник проходит во дворе, поэтому in отвечает на вопрос «где?» и сочетается с дательным падежом: in unserem Innenhof.",
             "de": "Der Innenhof ist der Ort des Festes. Auf die Frage „wo?“ steht in mit Dativ: in unserem Innenhof.",
-            "en": "The courtyard is the location of the party. Use in with the dative for a location: in unserem Innenhof."
+            "en": "The courtyard is the location of the party. Use in with the dative for a location: in unserem Innenhof.",
+            "uk": "Свято проходить у дворі. На запитання «де?» після in потрібен Dativ — in unserem Innenhof."
           }
         },
         {
@@ -1046,7 +1107,8 @@
           "explanations": {
             "ru": "Alle относится к нескольким людям, и они сами живут в доме. Относительное местоимение подлежащего во множественном числе — die.",
             "de": "Alle steht für mehrere Personen. Im Relativsatz sind sie das Subjekt, daher steht die im Nominativ Plural.",
-            "en": "Alle refers to several people who are the subject of the relative clause. Use nominative plural die."
+            "en": "Alle refers to several people who are the subject of the relative clause. Use nominative plural die.",
+            "uk": "Alle позначає кількох мешканців будинку. Відносний займенник у ролі підмета в множині — die."
           }
         },
         {
@@ -1062,7 +1124,8 @@
           "explanations": {
             "ru": "Для точного времени на часах нужен предлог um: um 16 Uhr.",
             "de": "Uhrzeiten gibt man mit um an: um 16 Uhr.",
-            "en": "Use um with a specific clock time: um 16 Uhr."
+            "en": "Use um with a specific clock time: um 16 Uhr.",
+            "uk": "Для точного часу вживаємо um — um 16 Uhr."
           }
         },
         {
@@ -1078,7 +1141,8 @@
           "explanations": {
             "ru": "Etwas zum Essen значит «что-нибудь поесть». Здесь zum — сокращение от zu dem перед существительным Essen.",
             "de": "Etwas zum Essen bedeutet etwas, das man essen kann. Zum ist die Kurzform von zu dem.",
-            "en": "Etwas zum Essen means “something to eat.” Zum is short for zu dem."
+            "en": "Etwas zum Essen means “something to eat.” Zum is short for zu dem.",
+            "uk": "Etwas zum Essen означає «щось поїсти». Перед іменником Essen ужито zum, скорочення від zu dem."
           }
         },
         {
@@ -1094,7 +1158,8 @@
           "explanations": {
             "ru": "Haben уже стоит в предложении, поэтому нужен Partizip II bestellt. У bestellen с приставкой be- дополнительное ge- не появляется.",
             "de": "Nach haben steht das Partizip II bestellt. Die Vorsilbe be- schließt ein zusätzliches ge- aus.",
-            "en": "With haben, use the past participle bestellt. The prefix be- means the participle does not add ge-."
+            "en": "With haben, use the past participle bestellt. The prefix be- means the participle does not add ge-.",
+            "uk": "Після haben потрібен Partizip II — bestellt. Через префікс be- у bestellen не додаємо ge-."
           }
         },
         {
@@ -1110,7 +1175,8 @@
           "explanations": {
             "ru": "Вопрос о количестве людей начинается с wie viele. Форма kommen стоит в конце косвенного вопроса.",
             "de": "Die Frage nach der Anzahl beginnt mit wie viele. Das Verb kommen steht am Ende der indirekten Frage.",
-            "en": "Use wie viele to ask how many people are coming. The finite verb kommen goes at the end of the indirect question."
+            "en": "Use wie viele to ask how many people are coming. The finite verb kommen goes at the end of the indirect question.",
+            "uk": "Про кількість людей запитують за допомогою wie viele. У непрямому запитанні kommen стоїть у кінці."
           }
         },
         {
@@ -1126,7 +1192,8 @@
           "explanations": {
             "ru": "Sich um etwas kümmern — устойчивое сочетание с um и винительным падежом: um den Aufbau.",
             "de": "Sich kümmern verbindet man mit um und Akkusativ: um den Aufbau.",
-            "en": "Sich kümmern is used with um plus the accusative: um den Aufbau."
+            "en": "Sich kümmern is used with um plus the accusative: um den Aufbau.",
+            "uk": "Sich um etwas kümmern — сталий вираз із um та Akkusativ. Тут маємо um den Aufbau."
           }
         },
         {
@@ -1142,7 +1209,8 @@
           "explanations": {
             "ru": "Gemeinschaftsraum — мужского рода. В придаточном это прямое дополнение к findet, поэтому нужно den: ihr findet den Raum.",
             "de": "Gemeinschaftsraum ist maskulin und das Akkusativobjekt von findet. Das Relativpronomen lautet den.",
-            "en": "Gemeinschaftsraum is masculine and is the direct object of findet. Use the accusative relative pronoun den."
+            "en": "Gemeinschaftsraum is masculine and is the direct object of findet. Use the accusative relative pronoun den.",
+            "uk": "Gemeinschaftsraum чоловічого роду. Це прямий додаток при findet, тому потрібне den — ihr findet den Raum."
           }
         },
         {
@@ -1158,7 +1226,8 @@
           "explanations": {
             "ru": "Damit вводит цель: музыку выключают, чтобы дети могли спокойно спать. Модальный können стоит в конце придаточного.",
             "de": "Damit gibt den Zweck an: Die Kinder sollen in Ruhe schlafen können. Können steht am Ende des Nebensatzes.",
-            "en": "Damit introduces the purpose: allowing the children to sleep in peace. Können goes at the end of the clause."
+            "en": "Damit introduces the purpose: allowing the children to sleep in peace. Können goes at the end of the clause.",
+            "uk": "Damit передає мету. Музику вимикають, щоб діти могли спокійно спати. Können стоїть у кінці."
           }
         },
         {
@@ -1174,7 +1243,8 @@
           "explanations": {
             "ru": "В выражении Vielen Dank an … предлог an указывает, кому адресована благодарность. Здесь благодарят всех помощников.",
             "de": "In Vielen Dank an … nennt an die Personen, denen der Dank gilt. Hier sind das alle Helfenden.",
-            "en": "In Vielen Dank an …, an identifies the people being thanked. Here it refers to everyone who helps."
+            "en": "In Vielen Dank an …, an identifies the people being thanked. Here it refers to everyone who helps.",
+            "uk": "У виразі Vielen Dank an … прийменник an указує, кому дякують. Тут дякують усім помічникам."
           }
         }
       ]
@@ -1198,7 +1268,8 @@
           "explanations": {
             "ru": "Глагол helfen требует дательного падежа для того, кому помогают. Говорящий обозначается формой mir.",
             "de": "Helfen verlangt den Dativ für die Person, die Hilfe bekommt. Die passende Form ist mir.",
-            "en": "Helfen takes the dative for the person receiving help. Here that pronoun is mir."
+            "en": "Helfen takes the dative for the person receiving help. Here that pronoun is mir.",
+            "uk": "Helfen вимагає Dativ. Того, кому допомагають, тут позначає mir."
           }
         },
         {
@@ -1214,7 +1285,8 @@
           "explanations": {
             "ru": "После sich lassen в значении возможности нужен инфинитив: Das Gerät lässt sich einschalten означает «устройство можно включить».",
             "de": "Bei sich lassen im Sinne einer Möglichkeit steht der Infinitiv: Das Gerät lässt sich einschalten.",
-            "en": "Use the infinitive with sich lassen to express possibility: Das Gerät lässt sich einschalten means “the device can be switched on.”"
+            "en": "Use the infinitive with sich lassen to express possibility: Das Gerät lässt sich einschalten means “the device can be switched on.”",
+            "uk": "Після sich lassen у значенні можливості потрібен інфінітив. Das Gerät lässt sich einschalten означає «пристрій можна ввімкнути»."
           }
         },
         {
@@ -1230,7 +1302,8 @@
           "explanations": {
             "ru": "Aber противопоставляет попытку решить проблему и результат: экран всё равно тёмный. Дальше порядок слов главного предложения.",
             "de": "Aber drückt den Gegensatz aus: Trotz des neuen Kabels bleibt der Bildschirm dunkel. Danach folgt Hauptsatzstellung.",
-            "en": "Aber introduces a contrast: despite trying another cable, the screen stays dark. The next clause keeps main-clause word order."
+            "en": "Aber introduces a contrast: despite trying another cable, the screen stays dark. The next clause keeps main-clause word order.",
+            "uk": "Aber протиставляє спробу усунути проблему й результат. Екран досі темний. Далі зберігається порядок слів головного речення."
           }
         },
         {
@@ -1246,7 +1319,8 @@
           "explanations": {
             "ru": "Nach требует дательного падежа. У среднего рода das Abendessen артикль меняется на dem.",
             "de": "Nach verlangt den Dativ. Aus das Abendessen wird dem Abendessen.",
-            "en": "Nach takes the dative. The neuter das Abendessen becomes dem Abendessen."
+            "en": "Nach takes the dative. The neuter das Abendessen becomes dem Abendessen.",
+            "uk": "Nach вимагає Dativ. У словосполученні das Abendessen артикль змінюється на dem."
           }
         },
         {
@@ -1262,7 +1336,8 @@
           "explanations": {
             "ru": "Muss — модальный глагол, поэтому действие выражается инфинитивом fertigstellen в конце предложения.",
             "de": "Muss ist das finite Modalverb. Die Handlung steht als Infinitiv fertigstellen am Satzende.",
-            "en": "Muss is the finite modal verb. The action appears in the infinitive fertigstellen at the end of the sentence."
+            "en": "Muss is the finite modal verb. The action appears in the infinitive fertigstellen at the end of the sentence.",
+            "uk": "Після модального muss потрібен інфінітив fertigstellen у кінці речення."
           }
         },
         {
@@ -1278,7 +1353,8 @@
           "explanations": {
             "ru": "Место хранения цифровых файлов указывают с auf. На вопрос «где?» после auf нужен дательный падеж: auf einem USB-Stick.",
             "de": "Den Speicherort gibt man mit auf an. Auf die Frage „wo?“ steht der Dativ: auf einem USB-Stick.",
-            "en": "Use auf to indicate where files are stored. A location takes the dative: auf einem USB-Stick."
+            "en": "Use auf to indicate where files are stored. A location takes the dative: auf einem USB-Stick.",
+            "uk": "Місце зберігання файлів указують за допомогою auf. На запитання «де?» потрібен Dativ — auf einem USB-Stick."
           }
         },
         {
@@ -1294,7 +1370,8 @@
           "explanations": {
             "ru": "Для вежливой просьбы нужен Konjunktiv II от können. С подлежащим du употребляется könntest.",
             "de": "Die höfliche Bitte verwendet den Konjunktiv II von können. Zu du gehört könntest.",
-            "en": "The request uses the polite conditional of können. With du, the correct form is könntest."
+            "en": "The request uses the polite conditional of können. With du, the correct form is könntest.",
+            "uk": "Для ввічливого прохання потрібен Konjunktiv II від können. З du вживають könntest."
           }
         },
         {
@@ -1310,7 +1387,8 @@
           "explanations": {
             "ru": "В придаточном магазин открыт, то есть Laden — подлежащее. Для мужского рода в именительном падеже нужно der.",
             "de": "Der Laden ist im Relativsatz das Subjekt. Das maskuline Relativpronomen im Nominativ lautet der.",
-            "en": "The shop is the subject of the relative clause. Use masculine nominative der."
+            "en": "The shop is the subject of the relative clause. Use masculine nominative der.",
+            "uk": "Laden — підмет чоловічого роду, тому в Nominativ потрібне der."
           }
         },
         {
@@ -1326,7 +1404,8 @@
           "explanations": {
             "ru": "Sobald означает «как только». Сообщить нужно сразу, когда Феликс узнает, сможет ли прийти.",
             "de": "Sobald gibt an, wann Felix Bescheid sagen soll: direkt wenn er weiß, ob er kommen kann.",
-            "en": "Sobald means “as soon as.” Felix should reply as soon as he knows whether he can come."
+            "en": "Sobald means “as soon as.” Felix should reply as soon as he knows whether he can come.",
+            "uk": "Sobald означає «щойно». Фелікс має повідомити, щойно дізнається, чи зможе прийти."
           }
         },
         {
@@ -1342,7 +1421,8 @@
           "explanations": {
             "ru": "Für требует винительного падежа. Unterstützung — женского рода, поэтому с du здесь нужна форма deine Unterstützung.",
             "de": "Für verlangt den Akkusativ. Zu Unterstützung im Femininum passt mit der Anrede du die Form deine.",
-            "en": "Für takes the accusative. The feminine Unterstützung takes the possessive deine when addressing someone as du."
+            "en": "Für takes the accusative. The feminine Unterstützung takes the possessive deine when addressing someone as du.",
+            "uk": "Für вимагає Akkusativ. Unterstützung жіночого роду, тому при звертанні на du маємо deine Unterstützung."
           }
         }
       ]
@@ -1366,7 +1446,8 @@
           "explanations": {
             "ru": "Zu требует дательного падежа. У мужского рода der Dienstplan местоимение unser получает окончание -em: unserem Dienstplan.",
             "de": "Zu verlangt den Dativ. Beim maskulinen Dienstplan erhält unser die Endung -em.",
-            "en": "Zu takes the dative. With masculine Dienstplan, unser takes the ending -em: unserem Dienstplan."
+            "en": "Zu takes the dative. With masculine Dienstplan, unser takes the ending -em: unserem Dienstplan.",
+            "uk": "Zu вимагає Dativ. Перед der Dienstplan займенник unser отримує закінчення -em — unserem Dienstplan."
           }
         },
         {
@@ -1382,7 +1463,8 @@
           "explanations": {
             "ru": "Termin — прямое дополнение к habe. У существительного мужского рода в винительном падеже нужно einen, поэтому einen wichtigen Termin.",
             "de": "Termin ist das Akkusativobjekt von habe. Im Maskulinum steht einen: einen wichtigen Termin.",
-            "en": "Termin is the direct object of habe. Use masculine accusative einen: einen wichtigen Termin."
+            "en": "Termin is the direct object of habe. Use masculine accusative einen: einen wichtigen Termin.",
+            "uk": "Termin — прямий додаток чоловічого роду при habe. В Akkusativ маємо einen wichtigen Termin."
           }
         },
         {
@@ -1398,7 +1480,8 @@
           "explanations": {
             "ru": "После lässt sich в значении возможности нужен инфинитив verschieben. Предложение означает, что встречу нельзя перенести.",
             "de": "Bei lässt sich steht der Infinitiv verschieben. Der Satz besagt, dass der Termin nicht verschoben werden kann.",
-            "en": "Lässt sich takes the infinitive verschieben. The sentence means that the appointment cannot be rescheduled."
+            "en": "Lässt sich takes the infinitive verschieben. The sentence means that the appointment cannot be rescheduled.",
+            "uk": "Після lässt sich потрібен інфінітив verschieben. Зустріч неможливо перенести."
           }
         },
         {
@@ -1414,7 +1497,8 @@
           "explanations": {
             "ru": "Wenn задаёт условие обмена: Яна берёт смену во вторник, если Роберт отработает за неё в четверг.",
             "de": "Wenn leitet die Bedingung für den Tausch ein: Jana übernimmt den Dienstag, wenn Robert dafür am Donnerstag arbeitet.",
-            "en": "Wenn states the condition for the swap: Jana covers Tuesday if Robert works for her on Thursday."
+            "en": "Wenn states the condition for the swap: Jana covers Tuesday if Robert works for her on Thursday.",
+            "uk": "Wenn вводить умову обміну. Яна бере зміну у вівторок, якщо Роберт замінить її в четвер."
           }
         },
         {
@@ -1430,7 +1514,8 @@
           "explanations": {
             "ru": "Подлежащее du требует формы musst. В dass-придаточном инфинитив arbeiten стоит перед модальным глаголом в конце.",
             "de": "Zu du gehört musst. Im dass-Satz steht der Infinitiv arbeiten vor dem finiten Modalverb am Ende.",
-            "en": "Use musst with du. In the dass clause, arbeiten comes before the finite modal at the end."
+            "en": "Use musst with du. In the dass clause, arbeiten comes before the finite modal at the end.",
+            "uk": "З du потрібне musst. У кінці речення з dass інфінітив arbeiten стоїть перед модальним дієсловом."
           }
         },
         {
@@ -1446,7 +1531,8 @@
           "explanations": {
             "ru": "Diese Schicht — прямое дополнение, вынесенное вперёд. Подлежащее после würde должно стоять в именительном падеже: ich.",
             "de": "Diese Schicht ist das vorangestellte Objekt. Das Subjekt nach würde steht im Nominativ: ich.",
-            "en": "Diese Schicht is the fronted object. The subject after würde is the nominative pronoun ich."
+            "en": "Diese Schicht is the fronted object. The subject after würde is the nominative pronoun ich.",
+            "uk": "Diese Schicht — прямий додаток на початку речення. Після würde потрібен підмет у Nominativ — ich."
           }
         },
         {
@@ -1462,7 +1548,8 @@
           "explanations": {
             "ru": "Mit требует дательного падежа. Chefin — женского рода, поэтому unser получает окончание -er: unserer Chefin.",
             "de": "Mit verlangt den Dativ. Beim femininen Nomen Chefin bekommt unser die Endung -er.",
-            "en": "Mit takes the dative. With feminine Chefin, unser takes the ending -er: unserer Chefin."
+            "en": "Mit takes the dative. With feminine Chefin, unser takes the ending -er: unserer Chefin.",
+            "uk": "Mit вимагає Dativ. Перед Chefin жіночого роду unser отримує закінчення -er — unserer Chefin."
           }
         },
         {
@@ -1478,7 +1565,8 @@
           "explanations": {
             "ru": "Muss уже спрягается, а второе действие выражено инфинитивом bestätigen в конце предложения.",
             "de": "Muss ist das finite Modalverb. Die Handlung steht im Infinitiv bestätigen am Satzende.",
-            "en": "Muss is the finite modal verb. The action is expressed by the infinitive bestätigen at the end."
+            "en": "Muss is the finite modal verb. The action is expressed by the infinitive bestätigen at the end.",
+            "uk": "Muss уже має особову форму. Друге дієслово стоїть у кінці в інфінітиві — bestätigen."
           }
         },
         {
@@ -1494,7 +1582,8 @@
           "explanations": {
             "ru": "Damit объясняет, зачем нужен ответ до завтра: чтобы Роберт успел сообщить начальнице. В придаточном kann стоит в конце.",
             "de": "Damit nennt den Zweck der Frist: Robert will der Chefin rechtzeitig Bescheid sagen. Kann steht am Ende des Nebensatzes.",
-            "en": "Damit introduces the purpose of the deadline: Robert wants to tell his manager in time. Kann goes at the end of the clause."
+            "en": "Damit introduces the purpose of the deadline: Robert wants to tell his manager in time. Kann goes at the end of the clause.",
+            "uk": "Damit пояснює, навіщо потрібна відповідь до завтра. Роберт має встигнути повідомити керівницю. Kann стоїть у кінці."
           }
         },
         {
@@ -1510,7 +1599,8 @@
           "explanations": {
             "ru": "В выражении sich die Zeit nehmen слово Zeit — прямое дополнение. Для женского рода в винительном падеже артикль die, а dir обозначает, для кого берут время.",
             "de": "Bei sich die Zeit nehmen ist Zeit das Akkusativobjekt. Der feminine Artikel lautet die, während dir die Person im Dativ bezeichnet.",
-            "en": "In sich die Zeit nehmen, Zeit is the direct object. The feminine accusative article is die, while dir is the dative pronoun."
+            "en": "In sich die Zeit nehmen, Zeit is the direct object. The feminine accusative article is die, while dir is the dative pronoun.",
+            "uk": "У виразі sich die Zeit nehmen іменник Zeit є прямим додатком жіночого роду. В Akkusativ потрібне die, а dir указує, для кого знаходять час."
           }
         }
       ]
@@ -1534,7 +1624,8 @@
           "explanations": {
             "ru": "Von требует дательного падежа. У среднего рода das Wochenende форма притяжательного местоимения — unserem.",
             "de": "Von verlangt den Dativ. Beim neutralen Nomen Wochenende lautet die Possessivform unserem.",
-            "en": "Von takes the dative. With neuter Wochenende, the possessive form is unserem."
+            "en": "Von takes the dative. With neuter Wochenende, the possessive form is unserem.",
+            "uk": "Von вимагає Dativ. Для das Wochenende середнього роду потрібне unserem."
           }
         },
         {
@@ -1550,7 +1641,8 @@
           "explanations": {
             "ru": "Weil вводит причину поездки на поезде. Порядок слов с wollten в конце соответствует придаточному с weil.",
             "de": "Weil nennt den Grund für die Zugfahrt. Das finite Verb wollten steht im Nebensatz am Ende.",
-            "en": "Weil introduces the reason they took the train. The finite verb wollten goes at the end of the subordinate clause."
+            "en": "Weil introduces the reason they took the train. The finite verb wollten goes at the end of the subordinate clause.",
+            "uk": "Weil пояснює причину поїздки потягом. У підрядному реченні wollten стоїть у кінці."
           }
         },
         {
@@ -1566,7 +1658,8 @@
           "explanations": {
             "ru": "Obwohl значит «хотя»: сильный дождь мог помешать, но путешественники всё равно приехали вовремя.",
             "de": "Obwohl leitet eine Einräumung ein: Trotz des starken Regens kamen die Reisenden rechtzeitig an.",
-            "en": "Obwohl means “although.” The heavy rain could have delayed the travellers, but they still arrived on time."
+            "en": "Obwohl means “although.” The heavy rain could have delayed the travellers, but they still arrived on time.",
+            "uk": "Obwohl означає «хоча». Попри сильний дощ мандрівники прибули вчасно."
           }
         },
         {
@@ -1582,7 +1675,8 @@
           "explanations": {
             "ru": "Am Seeufer значит «на берегу озера». Am — сокращение от an dem, здесь дательный падеж для места.",
             "de": "Am Seeufer bezeichnet einen festen Ort. Am steht für an dem mit Dativ.",
-            "en": "Am Seeufer means “on the lakeshore.” Am is short for an dem and uses the dative for a location."
+            "en": "Am Seeufer means “on the lakeshore.” Am is short for an dem and uses the dative for a location.",
+            "uk": "Am Seeufer означає «на березі озера». Am — скорочення від an dem. Для місця вжито Dativ."
           }
         },
         {
@@ -1598,7 +1692,8 @@
           "explanations": {
             "ru": "В Perfekt к haben нужен Partizip II глагола mieten: gemietet. Форма sind относится к следующему действию, gefahren.",
             "de": "Zu haben gehört das Partizip II gemietet. Das zweite Hilfsverb sind gehört zu gefahren.",
-            "en": "Haben goes with the past participle gemietet. The second auxiliary, sind, belongs to gefahren."
+            "en": "Haben goes with the past participle gemietet. The second auxiliary, sind, belongs to gefahren.",
+            "uk": "У Perfekt після haben потрібен Partizip II від mieten — gemietet. Форма sind стосується наступної дії — gefahren."
           }
         },
         {
@@ -1614,7 +1709,8 @@
           "explanations": {
             "ru": "Рынок проходит в этом населённом пункте. В придаточном место выражается сочетанием in + Dativ: in dem.",
             "de": "Der Markt findet in diesem Ort statt. Der Relativsatz übernimmt in mit Dativ: in dem.",
-            "en": "The market takes place in that town. The relative clause keeps in plus the dative: in dem."
+            "en": "The market takes place in that town. The relative clause keeps in plus the dative: in dem.",
+            "uk": "Ринок працює в цьому населеному пункті. Місце передає in з Dativ — in dem."
           }
         },
         {
@@ -1630,7 +1726,8 @@
           "explanations": {
             "ru": "So … dass показывает степень и следствие: было настолько тепло, что можно было есть на улице.",
             "de": "So … dass verbindet einen Grad mit seiner Folge: Es war warm genug, um draußen zu essen.",
-            "en": "So … dass links a degree to a result: it was warm enough to eat outside."
+            "en": "So … dass links a degree to a result: it was warm enough to eat outside.",
+            "uk": "So … dass передає ступінь і наслідок. Було так тепло, що можна було їсти надворі."
           }
         },
         {
@@ -1646,7 +1743,8 @@
           "explanations": {
             "ru": "Doch противопоставляет желание искупаться и холодную воду. После doch глагол war остаётся на втором месте в главном предложении.",
             "de": "Doch drückt den Gegensatz aus: Die Person wollte schwimmen, das Wasser war aber zu kalt. Danach bleibt die Hauptsatzstellung erhalten.",
-            "en": "Doch contrasts wanting to swim with the cold water. The following clause keeps main-clause word order."
+            "en": "Doch contrasts wanting to swim with the cold water. The following clause keeps main-clause word order.",
+            "uk": "Doch протиставляє бажання скупатися й холодну воду. Дієслово war залишається на другому місці."
           }
         },
         {
@@ -1662,7 +1760,8 @@
           "explanations": {
             "ru": "Wohin спрашивает о направлении или пункте назначения. Здесь обсуждают, куда поехать в следующий раз.",
             "de": "Wohin fragt nach der Richtung oder dem Reiseziel. Hier geht es um das Ziel für den nächsten Ausflug.",
-            "en": "Wohin asks about direction or destination. Here they are discussing where to go on the next trip."
+            "en": "Wohin asks about direction or destination. Here they are discussing where to go on the next trip.",
+            "uk": "Wohin запитує про напрямок. Тут обговорюють, куди поїхати наступного разу."
           }
         },
         {
@@ -1678,7 +1777,8 @@
           "explanations": {
             "ru": "После Lust haben употребляется zu + инфинитив. У отделяемого mitkommen частица zu ставится между mit и kommen: mitzukommen.",
             "de": "Auf Lust haben folgt ein Infinitiv mit zu. Beim trennbaren mitkommen steht zu zwischen mit und kommen: mitzukommen.",
-            "en": "Lust haben takes an infinitive with zu. With separable mitkommen, zu goes between mit and kommen: mitzukommen."
+            "en": "Lust haben takes an infinitive with zu. With separable mitkommen, zu goes between mit and kommen: mitzukommen.",
+            "uk": "Після Lust haben потрібен інфінітив із zu. У mitkommen частка zu стоїть між mit і kommen — mitzukommen."
           }
         }
       ]
@@ -1702,7 +1802,8 @@
           "explanations": {
             "ru": "Als вводит однократное событие в прошлом – „Als ich gestern um fünf aufstand“.",
             "de": "Als bezeichnet ein einmaliges Ereignis in der Vergangenheit – „Als ich gestern um fünf aufstand“.",
-            "en": "Als introduces a single event in the past – „Als ich gestern um fünf aufstand“."
+            "en": "Als introduces a single event in the past – „Als ich gestern um fünf aufstand“.",
+            "uk": "Als вводить одноразову подію в минулому – „Als ich gestern um fünf aufstand“."
           }
         },
         {
@@ -1718,7 +1819,8 @@
           "explanations": {
             "ru": "Для перемещения из одного места в другое в Perfekt нужен sein – „bin ich pünktlich angekommen“.",
             "de": "Bei diesem Ortswechsel bildet man das Perfekt mit sein – „bin ich pünktlich angekommen“.",
-            "en": "This change of location takes sein in the perfect tense – „bin ich pünktlich angekommen“."
+            "en": "This change of location takes sein in the perfect tense – „bin ich pünktlich angekommen“.",
+            "uk": "Для переміщення з одного місця в інше в Perfekt потрібне sein – „bin ich pünktlich angekommen“."
           }
         },
         {
@@ -1734,7 +1836,8 @@
           "explanations": {
             "ru": "Здесь нужен дательный падеж – „mir die Küche gezeigt“.",
             "de": "Hier steht der Dativ – „mir die Küche gezeigt“.",
-            "en": "This phrase requires the dative – „mir die Küche gezeigt“."
+            "en": "This phrase requires the dative – „mir die Küche gezeigt“.",
+            "uk": "Тут потрібен давальний відмінок – „mir die Küche gezeigt“."
           }
         },
         {
@@ -1750,7 +1853,8 @@
           "explanations": {
             "ru": "Здесь нужен дательный падеж – „mit einer Kollegin“.",
             "de": "Hier steht der Dativ – „mit einer Kollegin“.",
-            "en": "This phrase requires the dative – „mit einer Kollegin“."
+            "en": "This phrase requires the dative – „mit einer Kollegin“.",
+            "uk": "Тут потрібен давальний відмінок – „mit einer Kollegin“."
           }
         },
         {
@@ -1766,7 +1870,8 @@
           "explanations": {
             "ru": "Род и число определяет существительное, а падеж зависит от роли местоимения в придаточном – „die Brötchen, die wir gebacken haben“.",
             "de": "Genus und Zahl kommen vom Bezugswort, der Kasus hängt von der Rolle im Relativsatz ab – „die Brötchen, die wir gebacken haben“.",
-            "en": "The noun gives the gender and number, while the role in the relative clause determines the case – „die Brötchen, die wir gebacken haben“."
+            "en": "The noun gives the gender and number, while the role in the relative clause determines the case – „die Brötchen, die wir gebacken haben“.",
+            "uk": "Рід і число визначає іменник, а відмінок залежить від ролі займенника в підрядному реченні – „die Brötchen, die wir gebacken haben“."
           }
         },
         {
@@ -1782,7 +1887,8 @@
           "explanations": {
             "ru": "Dass вводит содержание сообщения или мысли – „gedacht, dass wir so viele Kunden haben“.",
             "de": "Dass leitet den Inhalt einer Aussage oder eines Gedankens ein – „gedacht, dass wir so viele Kunden haben“.",
-            "en": "Dass introduces the content of a statement or thought – „gedacht, dass wir so viele Kunden haben“."
+            "en": "Dass introduces the content of a statement or thought – „gedacht, dass wir so viele Kunden haben“.",
+            "uk": "Dass передає зміст повідомлення або думки – „gedacht, dass wir so viele Kunden haben“."
           }
         },
         {
@@ -1798,7 +1904,8 @@
           "explanations": {
             "ru": "Нужна форма Partizip II – „habe ich schnell gelernt“.",
             "de": "Hier braucht man das Partizip II – „habe ich schnell gelernt“.",
-            "en": "Use the past participle – „habe ich schnell gelernt“."
+            "en": "Use the past participle – „habe ich schnell gelernt“.",
+            "uk": "Потрібна форма Partizip II – „habe ich schnell gelernt“."
           }
         },
         {
@@ -1814,7 +1921,8 @@
           "explanations": {
             "ru": "Возвратное местоимение зависит от лица подлежащего – „ich muss mich daran gewöhnen“.",
             "de": "Das Reflexivpronomen richtet sich nach dem Subjekt – „ich muss mich daran gewöhnen“.",
-            "en": "The reflexive pronoun matches the subject – „ich muss mich daran gewöhnen“."
+            "en": "The reflexive pronoun matches the subject – „ich muss mich daran gewöhnen“.",
+            "uk": "Зворотний займенник залежить від особи підмета – „ich muss mich daran gewöhnen“."
           }
         },
         {
@@ -1830,7 +1938,8 @@
           "explanations": {
             "ru": "Здесь нужен инфинитив с zu – „so früh aufzustehen“.",
             "de": "Hier steht der Infinitiv mit zu – „so früh aufzustehen“.",
-            "en": "Use the infinitive with zu – „so früh aufzustehen“."
+            "en": "Use the infinitive with zu – „so früh aufzustehen“.",
+            "uk": "Тут потрібен інфінітив із zu – „so früh aufzustehen“."
           }
         },
         {
@@ -1846,7 +1955,8 @@
           "explanations": {
             "ru": "Цель при одном и том же действующем лице выражаем через um … zu – „um unser Brot zu probieren“.",
             "de": "Bei gleichem Subjekt zeigt um … zu das Ziel – „um unser Brot zu probieren“.",
-            "en": "Use um … zu for a purpose when the subject stays the same – „um unser Brot zu probieren“."
+            "en": "Use um … zu for a purpose when the subject stays the same – „um unser Brot zu probieren“.",
+            "uk": "Якщо діє та сама особа, мету виражаємо через um … zu – „um unser Brot zu probieren“."
           }
         }
       ]
@@ -1870,7 +1980,8 @@
           "explanations": {
             "ru": "Возвратное местоимение зависит от лица подлежащего – „du erinnerst dich“.",
             "de": "Das Reflexivpronomen richtet sich nach dem Subjekt – „du erinnerst dich“.",
-            "en": "The reflexive pronoun matches the subject – „du erinnerst dich“."
+            "en": "The reflexive pronoun matches the subject – „du erinnerst dich“.",
+            "uk": "Зворотний займенник залежить від особи підмета – „du erinnerst dich“."
           }
         },
         {
@@ -1886,7 +1997,8 @@
           "explanations": {
             "ru": "Weil вводит причину, глагол стоит в конце – „weil ein Schauspieler krank ist“.",
             "de": "Weil nennt den Grund, das Verb steht am Ende – „weil ein Schauspieler krank ist“.",
-            "en": "Weil gives the reason with the verb at the end – „weil ein Schauspieler krank ist“."
+            "en": "Weil gives the reason with the verb at the end – „weil ein Schauspieler krank ist“.",
+            "uk": "Weil вводить причину, а дієслово стоїть у кінці – „weil ein Schauspieler krank ist“."
           }
         },
         {
@@ -1902,7 +2014,8 @@
           "explanations": {
             "ru": "Косвенный вопрос с ответом «да» или «нет» вводится через ob – „ob ich seine Rolle übernehmen kann“.",
             "de": "Ob leitet eine indirekte Ja-Nein-Frage ein – „ob ich seine Rolle übernehmen kann“.",
-            "en": "Ob introduces an indirect yes-or-no question – „ob ich seine Rolle übernehmen kann“."
+            "en": "Ob introduces an indirect yes-or-no question – „ob ich seine Rolle übernehmen kann“.",
+            "uk": "Непряме запитання з відповіддю «так» або «ні» вводить ob – „ob ich seine Rolle übernehmen kann“."
           }
         },
         {
@@ -1918,7 +2031,8 @@
           "explanations": {
             "ru": "Здесь нужен винительный падеж – „ich spiele einen Detektiv“.",
             "de": "Hier steht der Akkusativ – „ich spiele einen Detektiv“.",
-            "en": "This phrase takes the accusative – „ich spiele einen Detektiv“."
+            "en": "This phrase takes the accusative – „ich spiele einen Detektiv“.",
+            "uk": "Тут потрібен знахідний відмінок – „ich spiele einen Detektiv“."
           }
         },
         {
@@ -1934,7 +2048,8 @@
           "explanations": {
             "ru": "Род и число определяет существительное, а падеж зависит от роли местоимения в придаточном – „ein Detektiv, der seine Brille sucht“.",
             "de": "Genus und Zahl kommen vom Bezugswort, der Kasus hängt von der Rolle im Relativsatz ab – „ein Detektiv, der seine Brille sucht“.",
-            "en": "The noun gives the gender and number, while the role in the relative clause determines the case – „ein Detektiv, der seine Brille sucht“."
+            "en": "The noun gives the gender and number, while the role in the relative clause determines the case – „ein Detektiv, der seine Brille sucht“.",
+            "uk": "Рід і число визначає іменник, а відмінок залежить від ролі займенника в підрядному реченні – „ein Detektiv, der seine Brille sucht“."
           }
         },
         {
@@ -1950,7 +2065,8 @@
           "explanations": {
             "ru": "При сравнении двух разных величин используем сравнительную степень и als – „kürzer als erwartet“.",
             "de": "Bei einem Unterschied steht der Komparativ mit als – „kürzer als erwartet“.",
-            "en": "Use a comparative with als to express a difference – „kürzer als erwartet“."
+            "en": "Use a comparative with als to express a difference – „kürzer als erwartet“.",
+            "uk": "Для порівняння двох різних величин уживаємо вищий ступінь і als – „kürzer als erwartet“."
           }
         },
         {
@@ -1966,7 +2082,8 @@
           "explanations": {
             "ru": "Здесь нужен инфинитив с zu – „auswendig zu lernen“.",
             "de": "Hier steht der Infinitiv mit zu – „auswendig zu lernen“.",
-            "en": "Use the infinitive with zu – „auswendig zu lernen“."
+            "en": "Use the infinitive with zu – „auswendig zu lernen“.",
+            "uk": "Тут потрібен інфінітив із zu – „auswendig zu lernen“."
           }
         },
         {
@@ -1982,7 +2099,8 @@
           "explanations": {
             "ru": "Для пожелания или вежливой просьбы нужен Konjunktiv II – „Könntest du mir helfen“.",
             "de": "Der Konjunktiv II drückt einen Wunsch oder eine höfliche Bitte aus – „Könntest du mir helfen“.",
-            "en": "Use the subjunctive for a wish or polite request – „Könntest du mir helfen“."
+            "en": "Use the subjunctive for a wish or polite request – „Könntest du mir helfen“.",
+            "uk": "Для побажання або ввічливого прохання потрібен Konjunktiv II – „Könntest du mir helfen“."
           }
         },
         {
@@ -1998,7 +2116,8 @@
           "explanations": {
             "ru": "Форма глагола согласуется с подлежащим – „ich antworte“.",
             "de": "Die Verbform richtet sich nach dem Subjekt – „ich antworte“.",
-            "en": "The verb agrees with its subject – „ich antworte“."
+            "en": "The verb agrees with its subject – „ich antworte“.",
+            "uk": "Форма дієслова узгоджується з підметом – „ich antworte“."
           }
         },
         {
@@ -2014,7 +2133,8 @@
           "explanations": {
             "ru": "Здесь нужен дательный падеж – „nach der Probe“.",
             "de": "Hier steht der Dativ – „nach der Probe“.",
-            "en": "This phrase requires the dative – „nach der Probe“."
+            "en": "This phrase requires the dative – „nach der Probe“.",
+            "uk": "Тут потрібен давальний відмінок – „nach der Probe“."
           }
         }
       ]
@@ -2038,7 +2158,8 @@
           "explanations": {
             "ru": "Здесь нужен дательный падеж – „mit dem Nachtzug“.",
             "de": "Hier steht der Dativ – „mit dem Nachtzug“.",
-            "en": "This phrase requires the dative – „mit dem Nachtzug“."
+            "en": "This phrase requires the dative – „mit dem Nachtzug“.",
+            "uk": "Тут потрібен давальний відмінок – „mit dem Nachtzug“."
           }
         },
         {
@@ -2054,7 +2175,8 @@
           "explanations": {
             "ru": "Obwohl вводит обстоятельство, вопреки которому происходит действие – „Obwohl ich sehr müde war“.",
             "de": "Obwohl leitet einen Gegensatz zur Erwartung ein – „Obwohl ich sehr müde war“.",
-            "en": "Obwohl introduces a contrast with what one would expect – „Obwohl ich sehr müde war“."
+            "en": "Obwohl introduces a contrast with what one would expect – „Obwohl ich sehr müde war“.",
+            "uk": "Obwohl вводить обставину, усупереч якій відбувається дія – „Obwohl ich sehr müde war“."
           }
         },
         {
@@ -2070,7 +2192,8 @@
           "explanations": {
             "ru": "Здесь глагол стоит в инфинитиве – „konnte nicht einschlafen“.",
             "de": "Hier steht der Infinitiv – „konnte nicht einschlafen“.",
-            "en": "The infinitive is required here – „konnte nicht einschlafen“."
+            "en": "The infinitive is required here – „konnte nicht einschlafen“.",
+            "uk": "Тут дієслово стоїть в інфінітиві – „konnte nicht einschlafen“."
           }
         },
         {
@@ -2086,7 +2209,8 @@
           "explanations": {
             "ru": "Род и число определяет существительное, а падеж зависит от роли местоимения в придаточном – „eine Familie, deren Kinder Karten spielten“.",
             "de": "Genus und Zahl kommen vom Bezugswort, der Kasus hängt von der Rolle im Relativsatz ab – „eine Familie, deren Kinder Karten spielten“.",
-            "en": "The noun gives the gender and number, while the role in the relative clause determines the case – „eine Familie, deren Kinder Karten spielten“."
+            "en": "The noun gives the gender and number, while the role in the relative clause determines the case – „eine Familie, deren Kinder Karten spielten“.",
+            "uk": "Рід і число визначає іменник, а відмінок залежить від ролі займенника в підрядному реченні – „eine Familie, deren Kinder Karten spielten“."
           }
         },
         {
@@ -2102,7 +2226,8 @@
           "explanations": {
             "ru": "В пассиве действия используется werden с Partizip II – „wurde unser Zug angehalten“.",
             "de": "Das Vorgangspassiv bildet man mit werden und Partizip II – „wurde unser Zug angehalten“.",
-            "en": "The passive uses werden with a past participle – „wurde unser Zug angehalten“."
+            "en": "The passive uses werden with a past participle – „wurde unser Zug angehalten“.",
+            "uk": "У пасивному стані для позначення дії вживають werden із Partizip II – „wurde unser Zug angehalten“."
           }
         },
         {
@@ -2118,7 +2243,8 @@
           "explanations": {
             "ru": "Форма глагола согласуется с подлежащим – „wir warten mussten“.",
             "de": "Die Verbform richtet sich nach dem Subjekt – „wir warten mussten“.",
-            "en": "The verb agrees with its subject – „wir warten mussten“."
+            "en": "The verb agrees with its subject – „wir warten mussten“.",
+            "uk": "Форма дієслова узгоджується з підметом – „wir warten mussten“."
           }
         },
         {
@@ -2134,7 +2260,8 @@
           "explanations": {
             "ru": "Нужна форма Partizip II – „hat uns Kaffee gebracht“.",
             "de": "Hier braucht man das Partizip II – „hat uns Kaffee gebracht“.",
-            "en": "Use the past participle – „hat uns Kaffee gebracht“."
+            "en": "Use the past participle – „hat uns Kaffee gebracht“.",
+            "uk": "Потрібна форма Partizip II – „hat uns Kaffee gebracht“."
           }
         },
         {
@@ -2150,7 +2277,8 @@
           "explanations": {
             "ru": "Здесь нужен винительный падеж – „in die Altstadt gelaufen“.",
             "de": "Hier steht der Akkusativ – „in die Altstadt gelaufen“.",
-            "en": "This phrase takes the accusative – „in die Altstadt gelaufen“."
+            "en": "This phrase takes the accusative – „in die Altstadt gelaufen“.",
+            "uk": "Тут потрібен знахідний відмінок – „in die Altstadt gelaufen“."
           }
         },
         {
@@ -2166,7 +2294,8 @@
           "explanations": {
             "ru": "Возвратное местоимение зависит от лица подлежащего – „wir haben uns getroffen“.",
             "de": "Das Reflexivpronomen richtet sich nach dem Subjekt – „wir haben uns getroffen“.",
-            "en": "The reflexive pronoun matches the subject – „wir haben uns getroffen“."
+            "en": "The reflexive pronoun matches the subject – „wir haben uns getroffen“.",
+            "uk": "Зворотний займенник залежить від особи підмета – „wir haben uns getroffen“."
           }
         },
         {
@@ -2182,7 +2311,8 @@
           "explanations": {
             "ru": "Для пожелания или вежливой просьбы нужен Konjunktiv II – „ich würde gern länger bleiben“.",
             "de": "Der Konjunktiv II drückt einen Wunsch oder eine höfliche Bitte aus – „ich würde gern länger bleiben“.",
-            "en": "Use the subjunctive for a wish or polite request – „ich würde gern länger bleiben“."
+            "en": "Use the subjunctive for a wish or polite request – „ich würde gern länger bleiben“.",
+            "uk": "Для побажання або ввічливого прохання потрібен Konjunktiv II – „ich würde gern länger bleiben“."
           }
         }
       ]
@@ -2206,7 +2336,8 @@
           "explanations": {
             "ru": "Принадлежность выражена родительным падежом – „zum Geburtstag unseres Opas“.",
             "de": "Der Genitiv zeigt die Zugehörigkeit – „zum Geburtstag unseres Opas“.",
-            "en": "The genitive expresses possession – „zum Geburtstag unseres Opas“."
+            "en": "The genitive expresses possession – „zum Geburtstag unseres Opas“.",
+            "uk": "Належність виражено родовим відмінком – „zum Geburtstag unseres Opas“."
           }
         },
         {
@@ -2222,7 +2353,8 @@
           "explanations": {
             "ru": "Запомните устойчивое сочетание – „wie man einen Schal strickt“.",
             "de": "Das ist eine feste Verbindung – „wie man einen Schal strickt“.",
-            "en": "Use the fixed expression – „wie man einen Schal strickt“."
+            "en": "Use the fixed expression – „wie man einen Schal strickt“.",
+            "uk": "Запам’ятайте сталий вираз – „wie man einen Schal strickt“."
           }
         },
         {
@@ -2238,7 +2370,8 @@
           "explanations": {
             "ru": "Нужна форма Partizip II – „hat mir zwei Nadeln geliehen“.",
             "de": "Hier braucht man das Partizip II – „hat mir zwei Nadeln geliehen“.",
-            "en": "Use the past participle – „hat mir zwei Nadeln geliehen“."
+            "en": "Use the past participle – „hat mir zwei Nadeln geliehen“.",
+            "uk": "Потрібна форма Partizip II – „hat mir zwei Nadeln geliehen“."
           }
         },
         {
@@ -2254,7 +2387,8 @@
           "explanations": {
             "ru": "Род и число определяет существительное, а падеж зависит от роли местоимения в придаточном – „die Wolle, aus der ich den Schal mache“.",
             "de": "Genus und Zahl kommen vom Bezugswort, der Kasus hängt von der Rolle im Relativsatz ab – „die Wolle, aus der ich den Schal mache“.",
-            "en": "The noun gives the gender and number, while the role in the relative clause determines the case – „die Wolle, aus der ich den Schal mache“."
+            "en": "The noun gives the gender and number, while the role in the relative clause determines the case – „die Wolle, aus der ich den Schal mache“.",
+            "uk": "Рід і число визначає іменник, а відмінок залежить від ролі займенника в підрядному реченні – „die Wolle, aus der ich den Schal mache“."
           }
         },
         {
@@ -2270,7 +2404,8 @@
           "explanations": {
             "ru": "При сравнении двух разных величин используем сравнительную степень и als – „langsamer als Oma“.",
             "de": "Bei einem Unterschied steht der Komparativ mit als – „langsamer als Oma“.",
-            "en": "Use a comparative with als to express a difference – „langsamer als Oma“."
+            "en": "Use a comparative with als to express a difference – „langsamer als Oma“.",
+            "uk": "Для порівняння двох різних величин уживаємо вищий ступінь і als – „langsamer als Oma“."
           }
         },
         {
@@ -2286,7 +2421,8 @@
           "explanations": {
             "ru": "Возвратное местоимение зависит от лица подлежащего – „ich setze mich aufs Sofa“.",
             "de": "Das Reflexivpronomen richtet sich nach dem Subjekt – „ich setze mich aufs Sofa“.",
-            "en": "The reflexive pronoun matches the subject – „ich setze mich aufs Sofa“."
+            "en": "The reflexive pronoun matches the subject – „ich setze mich aufs Sofa“.",
+            "uk": "Зворотний займенник залежить від особи підмета – „ich setze mich aufs Sofa“."
           }
         },
         {
@@ -2302,7 +2438,8 @@
           "explanations": {
             "ru": "Цель при одном и том же действующем лице выражаем через um … zu – „um ein paar Reihen zu schaffen“.",
             "de": "Bei gleichem Subjekt zeigt um … zu das Ziel – „um ein paar Reihen zu schaffen“.",
-            "en": "Use um … zu for a purpose when the subject stays the same – „um ein paar Reihen zu schaffen“."
+            "en": "Use um … zu for a purpose when the subject stays the same – „um ein paar Reihen zu schaffen“.",
+            "uk": "Якщо діє та сама особа, мету виражаємо через um … zu – „um ein paar Reihen zu schaffen“."
           }
         },
         {
@@ -2318,7 +2455,8 @@
           "explanations": {
             "ru": "Wenn вводит условие – „Wenn ich bis Sonntag fertig werde“.",
             "de": "Wenn leitet eine Bedingung ein – „Wenn ich bis Sonntag fertig werde“.",
-            "en": "Wenn introduces a condition – „Wenn ich bis Sonntag fertig werde“."
+            "en": "Wenn introduces a condition – „Wenn ich bis Sonntag fertig werde“.",
+            "uk": "Wenn вводить умову – „Wenn ich bis Sonntag fertig werde“."
           }
         },
         {
@@ -2334,7 +2472,8 @@
           "explanations": {
             "ru": "Здесь глагол стоит в инфинитиве – „kann ich den Schal übergeben“.",
             "de": "Hier steht der Infinitiv – „kann ich den Schal übergeben“.",
-            "en": "The infinitive is required here – „kann ich den Schal übergeben“."
+            "en": "The infinitive is required here – „kann ich den Schal übergeben“.",
+            "uk": "Тут дієслово стоїть в інфінітиві – „kann ich den Schal übergeben“."
           }
         },
         {
@@ -2350,7 +2489,8 @@
           "explanations": {
             "ru": "Здесь нужен винительный падеж – „ein Geschenk für ihn“.",
             "de": "Hier steht der Akkusativ – „ein Geschenk für ihn“.",
-            "en": "This phrase takes the accusative – „ein Geschenk für ihn“."
+            "en": "This phrase takes the accusative – „ein Geschenk für ihn“.",
+            "uk": "Тут потрібен знахідний відмінок – „ein Geschenk für ihn“."
           }
         }
       ]
@@ -2374,7 +2514,8 @@
           "explanations": {
             "ru": "Здесь нужен дательный падеж – „auf dem Heimweg“.",
             "de": "Hier steht der Dativ – „auf dem Heimweg“.",
-            "en": "This phrase requires the dative – „auf dem Heimweg“."
+            "en": "This phrase requires the dative – „auf dem Heimweg“.",
+            "uk": "Тут потрібен давальний відмінок – „auf dem Heimweg“."
           }
         },
         {
@@ -2390,7 +2531,8 @@
           "explanations": {
             "ru": "Als вводит однократное событие в прошлом – „Als ich vor der Haustür stand“.",
             "de": "Als bezeichnet ein einmaliges Ereignis in der Vergangenheit – „Als ich vor der Haustür stand“.",
-            "en": "Als introduces a single event in the past – „Als ich vor der Haustür stand“."
+            "en": "Als introduces a single event in the past – „Als ich vor der Haustür stand“.",
+            "uk": "Als вводить одноразову подію в минулому – „Als ich vor der Haustür stand“."
           }
         },
         {
@@ -2406,7 +2548,8 @@
           "explanations": {
             "ru": "Нужна форма Partizip II – „habe alle Taschen durchsucht“.",
             "de": "Hier braucht man das Partizip II – „habe alle Taschen durchsucht“.",
-            "en": "Use the past participle – „habe alle Taschen durchsucht“."
+            "en": "Use the past participle – „habe alle Taschen durchsucht“.",
+            "uk": "Потрібна форма Partizip II – „habe alle Taschen durchsucht“."
           }
         },
         {
@@ -2422,7 +2565,8 @@
           "explanations": {
             "ru": "Род и число определяет существительное, а падеж зависит от роли местоимения в придаточном – „die Nachbarin, bei der ein Ersatzschlüssel liegt“.",
             "de": "Genus und Zahl kommen vom Bezugswort, der Kasus hängt von der Rolle im Relativsatz ab – „die Nachbarin, bei der ein Ersatzschlüssel liegt“.",
-            "en": "The noun gives the gender and number, while the role in the relative clause determines the case – „die Nachbarin, bei der ein Ersatzschlüssel liegt“."
+            "en": "The noun gives the gender and number, while the role in the relative clause determines the case – „die Nachbarin, bei der ein Ersatzschlüssel liegt“.",
+            "uk": "Рід і число визначає іменник, а відмінок залежить від ролі займенника в підрядному реченні – „die Nachbarin, bei der ein Ersatzschlüssel liegt“."
           }
         },
         {
@@ -2438,7 +2582,8 @@
           "explanations": {
             "ru": "Род и число определяет существительное, а падеж зависит от роли местоимения в придаточном – „ein Mann, den ich nicht kannte“.",
             "de": "Genus und Zahl kommen vom Bezugswort, der Kasus hängt von der Rolle im Relativsatz ab – „ein Mann, den ich nicht kannte“.",
-            "en": "The noun gives the gender and number, while the role in the relative clause determines the case – „ein Mann, den ich nicht kannte“."
+            "en": "The noun gives the gender and number, while the role in the relative clause determines the case – „ein Mann, den ich nicht kannte“.",
+            "uk": "Рід і число визначає іменник, а відмінок залежить від ролі займенника в підрядному реченні – „ein Mann, den ich nicht kannte“."
           }
         },
         {
@@ -2454,7 +2599,8 @@
           "explanations": {
             "ru": "Здесь нужен винительный падеж – „meinen Schlüssel gefunden“.",
             "de": "Hier steht der Akkusativ – „meinen Schlüssel gefunden“.",
-            "en": "This phrase takes the accusative – „meinen Schlüssel gefunden“."
+            "en": "This phrase takes the accusative – „meinen Schlüssel gefunden“.",
+            "uk": "Тут потрібен знахідний відмінок – „meinen Schlüssel gefunden“."
           }
         },
         {
@@ -2470,7 +2616,8 @@
           "explanations": {
             "ru": "Dass вводит содержание сообщения или мысли – „Weißt du noch, dass du mir einen Anhänger geschenkt hast“.",
             "de": "Dass leitet den Inhalt einer Aussage oder eines Gedankens ein – „Weißt du noch, dass du mir einen Anhänger geschenkt hast“.",
-            "en": "Dass introduces the content of a statement or thought – „Weißt du noch, dass du mir einen Anhänger geschenkt hast“."
+            "en": "Dass introduces the content of a statement or thought – „Weißt du noch, dass du mir einen Anhänger geschenkt hast“.",
+            "uk": "Dass передає зміст повідомлення або думки – „Weißt du noch, dass du mir einen Anhänger geschenkt hast“."
           }
         },
         {
@@ -2486,7 +2633,8 @@
           "explanations": {
             "ru": "Нужна форма Partizip II – „hat mir geholfen“.",
             "de": "Hier braucht man das Partizip II – „hat mir geholfen“.",
-            "en": "Use the past participle – „hat mir geholfen“."
+            "en": "Use the past participle – „hat mir geholfen“.",
+            "uk": "Потрібна форма Partizip II – „hat mir geholfen“."
           }
         },
         {
@@ -2502,7 +2650,8 @@
           "explanations": {
             "ru": "Возвратное местоимение зависит от лица подлежащего – „ich möchte mich bedanken“.",
             "de": "Das Reflexivpronomen richtet sich nach dem Subjekt – „ich möchte mich bedanken“.",
-            "en": "The reflexive pronoun matches the subject – „ich möchte mich bedanken“."
+            "en": "The reflexive pronoun matches the subject – „ich möchte mich bedanken“.",
+            "uk": "Зворотний займенник залежить від особи підмета – „ich möchte mich bedanken“."
           }
         },
         {
@@ -2518,7 +2667,8 @@
           "explanations": {
             "ru": "Здесь нужен дательный падеж – „mit einem Kuchen“.",
             "de": "Hier steht der Dativ – „mit einem Kuchen“.",
-            "en": "This phrase requires the dative – „mit einem Kuchen“."
+            "en": "This phrase requires the dative – „mit einem Kuchen“.",
+            "uk": "Тут потрібен давальний відмінок – „mit einem Kuchen“."
           }
         }
       ]
@@ -2542,7 +2692,8 @@
           "explanations": {
             "ru": "Здесь нужен дательный падеж – „seit einem Monat“.",
             "de": "Hier steht der Dativ – „seit einem Monat“.",
-            "en": "This phrase requires the dative – „seit einem Monat“."
+            "en": "This phrase requires the dative – „seit einem Monat“.",
+            "uk": "Тут потрібен давальний відмінок – „seit einem Monat“."
           }
         },
         {
@@ -2558,7 +2709,8 @@
           "explanations": {
             "ru": "Род и число определяет существительное, а падеж зависит от роли местоимения в придаточном – „Leute, die neu in der Stadt sind“.",
             "de": "Genus und Zahl kommen vom Bezugswort, der Kasus hängt von der Rolle im Relativsatz ab – „Leute, die neu in der Stadt sind“.",
-            "en": "The noun gives the gender and number, while the role in the relative clause determines the case – „Leute, die neu in der Stadt sind“."
+            "en": "The noun gives the gender and number, while the role in the relative clause determines the case – „Leute, die neu in der Stadt sind“.",
+            "uk": "Рід і число визначає іменник, а відмінок залежить від ролі займенника в підрядному реченні – „Leute, die neu in der Stadt sind“."
           }
         },
         {
@@ -2574,7 +2726,8 @@
           "explanations": {
             "ru": "Нужна форма Partizip II – „haben wir jemanden interviewt“.",
             "de": "Hier braucht man das Partizip II – „haben wir jemanden interviewt“.",
-            "en": "Use the past participle – „haben wir jemanden interviewt“."
+            "en": "Use the past participle – „haben wir jemanden interviewt“.",
+            "uk": "Потрібна форма Partizip II – „haben wir jemanden interviewt“."
           }
         },
         {
@@ -2590,7 +2743,8 @@
           "explanations": {
             "ru": "Запомните устойчивое сочетание – „wie er sein Restaurant eröffnet hat“.",
             "de": "Das ist eine feste Verbindung – „wie er sein Restaurant eröffnet hat“.",
-            "en": "Use the fixed expression – „wie er sein Restaurant eröffnet hat“."
+            "en": "Use the fixed expression – „wie er sein Restaurant eröffnet hat“.",
+            "uk": "Запам’ятайте сталий вираз – „wie er sein Restaurant eröffnet hat“."
           }
         },
         {
@@ -2606,7 +2760,8 @@
           "explanations": {
             "ru": "Weil вводит причину, глагол стоит в конце – „weil ich meine Fragen vergessen hatte“.",
             "de": "Weil nennt den Grund, das Verb steht am Ende – „weil ich meine Fragen vergessen hatte“.",
-            "en": "Weil gives the reason with the verb at the end – „weil ich meine Fragen vergessen hatte“."
+            "en": "Weil gives the reason with the verb at the end – „weil ich meine Fragen vergessen hatte“.",
+            "uk": "Weil вводить причину, а дієслово стоїть у кінці – „weil ich meine Fragen vergessen hatte“."
           }
         },
         {
@@ -2622,7 +2777,8 @@
           "explanations": {
             "ru": "При сравнении двух разных величин используем сравнительную степень и als – „besser als geplant“.",
             "de": "Bei einem Unterschied steht der Komparativ mit als – „besser als geplant“.",
-            "en": "Use a comparative with als to express a difference – „besser als geplant“."
+            "en": "Use a comparative with als to express a difference – „besser als geplant“.",
+            "uk": "Для порівняння двох різних величин уживаємо вищий ступінь і als – „besser als geplant“."
           }
         },
         {
@@ -2638,7 +2794,8 @@
           "explanations": {
             "ru": "В пассиве действия используется werden с Partizip II – „wird die Sendung ausgestrahlt“.",
             "de": "Das Vorgangspassiv bildet man mit werden und Partizip II – „wird die Sendung ausgestrahlt“.",
-            "en": "The passive uses werden with a past participle – „wird die Sendung ausgestrahlt“."
+            "en": "The passive uses werden with a past participle – „wird die Sendung ausgestrahlt“.",
+            "uk": "У пасивному стані для позначення дії вживають werden із Partizip II – „wird die Sendung ausgestrahlt“."
           }
         },
         {
@@ -2654,7 +2811,8 @@
           "explanations": {
             "ru": "Цель при одном и том же действующем лице выражаем через um … zu – „um uns zu hören“.",
             "de": "Bei gleichem Subjekt zeigt um … zu das Ziel – „um uns zu hören“.",
-            "en": "Use um … zu for a purpose when the subject stays the same – „um uns zu hören“."
+            "en": "Use um … zu for a purpose when the subject stays the same – „um uns zu hören“.",
+            "uk": "Якщо діє та сама особа, мету виражаємо через um … zu – „um uns zu hören“."
           }
         },
         {
@@ -2670,7 +2828,8 @@
           "explanations": {
             "ru": "Здесь нужен инфинитив с zu – „auf den Link zu klicken“.",
             "de": "Hier steht der Infinitiv mit zu – „auf den Link zu klicken“.",
-            "en": "Use the infinitive with zu – „auf den Link zu klicken“."
+            "en": "Use the infinitive with zu – „auf den Link zu klicken“.",
+            "uk": "Тут потрібен інфінітив із zu – „auf den Link zu klicken“."
           }
         },
         {
@@ -2686,7 +2845,8 @@
           "explanations": {
             "ru": "Нужна форма Partizip II – „wie dir die Sendung gefallen hat“.",
             "de": "Hier braucht man das Partizip II – „wie dir die Sendung gefallen hat“.",
-            "en": "Use the past participle – „wie dir die Sendung gefallen hat“."
+            "en": "Use the past participle – „wie dir die Sendung gefallen hat“.",
+            "uk": "Потрібна форма Partizip II – „wie dir die Sendung gefallen hat“."
           }
         }
       ]
@@ -2710,7 +2870,8 @@
           "explanations": {
             "ru": "Принадлежность выражена родительным падежом – „die letzte Prüfung meines Studiums“.",
             "de": "Der Genitiv zeigt die Zugehörigkeit – „die letzte Prüfung meines Studiums“.",
-            "en": "The genitive expresses possession – „die letzte Prüfung meines Studiums“."
+            "en": "The genitive expresses possession – „die letzte Prüfung meines Studiums“.",
+            "uk": "Належність виражено родовим відмінком – „die letzte Prüfung meines Studiums“."
           }
         },
         {
@@ -2726,7 +2887,8 @@
           "explanations": {
             "ru": "В пассиве действия используется werden с Partizip II – „werden zwei Wohnungen renoviert“.",
             "de": "Das Vorgangspassiv bildet man mit werden und Partizip II – „werden zwei Wohnungen renoviert“.",
-            "en": "The passive uses werden with a past participle – „werden zwei Wohnungen renoviert“."
+            "en": "The passive uses werden with a past participle – „werden zwei Wohnungen renoviert“.",
+            "uk": "У пасивному стані для позначення дії вживають werden із Partizip II – „werden zwei Wohnungen renoviert“."
           }
         },
         {
@@ -2742,7 +2904,8 @@
           "explanations": {
             "ru": "Dass вводит содержание сообщения или мысли – „so laut, dass ich kaum lesen kann“.",
             "de": "Dass leitet den Inhalt einer Aussage oder eines Gedankens ein – „so laut, dass ich kaum lesen kann“.",
-            "en": "Dass introduces the content of a statement or thought – „so laut, dass ich kaum lesen kann“."
+            "en": "Dass introduces the content of a statement or thought – „so laut, dass ich kaum lesen kann“.",
+            "uk": "Dass передає зміст повідомлення або думки – „so laut, dass ich kaum lesen kann“."
           }
         },
         {
@@ -2758,7 +2921,8 @@
           "explanations": {
             "ru": "Здесь нужен винительный падеж – „in einen Lesesaal gegangen“.",
             "de": "Hier steht der Akkusativ – „in einen Lesesaal gegangen“.",
-            "en": "This phrase takes the accusative – „in einen Lesesaal gegangen“."
+            "en": "This phrase takes the accusative – „in einen Lesesaal gegangen“.",
+            "uk": "Тут потрібен знахідний відмінок – „in einen Lesesaal gegangen“."
           }
         },
         {
@@ -2774,7 +2938,8 @@
           "explanations": {
             "ru": "Род и число определяет существительное, а падеж зависит от роли местоимения в придаточном – „ein Lesesaal, den mir ein Freund empfohlen hat“.",
             "de": "Genus und Zahl kommen vom Bezugswort, der Kasus hängt von der Rolle im Relativsatz ab – „ein Lesesaal, den mir ein Freund empfohlen hat“.",
-            "en": "The noun gives the gender and number, while the role in the relative clause determines the case – „ein Lesesaal, den mir ein Freund empfohlen hat“."
+            "en": "The noun gives the gender and number, while the role in the relative clause determines the case – „ein Lesesaal, den mir ein Freund empfohlen hat“.",
+            "uk": "Рід і число визначає іменник, а відмінок залежить від ролі займенника в підрядному реченні – „ein Lesesaal, den mir ein Freund empfohlen hat“."
           }
         },
         {
@@ -2790,7 +2955,8 @@
           "explanations": {
             "ru": "Запомните устойчивое сочетание – „weder essen noch telefonieren“.",
             "de": "Das ist eine feste Verbindung – „weder essen noch telefonieren“.",
-            "en": "Use the fixed expression – „weder essen noch telefonieren“."
+            "en": "Use the fixed expression – „weder essen noch telefonieren“.",
+            "uk": "Запам’ятайте сталий вираз – „weder essen noch telefonieren“."
           }
         },
         {
@@ -2806,7 +2972,8 @@
           "explanations": {
             "ru": "Возвратное местоимение зависит от лица подлежащего – „ich konnte mich konzentrieren“.",
             "de": "Das Reflexivpronomen richtet sich nach dem Subjekt – „ich konnte mich konzentrieren“.",
-            "en": "The reflexive pronoun matches the subject – „ich konnte mich konzentrieren“."
+            "en": "The reflexive pronoun matches the subject – „ich konnte mich konzentrieren“.",
+            "uk": "Зворотний займенник залежить від особи підмета – „ich konnte mich konzentrieren“."
           }
         },
         {
@@ -2822,7 +2989,8 @@
           "explanations": {
             "ru": "Здесь нужен инфинитив с zu – „Lust, morgen mitzukommen“.",
             "de": "Hier steht der Infinitiv mit zu – „Lust, morgen mitzukommen“.",
-            "en": "Use the infinitive with zu – „Lust, morgen mitzukommen“."
+            "en": "Use the infinitive with zu – „Lust, morgen mitzukommen“.",
+            "uk": "Тут потрібен інфінітив із zu – „Lust, morgen mitzukommen“."
           }
         },
         {
@@ -2838,7 +3006,8 @@
           "explanations": {
             "ru": "Wenn вводит условие – „Wenn du deinen Ausweis mitbringst“.",
             "de": "Wenn leitet eine Bedingung ein – „Wenn du deinen Ausweis mitbringst“.",
-            "en": "Wenn introduces a condition – „Wenn du deinen Ausweis mitbringst“."
+            "en": "Wenn introduces a condition – „Wenn du deinen Ausweis mitbringst“.",
+            "uk": "Wenn вводить умову – „Wenn du deinen Ausweis mitbringst“."
           }
         },
         {
@@ -2854,7 +3023,8 @@
           "explanations": {
             "ru": "Здесь нужен винительный падеж – „du bekommst eine Tageskarte“.",
             "de": "Hier steht der Akkusativ – „du bekommst eine Tageskarte“.",
-            "en": "This phrase takes the accusative – „du bekommst eine Tageskarte“."
+            "en": "This phrase takes the accusative – „du bekommst eine Tageskarte“.",
+            "uk": "Тут потрібен знахідний відмінок – „du bekommst eine Tageskarte“."
           }
         }
       ]
@@ -2878,7 +3048,8 @@
           "explanations": {
             "ru": "Нужна форма Partizip II – „was heute passiert ist“.",
             "de": "Hier braucht man das Partizip II – „was heute passiert ist“.",
-            "en": "Use the past participle – „was heute passiert ist“."
+            "en": "Use the past participle – „was heute passiert ist“.",
+            "uk": "Потрібна форма Partizip II – „was heute passiert ist“."
           }
         },
         {
@@ -2894,7 +3065,8 @@
           "explanations": {
             "ru": "Род и число определяет существительное, а падеж зависит от роли местоимения в придаточном – „ein Geräusch, das vom Dach kam“.",
             "de": "Genus und Zahl kommen vom Bezugswort, der Kasus hängt von der Rolle im Relativsatz ab – „ein Geräusch, das vom Dach kam“.",
-            "en": "The noun gives the gender and number, while the role in the relative clause determines the case – „ein Geräusch, das vom Dach kam“."
+            "en": "The noun gives the gender and number, while the role in the relative clause determines the case – „ein Geräusch, das vom Dach kam“.",
+            "uk": "Рід і число визначає іменник, а відмінок залежить від ролі займенника в підрядному реченні – „ein Geräusch, das vom Dach kam“."
           }
         },
         {
@@ -2910,7 +3082,8 @@
           "explanations": {
             "ru": "Als вводит однократное событие в прошлом – „Als ich das Fenster öffnete“.",
             "de": "Als bezeichnet ein einmaliges Ereignis in der Vergangenheit – „Als ich das Fenster öffnete“.",
-            "en": "Als introduces a single event in the past – „Als ich das Fenster öffnete“."
+            "en": "Als introduces a single event in the past – „Als ich das Fenster öffnete“.",
+            "uk": "Als вводить одноразову подію в минулому – „Als ich das Fenster öffnete“."
           }
         },
         {
@@ -2926,7 +3099,8 @@
           "explanations": {
             "ru": "Здесь нужен инфинитив с zu – „sie mit Milch anzulocken“.",
             "de": "Hier steht der Infinitiv mit zu – „sie mit Milch anzulocken“.",
-            "en": "Use the infinitive with zu – „sie mit Milch anzulocken“."
+            "en": "Use the infinitive with zu – „sie mit Milch anzulocken“.",
+            "uk": "Тут потрібен інфінітив із zu – „sie mit Milch anzulocken“."
           }
         },
         {
@@ -2942,7 +3116,8 @@
           "explanations": {
             "ru": "Obwohl вводит обстоятельство, вопреки которому происходит действие – „obwohl sie großen Hunger hatte“.",
             "de": "Obwohl leitet einen Gegensatz zur Erwartung ein – „obwohl sie großen Hunger hatte“.",
-            "en": "Obwohl introduces a contrast with what one would expect – „obwohl sie großen Hunger hatte“."
+            "en": "Obwohl introduces a contrast with what one would expect – „obwohl sie großen Hunger hatte“.",
+            "uk": "Obwohl вводить обставину, усупереч якій відбувається дія – „obwohl sie großen Hunger hatte“."
           }
         },
         {
@@ -2958,7 +3133,8 @@
           "explanations": {
             "ru": "Здесь нужен винительный падеж – „ich bat meinen Nachbarn“.",
             "de": "Hier steht der Akkusativ – „ich bat meinen Nachbarn“.",
-            "en": "This phrase takes the accusative – „ich bat meinen Nachbarn“."
+            "en": "This phrase takes the accusative – „ich bat meinen Nachbarn“.",
+            "uk": "Тут потрібен знахідний відмінок – „ich bat meinen Nachbarn“."
           }
         },
         {
@@ -2974,7 +3150,8 @@
           "explanations": {
             "ru": "Здесь нужен дательный падеж – „aus seiner Garage“.",
             "de": "Hier steht der Dativ – „aus seiner Garage“.",
-            "en": "This phrase requires the dative – „aus seiner Garage“."
+            "en": "This phrase requires the dative – „aus seiner Garage“.",
+            "uk": "Тут потрібен давальний відмінок – „aus seiner Garage“."
           }
         },
         {
@@ -2990,7 +3167,8 @@
           "explanations": {
             "ru": "Нужна форма Partizip II – „hat sie die Milch getrunken“.",
             "de": "Hier braucht man das Partizip II – „hat sie die Milch getrunken“.",
-            "en": "Use the past participle – „hat sie die Milch getrunken“."
+            "en": "Use the past participle – „hat sie die Milch getrunken“.",
+            "uk": "Потрібна форма Partizip II – „hat sie die Milch getrunken“."
           }
         },
         {
@@ -3006,7 +3184,8 @@
           "explanations": {
             "ru": "Здесь нужен дательный падеж – „wem die Katze gehört“.",
             "de": "Hier steht der Dativ – „wem die Katze gehört“.",
-            "en": "This phrase requires the dative – „wem die Katze gehört“."
+            "en": "This phrase requires the dative – „wem die Katze gehört“.",
+            "uk": "Тут потрібен давальний відмінок – „wem die Katze gehört“."
           }
         },
         {
@@ -3022,7 +3201,8 @@
           "explanations": {
             "ru": "Здесь нужен дательный падеж – „in unserer Straße“.",
             "de": "Hier steht der Dativ – „in unserer Straße“.",
-            "en": "This phrase requires the dative – „in unserer Straße“."
+            "en": "This phrase requires the dative – „in unserer Straße“.",
+            "uk": "Тут потрібен давальний відмінок – „in unserer Straße“."
           }
         }
       ]
@@ -3046,7 +3226,8 @@
           "explanations": {
             "ru": "Здесь нужен дательный падеж – „an einem Wettbewerb teilgenommen“.",
             "de": "Hier steht der Dativ – „an einem Wettbewerb teilgenommen“.",
-            "en": "This phrase requires the dative – „an einem Wettbewerb teilgenommen“."
+            "en": "This phrase requires the dative – „an einem Wettbewerb teilgenommen“.",
+            "uk": "Тут потрібен давальний відмінок – „an einem Wettbewerb teilgenommen“."
           }
         },
         {
@@ -3062,7 +3243,8 @@
           "explanations": {
             "ru": "Подлежащее стоит в именительном падеже – „das schönste Foto“.",
             "de": "Das Subjekt steht im Nominativ – „das schönste Foto“.",
-            "en": "The subject takes the nominative – „das schönste Foto“."
+            "en": "The subject takes the nominative – „das schönste Foto“.",
+            "uk": "Підмет стоїть у називному відмінку – „das schönste Foto“."
           }
         },
         {
@@ -3078,7 +3260,8 @@
           "explanations": {
             "ru": "Возвратное местоимение зависит от лица подлежащего – „Stell dir vor“.",
             "de": "Das Reflexivpronomen richtet sich nach dem Subjekt – „Stell dir vor“.",
-            "en": "The reflexive pronoun matches the subject – „Stell dir vor“."
+            "en": "The reflexive pronoun matches the subject – „Stell dir vor“.",
+            "uk": "Зворотний займенник залежить від особи підмета – „Stell dir vor“."
           }
         },
         {
@@ -3094,7 +3277,8 @@
           "explanations": {
             "ru": "Род и число определяет существительное, а падеж зависит от роли местоимения в придаточном – „zwei Jungen, die im Regen tanzen“.",
             "de": "Genus und Zahl kommen vom Bezugswort, der Kasus hängt von der Rolle im Relativsatz ab – „zwei Jungen, die im Regen tanzen“.",
-            "en": "The noun gives the gender and number, while the role in the relative clause determines the case – „zwei Jungen, die im Regen tanzen“."
+            "en": "The noun gives the gender and number, while the role in the relative clause determines the case – „zwei Jungen, die im Regen tanzen“.",
+            "uk": "Рід і число визначає іменник, а відмінок залежить від ролі займенника в підрядному реченні – „zwei Jungen, die im Regen tanzen“."
           }
         },
         {
@@ -3110,7 +3294,8 @@
           "explanations": {
             "ru": "Здесь нужен винительный падеж – „einen roten Hut“.",
             "de": "Hier steht der Akkusativ – „einen roten Hut“.",
-            "en": "This phrase takes the accusative – „einen roten Hut“."
+            "en": "This phrase takes the accusative – „einen roten Hut“.",
+            "uk": "Тут потрібен знахідний відмінок – „einen roten Hut“."
           }
         },
         {
@@ -3126,7 +3311,8 @@
           "explanations": {
             "ru": "В пассиве действия используется werden с Partizip II – „das Foto wird gedruckt“.",
             "de": "Das Vorgangspassiv bildet man mit werden und Partizip II – „das Foto wird gedruckt“.",
-            "en": "The passive uses werden with a past participle – „das Foto wird gedruckt“."
+            "en": "The passive uses werden with a past participle – „das Foto wird gedruckt“.",
+            "uk": "У пасивному стані для позначення дії вживають werden із Partizip II – „das Foto wird gedruckt“."
           }
         },
         {
@@ -3142,7 +3328,8 @@
           "explanations": {
             "ru": "Косвенный вопрос с ответом «да» или «нет» вводится через ob – „ob sie einen Preis bekommt“.",
             "de": "Ob leitet eine indirekte Ja-Nein-Frage ein – „ob sie einen Preis bekommt“.",
-            "en": "Ob introduces an indirect yes-or-no question – „ob sie einen Preis bekommt“."
+            "en": "Ob introduces an indirect yes-or-no question – „ob sie einen Preis bekommt“.",
+            "uk": "Непряме запитання з відповіддю «так» або «ні» вводить ob – „ob sie einen Preis bekommt“."
           }
         },
         {
@@ -3158,7 +3345,8 @@
           "explanations": {
             "ru": "Для пожелания или вежливой просьбы нужен Konjunktiv II – „sie wäre gern Fotografin“.",
             "de": "Der Konjunktiv II drückt einen Wunsch oder eine höfliche Bitte aus – „sie wäre gern Fotografin“.",
-            "en": "Use the subjunctive for a wish or polite request – „sie wäre gern Fotografin“."
+            "en": "Use the subjunctive for a wish or polite request – „sie wäre gern Fotografin“.",
+            "uk": "Для побажання або ввічливого прохання потрібен Konjunktiv II – „sie wäre gern Fotografin“."
           }
         },
         {
@@ -3174,7 +3362,8 @@
           "explanations": {
             "ru": "Здесь нужен инфинитив с zu – „eine Ausstellung zu besuchen“.",
             "de": "Hier steht der Infinitiv mit zu – „eine Ausstellung zu besuchen“.",
-            "en": "Use the infinitive with zu – „eine Ausstellung zu besuchen“."
+            "en": "Use the infinitive with zu – „eine Ausstellung zu besuchen“.",
+            "uk": "Тут потрібен інфінітив із zu – „eine Ausstellung zu besuchen“."
           }
         },
         {
@@ -3190,7 +3379,8 @@
           "explanations": {
             "ru": "Форма глагола согласуется с подлежащим – „du hast Zeit“.",
             "de": "Die Verbform richtet sich nach dem Subjekt – „du hast Zeit“.",
-            "en": "The verb agrees with its subject – „du hast Zeit“."
+            "en": "The verb agrees with its subject – „du hast Zeit“.",
+            "uk": "Форма дієслова узгоджується з підметом – „du hast Zeit“."
           }
         }
       ]
@@ -3214,7 +3404,8 @@
           "explanations": {
             "ru": "Род и число определяет существительное, а падеж зависит от роли местоимения в придаточном – „der Berg, von dem man den See sieht“.",
             "de": "Genus und Zahl kommen vom Bezugswort, der Kasus hängt von der Rolle im Relativsatz ab – „der Berg, von dem man den See sieht“.",
-            "en": "The noun gives the gender and number, while the role in the relative clause determines the case – „der Berg, von dem man den See sieht“."
+            "en": "The noun gives the gender and number, while the role in the relative clause determines the case – „der Berg, von dem man den See sieht“.",
+            "uk": "Рід і число визначає іменник, а відмінок залежить від ролі займенника в підрядному реченні – „der Berg, von dem man den See sieht“."
           }
         },
         {
@@ -3230,7 +3421,8 @@
           "explanations": {
             "ru": "Нужна форма Partizip II – „sind schon vor Sonnenaufgang losgegangen“.",
             "de": "Hier braucht man das Partizip II – „sind schon vor Sonnenaufgang losgegangen“.",
-            "en": "Use the past participle – „sind schon vor Sonnenaufgang losgegangen“."
+            "en": "Use the past participle – „sind schon vor Sonnenaufgang losgegangen“.",
+            "uk": "Потрібна форма Partizip II – „sind schon vor Sonnenaufgang losgegangen“."
           }
         },
         {
@@ -3246,7 +3438,8 @@
           "explanations": {
             "ru": "Weil вводит причину, глагол стоит в конце – „weil wir früh oben sein wollten“.",
             "de": "Weil nennt den Grund, das Verb steht am Ende – „weil wir früh oben sein wollten“.",
-            "en": "Weil gives the reason with the verb at the end – „weil wir früh oben sein wollten“."
+            "en": "Weil gives the reason with the verb at the end – „weil wir früh oben sein wollten“.",
+            "uk": "Weil вводить причину, а дієслово стоїть у кінці – „weil wir früh oben sein wollten“."
           }
         },
         {
@@ -3262,7 +3455,8 @@
           "explanations": {
             "ru": "Запомните устойчивое сочетание – „je höher, desto dichter“.",
             "de": "Das ist eine feste Verbindung – „je höher, desto dichter“.",
-            "en": "Use the fixed expression – „je höher, desto dichter“."
+            "en": "Use the fixed expression – „je höher, desto dichter“.",
+            "uk": "Запам’ятайте сталий вираз – „je höher, desto dichter“."
           }
         },
         {
@@ -3278,7 +3472,8 @@
           "explanations": {
             "ru": "Здесь нужен дательный падеж – „vor den Augen“.",
             "de": "Hier steht der Dativ – „vor den Augen“.",
-            "en": "This phrase requires the dative – „vor den Augen“."
+            "en": "This phrase requires the dative – „vor den Augen“.",
+            "uk": "Тут потрібен давальний відмінок – „vor den Augen“."
           }
         },
         {
@@ -3294,7 +3489,8 @@
           "explanations": {
             "ru": "Здесь нужен инфинитив с zu – „lieber umzukehren“.",
             "de": "Hier steht der Infinitiv mit zu – „lieber umzukehren“.",
-            "en": "Use the infinitive with zu – „lieber umzukehren“."
+            "en": "Use the infinitive with zu – „lieber umzukehren“.",
+            "uk": "Тут потрібен інфінітив із zu – „lieber umzukehren“."
           }
         },
         {
@@ -3310,7 +3506,8 @@
           "explanations": {
             "ru": "Здесь нужен дательный падеж – „wir begegneten einer Frau“.",
             "de": "Hier steht der Dativ – „wir begegneten einer Frau“.",
-            "en": "This phrase requires the dative – „wir begegneten einer Frau“."
+            "en": "This phrase requires the dative – „wir begegneten einer Frau“.",
+            "uk": "Тут потрібен давальний відмінок – „wir begegneten einer Frau“."
           }
         },
         {
@@ -3326,7 +3523,8 @@
           "explanations": {
             "ru": "Род и число определяет существительное, а падеж зависит от роли местоимения в придаточном – „ein Weg, der direkt zum Bahnhof führt“.",
             "de": "Genus und Zahl kommen vom Bezugswort, der Kasus hängt von der Rolle im Relativsatz ab – „ein Weg, der direkt zum Bahnhof führt“.",
-            "en": "The noun gives the gender and number, while the role in the relative clause determines the case – „ein Weg, der direkt zum Bahnhof führt“."
+            "en": "The noun gives the gender and number, while the role in the relative clause determines the case – „ein Weg, der direkt zum Bahnhof führt“.",
+            "uk": "Рід і число визначає іменник, а відмінок залежить від ролі займенника в підрядному реченні – „ein Weg, der direkt zum Bahnhof führt“."
           }
         },
         {
@@ -3342,7 +3540,8 @@
           "explanations": {
             "ru": "Здесь нужен винительный падеж – „auf den nächsten Zug warten“.",
             "de": "Hier steht der Akkusativ – „auf den nächsten Zug warten“.",
-            "en": "This phrase takes the accusative – „auf den nächsten Zug warten“."
+            "en": "This phrase takes the accusative – „auf den nächsten Zug warten“.",
+            "uk": "Тут потрібен знахідний відмінок – „auf den nächsten Zug warten“."
           }
         },
         {
@@ -3358,7 +3557,8 @@
           "explanations": {
             "ru": "Цель при одном и том же действующем лице выражаем через um … zu – „um unterwegs eine Pause zu machen“.",
             "de": "Bei gleichem Subjekt zeigt um … zu das Ziel – „um unterwegs eine Pause zu machen“.",
-            "en": "Use um … zu for a purpose when the subject stays the same – „um unterwegs eine Pause zu machen“."
+            "en": "Use um … zu for a purpose when the subject stays the same – „um unterwegs eine Pause zu machen“.",
+            "uk": "Якщо діє та сама особа, мету виражаємо через um … zu – „um unterwegs eine Pause zu machen“."
           }
         }
       ]

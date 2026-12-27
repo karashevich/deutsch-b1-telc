@@ -94,6 +94,11 @@
             "statement": "The speaker thinks it makes sense to borrow tools you rarely use.",
             "quote": "A drill costs quite a bit, and I might need it once a year. My neighbour lent me his.",
             "explanation": "She rarely needs a drill and borrows one from her neighbour."
+          },
+          "uk": {
+            "statement": "Жінка вважає, що інструменти, які рідко потрібні, варто позичати.",
+            "quote": "Дриль коштує досить дорого, а потрібен мені, може, раз на рік. Сусід дав мені свій.",
+            "explanation": "Дриль їй потрібен рідко, і вона позичає його в сусіда."
           }
         },
         "42": {
@@ -107,6 +112,11 @@
             "statement": "The speaker prefers rental bikes for his daily commute.",
             "quote": "But if there are no bikes left at the station in the morning, I’m late. So I bought a second-hand bike.",
             "explanation": "He now owns a bike because rental bikes aren’t always available in the morning."
+          },
+          "uk": {
+            "statement": "Для щоденних поїздок на роботу чоловік віддає перевагу прокатним велосипедам.",
+            "quote": "Але якщо вранці на вокзалі не залишається велосипедів, я запізнююся. Тому я купив уживаний велосипед.",
+            "explanation": "Тепер у нього власний велосипед, бо вранці прокатні є не завжди."
           }
         },
         "43": {
@@ -120,6 +130,11 @@
             "statement": "The family borrows books because they want variety and have little space.",
             "quote": "We hardly have room for new shelves at home, and she always wants to read different stories anyway.",
             "explanation": "Their daughter always wants new stories and there’s no room for more shelves."
+          },
+          "uk": {
+            "statement": "Родина бере книжки в бібліотеці, бо хочеться різноманіття, а місця мало.",
+            "quote": "Удома майже немає місця для нових полиць, а їй усе одно постійно хочеться читати різні історії.",
+            "explanation": "Доньці постійно хочеться нових історій, а місця для нових полиць немає."
           }
         },
         "44": {
@@ -133,6 +148,11 @@
             "statement": "The speaker wants to keep using mostly his friends’ camping gear.",
             "quote": "This year I took my own tent for the first time. Now I don’t have to ask anyone and can go away for the weekend on a whim.",
             "explanation": "His own tent lets him go away spontaneously without asking anyone."
+          },
+          "uk": {
+            "statement": "У походах чоловік і далі хоче користуватися переважно спорядженням друзів.",
+            "quote": "Цього року я вперше поїхав із власним наметом. Тепер можна нікого не питати й спонтанно поїхати на вихідні.",
+            "explanation": "Із власним наметом він може раптово вирушити в поїздку, нікого не питаючи."
           }
         },
         "45": {
@@ -146,6 +166,11 @@
             "statement": "The speaker would rent a dress again for a celebration.",
             "quote": "I rented a dress for my sister’s wedding. … I’ll do the same for the next party.",
             "explanation": "She liked the experience and wants to do the same next time."
+          },
+          "uk": {
+            "statement": "Жінка знову взяла б сукню напрокат для свята.",
+            "quote": "На весілля сестри я взяла сукню напрокат. … На наступне свято зроблю так само.",
+            "explanation": "Їй сподобалося, і на наступне свято вона хоче зробити так само."
           }
         }
       }
@@ -315,6 +340,11 @@
             "statement": "The repair café was originally in a school.",
             "quote": "We started in a vocational school workshop.",
             "explanation": "The group started in a vocational school workshop."
+          },
+          "uk": {
+            "statement": "Спочатку ремонтне кафе розташовувалося в школі.",
+            "quote": "Ми починали в майстерні професійного училища.",
+            "explanation": "Група починала в майстерні профучилища."
           }
         },
         "47": {
@@ -328,6 +358,11 @@
             "statement": "The café also takes large appliances such as washing machines.",
             "quote": "That would be a bit too big. We deal with things you can carry yourself.",
             "explanation": "You should only bring things you can carry yourself."
+          },
+          "uk": {
+            "statement": "Кафе приймає й велику побутову техніку, наприклад пральні машини.",
+            "quote": "Вона була б завеликою. Ми займаємося речами, які можна принести самотужки.",
+            "explanation": "Приносити слід лише те, що можеш нести сам."
           }
         },
         "48": {
@@ -341,6 +376,11 @@
             "statement": "The repair café also helps with clothing repairs.",
             "quote": "At another table two colleagues help mend damaged clothes.",
             "explanation": "Two colleagues help mend clothes, including zips."
+          },
+          "uk": {
+            "statement": "У ремонтному кафе допомагають і з ремонтом одягу.",
+            "quote": "А за іншим столом дві колеги допомагають лагодити одяг.",
+            "explanation": "Дві працівниці допомагають лагодити одяг, наприклад застібки-блискавки."
           }
         },
         "49": {
@@ -354,6 +394,11 @@
             "statement": "Visitors leave their things and pick them up later.",
             "quote": "You stay at the table and we look at the problem together.",
             "explanation": "They stay at the table to watch or help with repairs."
+          },
+          "uk": {
+            "statement": "Відвідувачі залишають речі й забирають їх пізніше.",
+            "quote": "Ви залишаєтеся за столом, і ми разом з’ясовуємо, у чому проблема.",
+            "explanation": "Відвідувачі залишаються за столом, спостерігають за ремонтом або допомагають."
           }
         },
         "50": {
@@ -367,6 +412,11 @@
             "statement": "The helpers work at the café without pay.",
             "quote": "We don’t get paid for our work at the café.",
             "explanation": "Mr Weber says they aren’t paid for their café work."
+          },
+          "uk": {
+            "statement": "Помічники працюють у кафе безплатно.",
+            "quote": "Грошей за роботу в кафе ми не отримуємо.",
+            "explanation": "Пан Вебер каже, що за роботу в кафе їм не платять."
           }
         },
         "51": {
@@ -380,6 +430,11 @@
             "statement": "Replacement parts are always free for visitors.",
             "quote": "If a part needs replacing, you either bring the new one yourself or buy it from us if we have it.",
             "explanation": "Help is free. You must bring or buy spare parts."
+          },
+          "uk": {
+            "statement": "Необхідні запчастини завжди безплатні для відвідувачів.",
+            "quote": "Якщо деталь треба замінити, ви або приносите нову самі, або купуєте в нас, якщо вона є.",
+            "explanation": "Допомога безплатна. Запчастини треба принести або купити."
           }
         },
         "52": {
@@ -393,6 +448,11 @@
             "statement": "Visitors must book online in advance.",
             "quote": "Now you book an appointment in advance on our website.",
             "explanation": "Appointments are now booked through the website."
+          },
+          "uk": {
+            "statement": "Перед відвідуванням треба записатися онлайн.",
+            "quote": "Тепер треба заздалегідь записатися на нашому сайті.",
+            "explanation": "Тепер записуються через сайт."
           }
         },
         "53": {
@@ -406,6 +466,11 @@
             "statement": "The repair café normally opens every Saturday.",
             "quote": "Only on the first Saturday of the month, from ten to two.",
             "explanation": "It normally opens only on the first Saturday of the month."
+          },
+          "uk": {
+            "statement": "Зазвичай ремонтне кафе відчинене щосуботи.",
+            "quote": "Лише в першу суботу місяця, з десятої до другої.",
+            "explanation": "Зазвичай кафе відчинене лише в першу суботу місяця."
           }
         },
         "54": {
@@ -419,6 +484,11 @@
             "statement": "The radio reminded the visitor of her grandmother.",
             "quote": "She wanted to hear the radio again just as she used to at her grandmother’s.",
             "explanation": "It belonged to her grandmother and she wanted to hear it as she used to."
+          },
+          "uk": {
+            "statement": "Радіоприймач нагадував відвідувачці про бабусю.",
+            "quote": "Їй хотілося знову почути радіо, як тоді в бабусі.",
+            "explanation": "Радіо належало її бабусі, і їй хотілося почути його як раніше."
           }
         },
         "55": {
@@ -432,6 +502,11 @@
             "statement": "All teenagers must bring their own bike to the course.",
             "quote": "They can bring a bike, but it’s not required. We also have a practice bike here.",
             "explanation": "They may bring their own bike. A practice bike is available."
+          },
+          "uk": {
+            "statement": "Усі підлітки мають привезти на курс власний велосипед.",
+            "quote": "Велосипед можна привезти, але це необов’язково. У нас є й навчальний велосипед.",
+            "explanation": "Можна привезти свій велосипед. На місці є навчальний."
           }
         }
       }
@@ -551,6 +626,11 @@
             "statement": "The regional express to Münster leaves from platform seven today.",
             "quote": "The 17:12 regional express to Münster leaves from platform seven today.",
             "explanation": "The announcement says platform seven for Münster and four for Osnabrück."
+          },
+          "uk": {
+            "statement": "Регіональний експрес до Мюнстера сьогодні вирушає із сьомої колії.",
+            "quote": "Регіональний експрес до Мюнстера о 17:12 сьогодні вирушає із сьомої колії.",
+            "explanation": "До Мюнстера потяг іде із сьомої колії, з четвертої — до Оснабрюка."
           }
         },
         "57": {
@@ -564,6 +644,11 @@
             "statement": "The practice offers a new appointment on Friday.",
             "quote": "Unfortunately, your Thursday appointment at 8:30 has to be moved. We can offer you 11:15 that same day.",
             "explanation": "The new appointment is the same day, Thursday at 11:15."
+          },
+          "uk": {
+            "statement": "Клініка пропонує новий запис на п’ятницю.",
+            "quote": "На жаль, ваш прийом у четвер о 8:30 треба перенести. Можемо запропонувати вам прийом того ж дня об 11:15.",
+            "explanation": "Новий прийом того ж дня, у четвер об 11:15."
           }
         },
         "58": {
@@ -577,6 +662,11 @@
             "statement": "The €9.50 dish of the day includes a small salad.",
             "quote": "We still have the dish of the day with rice. It comes with a small salad. Together they cost €9.50.",
             "explanation": "The price includes the rice dish and salad. Drinks cost extra."
+          },
+          "uk": {
+            "statement": "До страви дня за 9,50 євро входить невеликий салат.",
+            "quote": "Страва дня з рисом ще є. До неї подають невеликий салат. Усе разом коштує 9,50 євро.",
+            "explanation": "У вартість входять страва з рисом і салат. Напій оплачують окремо."
           }
         },
         "59": {
@@ -590,6 +680,11 @@
             "statement": "Visitors can enter the flea market as early as 8:30.",
             "quote": "We open to visitors at ten. If you’re selling books, you can set up your table from 8:30.",
             "explanation": "Only sellers can set up at 8:30. Visitors enter from ten."
+          },
+          "uk": {
+            "statement": "Відвідувачі можуть зайти на блошиний ринок уже о 8:30.",
+            "quote": "Для відвідувачів ми відкриваємося о десятій. Якщо ви продаєте книжки, можете поставити стіл уже з 8:30.",
+            "explanation": "О 8:30 лише продавці можуть розставляти столи. Вхід для відвідувачів із десятої."
           }
         },
         "60": {
@@ -603,6 +698,11 @@
             "statement": "Guests can use the slide even during the swimming lesson.",
             "quote": "The small pool is closed from 3 to 5 pm today for a swimming lesson. The large pool and slide remain open.",
             "explanation": "The lesson affects the small pool. The large pool and slide stay open."
+          },
+          "uk": {
+            "statement": "Під час заняття з плавання гості теж можуть користуватися гіркою.",
+            "quote": "Через заняття з плавання малий басейн сьогодні зачинений з 15 до 17 години. Великий басейн і гірка залишаються відкритими.",
+            "explanation": "Заняття проходить у малому басейні. Великий басейн і гірка відкриті."
           }
         }
       }

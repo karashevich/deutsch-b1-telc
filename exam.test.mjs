@@ -66,10 +66,10 @@ test('six distinct papers have complete keys, contextual explanations and audio'
     const answers = {};
     for (const { number, key } of rows) {
       answers[number] = key;
-      for (const language of ['ru','de','en']) {
+      for (const language of ['ru','uk','de','en']) {
         const {prompt, options, quote, why} = explanation(exam, audio, number, language);
         assert.ok(prompt && why, exam.letter.id + ' ' + number);
-        if (language === 'ru') assert.match(why, /[а-яё]/i);
+        if (language === 'ru' || language === 'uk') assert.match(why, /[а-яё]/i);
         if (number <= 40 && key !== 'x') assert.ok(options[key.charCodeAt(0)-97]);
         if (number > 20 && number <= 40) {
           assert.match(prompt, /___/);

@@ -678,6 +678,9 @@ progress::-moz-progress-bar {background:var(--violet)}
 .ftalk .voice-step-check {color:var(--violet)}
 .ftalk input {accent-color:var(--violet)}
 .ftalk details .speaking-turns:empty {display:none}
+@media (min-width:601px) and (max-width:780px), (max-width:370px) {
+  .language-flags {display:grid;grid-template-columns:repeat(2, 1fr)}
+}
 @media(max-width:600px){
   .language-flags {gap:8px;margin-bottom:28px}
   .language-flags button {flex-direction:column;gap:5px;font-size:15px;flex:1;padding:10px 4px}

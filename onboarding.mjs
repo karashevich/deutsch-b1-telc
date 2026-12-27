@@ -6,6 +6,12 @@ export const onboarding = {
       'В выпадающем списке под каждым текстом выбери заголовок. Один заголовок можно использовать один раз. Чтобы освободить уже выбранный заголовок, измени или сбрось прежний выбор.',
       'Ответь на все вопросы, нажми «{check}» и прочитай подсказки к ответам.',
     ],
+    uk: [
+      'Добери заголовки до п’яти коротких текстів. Швидко прочитай кожен текст, сформулюй його основну думку й порівняй із заголовками. Відклади сумнівні пари й повернися до них, коли залишиться менше варіантів.',
+      'Вибери варіант завдання й переглянь список заголовків.',
+      'У розкривному списку під кожним текстом вибери заголовок. Кожен заголовок можна використати лише раз. Щоб звільнити вже вибраний заголовок, зміни або скасуй попередній вибір.',
+      'Дай відповіді на всі запитання, натисни «{check}» і прочитай підказки до відповідей.',
+    ],
     de: [
       'Ordne fünf kurzen Texten passende Überschriften zu. Überfliege jeden Text, bestimme seine Hauptaussage und vergleiche sie mit den Überschriften. Kehre zu unsicheren Zuordnungen zurück, wenn weniger Optionen übrig sind.',
       'Wähle eine Übungsvariante und überfliege die Liste der Überschriften.',
@@ -25,6 +31,12 @@ export const onboarding = {
       'Выбери текст в списке. В полном варианте отметь по одному ответу на каждый вопрос, затем нажми «{check}».',
       'Для пошаговой тренировки открой «{quickReading}». После выбора ответа увидишь выделенный фрагмент текста. Переходи дальше кнопкой под пояснением или номерами вопросов.',
       'Чтобы вернуться к формату экзамена, нажми «{onboardingFullReading}».',
+    ],
+    uk: [
+      'Прочитай один текст і вибери відповіді на п’ять запитань. Спочатку переглянь запитання, потім знайди в тексті фрагмент для кожної відповіді. Звертай увагу на зміст, адже правильний варіант часто сформульовано іншими словами.',
+      'Вибери текст у списку. У повному варіанті познач по одній відповіді на кожне запитання й натисни «{check}».',
+      'Для покрокового тренування відкрий «{quickReading}». Після вибору відповіді побачиш виділений фрагмент тексту. Переходь далі за допомогою кнопки під поясненням або номерів запитань.',
+      'Щоб повернутися до формату іспиту, натисни «{onboardingFullReading}».',
     ],
     de: [
       'Lies einen Text und beantworte fünf Fragen. Überfliege zuerst die Fragen und suche dann die passende Textstelle. Vergleiche die Bedeutung: Die richtige Antwort ist oft anders formuliert.',
@@ -46,6 +58,12 @@ export const onboarding = {
       'Используй каждое объявление один раз. Выбирай X во всех ситуациях, для которых подходящего объявления нет.',
       'Заполни все ответы, нажми «{check}» и сравни условия с пояснениями.',
     ],
+    uk: [
+      'Добери оголошення до десяти ситуацій. Спочатку визнач вимоги кожної ситуації, наприклад час, місце та ціну. Шукай оголошення, яке відповідає всім умовам.',
+      'Вибери варіант завдання. Переглянь оголошення й вибери літеру в списку під кожною ситуацією.',
+      'Використовуй кожне оголошення лише раз. Вибирай X для всіх ситуацій, до яких немає відповідного оголошення.',
+      'Познач усі відповіді, натисни «{check}» і порівняй умови з поясненнями.',
+    ],
     de: [
       'Ordne zehn Situationen passende Anzeigen zu. Ermittle zuerst die Anforderungen jeder Situation, etwa Zeit, Ort und Preis. Suche eine Anzeige, die alle Bedingungen erfüllt.',
       'Wähle eine Übungsvariante. Überfliege die Anzeigen und wähle unter jeder Situation einen Buchstaben aus.',
@@ -65,6 +83,12 @@ export const onboarding = {
       'Выбери текст в списке. Нажми номер пропуска прямо в тексте, затем выбери слово.',
       'Чтобы изменить ответ до проверки, снова нажми пропуск и выбери другой вариант.',
       'Заполни все пропуски, нажми «{check}» и прочитай пояснения.',
+    ],
+    uk: [
+      'Заповни десять пропусків. Для кожного є три варіанти. Прочитай увесь текст, потім перевір, що підходить за граматикою та змістом. Звертай увагу на відмінок, форму дієслова й порядок слів.',
+      'Вибери текст у списку. Натисни на номер пропуску в тексті, потім вибери слово.',
+      'Щоб змінити відповідь до перевірки, знову натисни на пропуск і вибери інший варіант.',
+      'Заповни всі пропуски, натисни «{check}» і прочитай пояснення.',
     ],
     de: [
       'Fülle zehn Lücken. Pro Lücke gibt es drei Optionen. Lies den ganzen Text und prüfe dann, was grammatisch und inhaltlich passt. Achte auf Kasus, Verbform und Wortstellung.',
@@ -86,6 +110,12 @@ export const onboarding = {
       'Чтобы заменить слово, снова выбери пропуск и нажми другое слово. «{clear}» удаляет ответ. На телефоне «{collapse}» возвращает к тексту.',
       'Заполни все пропуски, нажми «{check}» и прочитай разбор под текстом.',
     ],
+    uk: [
+      'Заповни десять пропусків словами зі спільного списку. Спочатку заповни очевидні пропуски, потім повернися до решти. Зважай на зміст усього речення та сталі сполучення. Частина слів залишиться зайвою.',
+      'Натисни на номер пропуску в тексті, потім на слово в банку слів. Перевір, де воно з’явилося.',
+      'Щоб замінити слово, знову вибери пропуск і натисни на інше слово. Кнопка «{clear}» видаляє відповідь. На телефоні «{collapse}» повертає до тексту.',
+      'Заповни всі пропуски, натисни «{check}» і прочитай пояснення під текстом.',
+    ],
     de: [
       'Fülle zehn Lücken mit Wörtern aus einer gemeinsamen Liste. Löse zuerst die einfachen Lücken. Achte dann auf die Bedeutung des ganzen Satzes und auf feste Wendungen. Einige Wörter bleiben übrig.',
       'Wähle die Nummer einer Lücke im Text und dann ein Wort aus der Liste. Prüfe, wo es eingesetzt wurde.',
@@ -106,6 +136,12 @@ export const onboarding = {
       'Напиши ответ в поле «{yourReply}». Рядом виден счётчик слов. Черновик сохраняется автоматически.',
       'Закончив, открой «{writingReveal}» и сравни, как раскрыт каждый пункт.',
     ],
+    uk: [
+      'Дай відповідь на лист німецькою й розкрий усі чотири пункти. За перші 5 хвилин склади план, близько 20 хвилин пиши й залиш останні 5 хвилин на перевірку. Додай тему, звертання, вступ і прощання.',
+      'Вибери лист, прочитай його й чотири пункти. За потреби відкрий «{writingTips}».',
+      'Напиши відповідь у полі «{yourReply}». Поруч є лічильник слів. Чернетка зберігається автоматично.',
+      'Завершивши, відкрий «{writingReveal}» і порівняй, як розкрито кожен пункт.',
+    ],
     de: [
       'Antworte auf Deutsch auf eine E-Mail und gehe auf alle vier Leitpunkte ein. Plane etwa 5 Minuten, schreibe etwa 20 Minuten und prüfe deinen Text in den letzten 5 Minuten. Denke an Betreff, Anrede, Einleitung und Schluss.',
       'Wähle eine E-Mail und lies sie zusammen mit den vier Leitpunkten. Öffne bei Bedarf „{writingTips}“.',
@@ -124,6 +160,10 @@ export const onboarding = {
       'Познакомься с партнёром. Коротко расскажи о себе, задай встречный вопрос и реагируй на ответы. Используй пункты задания как опору для беседы.',
       'Прочитай задание и открой «{speakingStructure}». Подготовь пару коротких ответов и вопросов о себе, работе или изучении немецкого.',
     ],
+    uk: [
+      'Познайомся з партнером. Коротко розкажи про себе, постав зустрічне запитання й реагуй на відповіді. Використовуй пункти завдання як основу для бесіди.',
+      'Прочитай завдання й відкрий «{speakingStructure}». Підготуй кілька коротких відповідей і запитань про себе, роботу або вивчення німецької.',
+    ],
     de: [
       'Lerne dein Gegenüber kennen. Erzähle kurz von dir, stelle Rückfragen und gehe auf die Antworten ein. Nutze die Stichpunkte als Gesprächshilfe.',
       'Lies die Aufgabe und öffne „{speakingStructure}“. Bereite kurze Antworten und Fragen zu dir, deiner Arbeit oder dem Deutschlernen vor.',
@@ -138,6 +178,10 @@ export const onboarding = {
       'Передай своими словами мнение с карточки. Выслушай, что прочитал партнёр, и обсудите тему. Выскажи своё мнение, объясни его и приведи пример из своего опыта.',
       'Выбери тему и роль A или B в списке «{discussionRole}». Прочитай свою карточку и используй «{speakingStructure}» как опору.',
     ],
+    uk: [
+      'Передай своїми словами думку з картки. Послухай, що прочитав партнер, і обговоріть тему. Вислови свою думку, обґрунтуй її та наведи приклад із власного досвіду.',
+      'Вибери тему й роль A або B у списку «{discussionRole}». Прочитай свою картку й орієнтуйся на розділ «{speakingStructure}».',
+    ],
     de: [
       'Fasse die Meinung auf deiner Karte in eigenen Worten zusammen. Höre, was dein Gegenüber gelesen hat, und besprecht das Thema. Begründe deine eigene Meinung mit einem Beispiel aus deiner Erfahrung.',
       'Wähle ein Thema und Rolle A oder B unter „{discussionRole}“. Lies deine Karte und nutze „{speakingStructure}“ als Hilfe.',
@@ -151,6 +195,10 @@ export const onboarding = {
     ru: [
       'Составьте общий план. Предлагай варианты, спрашивай мнение партнёра и реагируй на его идеи. В конце договоритесь, что делать, когда и кто за что отвечает.',
       'Выбери ситуацию. Открой «{speakingStructure}» и просмотри пункты, которые предстоит согласовать.',
+    ],
+    uk: [
+      'Складіть спільний план. Пропонуй варіанти, запитуй думку партнера й реагуй на його ідеї. Наприкінці домовтеся, що й коли робити та хто за що відповідає.',
+      'Вибери ситуацію. Відкрий «{speakingStructure}» і переглянь пункти, які треба узгодити.',
     ],
     de: [
       'Macht gemeinsam einen Plan. Mach Vorschläge, frage nach der Meinung deines Gegenübers und gehe auf Ideen ein. Einigt euch zum Schluss, was wann zu tun ist und wer welche Aufgabe übernimmt.',
@@ -167,6 +215,12 @@ export const onboarding = {
       'Прослушай пять коротких высказываний по одному разу и улови главную мысль каждого.',
       'Прослушай разговор дважды. Во второй раз уточни детали, в которых сомневаешься.',
       'Прослушай пять коротких записей по два раза. Ищи конкретную информацию, например время, место или цену.',
+    ],
+    uk: [
+      'У кожній із трьох частин визнач, чи правильні твердження. Прочитай їх до початку запису й звертай увагу на заперечення, числа та формулювання з тим самим змістом.',
+      'Прослухай п’ять коротких висловлювань по одному разу й визнач основну думку кожного.',
+      'Прослухай розмову двічі. Під час другого прослуховування уточни деталі, у яких сумніваєшся.',
+      'Прослухай п’ять коротких записів по два рази. Шукай конкретну інформацію, наприклад час, місце або ціну.',
     ],
     de: [
       'Entscheide in allen drei Teilen, ob die Aussagen richtig oder falsch sind. Lies sie vor der Aufnahme und achte auf Verneinungen, Zahlen und sinngleiche Formulierungen.',
@@ -187,6 +241,10 @@ export const voiceOnboarding = {
   ru: [
     'Войди в профиль. Нажми микрофон, разреши запись, скажи реплику по-немецки и нажми микрофон ещё раз, чтобы отправить её.',
     'Выключи «{voiceShowPartnerText}», если хочешь понимать партнёра на слух. Включи текст, чтобы свериться. После попытки раскрой «{speakingPhrases}».',
+  ],
+  uk: [
+    'Увійди в профіль. Натисни на мікрофон, дозволь запис, скажи репліку німецькою й натисни на мікрофон ще раз, щоб надіслати її.',
+    'Вимкни «{voiceShowPartnerText}», якщо хочеш сприймати слова партнера на слух. Увімкни текст, щоб перевірити себе. Після спроби відкрий «{speakingPhrases}».',
   ],
   de: [
     'Melde dich an. Wähle das Mikrofon, erlaube die Aufnahme, sprich auf Deutsch und wähle das Mikrofon erneut, um deinen Beitrag zu senden.',

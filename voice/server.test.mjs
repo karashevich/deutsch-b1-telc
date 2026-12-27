@@ -18,7 +18,8 @@ test('the speaking partner and synthesis use the same identity', async t => {
   });
   const history = [{ role: 'user', content: 'Hallo!' }];
   for (const [voice, gender] of [['Markus', 'ein Mann'], ['Amelie', 'eine Frau']]) {
-    const { text } = await (await call('reply', { exerciseId: 'demo', history, voice })).json();
+    const { text } = await (await call('reply', { exerciseId: 'demo', history, voice, language: 'uk' })).json();
+    assert.match(payloads.at(-1).messages[0].content, /auf Ukrainisch/);
     assert.ok(payloads.at(-1).messages[0].content.includes(`Du heißt ${voice} und bist ${gender}`));
     await call('speech', { text, voice });
     assert.equal(payloads.at(-1).voice, partnerVoices.get(voice));
@@ -31,13 +32,16 @@ test('translation selects the requested language and rejects invalid input', asy
   const call = (language, text) => service(new Request('https://example.test', {
     method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ language, text }),
   }), '/api/speaking/translate');
+  const targets = [[/Russian/, 'Добрый день!'], [/Ukrainian/, 'Добрий день!']];
   t.mock.method(globalThis, 'fetch', async (_, options) => {
     const { messages } = JSON.parse(options.body);
-    assert.match(messages[0].content, /Russian/);
+    const [target, content] = targets.shift();
+    assert.match(messages[0].content, target);
     assert.equal(messages[1].content, 'Guten Tag!');
-    return Response.json({ choices: [{ message: { content: 'Добрый день!' } }] });
+    return Response.json({ choices: [{ message: { content } }] });
   });
   assert.deepEqual(await (await call('ru', 'Guten Tag!')).json(), { text: 'Добрый день!' });
+  assert.deepEqual(await (await call('uk', 'Guten Tag!')).json(), { text: 'Добрий день!' });
   await assert.rejects(call('de', 'Guten Tag!'), { status: 400 });
   await assert.rejects(call('en', ' '), { status: 400 });
 });

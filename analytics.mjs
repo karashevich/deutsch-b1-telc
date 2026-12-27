@@ -1,6 +1,7 @@
 const id = 'G-TJ0082RTBK';
 const key = 'b1exam.analytics.v1';
 const labels = {
+  uk: ['Дозволити Google Analytics використовувати файли cookie для статистики відвідувань розділів? Вибір можна змінити в налаштуваннях.', 'Дозволити', 'Відмовитися', 'Вимкнути', 'Політика Google'],
   ru: ['Разрешить Google Analytics использовать cookies для статистики посещений разделов? Выбор можно изменить в настройках.', 'Разрешить', 'Отказаться', 'Отключить', 'Политика Google'],
   de: ['Darf Google Analytics Cookies nutzen, um Besuche der einzelnen Bereiche zu zählen? Du kannst deine Wahl in den Einstellungen ändern.', 'Zulassen', 'Ablehnen', 'Deaktivieren', 'Google-Datenschutz'],
   en: ['Allow Google Analytics to use cookies to measure visits to each section? You can change your choice in Settings.', 'Allow', 'Decline', 'Disable', 'Google privacy policy'],

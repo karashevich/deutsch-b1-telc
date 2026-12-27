@@ -134,3 +134,17 @@ test('invalid model output uses the fallback without disclosing the upstream bod
   });
   assert.equal((await result.json()).attempts, 2);
 });
+
+test('Ukrainian writing review requests and accepts advice in Ukrainian', async () => {
+  const request = new Request('http://localhost', {
+    method: 'POST', headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ id: 'schreiben-01', draft: line, language: 'uk' }),
+  });
+  const review = sample();
+  review.paragraphs[0].advice = 'Потрібен знахідний відмінок.';
+  const result = await reviewWriting(request, { chatModel: 'test', openRouter: async (_, payload) => {
+    assert.match(payload.messages[0].content, /in Ukrainian/);
+    return Response.json({ choices: [{ message: { content: JSON.stringify(review) } }] });
+  } });
+  assert.equal((await result.json()).paragraphs[0].advice, review.paragraphs[0].advice);
+});

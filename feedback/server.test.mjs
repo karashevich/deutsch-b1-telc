@@ -15,7 +15,7 @@ function request(data = {}, source = origin) {
 
 test('guest delivery uses the configured group, an exercise link and only explicit fields', async () => {
   let payload;
-  const response = await feedback(request({ chat_id: 'other', draft: 'private', email: 'a@example.org' }),
+  const response = await feedback(request({ language: 'uk', chat_id: 'other', draft: 'private', email: 'a@example.org' }),
     env, 'guest', async (_, options) => {
       payload = JSON.parse(options.body);
       return Response.json({ ok: true, result: { private: true } });
@@ -23,6 +23,7 @@ test('guest delivery uses the configured group, an exercise link and only explic
   assert.deepEqual(await response.json(), { ok: true });
   assert.equal(payload.chat_id, '-123');
   assert.ok(payload.text.includes(origin + '/?exercise=3#lesen'));
+  assert.match(payload.text, /UK · Android/);
   assert.match(payload.text, /Вопрос №2/);
   assert.match(payload.text, /a@example.org/);
   assert.doesNotMatch(payload.text, /private|test-token/);
@@ -94,8 +95,8 @@ test('guest transcription only forwards supported languages and bounded audio to
   assert.equal((await feedback(audio('en'), {}, 'guest')).status, 503);
   assert.equal((await feedback(audio('xx'), config, 'guest')).status, 400);
   assert.equal((await feedback(audio('ru', 2000001), config, 'large')).status, 413);
-  for (const language of ['ru', 'de', 'en']) {
-    const response = await feedback(audio(language), config, 'guest', (target, options) => {
+  for (const language of ['ru', 'de', 'en', 'uk']) {
+    const response = await feedback(audio(language), config, language === 'uk' ? 'guest-uk' : 'guest', (target, options) => {
       assert.equal(target, config.FEEDBACK_STT_URL + '/' + language);
       assert.equal(options.body.length, 50);
       return Response.json({ text: ' Test ', private: true });

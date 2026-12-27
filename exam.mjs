@@ -28,7 +28,7 @@ export function advance(run, now) {
 }
 
 export function mountExam(app, { listeningExams, translation, language, escape, t, storageKey: prefix, signedIn, openProfile, modelError, requestReview, renderFeedback }) {
-  const tr = (ru, de, en) => ({ru, de, en})[language];
+  const tr = (ru, de, en, uk) => ({ ru, de, en, uk })[language];
   const controller = new AbortController();
   const { signal } = controller;
   let run, selected, storageKey, exam, listening, letter;
@@ -48,8 +48,8 @@ export function mountExam(app, { listeningExams, translation, language, escape, 
   choose(Number.isInteger(last) && exams[last - 1] ? last : 1);
   const numberLabel = n => String(n).padStart(2, '0');
   const picker = () => `<div class="exam-picker">
-    <strong>${tr('Вариант','Variante','Variant')}</strong>
-    <div role="group" aria-label="${tr('Вариант','Variante','Variant')}">
+    <strong>${tr('Вариант','Variante','Variant', 'Варіант')}</strong>
+    <div role="group" aria-label="${tr('Вариант','Variante','Variant', 'Варіант')}">
       ${exams.map((_,i) => {
         const n = i + 1;
         const done = (selected === n ? run : read(n))?.stage === 3;
@@ -67,24 +67,24 @@ export function mountExam(app, { listeningExams, translation, language, escape, 
     `<button type="button" class="${style}" data-exam="${action}">${label}</button>`;
   const line = (label, value) => `<div class="exam-line"><strong>${label}</strong><b>${value}</b></div>`;
   const stages = ['Lesen + Sprachbausteine', 'Hören', 'Schreiben'];
-  const title = tr('Письменный экзамен', 'Schriftliche Prüfung', 'Written exam');
-  const threshold = tr('Порог письменной части', 'Bestehensgrenze (schriftlich)', 'Written pass mark') + ' · 135 / 225';
-  const reset = tr('Начать заново','Neu starten','Restart');
-  const finish = tr('Сдать работу','Prüfung abgeben','Submit exam');
-  const audioRetry = tr('Продолжить аудио','Audio fortsetzen','Resume audio');
+  const title = tr('Письменный экзамен', 'Schriftliche Prüfung', 'Written exam', 'Письмовий іспит');
+  const threshold = tr('Порог письменной части', 'Bestehensgrenze (schriftlich)', 'Written pass mark', 'Прохідний бал письмової частини') + ' · 135 / 225';
+  const reset = tr('Начать заново','Neu starten','Restart', 'Почати спочатку');
+  const finish = tr('Сдать работу','Prüfung abgeben','Submit exam', 'Здати роботу');
+  const audioRetry = tr('Продолжить аудио','Audio fortsetzen','Resume audio', 'Продовжити відтворення');
   const privacy = t('reviewPrivacy');
   const intro = () => `<small>telc Deutsch B1</small><h1>${title}</h1>${picker()}
     <p>${tr('Три блока без перерывов. Таймер не останавливается при смене режима. Вернуться в завершённый блок нельзя.',
       'Drei Blöcke ohne Pause. Die Zeit läuft auch beim Moduswechsel weiter. Abgeschlossene Blöcke bleiben gesperrt.',
-      'Three blocks without breaks. The timer keeps running when you change modes. Completed blocks stay locked.')}</p>
-    <section class="sheet">${stages.map((name,i) => line('0' + (i+1) + '　' + name, durations[i] + ' ' + tr('мин','Min.','min'))).join('')}
+      'Three blocks without breaks. The timer keeps running when you change modes. Completed blocks stay locked.', 'Три блоки без перерв. Таймер не зупиняється під час зміни режиму. Повернутися до завершеного блоку неможливо.')}</p>
+    <section class="sheet">${stages.map((name,i) => line('0' + (i+1) + '　' + name, durations[i] + ' ' + tr('мин','Min.','min', 'хв'))).join('')}
     <p>${threshold}</p></section>
     <p>${tr('Включи звук. Записи запускаются автоматически, затем можно проверить ответы до конца блока.',
       'Ton einschalten. Die Aufnahmen starten automatisch. Danach kannst du deine Antworten bis zum Blockende prüfen.',
-      'Turn on sound. Audio starts automatically. Afterwards you can check your answers until the block ends.')}</p>
+      'Turn on sound. Audio starts automatically. Afterwards you can check your answers until the block ends.', 'Увімкни звук. Записи запускаються автоматично. Після прослуховування можна перевірити відповіді до кінця блоку.')}</p>
     <small>${t('reviewEstimate')} · ${signedIn ? '' : t('reviewLogin')} ${privacy}</small>
     <div class="exam-actions">
-      ${listening ? button('start',tr('Начать','Starten','Start'),'primary exam-start') : t('loadError')}
+      ${listening ? button('start',tr('Начать','Starten','Start', 'Почати'),'primary exam-start') : t('loadError')}
       ${signedIn ? '' : button('login',t('login'))}
     </div>`;
 
@@ -127,8 +127,8 @@ export function mountExam(app, { listeningExams, translation, language, escape, 
   }
 
   const formatted = value => new Intl.NumberFormat(language).format(value);
-  const display = key => ({true:'Richtig',false:'Falsch',x:tr('X · Нет подходящего объявления','X · Keine passende Anzeige','X · No matching ad')})[key]
-    ?? key?.toUpperCase() ?? tr('Нет ответа','Keine Antwort','No answer');
+  const display = key => ({true:'Richtig',false:'Falsch',x:tr('X · Нет подходящего объявления','X · Keine passende Anzeige','X · No matching ad', 'X · Немає відповідного оголошення')})[key]
+    ?? key?.toUpperCase() ?? tr('Нет ответа','Keine Antwort','No answer', 'Немає відповіді');
 
   function reviewRow({number, key, correct}, weight) {
     const chosen = run.answers[number];
@@ -143,10 +143,10 @@ export function mountExam(app, { listeningExams, translation, language, escape, 
     return `<article class="exam-solution" data-correct="${correct}">
       <div class="exam-line"><b>№ ${number}</b>${correct ? '✓' : `<b class="exam-loss">−${formatted(weight)}</b>`}</div>
       <p lang="de">${context}</p>
-      ${correct ? '' : `<p>${tr('Твой ответ','Deine Antwort','Your answer')} · <mark>${option(chosen)}</mark></p>`}
-      <p>${tr('Верно','Lösung','Correct')} · <ins>${option(key)}</ins></p>
+      ${correct ? '' : `<p>${tr('Твой ответ','Deine Antwort','Your answer', 'Твоя відповідь')} · <mark>${option(chosen)}</mark></p>`}
+      <p>${tr('Верно','Lösung','Correct', 'Правильно')} · <ins>${option(key)}</ins></p>
       ${quote ? `<blockquote lang="de">„${escape(quote)}“</blockquote>` : ''}
-      <div class="exam-reason"><strong>${tr('Почему','Warum','Why')}</strong>
+      <div class="exam-reason"><strong>${tr('Почему','Warum','Why', 'Чому')}</strong>
         <div lang="${number <= 40 && language === 'en' ? 'de' : language}">${escape(why)}${number <= 40 && language === 'en' ? translation(why) : ''}</div></div>
     </article>`;
   }
@@ -157,13 +157,13 @@ export function mountExam(app, { listeningExams, translation, language, escape, 
     const writingScore = run.draft.trim() ? run.review?.total ?? run.manual : 0;
     const total = subtotal + writingScore;
     const missed = parts.flatMap(part => part.rows).filter(row => !row.correct).length;
-    return `<h1>${tr('Результаты','Ergebnis','Results')} · ${numberLabel(selected)}</h1>${picker()}
+    return `<h1>${tr('Результаты','Ergebnis','Results', 'Результати')} · ${numberLabel(selected)}</h1>${picker()}
       <section class="sheet exam-results">${writingScore == null
-        ? line(tr('Без письма','Ohne Schreiben','Excluding writing'),formatted(subtotal) + ' / 180')
-        : line(total >= 135 ? tr('Порог достигнут','Bestanden','Passed') : tr('Ниже порога','Nicht bestanden','Below pass mark'), formatted(total) + ' / 225')}
+        ? line(tr('Без письма','Ohne Schreiben','Excluding writing', 'Без письма'),formatted(subtotal) + ' / 180')
+        : line(total >= 135 ? tr('Порог достигнут','Bestanden','Passed', 'Прохідний бал набрано') : tr('Ниже порога','Nicht bestanden','Below pass mark', 'Нижче прохідного бала'), formatted(total) + ' / 225')}
       <p>${threshold}</p>
       <label class="exam-filter"><input type="checkbox" data-errors-only ${missed ? 'checked' : ''}>
-        ${tr('Только ошибки и пропуски','Nur Fehler und Lücken','Only mistakes and blanks')} · ${missed}</label>
+        ${tr('Только ошибки и пропуски','Nur Fehler und Lücken','Only mistakes and blanks', 'Лише помилки й пропуски')} · ${missed}</label>
       ${[[0,3],[3,5],[5,8]].map(([from,to],i) => {
         const group = parts.slice(from,to);
         return line(names[i],formatted(group.reduce((sum,p) => sum+p.score,0))+' / '+[75,30,75][i]) +
@@ -171,13 +171,13 @@ export function mountExam(app, { listeningExams, translation, language, escape, 
             const index = from + j;
             return `<details class="exam-part" data-perfect="${score === max}">
               <summary>Teil ${j+1} · ${formatted(score)} / ${max}</summary>
-              ${index === 1 ? `<details><summary>${tr('Прочитать статью','Artikel lesen','Read article')}</summary><p class="exam-text" lang="de">${escape(exam.article)}</p></details>` : ''}
+              ${index === 1 ? `<details><summary>${tr('Прочитать статью','Artikel lesen','Read article', 'Прочитати статтю')}</summary><p class="exam-text" lang="de">${escape(exam.article)}</p></details>` : ''}
               ${index >= 5 ? `<audio controls preload="none" src="./data/listening/${listening.id}-part-${index-4}.webm"></audio>` : ''}
               ${rows.map(row => reviewRow(row, weights[index])).join('')}</details>`;
           }).join('');
       }).join('')}
       ${line('Schreiben', (writingScore ?? '—') + ' / 45')}</section>
-      ${run.draft.trim() ? `<section class="sheet"><details><summary>${tr('Задание','Aufgabe','Writing prompt')}</summary>
+      ${run.draft.trim() ? `<section class="sheet"><details><summary>${tr('Задание','Aufgabe','Writing prompt', 'Завдання')}</summary>
       <p class="exam-text" lang="de">${escape(letter.incoming)}</p>
       <ol lang="de">${letter.points.map(p => `<li>${escape(p.question)}</li>`).join('')}</ol></details>
       ${run.review?.paragraphs.length ? '' : `<h2>${t('reviewOriginal')}</h2><p class="exam-text" data-private>${escape(run.draft)}</p>`}
@@ -185,8 +185,8 @@ export function mountExam(app, { listeningExams, translation, language, escape, 
       ${run.review?.paragraphs.length ? '' : `<p role="status" data-review-status>${signedIn ? '' : t('reviewLogin')}</p>
         ${signedIn ? button('review',t('reviewLetter'),'primary') : button('login',t('login'),'primary')}
         ${run.review ? '' : (signedIn ? button('score',t('scoreOnly')) : '') + `
-        <label>${tr('Оценка вручную','Manuelle Bewertung','Manual score')}
-        <select data-manual><option value="">—</option>${Array.from({length:16},(_,i) => `<option ${run.manual === i*3 ? 'selected':''}>${i*3}</option>`).join('')}</select> / 45</label>`}`}</section>` : `<p class="exam-missed">${tr('Письмо не написано','Keine E-Mail geschrieben','No email submitted')} · −45</p>`}
+        <label>${tr('Оценка вручную','Manuelle Bewertung','Manual score', 'Оцінити вручну')}
+        <select data-manual><option value="">—</option>${Array.from({length:16},(_,i) => `<option ${run.manual === i*3 ? 'selected':''}>${i*3}</option>`).join('')}</select> / 45</label>`}`}</section>` : `<p class="exam-missed">${tr('Письмо не написано','Keine E-Mail geschrieben','No email submitted', 'Листа не написано')} · −45</p>`}
       ${button('reset',reset)}`;
   }
 
@@ -261,7 +261,7 @@ export function mountExam(app, { listeningExams, translation, language, escape, 
       const last = stage === 0 ? 4 : 7;
       const nav = pages.slice(first,last+1).map((name,i) => button(first+i,name,first+i === page ? 'primary':'secondary')).join('');
       body = `<div class="exam-clock"><strong>${numberLabel(selected)} · ${stages[stage]}</strong><time role="timer"></time></div>
-        ${stage === 1 && !playing ? '<p>' + tr('Запись завершена. Проверь ответы или переходи к письму.', 'Die Aufnahme ist zu Ende. Prüfe deine Antworten oder gehe zum Schreiben weiter.', 'Audio finished. Check your answers or continue to writing.') + '</p>' : ''}
+        ${stage === 1 && !playing ? '<p>' + tr('Запись завершена. Проверь ответы или переходи к письму.', 'Die Aufnahme ist zu Ende. Prüfe deine Antworten oder gehe zum Schreiben weiter.', 'Audio finished. Check your answers or continue to writing.', 'Запис завершився. Перевір відповіді або переходь до письма.') + '</p>' : ''}
         ${stage === 2 ? '' : playing ? `<h2>♪ ${pages[page]}</h2>${button('audio',audioRetry)}` : `<nav>${nav}</nav>`}
         <section class="sheet" lang="de">${stage === 2 ? writing() : content(page)}</section>
         <footer>${button('reset',reset)}
@@ -315,10 +315,10 @@ export function mountExam(app, { listeningExams, translation, language, escape, 
     if (action === 'start') {
       run = { stage:0, page:0, end:Date.now()+durations[0]*60000, answers:{}, draft:'', track:0, offset:0 };
     } else if (action === 'reset') {
-      if (!confirm(tr('Удалить ответы этой попытки?', 'Antworten dieses Versuchs löschen?', 'Delete this attempt?'))) return;
+      if (!confirm(tr('Удалить ответы этой попытки?', 'Antworten dieses Versuchs löschen?', 'Delete this attempt?', 'Видалити відповіді цієї спроби?'))) return;
       run = null;
     } else if (action === 'next') {
-      if (!confirm(tr('Завершить блок? Вернуться к нему будет нельзя.', 'Block abschließen? Eine Rückkehr ist nicht möglich.', 'Finish this block? You cannot return to it.')) || tick()) return;
+      if (!confirm(tr('Завершить блок? Вернуться к нему будет нельзя.', 'Block abschließen? Eine Rückkehr ist nicht möglich.', 'Finish this block? You cannot return to it.', 'Завершити блок? Повернутися до нього буде неможливо.')) || tick()) return;
       run.end = Date.now();
       return tick();
     } else run.page = Number(action);

@@ -93,6 +93,11 @@
             "statement": "The man grows vegetables with other residents of his building.",
             "quote": "We grow vegetables there together.",
             "explanation": "The residents share the planter boxes."
+          },
+          "uk": {
+            "statement": "Чоловік вирощує овочі разом з іншими мешканцями будинку.",
+            "quote": "Там ми разом вирощуємо овочі.",
+            "explanation": "Мешканці спільно користуються ящиками для вирощування овочів."
           }
         },
         "42": {
@@ -106,6 +111,11 @@
             "statement": "The woman still picks up litter every weekend.",
             "quote": "I don't have time for that.",
             "explanation": "She hasn't had time since her daughter was born."
+          },
+          "uk": {
+            "statement": "Жінка досі кожних вихідних збирає сміття.",
+            "quote": "Мені на це бракує часу.",
+            "explanation": "Після народження доньки вона вже не встигає збирати сміття."
           }
         },
         "43": {
@@ -119,6 +129,11 @@
             "statement": "The man buys second-hand shoes too.",
             "quote": "I always buy those new.",
             "explanation": "He specifically says shoes are the exception."
+          },
+          "uk": {
+            "statement": "Чоловік купує зокрема й уживане взуття.",
+            "quote": "Його я завжди купую новим.",
+            "explanation": "Він окремо зазначає, що для взуття робить виняток."
           }
         },
         "44": {
@@ -132,6 +147,11 @@
             "statement": "The woman makes new things out of old clothes.",
             "quote": "I make bags out of old shirts.",
             "explanation": "She sews bags from shirts."
+          },
+          "uk": {
+            "statement": "Жінка робить нові речі зі старого одягу.",
+            "quote": "Зі старих сорочок я роблю сумки.",
+            "explanation": "Вона шиє сумки із сорочок."
           }
         },
         "45": {
@@ -145,6 +165,11 @@
             "statement": "The man is going on holiday by train this summer.",
             "quote": "We're taking the car again this summer.",
             "explanation": "He would like to travel by train but is taking the car."
+          },
+          "uk": {
+            "statement": "Цього літа чоловік поїде у відпустку потягом.",
+            "quote": "Цього літа ми знову поїдемо машиною.",
+            "explanation": "Він хотів би подорожувати потягом, але поїде машиною."
           }
         }
       },
@@ -311,6 +336,11 @@
             "statement": "Customers wanted more time to shop.",
             "quote": "So a few customers asked us to extend our opening hours.",
             "explanation": "People with jobs wanted to be able to shop later too."
+          },
+          "uk": {
+            "statement": "Покупці хотіли мати більше часу на покупки.",
+            "quote": "Тому кілька покупців попросили нас подовжити години роботи.",
+            "explanation": "Люди, які працюють, хотіли мати змогу робити покупки й пізніше."
           }
         },
         "47": {
@@ -324,6 +354,11 @@
             "statement": "The Saturday market will be discontinued.",
             "quote": "Everything will stay the same on Saturdays.",
             "explanation": "The night market is in addition to the weekly market."
+          },
+          "uk": {
+            "statement": "Суботнього ринку більше не буде.",
+            "quote": "По суботах усе залишиться як раніше.",
+            "explanation": "Нічний ринок доповнює щотижневий суботній ринок."
           }
         },
         "48": {
@@ -337,6 +372,11 @@
             "statement": "Sales start at 6 pm.",
             "quote": "That's why we start as early as five.",
             "explanation": "Opening time was brought forward to 5 pm."
+          },
+          "uk": {
+            "statement": "Торгівля починається о 18 годині.",
+            "quote": "Тому ми починаємо вже о п’ятій.",
+            "explanation": "Відкриття перенесли на 17 годину."
           }
         },
         "49": {
@@ -350,6 +390,11 @@
             "statement": "The night market takes place at the harbour.",
             "quote": "We're moving to the car park by the harbour for the evening.",
             "explanation": "A market in the church square would be too noisy for residents."
+          },
+          "uk": {
+            "statement": "Нічний ринок відбувається в порту.",
+            "quote": "На вечір ми перебираємося на стоянку біля порту.",
+            "explanation": "На площі перед церквою шум заважав би місцевим жителям."
           }
         },
         "50": {
@@ -363,6 +408,11 @@
             "statement": "Handmade items are also on sale.",
             "quote": "Some artists also sell their work.",
             "explanation": "The artists bring their own pottery."
+          },
+          "uk": {
+            "statement": "У продажу є й вироби ручної роботи.",
+            "quote": "Кілька майстрів теж продають свої роботи.",
+            "explanation": "Майстри привозять власну кераміку."
           }
         },
         "51": {
@@ -376,6 +426,11 @@
             "statement": "Ms Vogt recommends bringing a picnic blanket.",
             "quote": "It's best to bring a blanket.",
             "explanation": "There isn't enough seating yet."
+          },
+          "uk": {
+            "statement": "Пані Фогт радить узяти плед для пікніка.",
+            "quote": "Найкраще візьміть із собою плед.",
+            "explanation": "Місць для сидіння поки бракує."
           }
         },
         "52": {
@@ -389,6 +444,11 @@
             "statement": "Children can ride ponies.",
             "quote": "Unfortunately, we had to cancel the planned pony rides.",
             "explanation": "The rides have been cancelled."
+          },
+          "uk": {
+            "statement": "Діти зможуть покататися на поні.",
+            "quote": "На жаль, заплановане катання на поні довелося скасувати.",
+            "explanation": "Катання на поні скасували."
           }
         },
         "53": {
@@ -402,6 +462,11 @@
             "statement": "You can get off the bus right outside the market.",
             "quote": "It's another five minutes on foot from there.",
             "explanation": "You have to walk a short distance from the bridge."
+          },
+          "uk": {
+            "statement": "З автобуса можна вийти прямо перед ринком.",
+            "quote": "Звідти ще п’ять хвилин пішки.",
+            "explanation": "Від мосту треба трохи пройти пішки."
           }
         },
         "54": {
@@ -415,6 +480,11 @@
             "statement": "The market can take place even when it rains.",
             "quote": "In bad weather we can use the old fish market hall.",
             "explanation": "The hall provides shelter."
+          },
+          "uk": {
+            "statement": "Ринок може працювати й у дощ.",
+            "quote": "За поганої погоди нам дозволяють перейти до старого рибного павільйону.",
+            "explanation": "У павільйоні можна сховатися від дощу."
           }
         },
         "55": {
@@ -428,6 +498,11 @@
             "statement": "The dates for next spring have already been set.",
             "quote": "It's still an open question whether we'll continue in the spring.",
             "explanation": "The future of the market is still uncertain."
+          },
+          "uk": {
+            "statement": "Дати на наступну весну вже визначено.",
+            "quote": "Чи продовжимо ми навесні, поки невідомо.",
+            "explanation": "Поки незрозуміло, чи продовжить ринок роботу."
           }
         }
       }
@@ -543,6 +618,11 @@
             "statement": "Cyclists can use the bridge sooner than drivers.",
             "quote": "Bicycles will be allowed back on the bridge from this evening.",
             "explanation": "Drivers have to wait until Monday."
+          },
+          "uk": {
+            "statement": "Велосипедистам відкриють проїзд мостом раніше, ніж автомобілістам.",
+            "quote": "Від сьогоднішнього вечора мостом знову можна їздити велосипедом.",
+            "explanation": "Автомобілістам доведеться чекати до понеділка."
           }
         },
         "57": {
@@ -556,6 +636,11 @@
             "statement": "You should board at the back for Erfurt.",
             "quote": "Only the front carriages continue to Erfurt.",
             "explanation": "Only the front part of the train reaches Erfurt."
+          },
+          "uk": {
+            "statement": "Якщо ви їдете до Ерфурта, сідайте в задні вагони.",
+            "quote": "Далі до Ерфурта прямують лише передні вагони.",
+            "explanation": "До Ерфурта прибуде лише передня частина потяга."
           }
         },
         "58": {
@@ -569,6 +654,11 @@
             "statement": "The man wants to pay for both of them.",
             "quote": "It's my treat today.",
             "explanation": "He offers to pay as a way of saying thank you."
+          },
+          "uk": {
+            "statement": "Чоловік хоче заплатити за двох.",
+            "quote": "Сьогодні я тебе пригощаю.",
+            "explanation": "Так він дякує співрозмовниці за допомогу."
           }
         },
         "59": {
@@ -582,6 +672,11 @@
             "statement": "The final starts at 3 pm.",
             "quote": "We'll start at half past three instead of three.",
             "explanation": "The German expression “halb vier” means half past three."
+          },
+          "uk": {
+            "statement": "Фінальний матч починається о 15 годині.",
+            "quote": "Ми почнемо о пів на четверту замість третьої.",
+            "explanation": "Німецьке «halb vier» означає пів на четверту, тобто 15 годин 30 хвилин."
           }
         },
         "60": {
@@ -595,6 +690,11 @@
             "statement": "The music school suggests a different lesson time.",
             "quote": "We can offer you Friday at four instead.",
             "explanation": "The missed lesson can be made up on Friday."
+          },
+          "uk": {
+            "statement": "Музична школа пропонує інший час заняття.",
+            "quote": "Натомість пропонуємо вам п’ятницю о четвертій.",
+            "explanation": "Пропущене заняття можна буде провести в п’ятницю."
           }
         }
       }

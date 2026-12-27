@@ -93,6 +93,11 @@
             "statement": "The woman practices listening daily.",
             "quote": "I listen to French news every morning.",
             "explanation": "She listens every morning."
+          },
+          "uk": {
+            "statement": "Жінка щодня тренує розуміння мовлення на слух.",
+            "quote": "Щоранку я слухаю новини французькою.",
+            "explanation": "Вона слухає новини щодня."
           }
         },
         "42": {
@@ -106,6 +111,11 @@
             "statement": "The man uses his phone to learn vocabulary.",
             "quote": "I write new words on small cards again.",
             "explanation": "He went back to paper cards."
+          },
+          "uk": {
+            "statement": "Чоловік вивчає слова за допомогою телефона.",
+            "quote": "Я знову пишу нові слова на маленьких картках.",
+            "explanation": "Він повернувся до паперових карток."
           }
         },
         "43": {
@@ -119,6 +129,11 @@
             "statement": "Both women benefit from the meetings.",
             "quote": "We speak German for half an hour, then Spanish.",
             "explanation": "Each gets to practice her foreign language."
+          },
+          "uk": {
+            "statement": "Зустрічі корисні обом жінкам.",
+            "quote": "Пів години ми говоримо німецькою, потім іспанською.",
+            "explanation": "Кожна практикує іноземну мову, яку вивчає."
           }
         },
         "44": {
@@ -132,6 +147,11 @@
             "statement": "The man particularly enjoys studying in the evening.",
             "quote": "I prefer practicing before breakfast.",
             "explanation": "He is often tired in the evening."
+          },
+          "uk": {
+            "statement": "Чоловікові особливо подобається вчитися ввечері.",
+            "quote": "Найбільше я люблю займатися до сніданку.",
+            "explanation": "Увечері він часто втомлюється."
           }
         },
         "45": {
@@ -145,6 +165,11 @@
             "statement": "The woman wants immediate corrections.",
             "quote": "My new teacher lets me finish first.",
             "explanation": "She prefers speaking without interruptions."
+          },
+          "uk": {
+            "statement": "Жінка хоче, щоб її одразу виправляли.",
+            "quote": "Нова вчителька спершу дає мені договорити.",
+            "explanation": "Їй подобається говорити, коли її не перебивають."
           }
         }
       },
@@ -311,6 +336,11 @@
             "statement": "Mr Lenz spent his childhood in the Alps.",
             "quote": "I come from the North Sea coast.",
             "explanation": "He grew up by the sea."
+          },
+          "uk": {
+            "statement": "Пан Ленц провів дитинство в Альпах.",
+            "quote": "Я родом з узбережжя Північного моря.",
+            "explanation": "Він виріс на узбережжі."
           }
         },
         "47": {
@@ -324,6 +354,11 @@
             "statement": "His first trip to the mountains was a class trip.",
             "quote": "Our class went hiking for a week.",
             "explanation": "He went with his class."
+          },
+          "uk": {
+            "statement": "Уперше він поїхав у гори з класом.",
+            "quote": "Наш клас вирушив у тижневий похід.",
+            "explanation": "Він ходив у похід із класом."
           }
         },
         "48": {
@@ -337,6 +372,11 @@
             "statement": "He thought of leading hikes while working in sales.",
             "quote": "I would prefer to accompany people myself.",
             "explanation": "Customers’ questions inspired him."
+          },
+          "uk": {
+            "statement": "Ідея водити групи виникла в нього під час роботи продавцем.",
+            "quote": "Я б краще сам супроводжував людей.",
+            "explanation": "Його надихнули запитання покупців."
           }
         },
         "49": {
@@ -350,6 +390,11 @@
             "statement": "Mr Lenz takes up to fifteen guests.",
             "quote": "Eight is my limit.",
             "explanation": "Fifteen is his colleague’s limit."
+          },
+          "uk": {
+            "statement": "Пан Ленц бере до п’ятнадцяти гостей.",
+            "quote": "У мене щонайбільше вісім.",
+            "explanation": "П’ятнадцять бере його колега."
           }
         },
         "50": {
@@ -363,6 +408,11 @@
             "statement": "There is a hike for less experienced walkers.",
             "quote": "For the short circuit you only need to be able to walk for an hour.",
             "explanation": "The short route requires little stamina."
+          },
+          "uk": {
+            "statement": "Є маршрут для менш досвідчених туристів.",
+            "quote": "Для короткого маршруту досить мати змогу йти годину.",
+            "explanation": "Короткий маршрут не вимагає великої витривалості."
           }
         },
         "51": {
@@ -376,6 +426,11 @@
             "statement": "Everyone must bring their own food.",
             "quote": "The group gets food from me.",
             "explanation": "The guide provides food."
+          },
+          "uk": {
+            "statement": "Кожен має принести власну їжу.",
+            "quote": "Їжею групу забезпечую я.",
+            "explanation": "Їжу надає провідник."
           }
         },
         "52": {
@@ -389,6 +444,11 @@
             "statement": "You can rent shoes near the office.",
             "quote": "A shop next to our office rents hiking boots.",
             "explanation": "The shop next door offers rentals."
+          },
+          "uk": {
+            "statement": "Біля офісу можна взяти взуття напрокат.",
+            "quote": "Поруч з офісом магазин здає напрокат туристичні черевики.",
+            "explanation": "Прокат розташований у сусідньому магазині."
           }
         },
         "53": {
@@ -402,6 +462,11 @@
             "statement": "Even light rain postpones the hike.",
             "quote": "We move the hike to another day.",
             "explanation": "This happens for thunderstorms, not ordinary rain."
+          },
+          "uk": {
+            "statement": "Навіть за невеликого дощу похід переносять.",
+            "quote": "Ми переносимо похід на інший день.",
+            "explanation": "Переносять через грозу, а не через звичайний дощ."
           }
         },
         "54": {
@@ -415,6 +480,11 @@
             "statement": "There are special dates for dog owners.",
             "quote": "Once a month there is a hike for people with dogs.",
             "explanation": "Dogs are welcome once a month."
+          },
+          "uk": {
+            "statement": "Для власників собак є спеціальні дати.",
+            "quote": "Раз на місяць відбувається похід для людей із собаками.",
+            "explanation": "Із собаками можна приходити раз на місяць."
           }
         },
         "55": {
@@ -428,6 +498,11 @@
             "statement": "The printed calendar is already available.",
             "quote": "The printed edition will come out next week.",
             "explanation": "Only online dates are available so far."
+          },
+          "uk": {
+            "statement": "Друкований календар уже доступний.",
+            "quote": "Друковане видання з’явиться лише наступного тижня.",
+            "explanation": "Поки дати є лише в інтернеті."
           }
         }
       }
@@ -543,6 +618,11 @@
             "statement": "The guests choose indoor seating.",
             "quote": "There is a free table here by the window.",
             "explanation": "They accept the window table."
+          },
+          "uk": {
+            "statement": "Гості вибирають місце всередині кафе.",
+            "quote": "Тут біля вікна ще є вільний столик.",
+            "explanation": "Вони погоджуються на столик біля вікна."
           }
         },
         "57": {
@@ -556,6 +636,11 @@
             "statement": "The tour starts at the ticket counter.",
             "quote": "In the courtyard by the fountain.",
             "explanation": "Today they meet outside in the courtyard."
+          },
+          "uk": {
+            "statement": "Екскурсія починається біля каси.",
+            "quote": "У внутрішньому дворі біля фонтана.",
+            "explanation": "Сьогодні зустріч у дворі."
           }
         },
         "58": {
@@ -569,6 +654,11 @@
             "statement": "You can take the express without a surcharge.",
             "quote": "You do not need to pay a surcharge for this trip.",
             "explanation": "The cancellation means the surcharge is waived."
+          },
+          "uk": {
+            "statement": "Можна їхати швидким потягом без доплати.",
+            "quote": "За цю поїздку доплачувати не потрібно.",
+            "explanation": "Через скасування доплати немає."
           }
         },
         "59": {
@@ -582,6 +672,11 @@
             "statement": "You should rent a car for Saturday.",
             "quote": "You do not need to rent a car.",
             "explanation": "His brother is bringing one."
+          },
+          "uk": {
+            "statement": "На суботу треба орендувати машину.",
+            "quote": "Тобі не треба орендувати машину.",
+            "explanation": "Машину дасть брат."
           }
         },
         "60": {
@@ -595,6 +690,11 @@
             "statement": "Children can still register.",
             "quote": "Children can still register until Friday.",
             "explanation": "Only the adult places are full."
+          },
+          "uk": {
+            "statement": "Дітей ще можна зареєструвати.",
+            "quote": "Діти ще можуть записатися до п’ятниці.",
+            "explanation": "Закінчилися лише місця для дорослих."
           }
         }
       }

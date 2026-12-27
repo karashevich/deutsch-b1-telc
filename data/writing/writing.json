@@ -11,7 +11,8 @@
       "structure": {
         "ru": "«Hallo Jonas» и «Viele Grüße» подходят для письма другу. Во вступлении сразу ясно, что вы готовы помочь.",
         "de": "„Hallo Jonas“ und „Viele Grüße“ passen zu einem Freund. In der Einleitung sagst du gleich zu, dass du hilfst.",
-        "en": "“Hallo Jonas” and “Viele Grüße” suit a friend. The opening immediately confirms that you can help."
+        "en": "“Hallo Jonas” and “Viele Grüße” suit a friend. The opening immediately confirms that you can help.",
+        "uk": "«Hallo Jonas» і «Viele Grüße» пасують до листа другові. Уже зі вступу зрозуміло, що ви готові допомогти."
       },
       "points": [
         {
@@ -20,7 +21,8 @@
           "explanations": {
             "ru": "«Ab zehn Uhr» показывает, с какого времени вы свободны. «Vorher» связывает время с вашим планом.",
             "de": "„Ab zehn Uhr“ sagt, ab wann du Zeit hast. „Vorher“ verbindet die Uhrzeit mit deinem Plan.",
-            "en": "“Ab zehn Uhr” gives your earliest time. “Vorher” links it to your other plans."
+            "en": "“Ab zehn Uhr” gives your earliest time. “Vorher” links it to your other plans.",
+            "uk": "«Ab zehn Uhr» указує, з якого часу ви вільні. «Vorher» пов’язує цей час із вашими планами."
           },
           "answerPhrases": [
             "Am Samstag",
@@ -33,7 +35,8 @@
           "explanations": {
             "ru": "«Zuerst» и «danach» показывают порядок действий. «Helfen» здесь сочетается с «zu laden».",
             "de": "„Zuerst“ und „danach“ zeigen die Reihenfolge. Zu „helfen“ passt hier der Infinitiv „zu laden“.",
-            "en": "“Zuerst” and “danach” show the order of the jobs. “Helfen” goes with “zu laden” here."
+            "en": "“Zuerst” and “danach” show the order of the jobs. “Helfen” goes with “zu laden” here.",
+            "uk": "«Zuerst» і «danach» показують послідовність дій. «Helfen» тут поєднується з «zu laden»."
           },
           "answerPhrases": [
             "die Kartons nach unten tragen",
@@ -46,7 +49,8 @@
           "explanations": {
             "ru": "«Außerdem» добавляет ещё один способ помочь. «Damit» здесь означает «с их помощью» и объясняет, зачем пригодятся перчатки.",
             "de": "„Außerdem“ fügt ein weiteres Hilfsangebot hinzu. „Damit“ bedeutet hier „mit den Handschuhen“ und erklärt, wozu sie gut sind.",
-            "en": "“Außerdem” adds another way to help. “Damit” means “with the gloves” here and explains what they are for."
+            "en": "“Außerdem” adds another way to help. “Damit” means “with the gloves” here and explains what they are for.",
+            "uk": "«Außerdem» додає ще один спосіб допомогти. «Damit» означає «з їхньою допомогою» й пояснює, навіщо потрібні рукавички."
           },
           "answerPhrases": [
             "zwei Paar Arbeitshandschuhe"
@@ -58,7 +62,8 @@
           "explanations": {
             "ru": "Вопрос «wo ich parken kann» встроен в просьбу, поэтому «kann» стоит в конце. Следующая фраза объясняет, зачем вы спрашиваете.",
             "de": "In der indirekten Frage „wo ich parken kann“ steht „kann“ am Ende. Der nächste Satz erklärt, warum du fragst.",
-            "en": "In the indirect question “wo ich parken kann”, “kann” goes at the end. The next sentence explains why you ask."
+            "en": "In the indirect question “wo ich parken kann”, “kann” goes at the end. The next sentence explains why you ask.",
+            "uk": "Запитання «wo ich parken kann» є частиною прохання, тому «kann» стоїть у кінці. Наступна фраза пояснює, навіщо ви запитуєте."
           },
           "answerPhrases": [
             "wo ich parken kann"
@@ -71,7 +76,8 @@
           "explanations": {
             "ru": "Показывает порядок действий. После Zuerst и Danach сразу ставь спрягаемый глагол: Danach helfe ich dir.",
             "de": "Zeigt die Reihenfolge. Nach Zuerst und Danach folgt direkt das finite Verb: Danach helfe ich dir.",
-            "en": "Shows the order of steps. Put the finite verb straight after Zuerst or Danach: Danach helfe ich dir."
+            "en": "Shows the order of steps. Put the finite verb straight after Zuerst or Danach: Danach helfe ich dir.",
+            "uk": "Позначає послідовність дій. Після Zuerst і Danach одразу став особову форму дієслова — Danach helfe ich dir."
           }
         },
         {
@@ -79,7 +85,8 @@
           "explanations": {
             "ru": "Дружеский косвенный вопрос о месте. В части с wo глагол уходит в конец: wo ich parken kann.",
             "de": "Eine freundliche indirekte Frage nach dem Ort. Im wo-Satz steht das Verb am Ende: wo ich parken kann.",
-            "en": "A friendly indirect question about a place. Put the verb at the end of the wo-clause: wo ich parken kann."
+            "en": "A friendly indirect question about a place. Put the verb at the end of the wo-clause: wo ich parken kann.",
+            "uk": "Дружнє непряме запитання про місце. У частині з wo дієслово стоїть у кінці — wo ich parken kann."
           }
         }
       ]
@@ -95,7 +102,8 @@
       "structure": {
         "ru": "Обращение по фамилии и «Ihre» подходят для переписки со школой. Из темы сразу ясно, что вы хотите перенести встречу.",
         "de": "Die Anrede mit Nachnamen und „Ihre“ passen zur Sprachschule. Der Betreff nennt direkt den Wunsch nach einem neuen Termin.",
-        "en": "The surname and “Ihre” suit a message to the school. The subject makes the request for a new appointment clear."
+        "en": "The surname and “Ihre” suit a message to the school. The subject makes the request for a new appointment clear.",
+        "uk": "Звертання на прізвище й «Ihre» доречні в листуванні зі школою. З теми видно, що ви хочете перенести зустріч."
       },
       "points": [
         {
@@ -104,7 +112,8 @@
           "explanations": {
             "ru": "«Leider» смягчает отказ. Второе предложение объясняет причину и уточняет, до какого времени вы заняты.",
             "de": "„Leider“ macht die Absage höflicher. Der zweite Satz nennt den Grund und sagt, wie lange du arbeiten musst.",
-            "en": "“Leider” softens the decline. The second sentence gives the reason and says how long you have to work."
+            "en": "“Leider” softens the decline. The second sentence gives the reason and says how long you have to work.",
+            "uk": "«Leider» пом’якшує відмову. Друге речення пояснює причину й уточнює, до котрої години ви зайняті."
           },
           "answerPhrases": [
             "bis 18 Uhr arbeiten"
@@ -116,7 +125,8 @@
           "explanations": {
             "ru": "Два точных варианта упрощают выбор. «Hätte» и «könnte» звучат вежливо при согласовании времени.",
             "de": "Zwei genaue Vorschläge machen die Wahl leichter. „Hätte“ und „könnte“ klingen höflich.",
-            "en": "Two specific options make it easy to choose. “Hätte” and “könnte” make the suggestions polite."
+            "en": "Two specific options make it easy to choose. “Hätte” and “könnte” make the suggestions polite.",
+            "uk": "Два конкретні варіанти полегшують вибір. «Hätte» і «könnte» звучать ввічливо під час узгодження часу."
           },
           "answerPhrases": [
             "Am Donnerstag",
@@ -130,7 +140,8 @@
           "explanations": {
             "ru": "В первом предложении вы называете курс. Во втором «nämlich» вводит объяснение, почему вам подходит вечернее время.",
             "de": "Der erste Satz nennt den Kurs. „Nämlich“ erklärt im zweiten Satz, warum der Abendkurs passt.",
-            "en": "The first sentence names the course. In the second, “nämlich” explains why the evening course suits you."
+            "en": "The first sentence names the course. In the second, “nämlich” explains why the evening course suits you.",
+            "uk": "У першому реченні ви називаєте курс. У другому «nämlich» пояснює, чому вам підходить вечірній час."
           },
           "answerPhrases": [
             "der B1-Abendkurs"
@@ -142,7 +153,8 @@
           "explanations": {
             "ru": "«Könnten Sie mir bitte sagen» подходит для вежливого вопроса. В части «welche Unterlagen …» глагол «soll» стоит в конце.",
             "de": "„Könnten Sie mir bitte sagen“ ist eine höfliche Frage. In „welche Unterlagen …“ steht „soll“ am Ende.",
-            "en": "“Könnten Sie mir bitte sagen” introduces a polite question. “Soll” goes at the end of the indirect question."
+            "en": "“Könnten Sie mir bitte sagen” introduces a polite question. “Soll” goes at the end of the indirect question.",
+            "uk": "«Könnten Sie mir bitte sagen» допомагає ввічливо запитати. У частині «welche Unterlagen …» дієслово «soll» стоїть у кінці."
           },
           "answerPhrases": [
             "welche Unterlagen ich zum Gespräch mitbringen soll"
@@ -155,7 +167,8 @@
           "explanations": {
             "ru": "Вежливо предложить удобное время. Hätte — форма Konjunktiv II от haben.",
             "de": "Ein höflicher Terminvorschlag. Hätte ist der Konjunktiv II von haben.",
-            "en": "A polite way to suggest a time. Hätte is the Konjunktiv II form of haben."
+            "en": "A polite way to suggest a time. Hätte is the Konjunktiv II form of haben.",
+            "uk": "Так можна ввічливо запропонувати зручний час. Hätte — форма Konjunktiv II від haben."
           }
         },
         {
@@ -163,7 +176,8 @@
           "explanations": {
             "ru": "Вежливо уточнить, какие документы или вещи нужны. В косвенном вопросе welche Unterlagen ich mitbringen soll глагол soll стоит в конце.",
             "de": "Eine höfliche Frage nach Unterlagen oder Dingen. In welche Unterlagen ich mitbringen soll steht soll am Ende.",
-            "en": "A polite way to ask which documents or items are needed. In welche Unterlagen ich mitbringen soll, soll goes at the end."
+            "en": "A polite way to ask which documents or items are needed. In welche Unterlagen ich mitbringen soll, soll goes at the end.",
+            "uk": "Ввічливий спосіб уточнити, які документи чи речі потрібні. У непрямому запитанні welche Unterlagen ich mitbringen soll дієслово soll стоїть у кінці."
           }
         }
       ]
@@ -179,7 +193,8 @@
       "structure": {
         "ru": "«Liebe Nora» и «Bis Samstag!» звучат естественно между подругами. Благодарность во вступлении показывает, что письмо отвечает на приглашение.",
         "de": "„Liebe Nora“ und „Bis Samstag!“ klingen unter Freundinnen natürlich. Der Dank zeigt, dass du auf die Einladung antwortest.",
-        "en": "“Liebe Nora” and “Bis Samstag!” sound natural between friends. Thanking Nora directly acknowledges the invitation."
+        "en": "“Liebe Nora” and “Bis Samstag!” sound natural between friends. Thanking Nora directly acknowledges the invitation.",
+        "uk": "«Liebe Nora» і «Bis Samstag!» звучать природно між подругами. Подяка у вступі вказує, що це відповідь на запрошення."
       },
       "points": [
         {
@@ -188,7 +203,8 @@
           "explanations": {
             "ru": "«Erst gegen 19 Uhr» даёт примерное время и показывает, что вы опоздаете. «Deshalb» связывает причину с результатом.",
             "de": "„Erst gegen 19 Uhr“ nennt eine ungefähre Zeit und zeigt, dass du später kommst. „Deshalb“ verbindet Grund und Folge.",
-            "en": "“Erst gegen 19 Uhr” gives an approximate time and makes clear that you’ll arrive later. “Deshalb” connects the reason and result."
+            "en": "“Erst gegen 19 Uhr” gives an approximate time and makes clear that you’ll arrive later. “Deshalb” connects the reason and result.",
+            "uk": "«Erst gegen 19 Uhr» указує приблизний час і попереджає про запізнення. «Deshalb» пов’язує причину з наслідком."
           },
           "answerPhrases": [
             "komme ich sehr gern",
@@ -201,7 +217,8 @@
           "explanations": {
             "ru": "«Den» отсылает к «den Nudelsalat» и связывает два предложения. Во втором предложении есть конкретная деталь подготовки.",
             "de": "„Den“ bezieht sich auf „den Nudelsalat“ und verbindet beide Sätze. Der zweite Satz nennt ein konkretes Detail.",
-            "en": "“Den” refers back to the pasta salad and connects the sentences. The second sentence adds a practical detail."
+            "en": "“Den” refers back to the pasta salad and connects the sentences. The second sentence adds a practical detail.",
+            "uk": "«Den» замінює «den Nudelsalat» і пов’язує два речення. У другому є конкретна деталь підготовки."
           },
           "answerPhrases": [
             "einen Nudelsalat"
@@ -213,7 +230,8 @@
           "explanations": {
             "ru": "«Darf ich …?» прямо спрашивает разрешение. «Würde … gern» передаёт желание Тима, пока решение за Норой.",
             "de": "„Darf ich …?“ fragt direkt nach Erlaubnis. „Würde … gern“ beschreibt Tims Wunsch, während Nora entscheidet.",
-            "en": "“Darf ich …?” asks permission directly. “Würde … gern” expresses Tim’s wish and leaves the decision to Nora."
+            "en": "“Darf ich …?” asks permission directly. “Würde … gern” expresses Tim’s wish and leaves the decision to Nora.",
+            "uk": "«Darf ich …?» — пряме запитання про дозвіл. «Würde … gern» передає бажання Тіма, а рішення залишається за Норою."
           },
           "answerPhrases": [
             "Tim mitbringen"
@@ -225,7 +243,8 @@
           "explanations": {
             "ru": "«Beim Aufräumen helfen» называет конкретную помощь, а «wenn» показывает, когда ею можно воспользоваться.",
             "de": "„Beim Aufräumen helfen“ nennt eine konkrete Hilfe. „Wenn“ sagt, wann Nora das Angebot nutzen kann.",
-            "en": "“Beim Aufräumen helfen” names a specific job. “Wenn” explains when Nora can take up the offer."
+            "en": "“Beim Aufräumen helfen” names a specific job. “Wenn” explains when Nora can take up the offer.",
+            "uk": "«Beim Aufräumen helfen» називає конкретну допомогу, а «wenn» указує, коли нею можна скористатися."
           },
           "answerPhrases": [
             "dir beim Aufräumen helfen"
@@ -238,7 +257,8 @@
           "explanations": {
             "ru": "Связывает причину с результатом. После deshalb сразу идёт bin, затем ich.",
             "de": "Verbindet einen Grund mit seiner Folge. Nach deshalb steht direkt bin, danach ich.",
-            "en": "Links a reason to its result. After deshalb comes bin, followed by ich."
+            "en": "Links a reason to its result. After deshalb comes bin, followed by ich.",
+            "uk": "Пов’язує причину з наслідком. Після deshalb одразу стоїть bin, потім ich."
           }
         },
         {
@@ -246,7 +266,8 @@
           "explanations": {
             "ru": "Дружеская просьба сообщить, если что-то произойдёт. В части с wenn глагол ставится в конец.",
             "de": "Eine freundliche Bitte um Nachricht unter einer Bedingung. Im wenn-Satz steht das Verb am Ende.",
-            "en": "A friendly way to ask someone to let you know if something happens. The verb goes at the end of the wenn-clause."
+            "en": "A friendly way to ask someone to let you know if something happens. The verb goes at the end of the wenn-clause.",
+            "uk": "Дружнє прохання повідомити, якщо щось станеться. У частині з wenn дієслово стоїть у кінці."
           }
         }
       ]
@@ -262,7 +283,8 @@
       "structure": {
         "ru": "Тема называет проблему, а вступление напоминает о звонке. Последняя фраза уточняет, что вы ждёте подтверждения по почте.",
         "de": "Betreff und Einleitung nennen das Problem und den Anruf. Am Schluss bittest du um eine Bestätigung per E-Mail.",
-        "en": "The subject names the problem and the opening refers to the call. The final line asks for confirmation by email."
+        "en": "The subject names the problem and the opening refers to the call. The final line asks for confirmation by email.",
+        "uk": "Тема називає проблему, а вступ нагадує про дзвінок. Остання фраза уточнює, що ви чекаєте на підтвердження поштою."
       },
       "points": [
         {
@@ -271,7 +293,8 @@
           "explanations": {
             "ru": "«Seit Montag» и настоящее время показывают, что проблема продолжается. Уточнение про батареи помогает понять, что именно происходит.",
             "de": "„Seit Montag“ mit Präsens zeigt, dass das Problem noch besteht. Der Satz über die Heizkörper beschreibt genauer, was passiert.",
-            "en": "“Seit Montag” with the present tense shows that the problem is ongoing. The detail about the radiators explains what happens."
+            "en": "“Seit Montag” with the present tense shows that the problem is ongoing. The detail about the radiators explains what happens.",
+            "uk": "«Seit Montag» і теперішній час показують, що проблема триває. Уточнення про батареї пояснює, що саме відбувається."
           },
           "answerPhrases": [
             "Seit Montag",
@@ -284,7 +307,8 @@
           "explanations": {
             "ru": "«Da» связывает работу дома с тем, почему отопление нужно каждый день. Второе предложение заканчивает абзац вежливой просьбой о ремонте.",
             "de": "„Da“ verbindet die Arbeit zu Hause mit dem Grund, warum die Heizung jeden Tag gebraucht wird. Der zweite Satz endet mit einer höflichen Bitte um Reparatur.",
-            "en": "“Da” connects working at home to needing the heating every day. The second sentence follows up with a polite request for a repair."
+            "en": "“Da” connects working at home to needing the heating every day. The second sentence follows up with a polite request for a repair.",
+            "uk": "«Da» пояснює, чому через роботу вдома опалення потрібне щодня. Абзац завершується ввічливим проханням про ремонт."
           },
           "answerPhrases": [
             "Da ich abends im Wohnzimmer arbeite",
@@ -297,7 +321,8 @@
           "explanations": {
             "ru": "Основное время и запасной вариант помогают согласовать визит. «Wenn das nicht passt» вводит второй вариант.",
             "de": "Ein Termin und eine Alternative erleichtern die Planung. „Wenn das nicht passt“ leitet den zweiten Vorschlag ein.",
-            "en": "One time and a backup make it easier to arrange the visit. “Wenn das nicht passt” introduces the second option."
+            "en": "One time and a backup make it easier to arrange the visit. “Wenn das nicht passt” introduces the second option.",
+            "uk": "Основний і запасний час допомагають узгодити візит. «Wenn das nicht passt» вводить другий варіант."
           },
           "answerPhrases": [
             "Am Donnerstag",
@@ -311,7 +336,8 @@
           "explanations": {
             "ru": "«Unter … erreichbar» — обычная формулировка для номера телефона. «Tagsüber» добавляет удобное время для звонка.",
             "de": "„Unter … erreichbar“ ist eine übliche Formulierung für eine Telefonnummer. „Tagsüber“ nennt eine passende Anrufzeit.",
-            "en": "“Unter … erreichbar” is a standard way to give a phone number. “Tagsüber” gives a time to call."
+            "en": "“Unter … erreichbar” is a standard way to give a phone number. “Tagsüber” gives a time to call.",
+            "uk": "«Unter … erreichbar» — звична фраза для номера телефону. «Tagsüber» уточнює зручний час для дзвінка."
           },
           "answerPhrases": [
             "unter 0151 00000000 erreichbar"
@@ -324,7 +350,8 @@
           "explanations": {
             "ru": "Описывает проблему, которая началась раньше и продолжается сейчас. С seit здесь используется настоящее время.",
             "de": "Beschreibt ein Problem, das früher begann und noch besteht. Mit seit steht hier das Präsens.",
-            "en": "Describes a problem that started earlier and is still ongoing. Use the present tense with seit here."
+            "en": "Describes a problem that started earlier and is still ongoing. Use the present tense with seit here.",
+            "uk": "Описує проблему, яка виникла раніше й досі триває. Із seit тут уживають теперішній час."
           }
         },
         {
@@ -332,7 +359,8 @@
           "explanations": {
             "ru": "Предлагает запасной вариант. После запятой сразу идёт kann, затем ich.",
             "de": "Leitet eine Alternative ein. Direkt nach dem Komma kommt kann, danach ich.",
-            "en": "Introduces a backup option. After the comma comes kann, followed by ich."
+            "en": "Introduces a backup option. After the comma comes kann, followed by ich.",
+            "uk": "Пропонує запасний варіант. Після коми одразу стоїть kann, потім ich."
           }
         }
       ]
@@ -348,7 +376,8 @@
       "structure": {
         "ru": "Вступление отвечает на предложение Пауля, а вопрос в конце помогает подтвердить встречу. В письме сохраняется форма «du».",
         "de": "Der Einstieg reagiert auf Pauls Vorschlag. Die Frage am Schluss hilft, den Termin zu bestätigen. Du bleibst bei „du“.",
-        "en": "The opening responds to Paul’s idea, and the final question helps confirm the meeting. The email consistently uses “du”."
+        "en": "The opening responds to Paul’s idea, and the final question helps confirm the meeting. The email consistently uses “du”.",
+        "uk": "Вступ відповідає на пропозицію Пауля, а кінцеве запитання допомагає підтвердити зустріч. У листі зберігається звертання на «du»."
       },
       "points": [
         {
@@ -357,7 +386,8 @@
           "explanations": {
             "ru": "Место и время указаны точно. «Dort» отсылает к библиотеке и объясняет, почему там удобно заниматься.",
             "de": "Ort und Uhrzeit sind genau. „Dort“ verweist auf die Bibliothek und erklärt, warum man dort gut lernen kann.",
-            "en": "The time and place are specific. “Dort” refers to the library and explains why it works for studying."
+            "en": "The time and place are specific. “Dort” refers to the library and explains why it works for studying.",
+            "uk": "Місце й час указано точно. «Dort» стосується бібліотеки й допомагає пояснити, чому там зручно займатися."
           },
           "answerPhrases": [
             "Am Samstag um elf Uhr",
@@ -370,7 +400,8 @@
           "explanations": {
             "ru": "«Vor allem» выделяет приоритет. Во втором предложении «nämlich» объясняет его конкретной трудностью на экзамене.",
             "de": "„Vor allem“ nennt die Priorität. Im zweiten Satz leitet „nämlich“ ein konkretes Problem aus der Prüfungsvorbereitung ein.",
-            "en": "“Vor allem” sets a priority. The second sentence uses “nämlich” to give a specific reason from exam practice."
+            "en": "“Vor allem” sets a priority. The second sentence uses “nämlich” to give a specific reason from exam practice.",
+            "uk": "«Vor allem» виділяє пріоритет. У другому реченні «nämlich» пояснює його конкретною складністю на іспиті."
           },
           "answerPhrases": [
             "das Schreiben üben"
@@ -382,7 +413,8 @@
           "explanations": {
             "ru": "«Danach» связывает эту часть с письмами, а «zum Beispiel» переводит общий план в конкретное упражнение.",
             "de": "„Danach“ verbindet diesen Teil mit dem Schreiben. „Zum Beispiel“ macht aus dem Plan eine konkrete Übung.",
-            "en": "“Danach” connects this part to the writing practice. “Zum Beispiel” turns a general plan into a specific exercise."
+            "en": "“Danach” connects this part to the writing practice. “Zum Beispiel” turns a general plan into a specific exercise.",
+            "uk": "«Danach» пов’язує цю частину з листами, а «zum Beispiel» додає до загального плану конкретну вправу."
           },
           "answerPhrases": [
             "einen Ausflug",
@@ -395,7 +427,8 @@
           "explanations": {
             "ru": "«Bring bitte … mit» — простая дружеская просьба. Второе предложение уточняет, что принесёте вы.",
             "de": "„Bring bitte … mit“ ist eine einfache Bitte unter Freunden. Der zweite Satz sagt, was du selbst mitbringst.",
-            "en": "“Bring bitte … mit” is a simple request between friends. The next sentence says what you’ll bring."
+            "en": "“Bring bitte … mit” is a simple request between friends. The next sentence says what you’ll bring.",
+            "uk": "«Bring bitte … mit» — просте дружнє прохання. Друге речення уточнює, що принесете ви."
           },
           "answerPhrases": [
             "dein Kursbuch"
@@ -408,7 +441,8 @@
           "explanations": {
             "ru": "Помогает выделить приоритет. Üben стоит в конце, потому что в начале есть möchte.",
             "de": "Nennt eine Priorität. Üben steht am Ende, weil möchte das finite Verb ist.",
-            "en": "States a priority. Üben goes at the end because möchte is the finite verb."
+            "en": "States a priority. Üben goes at the end because möchte is the finite verb.",
+            "uk": "Допомагає виділити пріоритет. Üben стоїть у кінці, бо на початку є möchte."
           }
         },
         {
@@ -416,7 +450,8 @@
           "explanations": {
             "ru": "Делает общий план конкретным. Zum Beispiel можно добавить перед первым примером.",
             "de": "Macht einen allgemeinen Plan konkret. Mit zum Beispiel kannst du ein Beispiel nennen.",
-            "en": "Makes a general plan concrete. Use zum Beispiel to introduce an example."
+            "en": "Makes a general plan concrete. Use zum Beispiel to introduce an example.",
+            "uk": "Уточнює загальний план. Zum Beispiel можна додати перед першим прикладом."
           }
         }
       ]
@@ -432,7 +467,8 @@
       "structure": {
         "ru": "Приветствие «Sehr geehrter Herr Berger» и местоимение «Ihre» подходят для переписки с гостиницей. Вступление объясняет повод письма.",
         "de": "„Sehr geehrter Herr Berger“ und „Ihre“ passen zu einer Nachricht ans Hotel. Die Einleitung nennt den Anlass.",
-        "en": "“Sehr geehrter Herr Berger” and “Ihre” suit an email to a hotel. The opening explains why you are writing."
+        "en": "“Sehr geehrter Herr Berger” and “Ihre” suit an email to a hotel. The opening explains why you are writing.",
+        "uk": "Привітання «Sehr geehrter Herr Berger» і займенник «Ihre» підходять для листування з готелем. Вступ пояснює привід для листа."
       },
       "points": [
         {
@@ -441,7 +477,8 @@
           "explanations": {
             "ru": "Два коротких предложения дают причину и последствие. После «deshalb» сразу стоит «kann».",
             "de": "Zwei kurze Sätze nennen Grund und Folge. Nach „deshalb“ steht direkt „kann“.",
-            "en": "Two short sentences give the reason and result. “Kann” comes right after “deshalb”."
+            "en": "Two short sentences give the reason and result. “Kann” comes right after “deshalb”.",
+            "uk": "Два короткі речення передають причину й наслідок. Після «deshalb» одразу стоїть «kann»."
           },
           "answerPhrases": [
             "länger arbeiten"
@@ -453,7 +490,8 @@
           "explanations": {
             "ru": "Две ночи и день выезда ясно описывают новую бронь. «Könnten Sie …?» делает просьбу вежливой.",
             "de": "Zwei Nächte und der Abreisetag machen die neue Buchung klar. „Könnten Sie …?“ klingt höflich.",
-            "en": "The two nights and the departure day make the new booking clear. “Könnten Sie …?” makes the request polite."
+            "en": "The two nights and the departure day make the new booking clear. “Könnten Sie …?” makes the request polite.",
+            "uk": "Дві ночі й день виїзду точно описують нове бронювання. «Könnten Sie …?» робить прохання ввічливим."
           },
           "answerPhrases": [
             "für Freitag- und Samstagnacht"
@@ -465,7 +503,8 @@
           "explanations": {
             "ru": "«Gegen» показывает, что время примерное. «Danach» связывает вопрос о заселении со временем прибытия поезда.",
             "de": "„Gegen“ zeigt, dass die Uhrzeit ungefähr ist. „Danach“ verbindet die Frage zum Einchecken mit der Ankunft des Zugs.",
-            "en": "“Gegen” makes the time approximate, and “danach” ties the check-in question to the train’s arrival."
+            "en": "“Gegen” makes the time approximate, and “danach” ties the check-in question to the train’s arrival.",
+            "uk": "«Gegen» указує на приблизний час. «Danach» пов’язує запитання про заселення з часом прибуття потяга."
           },
           "answerPhrases": [
             "gegen 21 Uhr",
@@ -478,7 +517,8 @@
           "explanations": {
             "ru": "Сначала вы уточняете общую стоимость двух ночей. Вопрос с «ob» добавляет отдельное уточнение о сборе за изменение брони. Глагол «anfällt» стоит в конце.",
             "de": "Zuerst fragst du nach dem Gesamtpreis für beide Nächte. Die Frage mit „ob“ klärt zusätzlich, ob eine Gebühr anfällt. Das Verb „anfällt“ steht am Ende.",
-            "en": "You first ask for the total price of both nights. The question with “ob” checks for a separate fee. The verb “anfällt” goes at the end."
+            "en": "You first ask for the total price of both nights. The question with “ob” checks for a separate fee. The verb “anfällt” goes at the end.",
+            "uk": "Спершу ви уточнюєте загальну вартість двох ночей. Запитання з «ob» уточнює плату за зміну бронювання. Дієслово «anfällt» стоїть у кінці."
           },
           "answerPhrases": [
             "der Gesamtpreis für die beiden Nächte",
@@ -492,7 +532,8 @@
           "explanations": {
             "ru": "Вежливый вопрос о возможности. Обрати внимание на zu внутри отделяемого глагола einchecken.",
             "de": "Eine höfliche Frage nach einer Möglichkeit. Beim trennbaren Verb einchecken steht zu in der Mitte.",
-            "en": "A polite way to ask whether something is possible. Zu goes inside the separable verb einchecken."
+            "en": "A polite way to ask whether something is possible. Zu goes inside the separable verb einchecken.",
+            "uk": "Ввічливе запитання про можливість. Зверни увагу на zu всередині дієслова einchecken із відокремлюваним префіксом."
           }
         },
         {
@@ -500,7 +541,8 @@
           "explanations": {
             "ru": "Уточняет вопрос, на который можно ответить «да» или «нет». В части с ob глагол идёт в конец: ob eine Gebühr anfällt.",
             "de": "Fragt höflich nach, ob etwas zutrifft. Im ob-Satz steht das Verb am Ende: ob eine Gebühr anfällt.",
-            "en": "Politely follows up on a yes-or-no question. Put the verb last in the ob-clause: ob eine Gebühr anfällt."
+            "en": "Politely follows up on a yes-or-no question. Put the verb last in the ob-clause: ob eine Gebühr anfällt.",
+            "uk": "Уточнює запитання з відповіддю «так» або «ні». У частині з ob дієслово стоїть у кінці — ob eine Gebühr anfällt."
           }
         }
       ]
@@ -516,7 +558,8 @@
       "structure": {
         "ru": "Сначала вы принимаете идею поездки, затем предлагаете изменить маршрут. В конце спрашиваете мнение Сары, чтобы согласовать план вместе.",
         "de": "Zuerst stimmst du der Idee zu, dann schlägst du eine andere Strecke vor. Am Schluss fragst du Sara nach ihrer Meinung.",
-        "en": "You first accept the idea, then suggest another route. The final question invites Sara to weigh in."
+        "en": "You first accept the idea, then suggest another route. The final question invites Sara to weigh in.",
+        "uk": "Спочатку ви підтримуєте ідею поїздки, потім пропонуєте змінити маршрут. Наприкінці запитуєте думку Сари, щоб разом узгодити план."
       },
       "points": [
         {
@@ -525,7 +568,8 @@
           "explanations": {
             "ru": "«Aber» связывает согласие с оговоркой. Во втором предложении «nämlich» объясняет, почему длинный маршрут вам не подходит.",
             "de": "„Aber“ verbindet die Zustimmung mit dem Einwand. „Nämlich“ erklärt im zweiten Satz, warum die lange Strecke nicht passt.",
-            "en": "“Aber” links your agreement to a concern. “Nämlich” introduces the reason the long route does not suit you."
+            "en": "“Aber” links your agreement to a concern. “Nämlich” introduces the reason the long route does not suit you.",
+            "uk": "«Aber» пов’язує згоду із застереженням. У другому реченні «nämlich» пояснює, чому довгий маршрут вам не підходить."
           },
           "answerPhrases": [
             "seit Monaten kaum Rad gefahren"
@@ -537,7 +581,8 @@
           "explanations": {
             "ru": "«Stattdessen» вводит замену. Ровная дорога и кафе объясняют, почему новый вариант подходит.",
             "de": "„Stattdessen“ leitet die Alternative ein. Der flache Weg und das Café erklären, warum die Strecke passt.",
-            "en": "“Stattdessen” introduces an alternative. The flat route and the café explain why it suits the trip."
+            "en": "“Stattdessen” introduces an alternative. The flat route and the café explain why it suits the trip.",
+            "uk": "«Stattdessen» пропонує заміну. Рівна дорога й кафе пояснюють, чому новий варіант підходить."
           },
           "answerPhrases": [
             "bis zum See fahren"
@@ -549,7 +594,8 @@
           "explanations": {
             "ru": "«Treffen wir uns …» — дружеское предложение. «Dann» связывает время встречи с планом на поездку.",
             "de": "„Treffen wir uns …“ ist ein Vorschlag unter Freunden. „Dann“ verbindet die Uhrzeit mit dem weiteren Plan.",
-            "en": "“Treffen wir uns …” is a friendly suggestion. “Dann” connects the meeting time to the rest of the plan."
+            "en": "“Treffen wir uns …” is a friendly suggestion. “Dann” connects the meeting time to the rest of the plan.",
+            "uk": "«Treffen wir uns …» — дружня пропозиція. «Dann» пов’язує час зустрічі з планом поїздки."
           },
           "answerPhrases": [
             "um zehn Uhr vor dem Bahnhof"
@@ -561,7 +607,8 @@
           "explanations": {
             "ru": "Вы называете конкретные продукты. «Du kannst gern» предлагает Саре вариант без обязательства.",
             "de": "Du nennst konkrete Sachen. „Du kannst gern“ macht Sara ein Angebot, ohne sie zu verpflichten.",
-            "en": "You name specific items. “Du kannst gern” makes a suggestion without obliging Sara."
+            "en": "You name specific items. “Du kannst gern” makes a suggestion without obliging Sara.",
+            "uk": "Ви називаєте конкретні продукти. «Du kannst gern» пропонує Сарі варіант без зобов’язань."
           },
           "answerPhrases": [
             "Wasser und zwei belegte Brote"
@@ -574,7 +621,8 @@
           "explanations": {
             "ru": "Добавляет причину в отдельном предложении. Сохрани порядок: Ich bin nämlich seit Monaten kaum Rad gefahren.",
             "de": "Gibt in einem eigenen Satz einen Grund an. Die Wortstellung bleibt: Ich bin nämlich seit Monaten kaum Rad gefahren.",
-            "en": "Gives a reason in a separate sentence. Keep the main-clause word order: Ich bin nämlich seit Monaten kaum Rad gefahren."
+            "en": "Gives a reason in a separate sentence. Keep the main-clause word order: Ich bin nämlich seit Monaten kaum Rad gefahren.",
+            "uk": "Додає причину окремим реченням. Збережи порядок слів — Ich bin nämlich seit Monaten kaum Rad gefahren."
           }
         },
         {
@@ -582,7 +630,8 @@
           "explanations": {
             "ru": "Мягко предлагает другой вариант. После könnten основной глагол уходит в конец: Wir könnten stattdessen zum See fahren.",
             "de": "Schlägt höflich eine Alternative vor. Nach könnten steht der Infinitiv am Ende: Wir könnten stattdessen zum See fahren.",
-            "en": "Gently suggests an alternative. With könnten, put the infinitive at the end: Wir könnten stattdessen zum See fahren."
+            "en": "Gently suggests an alternative. With könnten, put the infinitive at the end: Wir könnten stattdessen zum See fahren.",
+            "uk": "М’яко пропонує інший варіант. Після könnten основне дієслово стоїть у кінці — Wir könnten stattdessen zum See fahren."
           }
         }
       ]
@@ -598,7 +647,8 @@
       "structure": {
         "ru": "В теме есть и проблема, и номер заказа. Вежливый тон помогает перейти от жалобы к запросу на замену.",
         "de": "Der Betreff nennt das Problem und die Bestellnummer. Der höfliche Ton passt zur Bitte um Ersatz.",
-        "en": "The subject names the problem and the order number. The polite tone suits a request for a replacement."
+        "en": "The subject names the problem and the order number. The polite tone suits a request for a replacement.",
+        "uk": "У темі є і проблема, і номер замовлення. Ввічливий тон допомагає перейти від скарги до прохання про заміну."
       },
       "points": [
         {
@@ -607,7 +657,8 @@
           "explanations": {
             "ru": "Товар, номер и дата доставки помогают найти заказ. «Die Bestellnummer lautet …» — простая фраза для деловой переписки.",
             "de": "Ware, Nummer und Ankunft helfen, die Bestellung zu finden. „Die Bestellnummer lautet …“ ist eine einfache Formulierung für den Kundenservice.",
-            "en": "The item, number, and arrival date help identify the order. “Die Bestellnummer lautet …” is a useful customer-service phrase."
+            "en": "The item, number, and arrival date help identify the order. “Die Bestellnummer lautet …” is a useful customer-service phrase.",
+            "uk": "Товар, номер і дата доставки допомагають знайти замовлення. «Die Bestellnummer lautet …» — проста фраза для ділового листування."
           },
           "answerPhrases": [
             "eine Schreibtischlampe",
@@ -620,7 +671,8 @@
           "explanations": {
             "ru": "«Als» описывает разовое событие в прошлом. «Davon» отсылает к повреждению, а фотографии подтверждают описание.",
             "de": "„Als“ beschreibt ein einmaliges Ereignis in der Vergangenheit. „Davon“ verweist auf den Schaden, den die Fotos zeigen.",
-            "en": "“Als” introduces a one-time event in the past. “Davon” refers to the damage shown in the photos."
+            "en": "“Als” introduces a one-time event in the past. “Davon” refers to the damage shown in the photos.",
+            "uk": "«Als» описує одноразову подію в минулому. «Davon» стосується пошкодження, а фотографії підтверджують опис."
           },
           "answerPhrases": [
             "der Lampenschirm kaputt"
@@ -632,7 +684,8 @@
           "explanations": {
             "ru": "«Als Ersatz» вводит предложенное решение. Во втором предложении вы объясняете, зачем нужна новая лампа. «Sie» отсылает к слову «Lampe».",
             "de": "„Als Ersatz“ leitet die gewünschte Lösung ein. Im zweiten Satz erklärst du, wofür du die Lampe brauchst. „Sie“ bezieht sich auf „Lampe“.",
-            "en": "“Als Ersatz” introduces the solution you want. The next sentence explains what you need the lamp for. “Sie” refers back to “Lampe”."
+            "en": "“Als Ersatz” introduces the solution you want. The next sentence explains what you need the lamp for. “Sie” refers back to “Lampe”.",
+            "uk": "«Als Ersatz» вводить запропоноване рішення. У другому реченні ви пояснюєте, навіщо потрібна нова лампа. «Sie» замінює слово «Lampe»."
           },
           "answerPhrases": [
             "eine neue Lampe",
@@ -645,7 +698,8 @@
           "explanations": {
             "ru": "Сначала вы уточняете, нужен ли возврат. «Falls ja» привязывает просьбу об этикетке к ответу магазина.",
             "de": "Zuerst klärst du, ob eine Rücksendung nötig ist. „Falls ja“ macht die Bitte um ein Etikett davon abhängig.",
-            "en": "You first ask whether a return is needed. “Falls ja” makes the request for a label conditional on that answer."
+            "en": "You first ask whether a return is needed. “Falls ja” makes the request for a label conditional on that answer.",
+            "uk": "Спочатку ви уточнюєте, чи потрібне повернення. «Falls ja» пов’язує прохання про етикетку з відповіддю магазину."
           },
           "answerPhrases": [
             "die kaputte Lampe zurückschicken",
@@ -659,7 +713,8 @@
           "explanations": {
             "ru": "Описывает разовое событие в прошлом. В части с als глагол habe стоит в конце, за запятой сразу идёт war.",
             "de": "Beschreibt ein einmaliges Ereignis in der Vergangenheit. Im als-Satz steht habe am Ende, nach dem Komma kommt direkt war.",
-            "en": "Describes a one-time event in the past. Habe ends the als-clause, and war follows the comma."
+            "en": "Describes a one-time event in the past. Habe ends the als-clause, and war follows the comma.",
+            "uk": "Описує одноразову подію в минулому. У частині з als дієслово habe стоїть у кінці, одразу після коми йде war."
           }
         },
         {
@@ -667,7 +722,8 @@
           "explanations": {
             "ru": "Вежливо просит о замене. После вводной фразы Als Ersatz сразу ставь hätte, затем ich.",
             "de": "Bittet höflich um Ersatz. Nach Als Ersatz folgt direkt hätte, danach ich.",
-            "en": "Politely asks for a replacement. Put hätte straight after Als Ersatz, followed by ich."
+            "en": "Politely asks for a replacement. Put hätte straight after Als Ersatz, followed by ich.",
+            "uk": "Ввічливе прохання про заміну. Після вступного Als Ersatz одразу став hätte, потім ich."
           }
         }
       ]
@@ -683,7 +739,8 @@
       "structure": {
         "ru": "«Schön, dass du …» — тёплая реакция на согласие подруги. В конце есть простая просьба написать по дороге.",
         "de": "„Schön, dass du …“ ist eine herzliche Reaktion auf die Zusage. Am Ende bittest du Amira um eine Nachricht von unterwegs.",
-        "en": "“Schön, dass du …” is a warm response to your friend’s acceptance. The closing asks her to message you on the way."
+        "en": "“Schön, dass du …” is a warm response to your friend’s acceptance. The closing asks her to message you on the way.",
+        "uk": "«Schön, dass du …» — тепла реакція на згоду подруги. У кінці є просте прохання написати дорогою."
       },
       "points": [
         {
@@ -692,7 +749,8 @@
           "explanations": {
             "ru": "«Gegen halb acht» задаёт гибкое время. «Dann» связывает его с рабочим расписанием Амиры.",
             "de": "„Gegen halb acht“ lässt etwas Spielraum. „Dann“ verbindet die Uhrzeit mit Amiras Arbeitstag.",
-            "en": "“Gegen halb acht” leaves some flexibility. “Dann” links the time to Amira’s work schedule."
+            "en": "“Gegen halb acht” leaves some flexibility. “Dann” links the time to Amira’s work schedule.",
+            "uk": "«Gegen halb acht» задає приблизний час. «Dann» пов’язує його з робочим графіком Аміри."
           },
           "answerPhrases": [
             "gegen halb acht"
@@ -704,7 +762,8 @@
           "explanations": {
             "ru": "Адрес и ориентир превращают ответ в понятную инструкцию. «Zu Fuß» уточняет, что время указано для пешего пути.",
             "de": "Adresse und Haltestelle machen den Weg klar. „Zu Fuß“ sagt, dass die Zeit für den Fußweg gilt.",
-            "en": "The address and stop make the directions clear. “Zu Fuß” shows that the travel time is on foot."
+            "en": "The address and stop make the directions clear. “Zu Fuß” shows that the travel time is on foot.",
+            "uk": "Адреса й орієнтир роблять інструкцію зрозумілою. «Zu Fuß» уточнює, що час указано для пішого маршруту."
           },
           "answerPhrases": [
             "Gartenstraße 12",
@@ -717,7 +776,8 @@
           "explanations": {
             "ru": "Сначала вы называете блюдо, затем уточняете предпочтение. «Ihn» заменяет «den Käse» и связывает части вопроса.",
             "de": "Erst nennst du das Gericht, dann fragst du nach ihrer Vorliebe. „Ihn“ bezieht sich auf „den Käse“.",
-            "en": "You name the dish, then ask about her preference. “Ihn” refers back to the cheese."
+            "en": "You name the dish, then ask about her preference. “Ihn” refers back to the cheese.",
+            "uk": "Спочатку ви називаєте страву, потім уточнюєте вподобання. «Ihn» замінює «den Käse» і пов’язує частини запитання."
           },
           "answerPhrases": [
             "Nudeln mit Tomatensoße",
@@ -730,7 +790,8 @@
           "explanations": {
             "ru": "«Wenn du magst» делает просьбу необязательной. Вторая фраза поясняет, почему подойдёт именно сок.",
             "de": "„Wenn du magst“ lässt Amira die Wahl. Der zweite Satz erklärt, warum Saft gut passt.",
-            "en": "“Wenn du magst” leaves the choice to Amira. The second sentence explains why juice would be useful."
+            "en": "“Wenn du magst” leaves the choice to Amira. The second sentence explains why juice would be useful.",
+            "uk": "«Wenn du magst» залишає вибір за адресатом. Друга фраза пояснює, чому підійде саме сік."
           },
           "answerPhrases": [
             "Apfelsaft"
@@ -743,7 +804,8 @@
           "explanations": {
             "ru": "Дружеская реакция на согласие. В части с dass глагол kommst ставится в конец.",
             "de": "Eine freundliche Reaktion auf eine Zusage. Im dass-Satz steht kommst am Ende.",
-            "en": "A warm response to an acceptance. Put kommst at the end of the dass-clause."
+            "en": "A warm response to an acceptance. Put kommst at the end of the dass-clause.",
+            "uk": "Дружня реакція на згоду. У частині з dass дієслово kommst стоїть у кінці."
           }
         },
         {
@@ -751,7 +813,8 @@
           "explanations": {
             "ru": "Мягкая просьба к знакомому. После wenn-части идёт bring, а отделяемая часть mit — в конце.",
             "de": "Eine freundliche Bitte. Nach dem wenn-Satz kommt bring, das trennbare mit steht am Ende.",
-            "en": "A gentle request to someone you know. Bring follows the wenn-clause, and the separable mit goes at the end."
+            "en": "A gentle request to someone you know. Bring follows the wenn-clause, and the separable mit goes at the end.",
+            "uk": "М’яке прохання до знайомого. Після частини з wenn стоїть bring, а відокремлюваний префікс mit — у кінці."
           }
         }
       ]
@@ -767,7 +830,8 @@
       "structure": {
         "ru": "«Guten Tag, Frau Seidel» и «Viele Grüße» сохраняют дружелюбный тон письма от клуба. «Ihre» и «Sie» подходят для обращения к организатору.",
         "de": "„Guten Tag, Frau Seidel“ und „Viele Grüße“ greifen den freundlichen Ton des Vereins auf. „Ihre“ und „Sie“ passen zur Anrede der Organisatorin.",
-        "en": "“Guten Tag, Frau Seidel” and “Viele Grüße” match the club’s friendly tone. “Ihre” and “Sie” suit a message to the organiser."
+        "en": "“Guten Tag, Frau Seidel” and “Viele Grüße” match the club’s friendly tone. “Ihre” and “Sie” suit a message to the organiser.",
+        "uk": "«Guten Tag, Frau Seidel» і «Viele Grüße» зберігають дружній тон листа клубу. «Ihre» і «Sie» доречні у звертанні до організатора."
       },
       "points": [
         {
@@ -776,7 +840,8 @@
           "explanations": {
             "ru": "«Von neun bis zwölf Uhr» задаёт точный промежуток. «Danach» объясняет, почему вы не сможете остаться дольше.",
             "de": "„Von neun bis zwölf Uhr“ nennt einen genauen Zeitraum. „Danach“ erklärt, warum du nicht länger bleiben kannst.",
-            "en": "“Von neun bis zwölf Uhr” gives an exact time window. “Danach” explains why you cannot stay longer."
+            "en": "“Von neun bis zwölf Uhr” gives an exact time window. “Danach” explains why you cannot stay longer.",
+            "uk": "«Von neun bis zwölf Uhr» задає точний проміжок часу. «Danach» пояснює, чому ви не зможете залишитися довше."
           },
           "answerPhrases": [
             "Am Samstag",
@@ -789,7 +854,8 @@
           "explanations": {
             "ru": "«Am liebsten» показывает предпочтение. «Zum Beispiel» даёт организатору конкретное представление о вашей помощи.",
             "de": "„Am liebsten“ nennt deine bevorzugte Aufgabe. „Zum Beispiel“ zeigt der Organisatorin konkret, wie du helfen kannst.",
-            "en": "“Am liebsten” states your preference. “Zum Beispiel” tells the organiser exactly how you can help."
+            "en": "“Am liebsten” states your preference. “Zum Beispiel” tells the organiser exactly how you can help.",
+            "uk": "«Am liebsten» указує на вподобання. «Zum Beispiel» дає організатору конкретне уявлення про вашу допомогу."
           },
           "answerPhrases": [
             "helfe ich beim Aufbau",
@@ -802,7 +868,8 @@
           "explanations": {
             "ru": "«Könnte» показывает, что участие ещё обсуждается. Организатор также узнаёт время и возможную задачу Бена.",
             "de": "„Könnte“ zeigt, dass Bens Teilnahme noch offen ist. Die Organisatorin erfährt außerdem, wann und wie er helfen kann.",
-            "en": "“Könnte” shows that Ben’s participation is still tentative. The organiser also learns when and how he could help."
+            "en": "“Könnte” shows that Ben’s participation is still tentative. The organiser also learns when and how he could help.",
+            "uk": "«Könnte» показує, що участь ще обговорюють. Організатор також дізнається про час і можливе завдання Бена."
           },
           "answerPhrases": [
             "Mein Nachbar Ben"
@@ -814,7 +881,8 @@
           "explanations": {
             "ru": "«Könnten Sie uns bitte sagen» вводит вежливую просьбу. Во втором предложении вы объясняете, почему уточняете вход.",
             "de": "„Könnten Sie uns bitte sagen“ leitet eine höfliche Bitte ein. Der zweite Satz erklärt, warum du nach dem Eingang fragst.",
-            "en": "“Könnten Sie uns bitte sagen” introduces a polite request. The second sentence explains why you are asking about the entrance."
+            "en": "“Könnten Sie uns bitte sagen” introduces a polite request. The second sentence explains why you are asking about the entrance.",
+            "uk": "«Könnten Sie uns bitte sagen» вводить ввічливе прохання. У другому реченні ви пояснюєте, чому уточнюєте, який саме вхід потрібен."
           },
           "answerPhrases": [
             "an welchem Eingang wir uns morgens treffen sollen"
@@ -827,7 +895,8 @@
           "explanations": {
             "ru": "Указывает предпочтение и сразу даёт причину. После Am liebsten ставь глагол, а после weil оставляй kann в конце.",
             "de": "Nennt eine Vorliebe und erklärt gleich den Grund. Nach Am liebsten folgt das Verb, im weil-Satz steht kann am Ende.",
-            "en": "States a preference and explains it. Put the verb after Am liebsten and put kann at the end of the weil-clause."
+            "en": "States a preference and explains it. Put the verb after Am liebsten and put kann at the end of the weil-clause.",
+            "uk": "Указує на вподобання й одразу пояснює причину. Після Am liebsten став дієслово, а після weil залишай kann у кінці."
           }
         },
         {
@@ -835,7 +904,8 @@
           "explanations": {
             "ru": "Вежливый косвенный вопрос. После an welchem Eingang идёт подлежащее, а спрягаемый глагол sollen ставится в конец.",
             "de": "Eine höfliche indirekte Frage. Nach an welchem Eingang folgt das Subjekt und sollen steht am Ende.",
-            "en": "A polite indirect question. The subject follows an welchem Eingang, and sollen goes at the end."
+            "en": "A polite indirect question. The subject follows an welchem Eingang, and sollen goes at the end.",
+            "uk": "Ввічливе непряме запитання. Після an welchem Eingang стоїть підмет, а особова форма sollen — у кінці."
           }
         }
       ]

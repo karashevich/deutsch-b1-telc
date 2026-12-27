@@ -93,6 +93,11 @@
             "statement": "The man always follows the instructions exactly when cooking.",
             "quote": "I rarely follow a recipe exactly.",
             "explanation": "He substitutes missing ingredients."
+          },
+          "uk": {
+            "statement": "Чоловік завжди готує точно за рецептом.",
+            "quote": "Я рідко точно дотримуюся рецепта.",
+            "explanation": "Він замінює інгредієнти, яких бракує."
           }
         },
         "42": {
@@ -106,6 +111,11 @@
             "statement": "The woman regularly bakes with her family.",
             "quote": "I bake with my children every Sunday.",
             "explanation": "Her children help with the baking on Sundays."
+          },
+          "uk": {
+            "statement": "Жінка регулярно пече разом із родиною.",
+            "quote": "Щонеділі я печу разом із дітьми.",
+            "explanation": "Щонеділі діти допомагають їй із випічкою."
           }
         },
         "43": {
@@ -119,6 +129,11 @@
             "statement": "The man prepares several meals in advance.",
             "quote": "I cook ahead for the whole week.",
             "explanation": "On Saturday he cooks enough for several days."
+          },
+          "uk": {
+            "statement": "Чоловік заздалегідь готує їжу на кілька прийомів.",
+            "quote": "Готую заздалегідь на весь тиждень.",
+            "explanation": "У суботу він готує одразу на кілька днів."
           }
         },
         "44": {
@@ -132,6 +147,11 @@
             "statement": "The woman is now a vegetarian.",
             "quote": "But I am not giving up my Sunday schnitzel.",
             "explanation": "She still eats schnitzel."
+          },
+          "uk": {
+            "statement": "Жінка перейшла на вегетаріанське харчування.",
+            "quote": "Але від недільного шніцеля я не відмовляюся.",
+            "explanation": "Вона й далі їсть шніцель."
           }
         },
         "45": {
@@ -145,6 +165,11 @@
             "statement": "The man uses up leftover food.",
             "quote": "I hardly throw anything away any more.",
             "explanation": "He turns the leftovers into soup."
+          },
+          "uk": {
+            "statement": "Чоловік використовує залишки продуктів.",
+            "quote": "Тепер майже нічого не викидаю.",
+            "explanation": "Із залишків він варить суп."
           }
         }
       },
@@ -311,6 +336,11 @@
             "statement": "The number of places visited has doubled.",
             "quote": "We visit twelve villages.",
             "explanation": "The number of villages went from six to twelve."
+          },
+          "uk": {
+            "statement": "Кількість населених пунктів на маршруті подвоїлася.",
+            "quote": "Ми заїжджаємо у дванадцять сіл.",
+            "explanation": "Раніше сіл було шість, тепер їх дванадцять."
           }
         },
         "47": {
@@ -324,6 +354,11 @@
             "statement": "The bus stops in each village every week.",
             "quote": "We visit the same village every fourteen days.",
             "explanation": "There are two weeks between visits."
+          },
+          "uk": {
+            "statement": "Автобус зупиняється в кожному селі раз на тиждень.",
+            "quote": "Ми повертаємося в те саме село кожні чотирнадцять днів.",
+            "explanation": "Між двома візитами минає два тижні."
           }
         },
         "48": {
@@ -337,6 +372,11 @@
             "statement": "Ms Berger is allowed to drive the bus herself.",
             "quote": "I now have the required driving licence myself.",
             "explanation": "She can fill in for her colleague."
+          },
+          "uk": {
+            "statement": "Пані Бергер має право сама керувати автобусом.",
+            "quote": "Тепер я сама маю посвідчення водія потрібної категорії.",
+            "explanation": "Вона може підміняти колегу."
           }
         },
         "49": {
@@ -350,6 +390,11 @@
             "statement": "You can borrow films on the bus.",
             "quote": "Films are only available at the city library, though.",
             "explanation": "You can only borrow them in town."
+          },
+          "uk": {
+            "statement": "В автобусі можна брати фільми напрокат.",
+            "quote": "А от фільми можна взяти лише в міській бібліотеці.",
+            "explanation": "Фільми видають лише в місті."
           }
         },
         "50": {
@@ -363,6 +408,11 @@
             "statement": "Gardening books are especially popular at the moment.",
             "quote": "In particular, books about looking after your own garden.",
             "explanation": "People borrow them more often than romance novels."
+          },
+          "uk": {
+            "statement": "Зараз особливо популярні книжки із садівництва.",
+            "quote": "Насамперед книжки про те, як доглядати за своїм садом.",
+            "explanation": "Їх беруть частіше, ніж любовні романи."
           }
         },
         "51": {
@@ -376,6 +426,11 @@
             "statement": "There is an extra fee for placing an order.",
             "quote": "We do not charge extra for that.",
             "explanation": "The ordering service is free."
+          },
+          "uk": {
+            "statement": "За замовлення стягують додаткову плату.",
+            "quote": "За це ми не беремо додаткової плати.",
+            "explanation": "Замовити книжку можна безплатно."
           }
         },
         "52": {
@@ -389,6 +444,11 @@
             "statement": "Under certain conditions you can keep a book for six weeks.",
             "quote": "We extend the loan period once by two weeks.",
             "explanation": "Four weeks plus two more make six."
+          },
+          "uk": {
+            "statement": "За певних умов книжку можна взяти на шість тижнів.",
+            "quote": "Ми подовжуємо термін один раз на два тижні.",
+            "explanation": "До чотирьох тижнів можна додати ще два, разом буде шість."
           }
         },
         "53": {
@@ -402,6 +462,11 @@
             "statement": "Schoolchildren help with deliveries.",
             "quote": "They take books to older people after school.",
             "explanation": "They deliver the books to older readers."
+          },
+          "uk": {
+            "statement": "Школярі допомагають із доставкою.",
+            "quote": "Після школи вони розносять книжки літнім людям.",
+            "explanation": "Саме школярі відносять книжки літнім читачам."
           }
         },
         "54": {
@@ -415,6 +480,11 @@
             "statement": "The bus takes the whole summer off.",
             "quote": "We run as usual for the rest of the holidays.",
             "explanation": "It is out of service for just one week."
+          },
+          "uk": {
+            "statement": "Автобус не курсує все літо.",
+            "quote": "Решту канікул ми їздимо за звичайним розкладом.",
+            "explanation": "Автобус не курсує лише один тиждень."
           }
         },
         "55": {
@@ -428,6 +498,11 @@
             "statement": "They still need a tent for outdoor readings.",
             "quote": "We are still looking for a club that will lend us one.",
             "explanation": "Ms Berger would like to borrow a tent."
+          },
+          "uk": {
+            "statement": "Для читань просто неба поки бракує намету.",
+            "quote": "Ми ще шукаємо об’єднання, яке позичило б нам намет.",
+            "explanation": "Пані Бергер хоче позичити намет на певний час."
           }
         }
       }
@@ -543,6 +618,11 @@
             "statement": "You can collect the parcel at eight this evening.",
             "quote": "I will not be back until after nine.",
             "explanation": "Eva only returns after nine."
+          },
+          "uk": {
+            "statement": "Посилку можна забрати сьогодні о восьмій вечора.",
+            "quote": "Я повернуся лише після дев’ятої.",
+            "explanation": "О восьмій Єви ще не буде вдома."
           }
         },
         "57": {
@@ -556,6 +636,11 @@
             "statement": "It will be sunny again tomorrow afternoon.",
             "quote": "The sun will come out again in the afternoon.",
             "explanation": "Rain is expected in the morning."
+          },
+          "uk": {
+            "statement": "Завтра в другій половині дня знову буде сонячно.",
+            "quote": "Після обіду знову визирне сонце.",
+            "explanation": "Дощ очікується вранці."
           }
         },
         "58": {
@@ -569,6 +654,11 @@
             "statement": "All the pools are closed.",
             "quote": "The children's pool remains open.",
             "explanation": "Children can still use their pool."
+          },
+          "uk": {
+            "statement": "Усі басейни зачинені.",
+            "quote": "Дитячий басейн залишається відкритим.",
+            "explanation": "Діти й далі можуть користуватися своїм басейном."
           }
         },
         "59": {
@@ -582,6 +672,11 @@
             "statement": "The guests are asked to wait briefly at the bar.",
             "quote": "Would you like to wait at the bar in the meantime?",
             "explanation": "Their reserved table is still occupied."
+          },
+          "uk": {
+            "statement": "Гостей просять трохи зачекати біля бару.",
+            "quote": "Хочете поки зачекати біля барної стійки?",
+            "explanation": "Заброньований столик ще зайнятий."
           }
         },
         "60": {
@@ -595,6 +690,11 @@
             "statement": "You do not need a new ticket to continue your journey.",
             "quote": "Your ticket is also valid on the buses.",
             "explanation": "Your existing ticket covers the replacement bus."
+          },
+          "uk": {
+            "statement": "Для продовження поїздки новий квиток не потрібен.",
+            "quote": "Ваш квиток дійсний і в автобусах.",
+            "explanation": "В автобусі, який замінює потяг, діє попередній квиток."
           }
         }
       }

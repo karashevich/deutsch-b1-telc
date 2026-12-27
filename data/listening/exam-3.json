@@ -94,6 +94,11 @@
             "statement": "The speaker usually leaves his phone at home when he goes for a walk.",
             "quote": "I usually even leave my phone at home.",
             "explanation": "He wants peace in the woods and reads messages later."
+          },
+          "uk": {
+            "statement": "На прогулянці чоловік зазвичай залишає телефон удома.",
+            "quote": "Зазвичай я навіть телефон залишаю вдома.",
+            "explanation": "Він хоче тиші в лісі й читає повідомлення пізніше."
           }
         },
         "42": {
@@ -107,6 +112,11 @@
             "statement": "The speaker relaxes best on her own.",
             "quote": "Many of my friends prefer to relax alone. It’s different for me.",
             "explanation": "Singing with others gives her energy."
+          },
+          "uk": {
+            "statement": "Жінка найкраще відпочиває наодинці.",
+            "quote": "Багато моїх друзів воліють відпочивати наодинці. У мене інакше.",
+            "explanation": "Спів з іншими людьми додає їй сил."
           }
         },
         "43": {
@@ -120,6 +130,11 @@
             "statement": "Cooking helps the speaker switch off after work.",
             "quote": "When I cook, I hardly think about the office.",
             "explanation": "He barely thinks about work while cooking."
+          },
+          "uk": {
+            "statement": "Приготування їжі допомагає чоловікові відволіктися після роботи.",
+            "quote": "Коли я готую, то майже не думаю про офіс.",
+            "explanation": "За приготуванням їжі він майже не думає про офіс."
           }
         },
         "44": {
@@ -133,6 +148,11 @@
             "statement": "The speaker usually goes swimming after work.",
             "quote": "So now I go swimming in the morning before taking my children to school.",
             "explanation": "She now swims before taking her children to school."
+          },
+          "uk": {
+            "statement": "Жінка зазвичай ходить плавати після роботи.",
+            "quote": "Тому зараз я плаваю вранці, перш ніж відвести дітей до школи.",
+            "explanation": "Тепер вона плаває вранці, перш ніж відвести дітей до школи."
           }
         },
         "45": {
@@ -146,6 +166,11 @@
             "statement": "The speaker wants to do something different every day after work.",
             "quote": "An acquaintance advised me to plan something different each day after work. That just stressed me out.",
             "explanation": "That stressed him out. He now meets his brother every Thursday."
+          },
+          "uk": {
+            "statement": "Чоловік хоче щодня після роботи займатися чимось новим.",
+            "quote": "Знайомий порадив мені щодня планувати щось нове після роботи. Мене це радше напружувало.",
+            "explanation": "Це викликало стрес. Тепер він зустрічається з братом щочетверга."
           }
         }
       }
@@ -315,6 +340,11 @@
             "statement": "There used to be a car park where the garden is.",
             "quote": "An old car park. Two years ago the city made the site available for our garden.",
             "explanation": "The city provided the former car park."
+          },
+          "uk": {
+            "statement": "Раніше на місці саду була стоянка.",
+            "quote": "Стара стоянка. Два роки тому місто виділило цей майданчик під наш сад.",
+            "explanation": "Місто виділило колишню стоянку."
           }
         },
         "47": {
@@ -328,6 +358,11 @@
             "statement": "Children under twelve can participate on their own.",
             "quote": "Children under twelve do need an adult with them, though.",
             "explanation": "An adult must accompany them."
+          },
+          "uk": {
+            "statement": "Діти до дванадцяти років можуть брати участь без супроводу.",
+            "quote": "Однак дітей до дванадцяти років має супроводжувати дорослий.",
+            "explanation": "Їх має супроводжувати дорослий."
           }
         },
         "48": {
@@ -341,6 +376,11 @@
             "statement": "The primary school has its own small garden bed.",
             "quote": "One small bed is reserved for the primary school.",
             "explanation": "One bed is reserved exclusively for the primary school."
+          },
+          "uk": {
+            "statement": "Початкова школа має власну маленьку грядку.",
+            "quote": "Одну невелику грядку відведено початковій школі.",
+            "explanation": "Одну грядку виділено лише початковій школі."
           }
         },
         "49": {
@@ -354,6 +394,11 @@
             "statement": "Everything the group harvests goes to the neighbourhood centre.",
             "quote": "Anyone helping that day can take some home. We bring what’s left to the neighbourhood centre.",
             "explanation": "Helpers take some home. Only the rest goes to the centre."
+          },
+          "uk": {
+            "statement": "Весь урожай групи передають до районного центру.",
+            "quote": "Хто допомагає цього дня, може забрати частину додому. Решту ми відносимо до районного центру.",
+            "explanation": "Помічники забирають частину врожаю, до центру йде лише залишок."
           }
         },
         "50": {
@@ -367,6 +412,11 @@
             "statement": "You can borrow tools to work in the garden.",
             "quote": "There are tools in the shed that anyone can use.",
             "explanation": "Everyone may use the tools in the shed."
+          },
+          "uk": {
+            "statement": "Для роботи в саду можна взяти інструменти напрокат.",
+            "quote": "У сараї є інструменти, якими може користуватися кожен.",
+            "explanation": "У сараї є інструменти для всіх."
           }
         },
         "51": {
@@ -380,6 +430,11 @@
             "statement": "You have to register for every regular gardening day.",
             "quote": "No registration is needed for regular gardening days.",
             "explanation": "Only classes require registration."
+          },
+          "uk": {
+            "statement": "На кожен звичайний день роботи в саду треба записуватися.",
+            "quote": "У звичайні дні роботи в саду запис не потрібен.",
+            "explanation": "Запис потрібен лише на курси."
           }
         },
         "52": {
@@ -393,6 +448,11 @@
             "statement": "The next class will show how to grow vegetables on a balcony.",
             "quote": "This time it’s about vegetables on the balcony.",
             "explanation": "It’s about growing vegetables in a small space."
+          },
+          "uk": {
+            "statement": "На наступному занятті покажуть, як вирощувати овочі на балконі.",
+            "quote": "Цього разу йдеться про овочі на балконі.",
+            "explanation": "Ідеться про вирощування овочів на невеликій площі."
           }
         },
         "53": {
@@ -406,6 +466,11 @@
             "statement": "The sports club helps with water when needed.",
             "quote": "If that’s not enough, we can use the tap at the sports club next door.",
             "explanation": "The club lets the group use its tap."
+          },
+          "uk": {
+            "statement": "За потреби спортклуб допомагає з водою.",
+            "quote": "Якщо цього бракує, ми можемо користуватися краном сусіднього спортклубу.",
+            "explanation": "Клуб дозволяє користуватися своїм краном."
           }
         },
         "54": {
@@ -419,6 +484,11 @@
             "statement": "The community garden is completely closed in August.",
             "quote": "Yes, but in August we only meet in the evening. It’s often too hot during the day.",
             "explanation": "Hours change in August but the garden remains open."
+          },
+          "uk": {
+            "statement": "У серпні громадський сад повністю зачинений.",
+            "quote": "Так, але в серпні ми збираємося лише вечорами. Удень часто надто спекотно.",
+            "explanation": "У серпні змінюються години роботи, сад залишається відкритим."
           }
         },
         "55": {
@@ -432,6 +502,11 @@
             "statement": "There is no admission charge on the open day.",
             "quote": "Admission is free.",
             "explanation": "Tours and admission are free."
+          },
+          "uk": {
+            "statement": "У день відкритих дверей за вхід платити не треба.",
+            "quote": "Вхід вільний.",
+            "explanation": "Екскурсії та відвідування безплатні."
           }
         }
       }
@@ -547,6 +622,11 @@
             "statement": "Jana is waiting at seven at the entrance by the bridge.",
             "quote": "Please wait at the entrance by the playground. The entrance by the bridge is closed.",
             "explanation": "She names the playground entrance. The bridge entrance is closed."
+          },
+          "uk": {
+            "statement": "Яна чекає о сьомій біля входу поруч із мостом.",
+            "quote": "Зачекай, будь ласка, біля входу поруч із дитячим майданчиком. Вхід біля мосту зачинено.",
+            "explanation": "Вона називає вхід біля майданчика. Вхід біля мосту зачинено."
           }
         },
         "57": {
@@ -560,6 +640,11 @@
             "statement": "To get to Oker you have to change to a bus in Bad Harzburg.",
             "quote": "Passengers for Oker, please change to the replacement bus in Bad Harzburg.",
             "explanation": "The train skips Oker and a replacement bus leaves from Bad Harzburg."
+          },
+          "uk": {
+            "statement": "Щоб доїхати до Окера, у Бад-Гарцбурзі треба пересісти на автобус.",
+            "quote": "Пасажирів до Окера просимо в Бад-Гарцбурзі пересісти на автобус, що замінює потяг.",
+            "explanation": "Потяг не зупиняється в Окері, з Бад-Гарцбурга їде автобус."
           }
         },
         "58": {
@@ -573,6 +658,11 @@
             "statement": "Apple cake is always served with cream.",
             "quote": "I can bring cream separately on request.",
             "explanation": "Cream is served separately only on request."
+          },
+          "uk": {
+            "statement": "Яблучний пиріг завжди подають із вершками.",
+            "quote": "За бажанням принесу вершки окремо.",
+            "explanation": "Вершки подають окремо лише на прохання."
           }
         },
         "59": {
@@ -586,6 +676,11 @@
             "statement": "You can no longer register on the day of the city run.",
             "quote": "You can still register online until Friday for Sunday’s city run. No registrations will be accepted on Sunday itself.",
             "explanation": "Registration is online only until Friday."
+          },
+          "uk": {
+            "statement": "У день міського забігу зареєструватися вже не можна.",
+            "quote": "На недільний міський забіг ще можна записатися онлайн до п’ятниці. У саму неділю заявок не приймають.",
+            "explanation": "Записатися можна лише онлайн до п’ятниці."
           }
         },
         "60": {
@@ -599,6 +694,11 @@
             "statement": "The large pool closes as early as 4 pm.",
             "quote": "Only the small pool will close at 4 pm today for cleaning. The large pool and outdoor area stay open until the usual closing time.",
             "explanation": "Only the small pool closes early at 4 pm."
+          },
+          "uk": {
+            "statement": "Великий басейн зачиняється вже о 16 годині.",
+            "quote": "Сьогодні через прибирання з 16 години зачинено лише малий басейн. Великий басейн і відкритий майданчик працюють до звичайного часу закриття.",
+            "explanation": "О 16 годині раніше, ніж зазвичай, зачиняється лише малий басейн."
           }
         }
       }

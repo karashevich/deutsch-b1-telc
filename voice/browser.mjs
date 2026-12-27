@@ -9,7 +9,7 @@ export function speechText(text) {
   const clean = text.replace(/<\|?\s*speaker\s*:\s*\d+\s*\|?>/gi, ' ')
     .replace(/[\[(<*][^\])>*\n]{1,80}[\])>*]/g, ' ').replace(/\s+/g, ' ').trim();
   const words = clean.toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
-  if (!words || /^(?:(?:(?:background |ambient |white |static )?noise|silence|inaudible|unintelligible|no speech|breathing|rauschen|hintergrundgeräusche?|geräusche?|unverständlich|шум|тишина|неразборчиво)(?: |$))+$/.test(words)) return '';
+  if (!words || /^(?:(?:(?:background |ambient |white |static )?noise|silence|inaudible|unintelligible|no speech|breathing|rauschen|hintergrundgeräusche?|geräusche?|unverständlich|шум|тиша|нерозбірливо|тишина|неразборчиво)(?: |$))+$/.test(words)) return '';
   return clean;
 }
 

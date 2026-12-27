@@ -68,6 +68,7 @@ export function mountListening(app, { exams, examIndex, index, progress, save, l
   audio.addEventListener('error', () => { app.querySelector('[data-audio-error]').hidden = false; }, options);
 
   const reviewLabels = {
+    uk: ['Чому', 'Як сказано в записі', 'Правильно', 'Неправильно'],
     ru: ['Почему', 'Как сказано в записи', 'Верно', 'Неверно'],
     en: ['Why', 'In the recording', 'True', 'False'],
     de: ['Warum', 'Im Hörtext', 'Richtig', 'Falsch'],

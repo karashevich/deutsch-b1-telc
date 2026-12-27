@@ -93,6 +93,11 @@
             "statement": "The woman uses her commute to work.",
             "quote": "I can already answer emails on the train.",
             "explanation": "She deals with her mail on the way."
+          },
+          "uk": {
+            "statement": "Жінка працює дорогою.",
+            "quote": "У потязі я вже можу відповідати на листи.",
+            "explanation": "Вона переглядає пошту дорогою."
           }
         },
         "42": {
@@ -106,6 +111,11 @@
             "statement": "The man cycles even when it is icy.",
             "quote": "As soon as it gets slippery, I take the bus.",
             "explanation": "He switches to the bus in icy conditions."
+          },
+          "uk": {
+            "statement": "Чоловік їздить велосипедом навіть у ожеледицю.",
+            "quote": "Щойно стає слизько, я їду автобусом.",
+            "explanation": "В ожеледицю він пересідає на автобус."
           }
         },
         "43": {
@@ -119,6 +129,11 @@
             "statement": "The woman regularly travels with a colleague.",
             "quote": "Now I travel alone again.",
             "explanation": "Her colleague started working shifts, so they can no longer travel together."
+          },
+          "uk": {
+            "statement": "Жінка регулярно їздить із колегою.",
+            "quote": "Тепер я знову їжджу сама.",
+            "explanation": "Колега почав працювати позмінно, і їздити разом більше не виходить."
           }
         },
         "44": {
@@ -132,6 +147,11 @@
             "statement": "The man can walk to work.",
             "quote": "I can get to the practice in seven minutes on foot.",
             "explanation": "The walk to the practice takes only seven minutes."
+          },
+          "uk": {
+            "statement": "Чоловік може дійти до роботи пішки.",
+            "quote": "Пішки я дістаюся до клініки за сім хвилин.",
+            "explanation": "До роботи лише сім хвилин ходьби."
           }
         },
         "45": {
@@ -145,6 +165,11 @@
             "statement": "The journey home helps the woman relax.",
             "quote": "Walking clears my head.",
             "explanation": "Exercise helps her switch off from work."
+          },
+          "uk": {
+            "statement": "Дорога додому допомагає жінці розслабитися.",
+            "quote": "Коли я йду, думки прояснюються.",
+            "explanation": "Рух допомагає їй відволіктися від роботи."
           }
         }
       },
@@ -311,6 +336,11 @@
             "statement": "The station became a theatre immediately after it closed.",
             "quote": "Until two years ago there was a furniture shop there.",
             "explanation": "A shop used the building in between."
+          },
+          "uk": {
+            "statement": "Одразу після закриття вокзал перетворили на театр.",
+            "quote": "Ще два роки тому там був меблевий магазин.",
+            "explanation": "Між закриттям вокзалу й появою театру будівлю займав магазин."
           }
         },
         "47": {
@@ -324,6 +354,11 @@
             "statement": "A schoolgirl suggested the station.",
             "quote": "A schoolgirl drew our attention to the station.",
             "explanation": "She was the one who pointed out the building to the group."
+          },
+          "uk": {
+            "statement": "На вокзал звернула увагу школярка.",
+            "quote": "Одна школярка підказала нам щодо вокзалу.",
+            "explanation": "Саме вона порадила групі придивитися до будівлі."
           }
         },
         "48": {
@@ -337,6 +372,11 @@
             "statement": "The city built the stage.",
             "quote": "We built the stage ourselves.",
             "explanation": "The city paid for heating. The group built the stage."
+          },
+          "uk": {
+            "statement": "Сцену побудувала міська влада.",
+            "quote": "Сцену ми побудували самі.",
+            "explanation": "Місто оплатило опалення. Сцену побудувала сама трупа."
           }
         },
         "49": {
@@ -350,6 +390,11 @@
             "statement": "There are at most sixty tickets for each performance.",
             "quote": "So we sell at most sixty tickets per evening.",
             "explanation": "Eighty chairs would fit, but the view from the back would be poor."
+          },
+          "uk": {
+            "statement": "На одну виставу продають щонайбільше шістдесят квитків.",
+            "quote": "Тому на кожен вечір ми продаємо не більше шістдесяти квитків.",
+            "explanation": "Вісімдесят стільців умістилися б, але ззаду було б погано видно."
           }
         },
         "50": {
@@ -363,6 +408,11 @@
             "statement": "The group is currently performing a fairy tale.",
             "quote": "Our new play is a crime story.",
             "explanation": "The fairy tale was on last year."
+          },
+          "uk": {
+            "statement": "Зараз трупа показує казку.",
+            "quote": "Наша нова вистава — детектив.",
+            "explanation": "Казку показували торік."
           }
         },
         "51": {
@@ -376,6 +426,11 @@
             "statement": "The current play originated within the group.",
             "quote": "Our director came up with the train story.",
             "explanation": "The group's own director developed the plot."
+          },
+          "uk": {
+            "statement": "Нинішню п’єсу придумали в самій трупі.",
+            "quote": "Історію про потяг придумала наша режисерка.",
+            "explanation": "Сюжет придумала режисерка трупи."
           }
         },
         "52": {
@@ -389,6 +444,11 @@
             "statement": "New members must audition first.",
             "quote": "Nobody has to audition here.",
             "explanation": "People can join without an audition."
+          },
+          "uk": {
+            "statement": "Новачки спершу мають пройти прослуховування.",
+            "quote": "У нас нікому не треба проходити прослуховування.",
+            "explanation": "Долучитися до трупи можна без проб."
           }
         },
         "53": {
@@ -402,6 +462,11 @@
             "statement": "The group needs help with sewing.",
             "quote": "We are still looking for someone who can alter costumes.",
             "explanation": "They need someone to adjust the clothes."
+          },
+          "uk": {
+            "statement": "Трупі потрібна допомога із шиттям.",
+            "quote": "Ми досі шукаємо людину, яка вміє перешивати костюми.",
+            "explanation": "Треба буде підганяти одяг за розміром."
           }
         },
         "54": {
@@ -415,6 +480,11 @@
             "statement": "Visitors can arrange to be picked up.",
             "quote": "We will pick you up at the stop by the market.",
             "explanation": "They need to call the day before."
+          },
+          "uk": {
+            "statement": "Глядачі можуть домовитися, щоб їх зустріли.",
+            "quote": "Ми заберемо вас із зупинки біля ринку.",
+            "explanation": "Для цього треба зателефонувати напередодні."
           }
         },
         "55": {
@@ -428,6 +498,11 @@
             "statement": "Tickets can be paid for online.",
             "quote": "Payment is only possible at the box office on the night.",
             "explanation": "Only reservations are available online."
+          },
+          "uk": {
+            "statement": "Квитки можна оплатити онлайн.",
+            "quote": "Заплатити можна лише у вечірній касі.",
+            "explanation": "На сайті квитки можна лише забронювати."
           }
         }
       }
@@ -543,6 +618,11 @@
             "statement": "The train to Lübeck leaves from platform four today.",
             "quote": "From platform seven.",
             "explanation": "The departure platform has changed."
+          },
+          "uk": {
+            "statement": "Потяг до Любека сьогодні вирушає з четвертої колії.",
+            "quote": "Із сьомої колії.",
+            "explanation": "Колію відправлення змінили."
           }
         },
         "57": {
@@ -556,6 +636,11 @@
             "statement": "You need to show a receipt when collecting your bike.",
             "quote": "Please bring the collection slip with you.",
             "explanation": "The shop asks for the collection slip."
+          },
+          "uk": {
+            "statement": "Під час отримання треба показати квитанцію.",
+            "quote": "Будь ласка, принесіть квитанцію на отримання.",
+            "explanation": "Працівник магазину просить узяти із собою квитанцію."
           }
         },
         "58": {
@@ -569,6 +654,11 @@
             "statement": "The customer orders cherry cake.",
             "quote": "We bake the cherry cake without any nuts.",
             "explanation": "She chooses the nut-free alternative offered to her."
+          },
+          "uk": {
+            "statement": "Відвідувачка замовляє вишневий пиріг.",
+            "quote": "Вишневий пиріг ми печемо зовсім без горіхів.",
+            "explanation": "Вона вибирає запропонований варіант без горіхів."
           }
         },
         "59": {
@@ -582,6 +672,11 @@
             "statement": "You have to pay to get into the concert.",
             "quote": "Admission is free.",
             "explanation": "Only food and drinks cost money."
+          },
+          "uk": {
+            "statement": "За вхід на концерт треба заплатити.",
+            "quote": "Вхід вільний.",
+            "explanation": "Платити треба лише за їжу й напої."
           }
         },
         "60": {
@@ -595,6 +690,11 @@
             "statement": "You can still pay on the ground floor.",
             "quote": "Please pay on the ground floor.",
             "explanation": "The tills upstairs are already closed."
+          },
+          "uk": {
+            "statement": "На першому поверсі ще можна розрахуватися.",
+            "quote": "Будь ласка, розрахуйтеся на першому поверсі.",
+            "explanation": "Каси поверхом вище вже зачинені."
           }
         }
       }

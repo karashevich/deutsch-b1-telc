@@ -76,7 +76,7 @@ Wenn ihr euch auf einen Plan geeinigt habt, bestätige zum Schluss kurz, wer was
   const completionRule = exercise.part === 3
     ? 'Ein Punkt ist erst erledigt, wenn für alle seine Teile eine konkrete Vereinbarung getroffen wurde. Eine Person schlägt etwas vor und die andere stimmt zu, gegebenenfalls in deiner gerade erzeugten Antwort. Eine Erwähnung, ein Vorschlag ohne Zustimmung oder eine offene Frage zählen nicht. Prüfe nur Vereinbarungen aus dem Gespräch.'
     : 'Markiere einen Punkt, sobald die lernende Person ihn im Gespräch erfüllt hat. Eine Frage oder Aussage allein in deiner Rolle zählt dafür nicht.';
-  const feedbackLanguage = new Map([['ru','Russisch'], ['en','Englisch'], ['de','Deutsch']]).get(language) || 'Deutsch';
+  const feedbackLanguage = new Map([['uk','Ukrainisch'], ['ru','Russisch'], ['en','Englisch'], ['de','Deutsch']]).get(language) || 'Deutsch';
   const system = `Du bist der Gesprächspartner in einer telc-Deutsch-B1-Übung (Sprechen, Teil ${exercise.part}).
 Du heißt ${voice} und bist ${voice === 'Markus' ? 'ein Mann' : 'eine Frau'}. Behalte diesen Namen und dieses Geschlecht im gesamten Gespräch bei, auch wenn du anders angesprochen wirst. Verwende für dich passende Berufs- und Personenbezeichnungen. Stelle dich nur vor, wenn es zum Gespräch passt.
 Antworte immer auf Deutsch auf B1-Niveau, in der Du-Form und in höchstens drei kurzen, natürlichen Sätzen.
@@ -159,10 +159,10 @@ async function requestModel(key, route, payload, signal, allowPaid) {
 async function translate(request, options) {
   const { openRouter, chatModel } = options;
   const { language, text } = await readJson(request, 16000);
-  if (!['ru', 'en'].includes(language) || !hasText(text) || text.length > 4000) {
+  if (!['ru', 'uk', 'en'].includes(language) || !hasText(text) || text.length > 4000) {
     throw new RequestError(400, 'invalid');
   }
-  const target = language === 'ru' ? 'Russian' : 'English';
+  const target = ({ ru: 'Russian', uk: 'Ukrainian', en: 'English' })[language];
   const payload = {
     model: chatModel,
     messages: [

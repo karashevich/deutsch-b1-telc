@@ -39,7 +39,7 @@ class Handler(BaseHTTPRequestHandler):
     def do_POST(self):
         try:
             length = int(self.headers.get("Content-Length", "0"))
-            if self.path not in ("/ru", "/de", "/en") or not 0 < length <= 2_000_000:
+            if self.path not in ("/uk", "/ru", "/de", "/en") or not 0 < length <= 2_000_000:
                 raise ValueError()
             fmt = {"audio/webm": "matroska", "audio/mp4": "mov",
                    "audio/ogg": "ogg"}[self.headers.get_content_type()]

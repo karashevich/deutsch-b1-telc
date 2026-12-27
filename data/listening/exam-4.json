@@ -94,6 +94,11 @@
             "statement": "The speaker wants to reach her day trip destinations by train.",
             "quote": "When I go out at the weekend, I prefer to pick somewhere I can reach by train.",
             "explanation": "That way her sister can join without a car."
+          },
+          "uk": {
+            "statement": "Жінка хоче діставатися до місць відпочинку потягом.",
+            "quote": "Коли я кудись їду на вихідних, віддаю перевагу місцям, куди можна дістатися потягом.",
+            "explanation": "Так і її сестра без машини може поїхати."
           }
         },
         "42": {
@@ -107,6 +112,11 @@
             "statement": "The speaker usually chooses his destination at the start of the week.",
             "quote": "I usually only decide what to do on Saturday morning.",
             "explanation": "He usually decides on the spur of the moment on Saturday morning."
+          },
+          "uk": {
+            "statement": "Чоловік зазвичай вибирає місце поїздки ще на початку тижня.",
+            "quote": "Зазвичай я вирішую, що робити, лише в суботу вранці.",
+            "explanation": "Зазвичай він вирішує спонтанно в суботу вранці."
           }
         },
         "43": {
@@ -120,6 +130,11 @@
             "statement": "The speaker’s family likes visiting familiar places nearby.",
             "quote": "So we look for playgrounds and parks nearby. … Our children are happy when they recognise a place and already know where to play.",
             "explanation": "The children like familiar places and long trips are tiring."
+          },
+          "uk": {
+            "statement": "Родина жінки любить відвідувати знайомі місця поблизу.",
+            "quote": "Тому ми шукаємо майданчики й парки поблизу. … Діти радіють, коли впізнають місце й уже знають, де гратися.",
+            "explanation": "Дітям подобаються знайомі місця, а довгі поїздки їх утомлюють."
           }
         },
         "44": {
@@ -133,6 +148,11 @@
             "statement": "The speaker prefers to take his own food on trips.",
             "quote": "I used to take a backpack full of food on trips. Now I prefer to eat somewhere at my destination.",
             "explanation": "He used to do that. Now he prefers local restaurants."
+          },
+          "uk": {
+            "statement": "У поїздки чоловік воліє брати власну їжу.",
+            "quote": "Раніше я завжди брав у поїздки повний рюкзак їжі. Зараз волію поїсти десь на місці.",
+            "explanation": "Так він робив раніше. Тепер віддає перевагу місцевим ресторанам."
           }
         },
         "45": {
@@ -146,6 +166,11 @@
             "statement": "The speaker leaves early because it’s more peaceful then.",
             "quote": "I like setting off early when hardly anyone else is out. My friends call it crazy, but I enjoy the peace and quiet.",
             "explanation": "She enjoys setting off before many others do."
+          },
+          "uk": {
+            "statement": "Жінка виїжджає рано, бо так спокійніше.",
+            "quote": "Люблю виїжджати рано, поки на дорозі майже нікого немає. Друзі вважають це божевіллям, а я насолоджуюся тишею.",
+            "explanation": "Їй подобається виїжджати до того, як на дорогах стане людно."
           }
         }
       }
@@ -315,6 +340,11 @@
             "statement": "The summer cinema is in the market square as originally planned.",
             "quote": "We originally wanted to show a film in the market square last summer. But it was too noisy there in the evenings. The city then offered us the town hall garden.",
             "explanation": "The square was too noisy. The cinema is in the town hall garden."
+          },
+          "uk": {
+            "statement": "Літній кінотеатр працює на ринковій площі, як спочатку й планували.",
+            "quote": "Взагалі-то минулого літа ми хотіли показати фільм на ринковій площі. Але ввечері там було надто гамірно. Тоді місто запропонувало нам сад біля ратуші.",
+            "explanation": "На площі було надто гамірно. Кінотеатр у саду біля ратуші."
           }
         },
         "47": {
@@ -328,6 +358,11 @@
             "statement": "Visitors can enter the garden from half past six.",
             "quote": "The garden gate opens at 6:30 pm.",
             "explanation": "The gate opens at 6:30 pm."
+          },
+          "uk": {
+            "statement": "Відвідувачі можуть зайти до саду з пів на сьому вечора.",
+            "quote": "Ворота саду відчиняються о 18:30.",
+            "explanation": "Ворота саду відчиняються о 18:30."
           }
         },
         "48": {
@@ -341,6 +376,11 @@
             "statement": "If it rains, tickets are also valid at the school.",
             "quote": "Then we move to the hall of the school next to the town hall. Tickets remain valid.",
             "explanation": "The screening moves to the school hall and tickets remain valid."
+          },
+          "uk": {
+            "statement": "У разі дощу придбаний квиток діє й у школі.",
+            "quote": "Тоді ми переходимо до актової зали школи біля ратуші. Квитки залишаються дійсними.",
+            "explanation": "Показ переносять до шкільної зали, квиток залишається дійсним."
           }
         },
         "49": {
@@ -354,6 +394,11 @@
             "statement": "Tickets are cheaper online than at the evening box office.",
             "quote": "Booking costs the same as buying at the entrance.",
             "explanation": "Tickets cost the same either way."
+          },
+          "uk": {
+            "statement": "Онлайн квитки дешевші, ніж у вечірній касі.",
+            "quote": "Бронювання коштує стільки ж, скільки купівля на вході.",
+            "explanation": "В обох випадках ціна однакова."
           }
         },
         "50": {
@@ -367,6 +412,11 @@
             "statement": "Seats are reserved for people who have difficulty walking.",
             "quote": "We keep a few front-row chairs free for people who have difficulty walking.",
             "explanation": "Several front-row chairs are kept for them."
+          },
+          "uk": {
+            "statement": "Для людей, яким важко ходити, зарезервовано місця.",
+            "quote": "Для людей, яким важко ходити, ми залишаємо кілька стільців у першому ряду.",
+            "explanation": "Для них залишають кілька стільців у першому ряду."
           }
         },
         "51": {
@@ -380,6 +430,11 @@
             "statement": "Children’s films are shown in the garden in the afternoon.",
             "quote": "Once a month we show a children’s film early on Sunday afternoon. We always show it in the school hall because we can’t darken the garden during the day.",
             "explanation": "Afternoon screenings are always in the school hall."
+          },
+          "uk": {
+            "statement": "Дитячі фільми показують удень у саду.",
+            "quote": "Раз на місяць у неділю після обіду йде дитячий фільм. Його ми завжди показуємо в актовій залі школи, бо вдень сад неможливо затемнити.",
+            "explanation": "Денні покази завжди проходять у шкільній залі."
           }
         },
         "52": {
@@ -393,6 +448,11 @@
             "statement": "Guests may bring their own food.",
             "quote": "Guests are welcome to bring their own food.",
             "explanation": "Bringing food is allowed but barbecuing is not."
+          },
+          "uk": {
+            "statement": "Гостям дозволено приносити власну їжу.",
+            "quote": "Гості цілком можуть принести їжу із собою.",
+            "explanation": "Свою їжу можна приносити, гриль заборонено."
           }
         },
         "53": {
@@ -406,6 +466,11 @@
             "statement": "Every visitor is guaranteed a blanket if needed.",
             "quote": "We have a few blankets to lend. Last summer they went quickly.",
             "explanation": "There are few blankets. Bringing your own is recommended."
+          },
+          "uk": {
+            "statement": "За потреби кожному відвідувачу гарантовано плед.",
+            "quote": "У нас можна взяти кілька пледів. Минулого літа їх швидко розібрали.",
+            "explanation": "Пледів мало. Радять брати свій."
           }
         },
         "54": {
@@ -419,6 +484,11 @@
             "statement": "Bikes can be parked behind the school free of charge.",
             "quote": "Anyone coming by bike can park it behind the school for free.",
             "explanation": "Free bike parking is available there."
+          },
+          "uk": {
+            "statement": "За школою можна безплатно залишити велосипед.",
+            "quote": "Хто приїде велосипедом, може безплатно залишити його за школою.",
+            "explanation": "Там є безплатна велопарковка."
           }
         },
         "55": {
@@ -432,6 +502,11 @@
             "statement": "Visitors vote on all the summer films.",
             "quote": "We still have two dates free in August. Visitors can vote online for films for those dates until the end of June. The other films have already been chosen.",
             "explanation": "Voting only covers two open dates in August."
+          },
+          "uk": {
+            "statement": "Відвідувачі голосують за всі фільми літнього сезону.",
+            "quote": "У серпні в нас є ще дві вільні дати. До кінця червня глядачі можуть голосувати онлайн за фільми на ці дати. Решту фільмів уже вибрано.",
+            "explanation": "Голосують лише за фільми на дві вільні дати в серпні."
           }
         }
       }
@@ -550,6 +625,11 @@
             "statement": "Broken bikes will be repaired at Saturday’s event.",
             "quote": "Repairs are not offered at this event.",
             "explanation": "Bikes are checked. Repairs are not part of the event."
+          },
+          "uk": {
+            "statement": "Під час суботньої акції ремонтуватимуть зламані велосипеди.",
+            "quote": "Під час цієї акції ремонт не проводиться.",
+            "explanation": "Велосипеди перевіряють. Ремонт до акції не входить."
           }
         },
         "57": {
@@ -563,6 +643,11 @@
             "statement": "The train to Bremen leaves from platform eight today.",
             "quote": "The 14:05 train to Bremen leaves from platform eight today.",
             "explanation": "Platform eight is for Bremen. Oldenburg stays on six."
+          },
+          "uk": {
+            "statement": "Потяг до Бремена сьогодні вирушає з восьмої колії.",
+            "quote": "Потяг до Бремена о 14:05 сьогодні вирушає з восьмої колії.",
+            "explanation": "Восьма колія — до Бремена. До Ольденбурга, як і раніше, із шостої."
           }
         },
         "58": {
@@ -576,6 +661,11 @@
             "statement": "Next week’s Pilates class will be in a different room.",
             "quote": "Exceptionally, Pilates starts as early as 6 pm next week. The room stays the same.",
             "explanation": "Only the time changes. The room is the same."
+          },
+          "uk": {
+            "statement": "Наступного тижня пілатес відбудеться в іншій залі.",
+            "quote": "Наступного тижня пілатес як виняток почнеться вже о 18 годині. Зала залишається та сама.",
+            "explanation": "Змінюється лише час, зала та сама."
           }
         },
         "59": {
@@ -589,6 +679,11 @@
             "statement": "You can still have breakfast at the café at 1 pm on Sunday.",
             "quote": "Is breakfast still available after twelve? At weekends yes, until 2 pm.",
             "explanation": "Weekend breakfast runs until 2 pm."
+          },
+          "uk": {
+            "statement": "У неділю о 13 годині в кафе ще можна поснідати.",
+            "quote": "Після дванадцятої ще подають сніданок? Так, у вихідні до другої години дня.",
+            "explanation": "У вихідні сніданок подають до 14 години."
           }
         },
         "60": {
@@ -602,6 +697,11 @@
             "statement": "The first boats can be rented from ten o’clock.",
             "quote": "The first boats will be handed out from ten o’clock.",
             "explanation": "The radio announcement says the first boats are available from ten."
+          },
+          "uk": {
+            "statement": "Перші човни можна взяти напрокат із десятої години.",
+            "quote": "Перші човни видають із десятої години.",
+            "explanation": "По радіо повідомили, що перші човни видають із десятої."
           }
         }
       }

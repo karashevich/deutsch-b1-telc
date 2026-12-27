@@ -1,5 +1,7 @@
 import { readingRu } from './exam-reading-ru.mjs';
 import { rulesRu } from './exam-rules-ru.mjs';
+import { readingUk } from './exam-reading-uk.mjs';
+import { rulesUk } from './exam-rules-uk.mjs';
 import * as original from './exam-data.mjs';
 import { readings } from './exam-reading.mjs';
 import { languages, originalRules } from './exam-language.mjs';
@@ -7,7 +9,12 @@ import { languages, originalRules } from './exam-language.mjs';
 export const exams = [
   { ...original, rules: originalRules },
   ...readings.map((reading, i) => ({ ...reading, ...languages[i] })),
-].map((exam, i) => ({ ...exam, readingRu: readingRu[i], rulesRu: rulesRu[i], listeningId: 'exam-' + (5 + i) }));
+].map((exam, i) => ({
+  ...exam,
+  readingByLanguage: { ru: readingRu[i], uk: readingUk[i] },
+  rulesByLanguage: { ru: rulesRu[i], uk: rulesUk[i] },
+  listeningId: 'exam-' + (5 + i),
+}));
 
 const index = key => key.charCodeAt(0) - 97;
 
@@ -28,12 +35,12 @@ export function explanation(exam, listening, n, language) {
     return {
       prompt: row[0],
       options: n <= 5 ? exam.headings : n <= 10 ? row[1] : exam.ads,
-      why: language === 'ru' ? exam.readingRu[n - 1] : exam.readingNotes?.[n - 1] ?? row.at(-1),
+      why: exam.readingByLanguage[language]?.[n - 1] ?? exam.readingNotes?.[n - 1] ?? row.at(-1),
     };
   }
   if (n <= 40) return {
     prompt: gapSentence(exam, n), options: n <= 30 ? exam.choices[n - 21] : exam.bank,
-    why: (language === 'ru' ? exam.rulesRu : exam.rules)[n - 21],
+    why: (exam.rulesByLanguage[language] ?? exam.rules)[n - 21],
   };
   const part = listening.parts[n <= 45 ? 0 : n <= 55 ? 1 : 2];
   const [,prompt,,reason] = part.questions.find(([number]) => number === n);

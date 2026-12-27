@@ -31,7 +31,7 @@ function format(data, origin) {
       typeof description !== 'string' || !description.trim() || description.length > 2000 ||
       typeof email !== 'string' || email.length > 254 || (email && !/^[^\s@]+@[^\s@]+$/.test(email)) ||
       typeof route !== 'string' || (!listening && !Object.hasOwn(sections, route)) ||
-      !position(exercise) || !position(question) || !['ru','de','en'].includes(language) ||
+      !position(exercise) || !position(question) || !['uk','ru','de','en'].includes(language) ||
       typeof device !== 'string' || !/^[a-zA-Z0-9 ,_-]{1,60}$/.test(device) || data.website) {
     throw new RequestError(400, 'invalid');
   }
@@ -50,7 +50,7 @@ async function transcribe(request, url, client, send) {
   if (!url) return json({ error: 'unavailable' }, 503);
   const language = new URL(request.url).searchParams.get('language');
   const type = request.headers.get('Content-Type')?.split(';')[0];
-  if (!['ru', 'de', 'en'].includes(language) || !['audio/webm','audio/mp4','audio/ogg'].includes(type)) {
+  if (!['uk','ru','de','en'].includes(language) || !['audio/webm','audio/mp4','audio/ogg'].includes(type)) {
     return json({ error: 'invalid' }, 400);
   }
   if (busy || !allowed('speech:' + client)) return json({ error: 'rate' }, 429);

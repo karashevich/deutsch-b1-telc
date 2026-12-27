@@ -77,14 +77,14 @@ export async function reviewWriting(request, options) {
   const { openRouter, chatModel } = options;
   const { id, draft, language, scoreOnly = false } = await readJson(request, 18000);
   const task = exams.find(exam => exam.letter.id === id)?.letter ?? tasks.exercises.find(item => item.id === id);
-  if (typeof scoreOnly !== 'boolean' || !task || !hasText(draft) || draft.length > 3000 || !['ru','de','en'].includes(language))
+  if (typeof scoreOnly !== 'boolean' || !task || !hasText(draft) || draft.length > 3000 || !['uk','ru','de','en'].includes(language))
     throw new RequestError(400, 'invalid');
   const paragraphs = draft.split(/\r?\n/).filter(hasText);
   const input = { incoming: task.incoming, points: task.points.map(p => p.question), paragraphs, language };
   const payload = {
     model: chatModel, temperature: 0.1, max_tokens: scoreOnly ? 1600 : 6000, reasoning: { enabled: false },
     response_format: feedbackSchema(scoreOnly ? 0 : paragraphs.length),
-    messages: [{ role: 'system', content: rubric(scoreOnly) + ' All explanations MUST be in ' + ({ru:'Russian',de:'German',en:'English'})[language] + '. Only assess paragraphs, never the incoming message. Use exactly the four points in points, not questions from incoming.' }, { role: 'user', content: JSON.stringify(input) }],
+    messages: [{ role: 'system', content: rubric(scoreOnly) + ' All explanations MUST be in ' + ({uk:'Ukrainian',ru:'Russian',de:'German',en:'English'})[language] + '. Only assess paragraphs, never the incoming message. Use exactly the four points in points, not questions from incoming.' }, { role: 'user', content: JSON.stringify(input) }],
   };
   const attempts = chatModel === 'openrouter/free' ? 2 : 1;
   const started = Date.now();
@@ -123,6 +123,6 @@ async function requestFeedback(openRouter, payload, paragraphs, language, scoreO
   catch { throw new RequestError(502, 'review'); }
   if (scoreOnly) return scoreReview({ ...data, paragraphs: [] }, []);
   const review = scoreReview(data, paragraphs);
-  if (language === 'ru') ensure(review.paragraphs.some(p => /[а-яё]/i.test(p.advice)));
+  if (language === 'ru' || language === 'uk') ensure(review.paragraphs.some(p => /[а-яёіїєґ]/i.test(p.advice)));
   return review;
 }

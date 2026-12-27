@@ -1,6 +1,6 @@
 # Deutsch B1 · telc practice
 
-A local trainer for the telc Deutsch B1 exam. Read for detail, fill gaps in German texts, write email replies, or practise a conversation with a voice partner. The interface and explanations are available in English, German, and Russian. The exercises are in German.
+A local trainer for the telc Deutsch B1 exam. Read for detail, fill gaps in German texts, write email replies, or practise a conversation with a voice partner. The interface and explanations are available in English, German, Russian, and Ukrainian. The exercises are in German.
 
 This independent practice project has no affiliation with an exam provider or textbook publisher.
 
@@ -219,7 +219,7 @@ For local testing publish the container port on loopback only with
 `http://127.0.0.1:8000`. Without this setting (including on Sites),
 the form supports typing and screenshots and hides dictation.
 
-Dictation uses the interface language (ru/de/en). The browser stops after
+Dictation uses the interface language (ru/uk/de/en). The browser stops after
 30 seconds and uploads audio for transcription. The service processes
 one clip at a time in memory and rejects oversized clips. The web API
 limits recordings to three per client per minute separately from reports.

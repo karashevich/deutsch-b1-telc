@@ -4,7 +4,7 @@ import { readFile } from 'node:fs/promises';
 import { listeningExamFiles } from '../exercises.mjs';
 
 for (const file of listeningExamFiles) {
-  test(file + ' has bilingual feedback and verbatim excerpts', async () => {
+  test(file + ' has multilingual feedback and verbatim excerpts', async () => {
     const { parts } = JSON.parse(await readFile(new URL('../' + file, import.meta.url)));
     for (const { questions, clips, review } of parts) {
       for (const [number] of questions) {
@@ -17,9 +17,9 @@ for (const file of listeningExamFiles) {
           assert.ok(fragment && index >= 0, number + ' ' + fragment);
           offset = index + fragment.length;
         }
-        for (const lang of ['ru', 'en']) {
+        for (const lang of ['ru', 'uk', 'en']) {
           for (const key of ['statement', 'explanation', 'quote']) {
-            assert.match(item[lang][key], lang === 'ru' ? /[а-я]/i : /[a-z]/i);
+            assert.match(item[lang][key], lang !== 'en' ? /[а-я]/i : /[a-z]/i);
           }
         }
       }
