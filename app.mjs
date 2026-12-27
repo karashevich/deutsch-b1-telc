@@ -343,7 +343,7 @@ function localizePage() {
   document.querySelector('#settings-storage').textContent = t(storageAvailable ? 'saved' : 'unsaved');
   document.querySelector('#probe-mode').textContent = t(profile ? 'probeFree' : 'probeLogin');
   document.querySelector('#checks [data-settings-login]').hidden = Boolean(profile);
-  document.querySelector('#model-settings').innerHTML = profile ? modelChecks(true) : '';
+  document.querySelector('#model-settings').innerHTML = profile ? modelChecks() : '';
   showOnboarding.textContent = t('onboardingShow');
   account.querySelector('span').textContent = t(profile ? 'logout' : 'login');
   account.title = profile || t('profile');
@@ -369,7 +369,6 @@ function localizePage() {
   for (const field of ['title', 'report', 'image', 'voice', 'diff']) {
     document.getElementById('release-' + field).textContent = t('release_' + field);
   }
-  document.querySelector('#brezel-note').textContent = t('brezelNote');
   document.querySelector('#storage-note').textContent = t(storageAvailable ? 'saved' : 'unsaved');
   const status = app.querySelector('[data-status]');
   if (status) status.textContent = t(status.dataset.status);
@@ -575,20 +574,16 @@ function translation(text, hidden = false, prepared) {
   </span>`;
 }
 
-function modelChecks(inSettings = false) {
-  const tr = (ru,de,en) => ({ru,de,en})[language];
-  const check = (id,label) => `<div><button type="button" class="secondary" data-probe="${id}">${label}</button>
+function modelProbe(id, label) {
+  return `<div class="model-probe"><button type="button" class="secondary" data-probe="${id}">${label}</button>
     <span role="status"></span></div>`;
-  const tests = check('translate',tr('Чтение · перевод','Lesen · Übersetzung','Reading · translation')) +
-    check('review',tr('Письмо · оценка','Schreiben · Bewertung','Writing · assessment'));
-  if (inSettings) return `<div class="model-checks">${tests}</div>`;
-  return `<details class="model-checks">
-    <summary>${tr('Проверить работу ИИ','KI testen','Test AI')}</summary>
-    <p>${tr('В OpenRouter отправятся только тестовые тексты. Ответы по чтению проверяются по ключу без ИИ.',
-      'Nur Beispieltexte gehen an OpenRouter. Leseaufgaben werden mit dem Lösungsschlüssel geprüft.',
-      'Only sample texts are sent to OpenRouter. Reading answers use an answer key.')}</p>
-    ${tests}
-  </details>`;
+}
+
+function modelChecks() {
+  const tr = (ru,de,en) => ({ru,de,en})[language];
+  const tests = modelProbe('translate',tr('Чтение · перевод','Lesen · Übersetzung','Reading · translation')) +
+    modelProbe('review',tr('Письмо · оценка','Schreiben · Bewertung','Writing · assessment'));
+  return `<div class="model-checks">${tests}</div>`;
 }
 
 function reviewStats(result) {
@@ -1036,13 +1031,15 @@ function start(exercises, speakingExercises, writingExercises) {
     }
     const localizeControls = (line) => escape(line.replace(/\{(\w+)\}/g, (_, key) => t(key)));
     const checklist = `<ol>${steps.map(step => `<li>${localizeControls(step)}</li>`).join('')}</ol>`;
+    const probe = onboardingPart === 'schreiben' ? modelProbe('review', t('testAssessment'))
+      : written?.group === 'startReadingTitle' && language !== 'de' ? modelProbe('translate', t('testTranslation')) : '';
     const markup = `<section class="onboarding" id="onboarding" aria-labelledby="onboarding-title">
       <header class="onboarding-header">
         <h2 id="onboarding-title" tabindex="-1">${escape(title)}</h2>
         <button type="button" class="onboarding-dismiss" data-onboarding-dismiss aria-label="${escape(t('onboardingClose'))}" title="${escape(t('onboardingClose'))}">×</button>
       </header>
       <div class="onboarding-body">
-        <div><h3>${t('onboardingExam')}</h3><p>${localizeControls(strategy)}</p></div>
+        <div><h3>${t('onboardingExam')}</h3><p>${localizeControls(strategy)}</p>${probe}</div>
         <div><h3>${t(listening ? 'onboardingListeningParts' : 'onboardingPractice')}</h3>
           ${hasSpeakingGuide ? `<button type="button" class="secondary" data-speaking-guide-jump></button>
           <details class="onboarding-details"><summary>${t('speakingGuideDetails')}</summary>${checklist}</details>` : checklist}
@@ -1134,7 +1131,7 @@ function start(exercises, speakingExercises, writingExercises) {
     if (activeSection === 'start') app.innerHTML = renderStart(drawLogo);
     else if (activeSection === 'exam') {
       disposeExam = mountExam(app, { listeningExams, translation, language, t, escape,
-        openProfile, modelChecks, modelError, requestReview, renderFeedback, storageKey: examKey(progressKey()), signedIn: Boolean(googleUser || token) });
+        openProfile, modelError, requestReview, renderFeedback, storageKey: examKey(progressKey()), signedIn: Boolean(googleUser || token) });
     }
     else if (activeSection === 'theory') mountTheory(app, language);
     else if (activeSection === 'review' && byId.size) app.innerHTML = renderReview();
@@ -1366,7 +1363,6 @@ function start(exercises, speakingExercises, writingExercises) {
           <div class="fmeter">${t('writingName')} <progress value="${writingPosition+1}" max="${writingExercises.length}"></progress> ${writingPosition+1} / ${writingExercises.length}</div>
           <button class="flink" data-letter-next>${t('nextLetter')} →</button>
         </div>
-        ${modelChecks()}
         <div class="fread">
           <article lang="de">
             <h1>${escape(title)}</h1>
@@ -1453,7 +1449,6 @@ function start(exercises, speakingExercises, writingExercises) {
           <progress aria-label="${t('completed')}" value="${finished}" max="${choiceExercises.length}"></progress>
         </div>
       </section>
-      ${grammar ? '' : modelChecks()}
       <div class="workspace reading-workspace${grammar ? ' grammar grammar-choice' : ''}">
         <article class="sheet reading-article">
           <div class="sheet-header">

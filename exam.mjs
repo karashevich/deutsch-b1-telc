@@ -27,7 +27,7 @@ export function advance(run, now) {
   }
 }
 
-export function mountExam(app, { listeningExams, translation, language, escape, t, storageKey: prefix, signedIn, openProfile, modelChecks, modelError, requestReview, renderFeedback }) {
+export function mountExam(app, { listeningExams, translation, language, escape, t, storageKey: prefix, signedIn, openProfile, modelError, requestReview, renderFeedback }) {
   const tr = (ru, de, en) => ({ru, de, en})[language];
   const controller = new AbortController();
   const { signal } = controller;
@@ -83,7 +83,6 @@ export function mountExam(app, { listeningExams, translation, language, escape, 
       'Ton einschalten. Die Aufnahmen starten automatisch. Danach kannst du deine Antworten bis zum Blockende prüfen.',
       'Turn on sound. Audio starts automatically. Afterwards you can check your answers until the block ends.')}</p>
     <small>${t('reviewEstimate')} · ${signedIn ? '' : t('reviewLogin')} ${privacy}</small>
-    ${modelChecks()}
     <div class="exam-actions">
       ${listening ? button('start',tr('Начать','Starten','Start'),'primary exam-start') : t('loadError')}
       ${signedIn ? '' : button('login',t('login'))}
