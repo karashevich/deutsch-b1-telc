@@ -8,10 +8,11 @@ For a release, run `node --run check`, `node --test` and
 and secrets out of the release. Commit and push to `origin/main` without
 force-pushing. Verify the remote revision. The b1exam.de host automatically
 checks GitHub every two minutes. Verify that https://b1exam.de/build.json
-reports the first 16 characters of the pushed commit and check the live page.
+matches the manifest built from the pushed Git archive and check the live page.
 Report GitHub and deployment separately if either fails.
 
 The release number in the footer identifies the user-facing release. Advance
 it and refresh the localized release notes for each new feature release.
-The build identifier changes automatically on every deployed Git revision.
+The internal build identifier changes automatically on every deployed Git revision.
+Keep commit hashes and build identifiers out of the visible interface.
 Follow any explicit override for the current task.

@@ -10,6 +10,7 @@ test('build metadata agrees with the HTML and cache keys', async () => {
   const { html, manifest } = await buildRelease();
   const { id } = JSON.parse(manifest);
   assert.match(id, /^[0-9a-f]{16}$/);
+  assert.match(html, /<summary>Deutsch B1 · v\d+ · <span id="release-title">/);
   for (const token of ['data-build="' + id + '"', './styles.css?v=' + id, './app.mjs?v=' + id]) {
     assert.ok(html.includes(token));
   }

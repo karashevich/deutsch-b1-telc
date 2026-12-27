@@ -6,7 +6,7 @@ import { siteFiles } from './site-files.mjs';
 // Plain local checkouts have no expanded revision, so fingerprint their files.
 async function buildId() {
   const revision = (await readFile(new URL('revision.txt', import.meta.url), 'utf8')).trim();
-  if (/^[0-9a-f]{40}$/.test(revision)) return revision.slice(0, 16);
+  if (/^[0-9a-f]{40}$/.test(revision)) return createHash('sha256').update(revision).digest('hex').slice(0, 16);
   const hash = createHash('sha256');
   const files = [...siteFiles, 'sites/worker.mjs', 'sites/votes.mjs', 'listening/media.mjs',
     'voice/request.mjs', 'voice/server.mjs', 'voice/writing.mjs', 'feedback/server.mjs',
@@ -22,7 +22,6 @@ export async function buildRelease() {
   const id = await buildId();
   const html = (await readFile(new URL('index.html', import.meta.url), 'utf8'))
     .replace('data-build=""', 'data-build="' + id + '"')
-    .replace('<!-- build -->', ' · ' + id.slice(0, 7))
     .replace('./styles.css"', './styles.css?v=' + id + '"')
     .replace('./app.mjs"', './app.mjs?v=' + id + '"');
   return { html, manifest: JSON.stringify({ id }) };
