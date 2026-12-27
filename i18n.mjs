@@ -1,9 +1,9 @@
 const messages = {
   ru: {
     release_title: "Что нового",
-    release_report: "Нажмите на флажок, чтобы сообщить об ошибке прямо из задания.",
-    release_image: "Перед отправкой можно проверить и приложить снимок страницы.",
-    release_voice: "На b1exam.de можно надиктовать сообщение на русском, немецком или английском и отредактировать текст.",
+    release_report: "Открыть «Обратную связь» можно по флажку или в настройках в разделе «Основное».",
+    release_checks: "Проверки ИИ теперь доступны в инструкциях к чтению и письму.",
+    release_guides: "Окна с инструкциями стали шире.",
     release_diff: "Изменения на GitHub",
     generalTab: "Основное",
     audioTab: "Звук",
@@ -318,9 +318,9 @@ const messages = {
   },
   de: {
     release_title: "Was ist neu?",
-    release_report: "Über die Flagge kannst du Fehler direkt aus der Aufgabe melden.",
-    release_image: "Du kannst einen Screenshot prüfen und deiner Meldung beifügen.",
-    release_voice: "Auf b1exam.de kannst du auf Deutsch, Russisch oder Englisch diktieren und den Text bearbeiten.",
+    release_report: "Du findest „Feedback“ über die Flagge oder in den Einstellungen unter „Allgemein“.",
+    release_checks: "Die KI-Checks findest du jetzt in den Anleitungen zum Lesen und Schreiben.",
+    release_guides: "Die Fenster mit den Anleitungen sind jetzt breiter.",
     release_diff: "Änderungen auf GitHub",
     generalTab: "Allgemein",
     audioTab: "Audio",
@@ -635,9 +635,9 @@ const messages = {
   },
   en: {
     release_title: "What’s new",
-    release_report: "Use the flag to report an issue directly from an exercise.",
-    release_image: "Preview a page screenshot and choose whether to attach it.",
-    release_voice: "On b1exam.de you can dictate in English, German or Russian and edit the transcript.",
+    release_report: "Open Feedback from the flag or under General in Settings.",
+    release_checks: "AI checks are now available in the reading and writing guides.",
+    release_guides: "The guide windows are wider.",
     release_diff: "View changes on GitHub",
     generalTab: "General",
     audioTab: "Audio",

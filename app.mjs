@@ -366,7 +366,7 @@ function localizePage() {
     document.getElementById(section + '-link').textContent = t(label);
   }
   document.querySelector('#review-label').textContent = t('review');
-  for (const field of ['title', 'report', 'image', 'voice', 'diff']) {
+  for (const field of ['title', 'report', 'checks', 'guides', 'diff']) {
     document.getElementById('release-' + field).textContent = t('release_' + field);
   }
   document.querySelector('#storage-note').textContent = t(storageAvailable ? 'saved' : 'unsaved');
