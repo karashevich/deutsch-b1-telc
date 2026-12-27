@@ -53,65 +53,154 @@
   </aside>
   <dialog id="settings-dialog" aria-labelledby="settings-title">
     <form method="dialog" class="settings-form" novalidate>
-      <h2 id="settings-title">Настройки</h2>
-      <button id="account" type="button" aria-haspopup="dialog">
-        <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 21v-2a6 6 0 0 1 6-6h4a6 6 0 0 1 6 6v2"/></svg>
-        <span></span>
-      </button>
-      <details id="router" class="model-checks">
-        <summary></summary>
-        <p data-router="routerOrder"></p>
-        <details class="router-safety">
-          <summary data-router="routerSafety"></summary>
-          <p data-router="routerBilling"></p>
-          <p data-router="routerStorage"></p>
-          <p data-router="routerProvider"></p>
-          <a href="https://openrouter.ai/privacy" target="_blank" rel="noopener noreferrer" data-router="routerPrivacy"></a>
-          <a href="https://github.com/karashevich/deutsch-b1-telc" target="_blank" rel="noopener noreferrer" data-router="routerSource"></a>
-        </details>
-        <p data-router="routerFree"></p>
-        <details class="router-cost">
-          <summary data-router="routerCost"></summary>
-          <p data-router="routerEstimate"></p>
-          <p data-router="routerFees"></p>
-          <a href="https://openrouter.ai/collections/free-models" target="_blank" rel="noopener noreferrer" data-router="routerRates"></a>
-        </details>
-        <p id="router-info"></p>
-        <div id="router-controls">
-          <label><input id="free-only" type="checkbox" checked autocomplete="off"> <span data-router="routerFreeOnly"></span></label>
-          <p id="router-mode"></p>
-          <div id="router-setup">
-            <label for="router-limit" data-router="routerLimit"></label>
-            <input id="router-limit" type="number" inputmode="decimal" min="0.01" max="999999.99" step="0.01" value="1" autocomplete="off">
-            <p data-router="routerConfirm"></p>
-            <button type="button" class="primary" id="router-oauth" data-router="routerOAuth"></button>
-            <details id="router-manual">
-              <summary data-router="routerKey"></summary>
-              <input type="password" autocomplete="off" maxlength="256" placeholder="sk-or-…" aria-label="OpenRouter API key">
-              <button type="button" class="secondary" id="router-connect" data-router="routerConnect"></button>
-            </details>
-          </div>
-          <button type="button" class="secondary" id="router-cancel" data-router="cancel" hidden></button>
-          <div id="router-connected" hidden>
-            <p id="router-last" role="note" hidden></p>
-            <p id="router-budget"></p>
-            <button type="button" class="secondary" id="router-remove" data-router="routerRemove"></button>
-          </div>
-          <a href="https://openrouter.ai/settings/keys" target="_blank" rel="noopener noreferrer" data-router="routerManage"></a>
+      <header class="settings-heading">
+        <h2 id="settings-title">Настройки</h2>
+        <button type="submit" class="primary" id="settings-close">Готово</button>
+      </header>
+      <div class="settings-body">
+        <div role="tablist" aria-labelledby="settings-title">
+          <button type="button" role="tab" id="tab-general" aria-controls="general">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 8a4 4 0 1 1-8 0 4 4 0 1 1 8 0ZM4 21v-2a5 5 0 0 1 5-5h6a5 5 0 0 1 5 5v2"/></svg>
+            <span data-setting="generalTab"></span>
+          </button>
+          <button type="button" role="tab" id="tab-audio" aria-controls="audio">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6a3 3 0 0 1 6 0v6a3 3 0 0 1-6 0ZM5 11a7 7 0 0 0 14 0M12 18v4M9 22h6"/></svg>
+            <span data-setting="audioTab"></span>
+          </button>
+          <button type="button" role="tab" id="tab-router" aria-controls="router">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 13a6 6 0 1 0-3-3L3 18v3h4v-3h3v-2ZM16 8h.1"/></svg>
+            <span data-setting="routerTab"></span>
+          </button>
+          <button type="button" role="tab" id="tab-prices" aria-controls="prices">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0ZM15 8H10.5a2 2 0 0 0 0 4h3a2 2 0 0 1 0 4H9M12 6v2m0 8v2"/></svg>
+            <span data-setting="pricesTab"></span>
+          </button>
+          <button type="button" role="tab" id="tab-checks" aria-controls="checks">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12h5l3-9 4 18 3-9h5"/></svg>
+            <span data-setting="checksTab"></span>
+          </button>
         </div>
-        <p role="status"></p>
-      </details>
-      <div id="model-settings"></div>
-      <label for="partner-voice" id="partner-voice-label">Голос собеседника</label>
-      <select id="partner-voice" aria-describedby="partner-voice-hint" autofocus></select>
-      <p id="partner-voice-hint"></p>
-      <label for="microphone" id="microphone-label"></label>
-      <select id="microphone" aria-describedby="microphone-hint"></select>
-      <p id="microphone-hint" role="status"></p>
-      <button type="button" class="primary" id="microphone-access" hidden></button>
-      <button type="button" class="secondary" id="show-onboarding" hidden></button>
-      <button type="button" class="secondary" id="analytics-toggle" hidden></button>
-      <button type="submit" class="primary" id="settings-close">Готово</button>
+        <section id="general" role="tabpanel" aria-labelledby="tab-general" tabindex="0" hidden>
+          <h3 data-setting="generalTitle"></h3>
+          <p data-setting="generalIntro"></p>
+          <div class="setting-box">
+            <strong id="settings-user"></strong>
+            <p id="settings-storage"></p>
+            <button id="account" type="button" aria-haspopup="dialog">
+              <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 21v-2a6 6 0 0 1 6-6h4a6 6 0 0 1 6 6v2"/></svg>
+              <span></span>
+            </button>
+          </div>
+          <div class="setting-box">
+            <strong data-setting="guideTitle"></strong>
+            <p data-setting="guideIntro"></p>
+            <button type="button" class="secondary" id="show-onboarding" hidden></button>
+          </div>
+          <div class="setting-box analytics-setting">
+            <p data-setting="analyticsHint"></p>
+            <button type="button" class="secondary" id="analytics-toggle" hidden></button>
+          </div>
+        </section>
+        <section id="audio" role="tabpanel" aria-labelledby="tab-audio" tabindex="0" hidden>
+          <h3 data-setting="audioTitle"></h3>
+          <p data-setting="audioIntro"></p>
+          <div class="setting-box">
+            <label for="partner-voice" id="partner-voice-label">Голос собеседника</label>
+            <select id="partner-voice" aria-describedby="partner-voice-hint"></select>
+            <p id="partner-voice-hint"></p>
+          </div>
+          <div class="setting-box">
+            <p data-setting="micHelp"></p>
+            <label for="microphone" id="microphone-label"></label>
+            <select id="microphone" aria-describedby="microphone-hint"></select>
+            <p id="microphone-hint" role="status"></p>
+            <button type="button" class="primary" id="microphone-access" hidden></button>
+          </div>
+        </section>
+        <section id="router" role="tabpanel" aria-labelledby="tab-router" tabindex="0" hidden>
+          <h3 data-setting="routerTitle"></h3>
+          <p data-setting="routerIntro"></p>
+          <div class="settings-summary">
+            <strong id="router-state"></strong>
+            <p data-setting="routerOrder"></p>
+            <button type="button" class="settings-link" data-go="prices" data-setting="costLink"></button>
+          </div>
+          <div id="router-login">
+            <p data-setting="routerLogin"></p>
+            <button type="button" class="primary" data-settings-login data-setting="login"></button>
+          </div>
+          <div id="router-controls" hidden>
+            <div class="setting-box">
+              <label><input id="free-only" type="checkbox" checked autocomplete="off"> <span data-setting="routerFreeOnly"></span></label>
+              <p id="router-mode"></p>
+            </div>
+            <div id="router-setup" class="setting-box">
+              <strong data-setting="quickSetup"></strong>
+              <p data-setting="quickHelp"></p>
+              <label for="router-limit" data-setting="routerLimit"></label>
+              <input id="router-limit" type="number" inputmode="decimal" min="0.01" max="999999.99" step="0.01" value="1" autocomplete="off" aria-describedby="limit-hint">
+              <p id="limit-hint" data-setting="routerConfirm"></p>
+              <button type="button" class="primary" id="router-oauth" data-setting="routerOAuth"></button>
+            </div>
+            <button type="button" class="secondary" id="router-cancel" data-setting="cancel" hidden></button>
+            <div id="router-connected" class="setting-box" hidden>
+              <p id="router-last" role="note" hidden></p>
+              <p id="router-budget"></p>
+              <a id="manage-active" href="https://openrouter.ai/settings/keys" target="_blank" rel="noopener noreferrer" data-setting="routerManage"></a>
+              <button type="button" class="secondary" id="router-remove" data-setting="routerRemove"></button>
+              <button type="button" class="settings-link" data-go="checks" data-setting="checksTab"></button>
+            </div>
+          </div>
+          <p role="status"></p>
+          <div id="router-manual" class="setting-box">
+            <strong data-setting="manualTitle"></strong>
+            <ol>
+              <li><a href="https://openrouter.ai/settings/keys" target="_blank" rel="noopener noreferrer" data-setting="routerManage"></a></li>
+              <li data-setting="manualCreate"></li>
+              <li data-setting="manualPaste"></li>
+            </ol>
+            <div id="manual-entry" hidden>
+              <input type="password" autocomplete="off" maxlength="256" placeholder="sk-or-…" aria-label="OpenRouter API key">
+              <button type="button" class="secondary" id="router-connect" data-setting="routerConnect"></button>
+            </div>
+          </div>
+          <details class="router-safety">
+            <summary data-setting="routerSafety"></summary>
+            <p data-setting="routerStorage"></p>
+            <p data-setting="routerProvider"></p>
+            <a href="https://openrouter.ai/privacy" target="_blank" rel="noopener noreferrer" data-setting="routerPrivacy"></a>
+            <a href="https://github.com/karashevich/deutsch-b1-telc" target="_blank" rel="noopener noreferrer" data-setting="routerSource"></a>
+          </details>
+        </section>
+        <section id="prices" role="tabpanel" aria-labelledby="tab-prices" tabindex="0" hidden>
+          <h3 data-setting="pricesTitle"></h3>
+          <p data-setting="pricesIntro"></p>
+          <div class="settings-summary">
+            <strong data-setting="freeTitle"></strong>
+            <p data-setting="routerFree"></p>
+            <a href="https://openrouter.ai/docs/faq" target="_blank" rel="noopener noreferrer" data-setting="routerRates"></a>
+          </div>
+          <div class="setting-box">
+            <strong data-setting="routerCost"></strong>
+            <p data-setting="routerEstimate"></p>
+            <div class="price-list">
+              <a href="https://openrouter.ai/fish-audio/transcribe-1-pro" target="_blank" rel="noreferrer"><span data-setting="priceListen"></span><b>$0.00150</b></a>
+              <a href="https://openrouter.ai/openai/gpt-4.1-mini" target="_blank" rel="noreferrer"><span data-setting="priceReply"></span><b>$0.00084</b></a>
+              <a href="https://openrouter.ai/fish-audio/s2.1-pro" target="_blank" rel="noreferrer"><span data-setting="priceSpeak"></span><b>$0.00225</b></a>
+            </div>
+            <p data-setting="routerFees"></p>
+          </div>
+          <button type="button" class="settings-link" data-go="router" data-setting="routerTitle"></button>
+        </section>
+        <section id="checks" role="tabpanel" aria-labelledby="tab-checks" tabindex="0" hidden>
+          <h3 data-setting="checksTitle"></h3>
+          <p data-setting="checksIntro"></p>
+          <p class="settings-summary" id="probe-mode"></p>
+          <button type="button" class="primary" data-settings-login data-setting="login"></button>
+          <div id="model-settings"></div>
+          <button type="button" class="settings-link" data-go="router" data-setting="routerTitle"></button>
+        </section>
+      </div>
     </form>
   </dialog>
   <dialog id="profile-dialog" aria-labelledby="profile-title" aria-describedby="profile-info">
@@ -127,7 +216,23 @@
     <p role="status" data-status="loading">Загружаем задания…</p>
   </main>
   <footer class="shell footer">
-    <span>Deutsch B1 · v38</span>
+    <div class="brezel">
+      <p id="brezel-note"></p>
+      <a href="https://buymeacoffee.com/karashevich" target="_blank" rel="noopener noreferrer" aria-describedby="brezel-note">
+        <img src="./bretzel-b1.svg" width="26" height="22" alt="">
+        <span lang="en">Buy me a Brezel</span>
+        <span aria-hidden="true">↗</span>
+      </a>
+    </div>
+    <details class="release-notes">
+      <summary>Deutsch B1 · v39 · <span id="release-title">Что нового</span></summary>
+      <ul>
+        <li id="release-settings"></li>
+        <li id="release-ai"></li>
+        <li id="release-brezel"></li>
+      </ul>
+      <a id="release-diff" href="https://github.com/karashevich/deutsch-b1-telc/compare/d9498eeeca9cbf679964a37af738fd27c8c2fc58...v39" target="_blank" rel="noopener noreferrer">Изменения на GitHub</a>
+    </details>
     <a href="#review" id="review-link"><span id="review-label">Повторение</span> <span id="review-count" class="count">0</span></a>
     <span id="storage-note">Прогресс сохраняется в этом браузере</span>
   </footer>

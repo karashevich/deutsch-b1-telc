@@ -67,9 +67,10 @@ function routerHeaders({ freeTest = false } = {}) {
 
 function renderRouter() {
   showRouterSource();
-  router.querySelector('summary').textContent = 'OpenRouter · ' + t(personalKey ? 'routerActive' : 'routerKey');
-  for (const element of router.querySelectorAll('[data-router]')) element.textContent = t(element.dataset.router);
-  router.querySelector('#router-info').textContent = t(profile ? 'routerInfo' : 'routerLogin');
+  router.querySelector('#router-state').textContent = t(personalKey ? 'routerActive' : 'routerDefault');
+  router.querySelector('#router-login').hidden = Boolean(profile);
+  router.querySelector('#manual-entry').hidden = !profile;
+  router.querySelector('#router-manual').hidden = Boolean(personalKey || keyCheck);
   router.querySelector('#router-controls').hidden = !profile;
   router.querySelector('#router-setup').hidden = Boolean(personalKey || keyCheck);
   router.querySelector('#router-connected').hidden = !personalKey;
@@ -83,6 +84,7 @@ function cancelKeyCheck() {
   keyCheck?.abort();
   keyCheck = undefined;
   keyInput.value = keyStatus.textContent = '';
+  keyInput.setCustomValidity('');
   renderRouter();
 }
 
@@ -103,6 +105,7 @@ router.querySelector('#router-remove').addEventListener('click', () => {
   clearRouter();
   window.dispatchEvent(new Event('routerchange'));
 });
+keyInput.addEventListener('input', () => keyInput.setCustomValidity(''));
 keyInput.addEventListener('keydown', event => {
   if (event.key === 'Enter') {
     event.preventDefault();
@@ -120,11 +123,18 @@ async function connectRouter(oauth) {
     return;
   }
   let candidate = keyInput.value.trim();
+  if (!oauth && !candidate) {
+    keyInput.focus();
+    keyInput.setCustomValidity(t('routerMissing'));
+    keyInput.reportValidity();
+    return;
+  }
   keyInput.value = '';
   keyCheck = new AbortController();
   const { signal } = keyCheck;
   keyStatus.textContent = t(oauth ? 'routerWaiting' : 'voiceConnecting');
   renderRouter();
+  keyStatus.scrollIntoView({ block: 'nearest' });
   try {
     if (oauth) candidate = await authorizeRouter(limitInput.valueAsNumber.toFixed(2), signal);
     if (!/^sk-or-[A-Za-z0-9_-]{10,250}$/.test(candidate)) throw new Error('key');
@@ -149,6 +159,10 @@ async function connectRouter(oauth) {
     if (!signal.aborted) {
       keyCheck = undefined;
       renderRouter();
+      if (!router.hidden && settingsDialog.open) {
+        if (personalKey) router.scrollTop = 0;
+        else keyStatus.scrollIntoView({ block: 'center' });
+      }
     }
   }
 }
@@ -157,6 +171,7 @@ const partnerVoicePicker = document.querySelector('#partner-voice');
 const partnerVoiceKey = STORAGE_KEY + ':partner-voice';
 const googleHosted = ['deutsch-b1-telc.sergeykarashevich.chatgpt.site', 'b1exam.de'].includes(location.hostname);
 const tokenKey = sessionKey + ':token';
+const pendingSettingsKey = sessionKey + ':settings';
 const pendingExerciseKey = sessionKey + ':exercise';
 let token = '';
 let profile = '';
@@ -319,7 +334,14 @@ function localizePage() {
   document.querySelector('#partner-voice-label').textContent = t('partnerVoice');
   document.querySelector('#partner-voice-hint').textContent = t('partnerVoiceHint');
   document.querySelector('#settings-close').textContent = t('settingsDone');
-  document.querySelector('#model-settings').innerHTML = modelChecks();
+  for (const element of settingsDialog.querySelectorAll('[data-setting]')) {
+    element.textContent = t(element.dataset.setting);
+  }
+  document.querySelector('#settings-user').textContent = profile || t('guestMode');
+  document.querySelector('#settings-storage').textContent = t(storageAvailable ? 'saved' : 'unsaved');
+  document.querySelector('#probe-mode').textContent = t(profile ? 'probeFree' : 'probeLogin');
+  document.querySelector('#checks [data-settings-login]').hidden = Boolean(profile);
+  document.querySelector('#model-settings').innerHTML = profile ? modelChecks(true) : '';
   showOnboarding.textContent = t('onboardingShow');
   account.querySelector('span').textContent = t(profile ? 'logout' : 'login');
   account.title = profile || t('profile');
@@ -342,6 +364,10 @@ function localizePage() {
     document.getElementById(section + '-link').textContent = t(label);
   }
   document.querySelector('#review-label').textContent = t('review');
+  for (const field of ['title', 'settings', 'ai', 'brezel', 'diff']) {
+    document.getElementById('release-' + field).textContent = t('release_' + field);
+  }
+  document.querySelector('#brezel-note').textContent = t('brezelNote');
   document.querySelector('#storage-note').textContent = t(storageAvailable ? 'saved' : 'unsaved');
   const status = app.querySelector('[data-status]');
   if (status) status.textContent = t(status.dataset.status);
@@ -359,10 +385,48 @@ function changeLanguage(value) {
 
 for (const voice of partnerVoices.keys()) partnerVoicePicker.add(new Option(voice, voice));
 partnerVoicePicker.value = partnerVoice;
-settings.addEventListener('click', () => {
-  settingsDialog.showModal();
-  void microphones.refresh();
+const settingsTabs = [...settingsDialog.querySelectorAll('[role=tab]')];
+const settingsMenu = settingsDialog.querySelector('[role=tablist]');
+const compactSettings = matchMedia('(max-width: 700px)');
+function orientSettings() {
+  settingsMenu.setAttribute('aria-orientation', compactSettings.matches ? 'horizontal' : 'vertical');
+}
+orientSettings();
+compactSettings.addEventListener('change', orientSettings);
+
+function selectSettingsTab(selected) {
+  for (const tab of settingsTabs) {
+    const active = tab === selected;
+    tab.setAttribute('aria-selected', String(active));
+    tab.tabIndex = active ? 0 : -1;
+    document.getElementById(tab.getAttribute('aria-controls')).hidden = !active;
+  }
+  selected.focus();
+  document.getElementById(selected.getAttribute('aria-controls')).scrollTop = 0;
+}
+for (const tab of settingsTabs) tab.addEventListener('click', () => selectSettingsTab(tab));
+settingsMenu.addEventListener('keydown', event => {
+  const count = settingsTabs.length;
+  const index = settingsTabs.indexOf(event.target);
+  const next = { ArrowRight: index + 1, ArrowDown: index + 1, ArrowLeft: index - 1,
+    ArrowUp: index - 1, Home: 0, End: count - 1 }[event.key];
+  if (typeof next !== 'number') return;
+  event.preventDefault();
+  selectSettingsTab(settingsTabs[(next + count) % count]);
 });
+for (const button of settingsDialog.querySelectorAll('[data-go]')) {
+  button.addEventListener('click', () => selectSettingsTab(document.getElementById('tab-' + button.dataset.go)));
+}
+for (const button of settingsDialog.querySelectorAll('[data-settings-login]')) {
+  button.addEventListener('click', openProfile);
+}
+function openSettings(tab = settingsMenu.querySelector('[aria-selected=true]') || settingsTabs[0]) {
+  document.querySelector('[data-setting=guideIntro]').textContent = t(showOnboarding.hidden ? 'guideIntro' : 'guideReady');
+  settingsDialog.showModal();
+  selectSettingsTab(tab);
+  void microphones.refresh();
+}
+settings.addEventListener('click', () => openSettings());
 partnerVoicePicker.addEventListener('change', () => {
   partnerVoice = partnerVoicePicker.value;
   try {
@@ -375,7 +439,6 @@ partnerVoicePicker.addEventListener('change', () => {
 
 account.addEventListener('click', openProfile);
 function openProfile() {
-  if (settingsDialog.open) settingsDialog.close();
   const error = document.querySelector('#profile-error');
   error.hidden = !googleAuthFailed;
   if (googleAuthFailed) error.textContent = t('googleLoginUnavailable');
@@ -427,6 +490,9 @@ document.querySelector('#profile-form').addEventListener('submit', async event =
     sessionStorage.setItem(languageKey, language);
     sessionStorage.setItem(sessionKey, name);
     sessionStorage.setItem(tokenKey, data.token);
+    if (settingsDialog.open) {
+      sessionStorage.setItem(pendingSettingsKey, settingsMenu.querySelector('[aria-selected=true]').id);
+    }
     transferGuestExam(STORAGE_KEY + ':profile:' + name);
     const speakingExercise = app.querySelector('[data-speaking-exercise]')?.dataset.speakingExercise;
     if (speakingExercise) {
@@ -447,6 +513,14 @@ document.querySelector('#profile-form').addEventListener('submit', async event =
 
 languagePicker.addEventListener('change', () => changeLanguage(languagePicker.value));
 localizePage();
+if (!googleHosted && profile) {
+  try {
+    const pending = sessionStorage.getItem(pendingSettingsKey);
+    sessionStorage.removeItem(pendingSettingsKey);
+    const tab = settingsTabs.find(item => item.id === pending);
+    if (tab) openSettings(tab);
+  } catch { /* The settings can still be opened manually. */ }
+}
 if (googleHosted) {
   const submit = document.querySelector('#profile-submit');
   submit.disabled = true;
@@ -499,17 +573,19 @@ function translation(text, hidden = false, prepared) {
   </span>`;
 }
 
-function modelChecks() {
+function modelChecks(inSettings = false) {
   const tr = (ru,de,en) => ({ru,de,en})[language];
   const check = (id,label) => `<div><button type="button" class="secondary" data-probe="${id}">${label}</button>
     <span role="status"></span></div>`;
+  const tests = check('translate',tr('Чтение · перевод','Lesen · Übersetzung','Reading · translation')) +
+    check('review',tr('Письмо · оценка','Schreiben · Bewertung','Writing · assessment'));
+  if (inSettings) return `<div class="model-checks">${tests}</div>`;
   return `<details class="model-checks">
     <summary>${tr('Проверить работу ИИ','KI testen','Test AI')}</summary>
     <p>${tr('В OpenRouter отправятся только тестовые тексты. Ответы по чтению проверяются по ключу без ИИ.',
       'Nur Beispieltexte gehen an OpenRouter. Leseaufgaben werden mit dem Lösungsschlüssel geprüft.',
       'Only sample texts are sent to OpenRouter. Reading answers use an answer key.')}</p>
-    ${check('translate',tr('Чтение · перевод','Lesen · Übersetzung','Reading · translation'))}
-    ${check('review',tr('Письмо · оценка','Schreiben · Bewertung','Writing · assessment'))}
+    ${tests}
   </details>`;
 }
 
@@ -1198,12 +1274,12 @@ function start(exercises, speakingExercises, writingExercises) {
     count(start);
   }
 
-  async function requestReview(task, draft, signal, progressView, scoreOnly = false) {
+  async function requestReview(task, draft, signal, progressView, scoreOnly = false, options = {}) {
     const auth = googleHosted ? await googleUser?.getIdToken() : token;
     if (!auth) throw new Error('login');
     const request = fetch('./api/writing/review', {
       method: 'POST', signal: AbortSignal.any([signal, AbortSignal.timeout(70000)]),
-      redirect: 'error', headers: { ...routerHeaders(), 'Content-Type': 'application/json', Authorization: 'Bearer ' + auth },
+      redirect: 'error', headers: { ...routerHeaders(options), 'Content-Type': 'application/json', Authorization: 'Bearer ' + auth },
       body: JSON.stringify({ id: task.id, draft, language, scoreOnly }),
     });
     progressView?.stage(1);
@@ -1232,7 +1308,7 @@ function start(exercises, speakingExercises, writingExercises) {
       } else {
         status.textContent = t('reviewPending');
         const sample = 'Hallo Paula, ich komme im Mai für drei Tage. Ich möchte mit dem Schiff fahren, weil ich das Wasser liebe. Die Matratze ist ideal. Du könntest in einem Verein Leute kennenlernen. Liebe Grüße, Alex';
-        const result = await requestReview({ id:'exam-01-letter' }, sample, AbortSignal.timeout(125000));
+        const result = await requestReview({ id:'exam-01-letter' }, sample, AbortSignal.timeout(125000), undefined, false, { freeTest: true });
         status.textContent = '✓ ' + t('reviewEstimate') + ' · ' + result.total + ' / 45 · ' + reviewStats(result);
       }
     } catch (error) {
