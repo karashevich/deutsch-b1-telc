@@ -15,7 +15,7 @@ const copy = {
     attach: 'Приложить снимок страницы в Telegram',
     noImage: 'Снимок недоступен. Можно отправить текст.',
     partial: 'Текст отправлен, но снимок доставить не удалось.',
-    report: 'Сообщить об ошибке', title: 'Обратная связь', type: 'Что случилось?',
+    title: 'Обратная связь', type: 'Что случилось?',
     options: ['Ошибка в задании или ответе', 'Техническая проблема', 'Предложение по улучшению', 'Другое'],
     question: 'Номер вопроса', task: 'Задание', description: 'Описание', email: 'Email для ответа (необязательно)',
     note: 'Сообщение, раздел, номер задания, язык, устройство и браузер получит автор через Telegram. Не указывайте личные данные в описании.',
@@ -36,7 +36,7 @@ const copy = {
     attach: 'Screenshot über Telegram mitsenden',
     noImage: 'Screenshot nicht verfügbar. Du kannst den Text trotzdem senden.',
     partial: 'Text gesendet. Der Screenshot konnte nicht zugestellt werden.',
-    report: 'Fehler melden', title: 'Feedback', type: 'Worum geht es?',
+    title: 'Feedback', type: 'Worum geht es?',
     options: ['Fehler in der Aufgabe oder Lösung', 'Technisches Problem', 'Verbesserungsvorschlag', 'Sonstiges'],
     question: 'Fragenummer', task: 'Aufgabe', description: 'Beschreibung', email: 'E-Mail für Rückfragen (optional)',
     note: 'Der Autor erhält deine Nachricht, Bereich, Aufgabennummer, Sprache, Gerät und Browser über Telegram. Bitte keine persönlichen Daten in die Beschreibung schreiben.',
@@ -57,7 +57,7 @@ const copy = {
     attach: 'Include page snapshot in Telegram',
     noImage: 'Snapshot unavailable. You can still send text.',
     partial: 'Text sent, but the snapshot could not be delivered.',
-    report: 'Report an issue', title: 'Feedback', type: 'What happened?',
+    title: 'Feedback', type: 'What happened?',
     options: ['Error in an exercise or answer', 'Technical problem', 'Suggestion', 'Other'],
     question: 'Question number', task: 'Exercise', description: 'Description', email: 'Email for a reply (optional)',
     note: 'The author receives your message, section, exercise number, language, device and browser via Telegram. Leave personal details out of the description.',
@@ -188,7 +188,9 @@ function openFeedback(language, t) {
 export function localizeFeedback(language) {
   const button = document.querySelector('#report');
   const t = copy[language];
-  button.textContent = '⚑ ' + t.report;
+  button.textContent = '⚑ ' + t.title;
+  const settingsButton = document.querySelector('#settings-feedback');
+  settingsButton.textContent = t.title;
   let quick = document.querySelector('#quick-report');
   if (!quick) {
     quick = button.cloneNode(false);
@@ -197,7 +199,7 @@ export function localizeFeedback(language) {
     document.body.append(quick);
     new IntersectionObserver(([entry]) => { quick.hidden = entry.isIntersecting; }).observe(button);
   }
-  quick.title = t.report;
-  quick.setAttribute('aria-label', t.report);
-  quick.onclick = button.onclick = () => openFeedback(language, t);
+  quick.title = t.title;
+  quick.setAttribute('aria-label', t.title);
+  settingsButton.onclick = quick.onclick = button.onclick = () => openFeedback(language, t);
 }
