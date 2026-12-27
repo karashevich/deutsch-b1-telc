@@ -58,10 +58,10 @@ function showRouterSource(response) {
   if (lastRouterSource) note.textContent = t(lastRouterSource === 'personal' ? 'routerLastPersonal' : 'routerLastShared');
 }
 
-function routerHeaders() {
+function routerHeaders({ freeTest = false } = {}) {
   return personalKey ? {
     'X-OpenRouter-Key': personalKey,
-    'X-OpenRouter-Paid': String(!freeOnly.checked),
+    'X-OpenRouter-Paid': String(!freeTest && !freeOnly.checked),
   } : {};
 }
 
@@ -520,7 +520,7 @@ function reviewStats(result) {
 function modelError(error) {
   const keys = new Map([['login','reviewLogin'], ['sharedLimit','voiceSharedLimit'], ['rate','voiceRate'], ['credits','voiceCredits'],
     ['key','voiceKey'], ['unconfigured','voiceSetup'], ['review','reviewIncomplete'],
-    ['timeout','modelTimeout'], ['modelUnavailable','modelUnavailable'], ['authCheckFailed','authCheckFailed'],
+    ['translationIncomplete','translationIncomplete'], ['timeout','modelTimeout'], ['modelUnavailable','modelUnavailable'], ['authCheckFailed','authCheckFailed'],
     ['network','modelNetwork'], ['invalid','reviewLimit']]);
   if (error.message === 'login' && profile) {
     return {ru:'Сессия истекла. Выйди и войди снова в настройках.',de:'Sitzung abgelaufen. In den Einstellungen abmelden und erneut anmelden.',en:'Session expired. Sign out and sign back in through settings.'}[language];
@@ -545,17 +545,21 @@ async function translateText(text, targetLanguage) {
   return serverTranslation(text, targetLanguage);
 }
 
-async function serverTranslation(text, targetLanguage) {
+async function serverTranslation(text, targetLanguage, options = {}) {
   const auth = googleHosted ? await googleUser?.getIdToken() : token;
   if (!auth) throw new Error('login');
   const response = await fetch('./api/speaking/translate', {
-    method: 'POST', signal: AbortSignal.timeout(25000),
-    redirect: 'error', headers: { ...routerHeaders(), 'Content-Type': 'application/json', Authorization: 'Bearer ' + auth },
+    method: 'POST', signal: AbortSignal.timeout(42000),
+    redirect: 'error', headers: { ...routerHeaders(options), 'Content-Type': 'application/json', Authorization: 'Bearer ' + auth },
     body: JSON.stringify({ text, language: targetLanguage }),
   });
   showRouterSource(response);
-  const result = await response.json();
-  if (!response.ok) throw new Error(response.status === 401 ? 'login' : result.error);
+  const result = await response.json().catch(() => null);
+  if (!response.ok || typeof result?.text !== 'string' || !result.text.trim()) {
+    const code = response.status === 401 ? 'login' : result?.error ??
+      (response.status === 504 ? 'timeout' : response.ok ? 'translationIncomplete' : 'provider');
+    throw Object.assign(new Error(code), { status: response.status, attempts: result?.attempts, elapsedMs: result?.elapsedMs });
+  }
   return result.text;
 }
 
@@ -1223,7 +1227,7 @@ function start(exercises, speakingExercises, writingExercises) {
     try {
       if (button.dataset.probe === 'translate') {
         status.textContent = {ru:'Проверяем перевод…',de:'Übersetzung wird geprüft…',en:'Testing translation…'}[language];
-        const text = await serverTranslation('Der Zug kommt heute um acht Uhr.', language === 'ru' ? 'ru' : 'en');
+        const text = await serverTranslation('Der Zug kommt heute um acht Uhr.', language === 'ru' ? 'ru' : 'en', { freeTest: true });
         status.textContent = '✓ ' + text;
       } else {
         status.textContent = t('reviewPending');

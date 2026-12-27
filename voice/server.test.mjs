@@ -175,3 +175,41 @@ test('no shared key still permits personal-only deployments', async t => {
   const result = await service(...personalRequest('speech', personalKey, { text: 'Hallo' }));
   assert.equal(result.headers.get('X-OpenRouter-Source'), 'personal');
 });
+
+test('reading probe retries an incomplete translation once on the free router', async t => {
+  const service = createVoiceService({ apiKey: 'site' });
+  const models = [];
+  t.mock.method(globalThis, 'fetch', async (_, options) => {
+    const payload = JSON.parse(options.body);
+    models.push(payload.model);
+    assert.equal(payload.reasoning.enabled, false);
+    return Response.json({ choices: [models.length === 1
+      ? { finish_reason: 'length', message: { content: 'Поезд' } }
+      : { message: { content: 'Поезд прибудет сегодня в восемь.' } }] });
+  });
+  const response = await service(...personalRequest('translate', personalKey,
+    { language: 'ru', text: 'Der Zug kommt heute um acht Uhr.' }));
+  assert.deepEqual(await response.json(), { text: 'Поезд прибудет сегодня в восемь.' });
+  assert.deepEqual(models, ['openrouter/free', 'openrouter/free']);
+});
+
+test('translation distinguishes persistent errors and does not retry quota failures', async t => {
+  const service = createVoiceService({ apiKey: 'site' });
+  let reply;
+  const mock = t.mock.method(globalThis, 'fetch', () => reply());
+  for (const [respond, code, status, attempts] of [
+    [() => Response.json({ choices: [] }), 'translationIncomplete', 502, 2],
+    [() => new Response('invalid'), 'translationIncomplete', 502, 2],
+    [() => { throw new DOMException('timeout', 'TimeoutError'); }, 'timeout', 504, 2],
+    [() => new Response(null, { status: 429 }), 'sharedLimit', 429, 1],
+  ]) {
+    reply = respond;
+    mock.mock.resetCalls();
+    const response = await service(...personalRequest('translate', undefined, { text: 'Hallo', language: 'ru' }));
+    const result = await response.json();
+    assert.equal(response.status, status);
+    assert.equal(result.error, code);
+    assert.equal(result.attempts, attempts);
+    assert.equal(mock.mock.callCount(), attempts);
+  }
+});
