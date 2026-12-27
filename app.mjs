@@ -12,6 +12,7 @@ import { getListeningRoute, mountListening } from './listening/browser.mjs';
 import { createMicrophones, mountVoicePractice } from './voice/browser.mjs';
 import { defaultPartnerVoice, partnerVoices } from './voice/voices.mjs';
 
+import { watchUpdates } from './updates.mjs';
 import { setupAnalytics } from './analytics.mjs';
 
 const analytics = setupAnalytics(window);
@@ -321,9 +322,15 @@ const speakingGuideSteps = [
 ];
 const wordCount = text => text.trim().split(/\s+/).filter(Boolean).length;
 
+function localizeUpdateNotice() {
+  document.querySelector('#update-notice').textContent = t(personalKey ? 'updateKey' : 'updateReady');
+}
+window.addEventListener('routerchange', localizeUpdateNotice);
+
 function localizePage() {
   analytics?.localize(language);
   document.documentElement.lang = language;
+  localizeUpdateNotice();
   document.title = 'Deutsch B1 · ' + t('prep');
   document.querySelector('meta[name="description"]').content = t('startDescription');
   localizeFeedback(language);
@@ -1964,6 +1971,8 @@ function start(exercises, speakingExercises, writingExercises) {
   };
   render();
   openReportedExercise();
+  watchUpdates(window, () => activeSection === 'start' && storageAvailable &&
+    !personalKey && !keyCheck && !keyInput.value && !document.querySelector('dialog[open]'));
 }
 
 function paragraphs(text, gapMarkup = (number) => `[[${number}]]`) {

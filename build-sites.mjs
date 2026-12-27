@@ -3,6 +3,9 @@ import { mkdir, readFile, rm, writeFile } from 'node:fs/promises';
 import { extname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { siteFiles } from './site-files.mjs';
+import { buildRelease } from './build-release.mjs';
+
+const { html, manifest } = await buildRelease();
 
 const contentTypes = {
   '.html': 'text/html; charset=utf-8',
@@ -37,12 +40,13 @@ const assets = await Promise.all(siteFiles.map(async file => {
   const source = new URL(file, import.meta.url);
   // Keep the embedded Worker below 10 MiB compressed. Only the four
   // legacy practice sets need smaller copies. Keep mock exams untouched.
-  const body = !forNode && /^data\/listening\/exam-[1-4]-part-\d\.webm$/.test(file)
+  const body = file === 'index.html' ? html : !forNode && /^data\/listening\/exam-[1-4]-part-\d\.webm$/.test(file)
     ? await compactAudio(source)
     : await readFile(source, encoding);
   return ['/' + file, { body, contentType }];
 }));
 
+assets.push(['/build.json', { body: manifest, contentType: contentTypes['.json'] }]);
 await writeFile(assetsFile, 'export default new Map(' + JSON.stringify(assets) + ');\n');
 if (forNode) process.exit(0);
 try {

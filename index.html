@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="ru">
+<html lang="ru" data-build="">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -230,6 +230,7 @@
   <main class="shell" id="app">
     <p role="status" data-status="loading">Загружаем задания…</p>
   </main>
+  <p class="shell" role="status" id="update-notice" hidden></p>
   <footer class="shell footer">
     <div class="brezel">
       <a href="https://buymeacoffee.com/karashevich" target="_blank" rel="noopener noreferrer">
@@ -240,13 +241,13 @@
     </div>
     <button id="report" type="button" aria-haspopup="dialog"></button>
     <details class="release-notes">
-      <summary>Deutsch B1 · v46 · <span id="release-title">Что нового</span></summary>
+      <summary>Deutsch B1 · v48<!-- build --> · <span id="release-title">Что нового</span></summary>
       <ul>
         <li id="release-report"></li>
         <li id="release-checks"></li>
         <li id="release-guides"></li>
       </ul>
-      <a id="release-diff" href="https://github.com/karashevich/deutsch-b1-telc/compare/v40...v46" target="_blank" rel="noopener noreferrer">Изменения на GitHub</a>
+      <a id="release-diff" href="https://github.com/karashevich/deutsch-b1-telc/compare/v46...main" target="_blank" rel="noopener noreferrer">Изменения на GitHub</a>
     </details>
     <a href="#review" id="review-link"><span id="review-label">Повторение</span> <span id="review-count" class="count">0</span></a>
     <span id="storage-note">Прогресс сохраняется в этом браузере</span>

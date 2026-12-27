@@ -106,7 +106,8 @@ export default {
       return audioResponse(bytes, request.method, request.headers.get('Range'));
     }
     return new Response(request.method === 'HEAD' ? null : asset.body, {
-      headers: { 'Content-Type': asset.contentType, 'Cache-Control': 'no-cache' },
+      headers: { 'Content-Type': asset.contentType, 'Cache-Control':
+        ['/', '/index.html', '/build.json'].includes(pathname) ? 'no-store' : 'no-cache' },
     });
   },
 };
