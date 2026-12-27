@@ -1,3 +1,4 @@
+import { createLanguagePoll } from './language-poll.mjs';
 import { localizeFeedback, openReportedExercise } from './feedback/browser.mjs';
 import { authorizeRouter } from './router-auth.mjs';
 import { mountExam } from './exam.mjs';
@@ -514,7 +515,13 @@ document.querySelector('#profile-form').addEventListener('submit', async event =
   }
 });
 
-languagePicker.addEventListener('change', () => changeLanguage(languagePicker.value));
+const poll = createLanguagePoll({ t, googleHosted, openProfile, getUser: () => googleUser });
+function selectLanguage(value) {
+  if (value !== 'request') return changeLanguage(value);
+  languagePicker.value = language;
+  poll.open(language);
+}
+languagePicker.addEventListener('change', () => selectLanguage(languagePicker.value));
 localizePage();
 if (!googleHosted && profile) {
   try {
@@ -534,6 +541,7 @@ if (googleHosted) {
       if (googleUser?.uid === user?.uid) return;
       clearRouter();
       googleUser = user;
+      poll.refresh();
       profile = user ? user.displayName || user.email || t('profile') : '';
       loadProgress();
       localizePage();
@@ -1171,7 +1179,9 @@ function start(exercises, speakingExercises, writingExercises) {
           </div>
         </div>
         <div class="language-flags" role="group" aria-label="${t('startLanguage')}">
-          ${Array.from(languagePicker.options,({value,text,dataset})=>`<button data-lang="${value}" lang="${value}" aria-pressed="${language===value}"><span aria-hidden="true">${dataset.flag}</span>${escape(text.replace(dataset.flag,'').trim())}</button>`).join('')}
+          ${Array.from(languagePicker.options, ({value, text, dataset}) => value === 'request'
+            ? `<button data-lang="request" lang="en" aria-haspopup="dialog">${escape(text)}</button>`
+            : `<button data-lang="${value}" lang="${value}" aria-pressed="${language===value}"><span aria-hidden="true">${dataset.flag}</span>${escape(text.replace(dataset.flag,'').trim())}</button>`).join('')}
         </div>
         <div class="start-cards">
           ${cards.map(({ section, details, icon }) => `
@@ -1813,7 +1823,8 @@ function start(exercises, speakingExercises, writingExercises) {
     }
     const attempt = progress.exercises[current?.id] ?? {};
     if (action.lang) {
-      changeLanguage(action.lang);
+      selectLanguage(action.lang);
+      if (action.lang === 'request') return;
       app.querySelector('[data-lang][aria-pressed=true]').focus({preventScroll:true});
     } else if ('letterNext' in action) {
       const picker = app.querySelector('#writing-exercise');

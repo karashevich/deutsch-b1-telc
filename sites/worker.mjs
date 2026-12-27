@@ -1,3 +1,4 @@
+import { languageVotes } from './votes.mjs';
 import { feedback } from '../feedback/server.mjs';
 import { audioResponse } from '../listening/media.mjs';
 import { speakingFiles, speakingExercisesFrom } from '../exercises.mjs';
@@ -47,6 +48,7 @@ async function requireGoogleAccount(request) {
       (user.validSince && !(claims.auth_time >= Number(user.validSince)))) {
     throw new RequestError(401, 'login');
   }
+  return user.localId;
 }
 
 function decodeAudio(body) {
@@ -62,6 +64,17 @@ export default {
     const { pathname, origin } = new URL(request.url);
     if (pathname === '/api/feedback' || pathname === '/api/feedback/transcribe') {
       return feedback(request, env, request.headers.get('CF-Connecting-IP') || 'shared');
+    }
+    if (pathname === '/api/language-votes') {
+      try {
+        const source = request.headers.get('Origin');
+        if (source && source !== origin) throw new RequestError(403, 'invalid');
+        return await languageVotes(request, env.DB, requireGoogleAccount);
+      } catch (error) {
+        if (error instanceof RequestError) return voiceJson({ error: error.message }, error.status);
+        console.error('Language votes failed', error.name);
+        return voiceJson({ error: 'unavailable' }, 503);
+      }
     }
     if (pathname.startsWith('/api/speaking/') || pathname === '/api/writing/review') {
       try {

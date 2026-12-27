@@ -26,8 +26,26 @@ createServer(async (req, res) => {
       method: req.method, headers: req.headers, signal: controller.signal,
       body: req.method === 'POST' ? Readable.toWeb(req) : undefined, duplex: 'half',
     });
-    const result = await worker.fetch(request, env);
-    res.writeHead(result.status, Object.fromEntries(result.headers));
+    // Both domains use the same vote ledger. Forward only the Firebase token and JSON.
+    let result;
+    if (new URL(request.url).pathname === '/api/language-votes') {
+      if (req.headers.origin && req.headers.origin !== 'https://b1exam.de') {
+        res.writeHead(403).end();
+        return;
+      }
+      const headers = new Headers();
+      for (const key of ['authorization', 'content-type']) {
+        if (request.headers.has(key)) headers.set(key, request.headers.get(key));
+      }
+      result = await fetch('https://deutsch-b1-telc.sergeykarashevich.chatgpt.site/api/language-votes', {
+        headers, method: request.method, body: request.body, duplex: 'half', redirect: 'error',
+        signal: AbortSignal.any([controller.signal, AbortSignal.timeout(9000)]),
+      });
+      res.writeHead(result.status, { 'Content-Type': 'application/json', 'Cache-Control': 'no-store' });
+    } else {
+      result = await worker.fetch(request, env);
+      res.writeHead(result.status, Object.fromEntries(result.headers));
+    }
     if (result.body) await pipeline(Readable.fromWeb(result.body), res);
     else res.end();
   } catch {

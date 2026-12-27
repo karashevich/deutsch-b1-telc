@@ -38,6 +38,7 @@
           <option value="uk" lang="uk" data-flag="🇺🇦">🇺🇦 Українська</option>
           <option value="de" lang="de" data-flag="🇩🇪">🇩🇪 Deutsch</option>
           <option value="en" lang="en" data-flag="🇬🇧">🇬🇧 English</option>
+          <option value="request" lang="en">＋ Add my language</option>
         </select>
       </div>
       <button id="settings" type="button" aria-haspopup="dialog" aria-label="Настройки" title="Настройки">
@@ -204,6 +205,18 @@
         </section>
       </div>
     </form>
+  </dialog>
+  <dialog id="language-poll" aria-labelledby="poll-title">
+    <div class="poll-heading">
+      <h2 id="poll-title"></h2>
+      <button type="button" id="poll-close">×</button>
+    </div>
+    <p id="poll-info"></p>
+    <select id="poll-language" aria-labelledby="poll-title"></select>
+    <p id="poll-status" role="status"></p>
+    <button class="primary" id="poll-submit"></button>
+    <h3 id="poll-results"></h3>
+    <div id="poll-list"></div>
   </dialog>
   <dialog id="profile-dialog" aria-labelledby="profile-title" aria-describedby="profile-info">
     <form id="profile-form">
