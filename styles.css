@@ -1307,3 +1307,21 @@ dialog#language-poll {width:min(420px,calc(100% - 24px));padding:clamp(18px,5vw,
 .poll-track,.poll-track span {display:block;height:7px;border-radius:6px;background:#e8eef6}
 .poll-track {margin-top:6px}
 .poll-track span {background:var(--violet)}
+
+.legal-links {
+  display: flex; flex-wrap: wrap; gap: 8px 20px; justify-content: center;
+  flex-basis: 100%; margin-top: 12px; font-size: .875rem;
+}
+.legal-page {
+  width: min(68ch, 100% - 36px); margin: 32px auto 64px;
+  line-height: 1.65; overflow-wrap: anywhere;
+}
+.legal-page a { color: var(--violet); text-underline-offset: .18em; }
+.legal-page h1 { font-size: clamp(1.7rem, 6vw, 3rem); margin-block: 36px 16px; }
+.legal-page h2 { margin: 1.6em 0 .45em; }
+.legal-page p + p { margin-top: .8em; }
+.legal-page [id] { scroll-margin-top: 24px; }
+.legal-page address, .legal-page .summary {
+  background: var(--white); border: 1px solid var(--line); border-radius: 16px;
+  padding: 18px; font-style: normal;
+}
