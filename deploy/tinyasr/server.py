@@ -1,4 +1,5 @@
 """Private, single-request-at-a-time feedback transcription service."""
+import ctypes as ct
 import io
 import json
 import os
@@ -6,10 +7,61 @@ from http.server import BaseHTTPRequestHandler, HTTPServer
 
 import av
 import numpy as np
-from faster_whisper import WhisperModel
 
-model = WhisperModel("small", device="cpu", compute_type="int8",
-                     cpu_threads=2, local_files_only=True)
+lib = ct.CDLL("/opt/libtinyasr.so")
+
+
+def bind(name, result, *args):
+    fn = getattr(lib, "tinyasr_" + name)
+    fn.restype = result
+    fn.argtypes = args
+    return fn
+
+
+ptr, string, size, uint = ct.c_void_p, ct.c_char_p, ct.c_size_t, ct.c_uint32
+load = bind("load_file", ptr, string, string, string, size)
+threads = bind("set_threads", None, ptr, uint)
+new_file = bind("file_new", ptr, ptr, string, uint, string, size)
+push = bind("file_push", None, ptr, ptr, size)
+finish = bind("file_finish", None, ptr)
+next_piece = bind("file_next", string, ptr)
+release = bind("file_free", None, ptr)
+
+
+def model(name):
+    error = ct.create_string_buffer(512)
+    handle = load(f"/opt/models/{name}.tzf".encode(), b"/opt/models/silero_vad.onnx",
+                  error, len(error))
+    if not handle:
+        raise RuntimeError(error.value)
+    threads(handle, 2)
+    return handle
+
+
+shared = model("en-ru-uk")
+models = {"en": shared, "ru": shared, "uk": shared, "de": model("fr-de")}
+
+
+def transcribe(audio, language):
+    pcm = np.ascontiguousarray(audio, dtype=np.float32)
+    error = ct.create_string_buffer(512)
+    session = new_file(models[language], language.encode(), 0, error, len(error))
+    if not session:
+        raise RuntimeError(error.value)
+    parts = []
+
+    def drain():
+        while chunk := next_piece(session):
+            parts.extend(piece["text"].strip() for piece in json.loads(chunk))
+
+    try:
+        push(session, pcm.ctypes.data, pcm.size)
+        drain()
+        finish(session)
+        drain()
+        return " ".join(parts).strip()
+    finally:
+        release(session)
 
 
 def decode(body, container_format):
@@ -48,15 +100,7 @@ class Handler(BaseHTTPRequestHandler):
             self.send_error(400)
             return
         try:
-            language = self.path[1:]
-            prompt = ("Экзамен по немецкому языку telc B1. Аудирование, чтение, "
-                      "задания, ответы, баллы. Как засчитывается ответ?"
-                      if language == "ru" else None)
-            segments, _ = model.transcribe(
-                audio, language=language, initial_prompt=prompt, beam_size=2, temperature=0.0,
-                vad_filter=True, condition_on_previous_text=False,
-            )
-            result = json.dumps({"text": "".join(s.text for s in segments).strip()}).encode()
+            result = json.dumps({"text": transcribe(audio, self.path[1:])}).encode()
         except Exception:
             self.send_error(500)
             return

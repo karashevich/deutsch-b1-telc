@@ -195,17 +195,21 @@ client address per minute. Instances without a client address share one bucket.
 
 ### Self-hosted feedback dictation
 
-Whisper small runs on CPU in a separate container. The build downloads
-the multilingual model once. The service listens only on the Docker
-network when run as below. Do not publish port 8000 on the public host.
-Build from a reviewed copy of deploy/whisper on the server.
+[Telegram TinyASR](https://huggingface.co/TelegramMessenger/TinyASR) runs on CPU
+only for the feedback form. The image builds the pinned upstream C API and
+includes the en-ru-uk and fr-de models plus Silero VAD. No model downloads
+or external transcription calls occur at runtime. The interface language
+selects the decoder. Voice training uses its own separate pipeline.
+
+Build from a reviewed copy of deploy/tinyasr on the server. Keep port 8000
+private. Create the network only if it does not already exist.
 
 ```sh
-docker build -t b1exam-whisper:small deploy/whisper
-docker network create b1exam-speech
-docker run -d --name b1exam-whisper --network b1exam-speech \
+docker build -t b1exam-tinyasr:c2e03f2 deploy/tinyasr
+docker network inspect b1exam-speech >/dev/null || docker network create b1exam-speech
+docker run -d --name b1exam-tinyasr --network b1exam-speech \
   --restart unless-stopped --read-only --cap-drop ALL --security-opt no-new-privileges \
-  --memory 1280m --cpus 2 --pids-limit 128 --tmpfs /tmp:size=32m b1exam-whisper:small
+  --memory 1280m --cpus 2 --pids-limit 128 --tmpfs /tmp:size=32m b1exam-tinyasr:c2e03f2
 ```
 
 Install the reviewed deploy/update.sh as /usr/local/sbin/b1exam-update

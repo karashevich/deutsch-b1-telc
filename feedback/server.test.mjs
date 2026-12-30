@@ -86,7 +86,7 @@ test('long report is acknowledged even if the photo reply fails', async () => {
 
 test('guest transcription only forwards supported languages and bounded audio to the local service', async () => {
   const url = origin + '/api/feedback/transcribe';
-  const config = { FEEDBACK_STT_URL: 'http://whisper:8000' };
+  const config = { FEEDBACK_STT_URL: 'http://tinyasr:8000' };
   const audio = (language, size = 50) => new Request(url + '?language=' + language, {
     method: 'POST', headers: { Origin: origin, 'Content-Type': 'audio/webm;codecs=opus' },
     body: new Uint8Array(size),

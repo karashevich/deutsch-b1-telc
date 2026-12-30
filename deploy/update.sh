@@ -27,7 +27,7 @@ telegram=()
 if [[ -f /etc/b1exam/telegram.env ]]; then telegram=(--env-file /etc/b1exam/telegram.env); fi
 speech=()
 if docker network inspect b1exam-speech >/dev/null 2>&1; then
-  speech=(--network b1exam-speech -e FEEDBACK_STT_URL=http://b1exam-whisper:8000)
+  speech=(--network b1exam-speech -e FEEDBACK_STT_URL=http://b1exam-tinyasr:8000)
 fi
 start_app() {
   docker run -d "${speech[@]}" "${telegram[@]}" --name "$1" -p "127.0.0.1:$2:8080" "${opts[@]}" "$3" \
